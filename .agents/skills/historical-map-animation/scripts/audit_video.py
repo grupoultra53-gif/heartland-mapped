@@ -128,7 +128,7 @@ def audit_episode(ep_dir: Path) -> dict:
     has_seamless_loop = bool(last_sc.get("loop_return_sec"))
 
     checks = [
-        ("Duration (s)", "50 - 72 s", f"{dur:.2f} s", 48.0 <= dur <= 74.0),
+        ("Duration (s)", "36 - 52 s (v3) / <=74s", f"{dur:.2f} s", 35.0 <= dur <= 74.0),
         ("Visual jumps / 10s", "7.5 - 13.5", f"{jumps_per_10s:.2f} ({shots_per_10s:.1f} shots/10s)", jumps_per_10s >= 7.2),
         ("Close-up time %", ">= 25%", f"{closeup_pct:.1f}% ({closeup_sec:.1f}s)", closeup_pct >= 25.0),
         ("Frame 0 Hook", "Visible + zoom >= 1.6x", f"{s0_visible}/{len(s0_sprites)} vis, zoom={s0_zoom:.2f}x", frame0_ok),

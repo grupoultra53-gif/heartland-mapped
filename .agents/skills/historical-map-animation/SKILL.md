@@ -21,14 +21,14 @@ Create engaging vertical (`9:16`, `720x1280`, `30 FPS`) 2.5D animated history sh
 - `scripts/foley_mixer.py` - Reusable 44.1 kHz procedural foley and cinematic sound effects library (`foley_camera_whoosh`, `foley_pawn_bounce`, `foley_cork_pop`, `foley_parchment_brush`, `foley_sword_unsheathe`, `foley_sword_clash`, `foley_tape_rewind`, `foley_ocean_and_ship`, `foley_war_horn`, `foley_arrow_swish`, `foley_jaw_drop_clatter`, `foley_river_and_cheer`, `foley_desert_march`, `foley_coins_and_checkmarks`, `foley_somber_bell`, `foley_goblet_spill`, `foley_map_crack_and_tear`, `foley_celesta_chime`).
 - `assets/scene_config_example.json` - Example scene timeline schema mapping audio timestamps to camera trajectories, sprite rigs, overhead head messages, and situational foley cues.
 
-## Workflow Steps (v2 Retention-Optimized Pipeline)
+## Workflow Steps (v3 Retention-Optimized Pipeline)
 
-### Step 1: Analyze Input Audio or Script and Plan ~55-65s Escalating Pacing
+### Step 1: Analyze Input Audio or Script and Plan ~40-50s Escalating Pacing
 
-1. Target **55 to 66 seconds** total runtime (~165-190 spoken words) for maximum YouTube Shorts & Facebook Reels completion (`> 90%` avg view duration).
-2. Open with a **punchy question or twist hook** that matches the video title and first spoken line, followed by a brief VHS Rewind transition (`<< REW`) into the chronological starting year card.
-3. Structure the middle in **escalating beats of historical absurdity** (~10-12 scenes, ~85% Mode A 3D Relief Map / ~15% Mode B 2.5D Ground Diorama), with **ZERO mid-roll subscribe requests**.
-4. End with a **1-word comment CTA** (e.g., `BUMP`, `HONEY`) paired with an animated comment panel and a **grammatically & visually seamless loop** that flows right back into Frame 0 / Line 1.
+1. Target **38 to 50 seconds** total runtime (~115-135 spoken words, **8 scenes**) for maximum YouTube Shorts & Facebook Reels completion (`> 85-95%` avg view duration).
+2. Open with a **punchy visual map mystery hook** (`Why...` / `How...`) matching the title and Frame 0 — and jump **STRAIGHT into the story** on Scene 02 with **ZERO `"Wait... let's rewind"` brake** (analytics proved the 2.5s rewind drop caused early swipe-aways at `t=4s`).
+3. Structure the middle in **escalating visual map & diorama beats** (~8 scenes, ~80% Mode A 3D Relief Map / ~20% Mode B 2.5D Ground Diorama), with **ZERO mid-roll subscribe requests**.
+4. End with a **1-word comment CTA** (e.g., `LINE`, `TREES`, `UP`) paired with an animated comment panel and a **grammatically & visually seamless loop** that flows right back into Frame 0 / Line 1.
 
 ### Step 2: Generate Consistent 9:16 Keyframe Visuals
 

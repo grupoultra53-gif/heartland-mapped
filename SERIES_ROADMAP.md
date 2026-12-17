@@ -1,70 +1,74 @@
-# Heartland Mapped — Temporada 1 (30 Shorts) & Plano de Webdocs (`16:9`)
+# Heartland Mapped — Estratégia v3 & Calendário Oficial (a partir de 17/12/2026)
 
-- **Público-alvo:** Estados Unidos — Midwest / Heartland (`50+`, Facebook Reels, YouTube Shorts e Smart TV no YouTube)
-- **Cadência Inicial (Semanas 1–2 / Dias 1–14):** **1 Short por dia** (Sprint de Validação — 14 episódios cobrindo os 12 estados do Midwest + fronteiras vizinhas)
-- **Cadência Completa (Semana 3 em diante / Dias 15–30):** **1 Short por dia** + **1 Webdoc longo (`16:9`, 8–12 min) por semana** (domingo às 18h CST), linkado via *Vídeo Relacionado* dos Shorts
-- **Voz Oficial (a partir do Ep. 05):** **Ethan (`@Fish Official`)** — Fish Audio Model ID `536d3a5e000945adb7038665781a4aca` + alinhamento automático palavra-por-palavra (`align_audio.py` via `faster-whisper`)
-
----
-
-## Calendário Oficial de Publicação (Agendado até 05/12/2026)
-
-### Arco 1 — Guerras e Erros de Fronteira (Eps. 01–07)
-| Ep. | Data Programada | Status | Receita / Voz | Tema | Estados | CTA 1 Palavra |
-| :-: | :--- | :--- | :--- | :--- | :--- | :---: |
-| **01** | Postado | Postado | v1 · Edge-TTS | *The Toledo War (1835)* | Ohio vs. Michigan | — |
-| **02** | Postado | Postado | v1 · Edge-TTS | *The Day Chicago Reversed a River (1900)* | Illinois vs. Missouri | — |
-| **03** | **Qua 25/11/2026** | Agendado | v2 · Edge-TTS | *Why Minnesota Has That Weird Bump (Northwest Angle)* | Minnesota vs. Canada | `BUMP` / `SWAP` |
-| **04** | **Qui 26/11/2026** | Agendado | v2 · Edge-TTS | *The Honey War (1839)* | Iowa vs. Missouri | `HONEY` |
-| **05** | **Sex 27/11/2026** | Agendado | v2 · Fish Audio (Ethan) | *Carter Lake — The Iowa Town Trapped Inside Nebraska (1877)* | Iowa vs. Nebraska | `IOWA` / `NEBRASKA` |
-| **06** | **Sáb 28/11/2026** | Agendado | v2 · Fish Audio (Ethan) | *The Kentucky Bend — Isolated by the 1812 Earthquake* | Kentucky / Missouri / Tennessee | `KEEP` / `TRADE` |
-| **07** | **Dom 29/11/2026** | Agendado | v2 · Fish Audio (Ethan) | *The Missouri Bootheel — One Stubborn Landowner (1821)* | Missouri vs. Arkansas | `BOOT` |
-
-### Arco 2 — Engenharias Impossíveis & Desastres Históricos (Eps. 08–14)
-| Ep. | Data Programada | Status | Tema | Estados | CTA 1 Palavra |
-| :-: | :--- | :--- | :--- | :--- | :---: |
-| **08** | **Seg 30/11/2026** | Agendado | *The Day Chicago Raised the Entire City 10 Feet Out of the Mud (1856)* | Illinois | `LIFT` |
-| **09** | **Ter 01/12/2026** | Agendado | *The Great Peshtigo Fire (1871 — Same Night as Chicago, 5x Deadlier)* | Wisconsin | `REMEMBER` |
-| **10** | **Qua 02/12/2026** | Agendado | *The Night the Mississippi River Flowed Backwards (1811–1812)* | Missouri / Illinois / Kentucky | `QUAKE` |
-| **11** | **Qui 03/12/2026** | Agendado | *The Edmund Fitzgerald & Lake Superior's Deadliest Storm (1975)* | Michigan / Wisconsin / Minnesota | `FITZ` |
-| **12** | **Sex 04/12/2026** | Agendado | *How the Mackinac Bridge Ended 20-Mile Ferry Lines (1957)* | Michigan | `BRIDGE` |
-| **13** | **Sáb 05/12/2026** | Agendado | *Black Sunday: The Day Daylight Vanished on the Plains (1935)* | Kansas / Nebraska / Oklahoma | `PLAINS` |
-| **14** | **Dom 06/12/2026** | Pronto no Drive | *Why Michigan's Upper Peninsula Doesn't Belong to Wisconsin* | Michigan vs. Wisconsin | `UP` |
-
-### Arco 3 — Curiosidades, Leis & Cidades do Heartland (Dias 15 a 22)
-| Ep. | Status | Tema | Estados |
-| :-: | :--- | :--- | :--- |
-| **15** | Planejado | *Why Indiana Fought Daylight Saving Time for 35 Years* | Indiana |
-| **16** | Planejado | *Why North & South Dakota Were Split Into Two States (1889)* | North & South Dakota |
-| **17** | Planejado | *The Wild 1904 St. Louis World's Fair (Cones, Iced Tea & Craziest Marathon)* | Missouri |
-| **18** | Planejado | *The Orphan Trains That Sent 250,000 Kids West (1854–1929)* | Midwest Geral |
-| **19** | Planejado | *Route 66: How Illinois & Missouri Built America's Main Street* | Illinois / Missouri |
-| **20** | Planejado | *The Town That Packed Up and Moved Across the River (Valmeyer, IL, 1993)* | Illinois |
-| **21** | Planejado | *Why Ohio Has the Only Non-Rectangular State Flag in America* | Ohio |
-| **22** | Planejado | *The Underwater Ghost Towns Lost Beneath the Great Lakes* | Michigan / Great Lakes |
-
-### Arco 4 — Personagens & Causos Únicos (Dias 23 a 30)
-| Ep. | Status | Tema | Estados |
-| :-: | :--- | :--- | :--- |
-| **23** | Planejado | *The Self-Crowned "King" of Beaver Island (1850)* | Michigan |
-| **24** | Planejado | *The 1913 Great Lakes "White Hurricane"* | Great Lakes |
-| **25** | Planejado | *How Tiny Lansing Beat Detroit to Become Michigan's Capital (1847)* | Michigan |
-| **26** | Planejado | *The Heroic Hinckley Fire Rescue Train (1894)* | Minnesota |
-| **27** | Planejado | *How Wisconsin Beat Minnesota to Become "America's Dairyland"* | Wisconsin vs. Minnesota |
-| **28** | Planejado | *How the Erie Canal Turned Tiny Frontier Towns Into Midwest Giants* | Ohio / Great Lakes |
-| **29** | Planejado | *The Day Kansas & Nebraska Nearly Tore America Apart* | Kansas / Nebraska |
-| **30** | Planejado | *The 5 Weirdest State Borders in the American Midwest (Season 1 Finale)* | Midwest Geral |
+- **Público-alvo validado (Analytics Nov–Dez 2026):** `70,6% EUA` + `4,2% Canadá` + `1,9% UK` (`76,7%` Tier-1 em inglês), `96,4%` masculino, `74,1%` acima de 35 anos (`35,5%` com 55+ anos).
+- **Voz Oficial:** **Ethan (`@Fish Official`)** — Fish Audio Model ID `536d3a5e000945adb7038665781a4aca` + alinhamento palavra-por-palavra (`align_audio.py`).
+- **Estratégia v3 (validada pelos dados reais de 18/11 a 16/12/2026):**
+  1. **Shorts v3 (`38–50 s`, 8 cenas, SEM `"Wait... let's rewind"`):** sair direto do gancho visual no mapa (`0–3 s`) para a explicação imediata (`3–40 s`) e fechar no painel animado de 1 palavra + loop (`40–46 s`). Meta: elevar retenção média de `43%` para **`80–95%+`**.
+  2. **Temas v3 guiados pela aba Pesquisa do YouTube Studio:** anomalias visuais de mapa, fronteiras e água nos EUA (`Why...` / `How...` + estado/região no título).
+  3. **Longos `16:9` orientados à Pesquisa (`33%` do tráfego externo!) + Espelho Nativo no Facebook:** termo de alta busca nas 3 primeiras palavras do título no YouTube, `17/17 PASS`, 2 mid-rolls manuais (`>= 4:00`), e **100% dos Longos publicados também como vídeo nativo no Facebook** (aproveitando o alcance viral da página no FB).
+  4. **Cadência Sustentável (a partir de Qui 17/12/2026):**
+     - **Shorts + Reels:** **dia sim, dia não** (**Qui, Sáb, Seg, Qua** — 3 a 4/semana) · **YouTube `14h00 RR`** / **Facebook `07h00 RR`**
+     - **Vídeo Longo YouTube:** **1x/semana às Sextas (`12h00 RR` — pico máximo do gráfico)**
+     - **Vídeo Longo Nativo Facebook:** **1x/semana aos Sábados (`12h00 RR`)** (e quinta `17/12` excepcionalmente para o Longo #02 de Peshtigo!)
 
 ---
 
-## Plano de Webdocs Longos (`16:9`, 8–10 min — Terças e Sextas às 11:00 RR / 10:00 ET / 09:00 CT)
+## Cronograma Oficial de Publicação — Bloco Ativo (17/12/2026 em diante)
 
-> **Formato Oficial (26/11/2026):** Webdoc híbrido (`~67%` arquivo histórico real de domínio público/CC + fotos atuais dos lugares + `~27%` mapas ilustrados da casa em nanquim/guache, sem peg-dolls como base), `1920×1080 @ 24 FPS`, voz Fish Audio **Ethan** (ritmo calibrado `<= 170 WPM`), trilha multi-clima + foley contido em `-14 LUFS`, legenda `.srt` limpa, `fontes_imagens.txt` + `fontes_musica.txt` e auditoria automática de 17 regras (`audit_longform.py`).
+| Data | Dia | YouTube Shorts (`14h RR`) & FB Reels (`07h RR`) | Vídeo Longo `16:9` (`12h RR`) | Status |
+| :--- | :---: | :--- | :--- | :--- |
+| **17/12** | **Qui** | **Short #14** (`v2 · 68s`): *Why Does Michigan Own Land Glued to Wisconsin?* (`UP`) | **FB Nativo — Longo #02:** *Chicago & Peshtigo, 1871* (`8:18`) | **Pronto em `POSTAR/` (programar agora!)** |
+| **18/12** | **Sex** | *(folga de Short — foco no Longo!)* | **YT Longo #03:** *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`, `17/17 PASS`) | **Pronto em `POSTAR/` (programar agora!)** |
+| **19/12** | **Sáb** | **Short #15** (`v3 · ~44s`): *Why the Middle of the US Empties Out Past This Line (100th Meridian)* (`LINE`) | **FB Nativo — Longo #03:** *The Edmund Fitzgerald & 1913 Storm* (`8:14`) | **FB Longo #03 pronto em `POSTAR/` · Short #15 em produção agora!** |
+| **21/12** | **Seg** | **Short #16** (`v3 · ~44s`): *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* (`TREES`) | — | Próximo (ganho de folga) |
+| **23/12** | **Qua** | **Short #17** (`v3 · ~44s`): *How the Oklahoma Panhandle Became America's No Man's Land* (`STRIP`) | — | Próximo (ganho de folga) |
+| **25/12** | **Sex** | — | **YT Longo #04:** *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* | Próximo Longo |
+| **26/12** | **Sáb** | **Short #18** (`v3 · ~44s`): *Why the Great Lakes States Banned Selling Water to the Desert* (`WATER`) | **FB Nativo — Longo #04:** *The 1811 New Madrid Earthquakes* | Próximo (ganho de folga) |
+| **28/12** | **Seg** | **Short #19** (`v3 · ~44s`): *Why Indiana Fought Daylight Saving Time for 35 Years* (`TIME`) | — | Próximo (ganho de folga) |
+| **30/12** | **Qua** | **Short #20** (`v3 · ~44s`): *Why North & South Dakota Were Split Into Two States (1889)* (`SPLIT`) | — | Próximo (ganho de folga) |
+| **01/01** | **Sex** | — | **YT Longo #05:** *How Chicago Lifted an Entire City & Reversed a River* | Próximo Longo |
 
-| Longo | Data Programada | Status | Título | Shorts Conectados ("Vídeo Relacionado") | Pasta / Drive |
+---
+
+## Histórico Publicado — Temporada 1 (Shorts #01–#13 & Longos #01–#02)
+
+### Shorts Publicados (23/11 a 05/12/2026)
+| Ep. | Data | Status | Receita / Voz | Tema | Destaques Reais (28d) |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| **01** | **Sex 27/11/2026 (11:00 RR)** | **Agendado (17/17 PASS)** | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03, 04, 05, 06, 07 | [Pasta no Drive](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
-| **02** | **Ter 01/12/2026 (11:00 RR)** | **Agendado (17/17 PASS)** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09 | [Pasta no Drive](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
-| **03** | **Sex 04/12/2026 (11:00 RR)** | **Pronto no Drive (17/17 PASS)** | *The Great Lakes Storms That Swallowed Ships: 1913 and the Edmund Fitzgerald* (`8:14`) | Eps. 11, 12 | [Pasta no Drive](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
-| **04** | **Ter 08/12/2026 (11:00 RR)** | Planejado | *The Year the Mississippi Ran Backwards: The New Madrid Earthquakes* | Eps. 10, 13 | Próximo |
-| **05** | **Sex 11/12/2026 (11:00 RR)** | Planejado | *How Chicago Pulled Off the Two Wildest Engineering Stunts in American History* | Eps. 02, 08 | Próximo |
+| **01** | 23/11 | Publicado | v1 · Edge-TTS | *The Toledo War (1835)* | **1.232 YT** (#2) · 287 FB |
+| **02** | 24/11 | Publicado | v1 · Edge-TTS | *The Day Chicago Reversed a River (1900)* | **1.266 YT** (#1, 16,35h!) · 250 FB |
+| **03** | 25/11 | Publicado | v2 · Edge-TTS | *Why Minnesota Has That Weird Bump (Northwest Angle)* | **1.184 YT** (5,03% CTR, +1 sub) · 301 FB |
+| **04** | 26/11 | Publicado | v2 · Edge-TTS | *The Honey War (1839)* | 66 YT · 276 FB |
+| **05** | 27/11 | Publicado | v2 · Ethan | *Carter Lake — The Iowa Town Trapped Inside Nebraska (1877)* | 66 YT · 233 FB |
+| **06** | 28/11 | Publicado | v2 · Ethan | *The Kentucky Bend — Isolated by the 1812 Earthquake* | **1.203 YT** (+3 subs!) · 318 FB |
+| **07** | 29/11 | Publicado | v2 · Ethan | *The Missouri Bootheel — One Stubborn Landowner (1821)* | 77 YT · **880 FB** (+2,7x, +2 seg.) |
+| **08** | 30/11 | Publicado | v2 · Ethan | *The Day Chicago Raised the Entire City 10 Feet (1856)* | 53 YT · 293 FB |
+| **09** | 01/12 | Publicado | v2 · Ethan | *The Great Peshtigo Fire (1871 — 5x Deadlier Than Chicago)* | 38 YT (6,67% CTR) · **16.893 FB (+59x, +40 seg.!!)** |
+| **10** | 02/12 | Publicado | v2 · Ethan | *The Night the Mississippi River Flowed Backwards (1811–1812)* | 76 YT · 257 FB |
+| **11** | 03/12 | Publicado | v2 · Ethan | *The Edmund Fitzgerald & Lake Superior's Deadliest Storm (1975)* | 147 YT (+1 sub) · 240 FB |
+| **12** | 04/12 | Publicado | v2 · Ethan | *How the Mackinac Bridge Ended 20-Mile Ferry Lines (1957)* | 117 YT · **904 FB** (+2,6x, +2 seg.) |
+| **13** | 05/12 | Publicado | v2 · Ethan | *Black Sunday: The Day Daylight Vanished on the Plains (1935)* | 195 YT (68% ret.) · 256 FB |
+| **14** | **17/12** | **Pronto em `POSTAR/`** | v2 · Ethan | *Why Michigan's Upper Peninsula Doesn't Belong to Wisconsin* | CTA `UP` · [Drive](https://drive.google.com/file/d/1iU2zLMvc8MQ8kza50DogTjbZatPEA0DZ/view?usp=drivesdk) |
+
+### Webdocs Longos (`16:9`, 8–11 min · Auditoria 17/17 PASS)
+| Longo | Data YT | Data FB | Status | Título | Shorts Conectados | Pasta / Drive |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **01** | 27/11 | *Pendente* | Publicado YT (`17/17`) | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03–07, 14 | [Drive LF01](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
+| **02** | 01/12 | **17/12** | Publicado YT · **Pronto FB em `POSTAR/`** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09 | [Drive LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
+| **03** | **18/12** | **19/12** | **Pronto YT + FB em `POSTAR/` (`17/17`)** | *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`) | Eps. 11, 12 | [Drive LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
+| **04** | **25/12** | **26/12** | Planejado | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* | Eps. 10, 13 | Próximo |
+| **05** | **01/01** | **02/01** | Planejado | *How Chicago Lifted an Entire City & Reversed a River* | Eps. 02, 08 | Próximo |
+
+---
+
+## Fila Extra de Shorts v3 (Arco 3–4 — Banco de Ideias)
+- **Ep. 21:** *The Wild 1904 St. Louis World's Fair (Ice Cream Cones & Craziest Marathon)* (Missouri)
+- **Ep. 22:** *The Town That Packed Up and Moved Across the River (Valmeyer, IL, 1993)* (Illinois)
+- **Ep. 23:** *Why Ohio Has the Only Non-Rectangular State Flag in America* (Ohio)
+- **Ep. 24:** *The Self-Crowned "King" of Beaver Island (1850)* (Michigan)
+- **Ep. 25:** *The Heroic Hinckley Fire Rescue Train (1894)* (Minnesota)
+- **Ep. 26:** *How Tiny Lansing Beat Detroit to Become Michigan's Capital (1847)* (Michigan)
+- **Ep. 27:** *Route 66: How Illinois & Missouri Built America's Main Street* (Illinois / Missouri)
+- **Ep. 28:** *The Underwater Ghost Towns Lost Beneath the Great Lakes* (Great Lakes)
+- **Ep. 29:** *How the Erie Canal Turned Tiny Frontier Towns Into Midwest Giants* (Ohio / Great Lakes)
+- **Ep. 30:** *The 5 Weirdest State Borders in the American Midwest (Season 1 Finale)* (Midwest Geral)
