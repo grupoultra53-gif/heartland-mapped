@@ -1,0 +1,14 @@
+{
+  "episode": "ep20_dakotas_split",
+  "video_file": "heartland_mapped_ep20_dakotas_split.mp4",
+  "duration_sec": 49.92,
+  "visual_jumps_per_10s": 19.43,
+  "planned_shots_per_10s": 4.61,
+  "closeup_pct": 60.7,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 3.64,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

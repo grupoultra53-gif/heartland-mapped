@@ -1,0 +1,155 @@
+{
+  "episode": "lf04_new_madrid_1811",
+  "items": [
+    {
+      "id": "arc_01_mississippi_frontier_1826",
+      "category": "archive",
+      "commons_file": "File:Collot - Voyage dans l'Amérique Septentrionale - 1826 - plate 7.jpg",
+      "caption": "Early 19th-Century Frontier View Along the Mississippi Valley (Victor Collot, 1826)"
+    },
+    {
+      "id": "arc_02_sf_1906_genthe_ruins",
+      "category": "archive",
+      "commons_file": "File:Ruins after San Francisco earthquake, 1906 - Genthe. LCCN00652579.jpg",
+      "caption": "Ruins After the 1906 San Francisco Earthquake — Arnold Genthe (Library of Congress)"
+    },
+    {
+      "id": "arc_03_sf_1906_sacramento_st",
+      "category": "archive",
+      "commons_file": "File:San Francisco Fire Sacramento Street 1906-04-18.jpg",
+      "caption": "Sacramento Street Burning After the April 18, 1906 San Francisco Earthquake"
+    },
+    {
+      "id": "arc_04_sf_1906_union_st",
+      "category": "archive",
+      "commons_file": "File:Willard Worden Earthquake Damage to Union Street, 1906.jpg",
+      "caption": "Buckled Pavement on Union Street After the 1906 San Francisco Earthquake"
+    },
+    {
+      "id": "arc_05_new_madrid_1854_litho",
+      "category": "archive",
+      "commons_file": "File:Lithographic print made 1854 of New Madrid Missouri.jpg",
+      "caption": "1854 Lithograph of New Madrid, Missouri Along the Sweeping Bend of the Mississippi River"
+    },
+    {
+      "id": "arc_06_new_madrid_point_pleasant",
+      "category": "archive",
+      "commons_file": "File:\"Views at New Madrid and Point Pleasant.\".jpg",
+      "caption": "Historic Panoramic Views of New Madrid and Point Pleasant Along the Mississippi"
+    },
+    {
+      "id": "arc_07_mississippi_valley_lewis",
+      "category": "archive",
+      "commons_file": "File:Bayou Sacra Luisiana Henry Lewis.jpg",
+      "caption": "19th-Century Painted View of the Lower Mississippi River Frontier (Henry Lewis)"
+    },
+    {
+      "id": "arc_08_usgs_earthquake_crack",
+      "category": "archive",
+      "commons_file": "File:PSM V69 D084 Earthquake crack in new madrid region.png",
+      "caption": "Historic Geological Survey Photograph of a New Madrid Earthquake Ground Fissure"
+    },
+    {
+      "id": "arc_09_usgs_tilted_trees",
+      "category": "archive",
+      "commons_file": "File:PSM V69 D085 Trees tilted by the new madrid earthquake.png",
+      "caption": "Historic Forest Timber Tilted by the 1811–1812 New Madrid Earthquakes"
+    },
+    {
+      "id": "arc_10_usgs_reelfoot_cypress_1906",
+      "category": "archive",
+      "commons_file": "File:PSM V69 D087 Cypress growth in reelfoot lake tenn after new madrid earthquake.png",
+      "caption": "Submerged Cypress Timber Rising from Reelfoot Lake, Tennessee (1906 Geological Survey)"
+    },
+    {
+      "id": "arc_11_james_madison_1811",
+      "category": "archive",
+      "commons_file": "File:1811, Sharples, James, James Madison.jpg",
+      "caption": "President James Madison — 1811 Portrait by James Sharples"
+    },
+    {
+      "id": "arc_12_white_house_early_1800s",
+      "category": "archive",
+      "commons_file": "File:House intended for the President Birch's Views Plate 13 (cropped).jpg",
+      "caption": "Early 19th-Century Engraving of the President's House in Washington, D.C."
+    },
+    {
+      "id": "arc_13_charleston_historic",
+      "category": "archive",
+      "commons_file": "File:CharlestonCountyCourthouse(cropped) HABS361451pv.jpg",
+      "caption": "Historic Charleston, South Carolina — Where Shaking Stopped Clocks and Rang Bells"
+    },
+    {
+      "id": "arc_14_flatboat_waud",
+      "category": "archive",
+      "commons_file": "File:Traveling-by-flatboat-engraving-by-Alfred-R-Waud.png",
+      "caption": "Frontier Flatboat Descending the Mississippi River (Engraving by Alfred R. Waud)"
+    },
+    {
+      "id": "arc_15_bingham_flatboatmen",
+      "category": "archive",
+      "commons_file": "File:George Caleb Bingham - Jolly Flatboatmen in Port.jpg",
+      "caption": "Frontier River Crews Along the Missouri and Mississippi — George Caleb Bingham"
+    },
+    {
+      "id": "arc_16_reelfoot_nara_historic",
+      "category": "archive",
+      "commons_file": "File:Tennessee - Reelfoot Lake - NARA - 68148986.jpg",
+      "caption": "Reelfoot Lake Cypress Wilderness, Northwestern Tennessee (National Archives)"
+    },
+    {
+      "id": "arc_17_st_louis_riverfront_1874",
+      "category": "archive",
+      "commons_file": "File:City of Saint Louis and Riverfront, 1874.jpg",
+      "caption": "City of Saint Louis and the Mississippi Riverfront (1874)"
+    },
+    {
+      "id": "arc_18_memphis_airview_1870",
+      "category": "archive",
+      "commons_file": "File:Memphis airview 1870.jpg",
+      "caption": "Historic 1870 Bird's-Eye View of Memphis Along the Mississippi River"
+    },
+    {
+      "id": "today_01_memphis_bridge",
+      "category": "today",
+      "commons_file": "File:Hernando de Soto Bridge 2022a.jpg",
+      "caption": "Hernando de Soto Bridge Spanning the Mississippi River at Memphis Today"
+    },
+    {
+      "id": "today_02_memphis_skyline",
+      "category": "today",
+      "commons_file": "File:Memphis Skyline at Night January 2015.jpg",
+      "caption": "Modern Memphis Skyline Directly Above the New Madrid Seismic Zone"
+    },
+    {
+      "id": "today_03_reelfoot_lake_modern",
+      "category": "today",
+      "commons_file": "File:Reelfoot Lake.jpg",
+      "caption": "Reelfoot Lake, Tennessee — Born in One Night in February 1812"
+    },
+    {
+      "id": "today_04_reelfoot_cypress_samburg",
+      "category": "today",
+      "commons_file": "File:Samburg-Reelfoot-Lake-tn1.jpg",
+      "caption": "Cypress Trees Standing Over the Sunken Basin of Reelfoot Lake Today"
+    },
+    {
+      "id": "today_05_new_madrid_fault_sign",
+      "category": "today",
+      "commons_file": "File:New-Madrid-Fault-sign-mo.jpg",
+      "caption": "New Madrid Seismic Zone Historical Marker in Missouri Today"
+    },
+    {
+      "id": "today_06_new_madrid_mississippi_bend",
+      "category": "today",
+      "commons_file": "File:Storm clouds form over the Mississippi River at the New Madrid Water Route in New Madrid, Missouri (46a73fdf-479c-4f08-93b9-2c8211b95d60).JPG",
+      "caption": "Storm Clouds Gathering Over the Mississippi River Bend at New Madrid, Missouri"
+    },
+    {
+      "id": "today_07_new_madrid_downtown",
+      "category": "today",
+      "commons_file": "File:A view of downtown New Madrid at the New Madrid Water Route in New Madrid, Missouri (7f706c26-a309-457e-9b4f-992fcb9ff87f).JPG",
+      "caption": "Downtown New Madrid, Missouri Along the Modern Mississippi Riverfront"
+    }
+  ]
+}

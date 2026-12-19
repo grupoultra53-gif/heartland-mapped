@@ -568,7 +568,8 @@ def render_episode(ep_dir: Path):
     qa_dir = ep_dir / "qa"
     qa_dir.mkdir(parents=True, exist_ok=True)
     s_map = {sc["id"]: sc for sc in scenes_cfg}
-    qa_targets = {"scene_01_frame0": 0, "scene_12_panel": int((s_map["scene_12"]["start_sec"] + 2.15) * FPS), "scene_12_loop": int((config["total_duration_sec"] - 0.14) * FPS)}
+    last_sc = scenes_cfg[-1]
+    qa_targets = {"scene_01_frame0": 0, f"{last_sc['id']}_panel": int((last_sc["start_sec"] + 2.15) * FPS), f"{last_sc['id']}_loop": int((config["total_duration_sec"] - 0.14) * FPS)}
     for k, qspec in spec.get("qa_points", {}).items():
         sc_q = s_map[qspec["scene"]]
         qa_targets[k] = int((sc_q["start_sec"] + qspec["rel"]) * FPS)

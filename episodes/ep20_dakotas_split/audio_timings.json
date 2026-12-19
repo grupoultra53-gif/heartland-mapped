@@ -1,0 +1,1450 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.925,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "Why does nobody on Earth actually know whether North Dakota or South Dakota became a state first?",
+      "start_sec": 0.0,
+      "speech_end_sec": 4.14,
+      "end_sec": 5.0,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "text": "does",
+          "start": 0.16,
+          "end": 0.26
+        },
+        {
+          "text": "nobody",
+          "start": 0.26,
+          "end": 0.44
+        },
+        {
+          "text": "on",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "Earth",
+          "start": 0.76,
+          "end": 0.9
+        },
+        {
+          "text": "actually",
+          "start": 0.9,
+          "end": 1.16
+        },
+        {
+          "text": "know",
+          "start": 1.16,
+          "end": 1.52
+        },
+        {
+          "text": "whether",
+          "start": 1.52,
+          "end": 1.74
+        },
+        {
+          "text": "North",
+          "start": 1.74,
+          "end": 1.98
+        },
+        {
+          "text": "Dakota",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "text": "or",
+          "start": 2.24,
+          "end": 2.64
+        },
+        {
+          "text": "South",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "text": "Dakota",
+          "start": 2.88,
+          "end": 3.22
+        },
+        {
+          "text": "became",
+          "start": 3.22,
+          "end": 3.52
+        },
+        {
+          "text": "a",
+          "start": 3.52,
+          "end": 3.66
+        },
+        {
+          "text": "state",
+          "start": 3.66,
+          "end": 3.84
+        },
+        {
+          "text": "first",
+          "start": 3.84,
+          "end": 4.14
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Back in 1889, giant Dakota Territory had grown so fiercely divided between north and south that settlers demanded two states.",
+      "start_sec": 5.0,
+      "speech_end_sec": 11.94,
+      "end_sec": 12.68,
+      "words": [
+        {
+          "text": "Back",
+          "start": 5.06,
+          "end": 5.24
+        },
+        {
+          "text": "in",
+          "start": 5.24,
+          "end": 5.38
+        },
+        {
+          "text": "1889",
+          "start": 5.38,
+          "end": 5.8
+        },
+        {
+          "text": "giant",
+          "start": 6.32,
+          "end": 6.64
+        },
+        {
+          "text": "Dakota",
+          "start": 6.64,
+          "end": 6.86
+        },
+        {
+          "text": "Territory",
+          "start": 6.86,
+          "end": 7.36
+        },
+        {
+          "text": "had",
+          "start": 7.36,
+          "end": 7.68
+        },
+        {
+          "text": "grown",
+          "start": 7.68,
+          "end": 7.86
+        },
+        {
+          "text": "so",
+          "start": 7.86,
+          "end": 8.16
+        },
+        {
+          "text": "fiercely",
+          "start": 8.16,
+          "end": 8.56
+        },
+        {
+          "text": "divided",
+          "start": 8.56,
+          "end": 8.9
+        },
+        {
+          "text": "between",
+          "start": 8.9,
+          "end": 9.3
+        },
+        {
+          "text": "north",
+          "start": 9.3,
+          "end": 9.56
+        },
+        {
+          "text": "and",
+          "start": 9.56,
+          "end": 9.74
+        },
+        {
+          "text": "south",
+          "start": 9.74,
+          "end": 9.98
+        },
+        {
+          "text": "that",
+          "start": 9.98,
+          "end": 10.54
+        },
+        {
+          "text": "settlers",
+          "start": 10.54,
+          "end": 10.76
+        },
+        {
+          "text": "demanded",
+          "start": 10.76,
+          "end": 11.36
+        },
+        {
+          "text": "two",
+          "start": 11.36,
+          "end": 11.64
+        },
+        {
+          "text": "states",
+          "start": 11.64,
+          "end": 11.94
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Northern railroad hubs clashed with southern prairie towns\u2014and Congress loved gaining four Senate seats instead of two.",
+      "start_sec": 12.68,
+      "speech_end_sec": 18.08,
+      "end_sec": 18.94,
+      "words": [
+        {
+          "text": "Northern",
+          "start": 12.74,
+          "end": 12.78
+        },
+        {
+          "text": "railroad",
+          "start": 12.78,
+          "end": 13.04
+        },
+        {
+          "text": "hubs",
+          "start": 13.04,
+          "end": 13.38
+        },
+        {
+          "text": "clashed",
+          "start": 13.38,
+          "end": 13.66
+        },
+        {
+          "text": "with",
+          "start": 13.66,
+          "end": 14.04
+        },
+        {
+          "text": "southern",
+          "start": 14.04,
+          "end": 14.3
+        },
+        {
+          "text": "prairie",
+          "start": 14.3,
+          "end": 14.52
+        },
+        {
+          "text": "towns",
+          "start": 14.52,
+          "end": 14.94
+        },
+        {
+          "text": "and",
+          "start": 14.94,
+          "end": 15.52
+        },
+        {
+          "text": "Congress",
+          "start": 15.52,
+          "end": 15.88
+        },
+        {
+          "text": "loved",
+          "start": 15.88,
+          "end": 16.2
+        },
+        {
+          "text": "gaining",
+          "start": 16.2,
+          "end": 16.52
+        },
+        {
+          "text": "four",
+          "start": 16.52,
+          "end": 16.86
+        },
+        {
+          "text": "Senate",
+          "start": 16.86,
+          "end": 17.18
+        },
+        {
+          "text": "seats",
+          "start": 17.18,
+          "end": 17.42
+        },
+        {
+          "text": "instead",
+          "start": 17.42,
+          "end": 17.74
+        },
+        {
+          "text": "of",
+          "start": 17.74,
+          "end": 17.9
+        },
+        {
+          "text": "two",
+          "start": 17.9,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "On November 2, 1889, both statehood proclamations landed side by side on President Benjamin Harrison's desk.",
+      "start_sec": 18.94,
+      "speech_end_sec": 25.1,
+      "end_sec": 25.88,
+      "words": [
+        {
+          "text": "On",
+          "start": 19.0,
+          "end": 19.06
+        },
+        {
+          "text": "November",
+          "start": 19.06,
+          "end": 19.18
+        },
+        {
+          "text": "2",
+          "start": 19.18,
+          "end": 19.78
+        },
+        {
+          "text": "1889",
+          "start": 20.24,
+          "end": 20.27
+        },
+        {
+          "text": "both",
+          "start": 20.94,
+          "end": 21.24
+        },
+        {
+          "text": "statehood",
+          "start": 21.24,
+          "end": 21.68
+        },
+        {
+          "text": "proclamations",
+          "start": 21.68,
+          "end": 22.22
+        },
+        {
+          "text": "landed",
+          "start": 22.22,
+          "end": 22.54
+        },
+        {
+          "text": "side",
+          "start": 22.54,
+          "end": 22.88
+        },
+        {
+          "text": "by",
+          "start": 22.88,
+          "end": 23.14
+        },
+        {
+          "text": "side",
+          "start": 23.14,
+          "end": 23.52
+        },
+        {
+          "text": "on",
+          "start": 23.52,
+          "end": 23.68
+        },
+        {
+          "text": "President",
+          "start": 23.68,
+          "end": 23.94
+        },
+        {
+          "text": "Benjamin",
+          "start": 23.94,
+          "end": 24.34
+        },
+        {
+          "text": "Harrison's",
+          "start": 24.34,
+          "end": 24.9
+        },
+        {
+          "text": "desk",
+          "start": 24.9,
+          "end": 25.1
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Refusing to play favorites, Harrison covered both top headers with paper and shuffled them blindly before signing.",
+      "start_sec": 25.88,
+      "speech_end_sec": 31.4,
+      "end_sec": 32.06,
+      "words": [
+        {
+          "text": "Refusing",
+          "start": 25.94,
+          "end": 26.42
+        },
+        {
+          "text": "to",
+          "start": 26.42,
+          "end": 26.62
+        },
+        {
+          "text": "play",
+          "start": 26.62,
+          "end": 26.78
+        },
+        {
+          "text": "favorites",
+          "start": 26.78,
+          "end": 27.12
+        },
+        {
+          "text": "Harrison",
+          "start": 27.52,
+          "end": 27.76
+        },
+        {
+          "text": "covered",
+          "start": 27.76,
+          "end": 28.14
+        },
+        {
+          "text": "both",
+          "start": 28.14,
+          "end": 28.42
+        },
+        {
+          "text": "top",
+          "start": 28.42,
+          "end": 28.72
+        },
+        {
+          "text": "headers",
+          "start": 28.72,
+          "end": 28.92
+        },
+        {
+          "text": "with",
+          "start": 28.92,
+          "end": 29.18
+        },
+        {
+          "text": "paper",
+          "start": 29.18,
+          "end": 29.38
+        },
+        {
+          "text": "and",
+          "start": 29.38,
+          "end": 29.9
+        },
+        {
+          "text": "shuffled",
+          "start": 29.9,
+          "end": 30.28
+        },
+        {
+          "text": "them",
+          "start": 30.28,
+          "end": 30.38
+        },
+        {
+          "text": "blindly",
+          "start": 30.38,
+          "end": 30.64
+        },
+        {
+          "text": "before",
+          "start": 30.64,
+          "end": 31.06
+        },
+        {
+          "text": "signing",
+          "start": 31.06,
+          "end": 31.4
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "He famously declared: \"They were born together\u2014they are one, and I will make them twins.\"",
+      "start_sec": 32.06,
+      "speech_end_sec": 36.7,
+      "end_sec": 37.52,
+      "words": [
+        {
+          "text": "He",
+          "start": 32.12,
+          "end": 32.18
+        },
+        {
+          "text": "famously",
+          "start": 32.18,
+          "end": 32.46
+        },
+        {
+          "text": "declared",
+          "start": 32.46,
+          "end": 32.88
+        },
+        {
+          "text": "They",
+          "start": 33.56,
+          "end": 33.6
+        },
+        {
+          "text": "were",
+          "start": 33.6,
+          "end": 33.72
+        },
+        {
+          "text": "born",
+          "start": 33.72,
+          "end": 33.94
+        },
+        {
+          "text": "together",
+          "start": 33.94,
+          "end": 34.28
+        },
+        {
+          "text": "they",
+          "start": 34.74,
+          "end": 34.88
+        },
+        {
+          "text": "are",
+          "start": 34.88,
+          "end": 35.0
+        },
+        {
+          "text": "one",
+          "start": 35.0,
+          "end": 35.24
+        },
+        {
+          "text": "and",
+          "start": 35.64,
+          "end": 35.84
+        },
+        {
+          "text": "I",
+          "start": 35.84,
+          "end": 36.02
+        },
+        {
+          "text": "will",
+          "start": 36.02,
+          "end": 36.14
+        },
+        {
+          "text": "make",
+          "start": 36.14,
+          "end": 36.3
+        },
+        {
+          "text": "them",
+          "start": 36.3,
+          "end": 36.48
+        },
+        {
+          "text": "twins",
+          "start": 36.48,
+          "end": 36.7
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Because the true signing order was deliberately erased, historians simply list them alphabetically: North Dakota 39th, South Dakota 40th.",
+      "start_sec": 37.52,
+      "speech_end_sec": 45.18,
+      "end_sec": 45.6,
+      "words": [
+        {
+          "text": "Because",
+          "start": 37.58,
+          "end": 37.8
+        },
+        {
+          "text": "the",
+          "start": 37.8,
+          "end": 37.96
+        },
+        {
+          "text": "true",
+          "start": 37.96,
+          "end": 38.1
+        },
+        {
+          "text": "signing",
+          "start": 38.1,
+          "end": 38.46
+        },
+        {
+          "text": "order",
+          "start": 38.46,
+          "end": 38.74
+        },
+        {
+          "text": "was",
+          "start": 38.74,
+          "end": 38.92
+        },
+        {
+          "text": "deliberately",
+          "start": 38.92,
+          "end": 39.22
+        },
+        {
+          "text": "erased",
+          "start": 39.22,
+          "end": 39.86
+        },
+        {
+          "text": "historians",
+          "start": 40.26,
+          "end": 40.46
+        },
+        {
+          "text": "simply",
+          "start": 40.46,
+          "end": 40.96
+        },
+        {
+          "text": "list",
+          "start": 40.96,
+          "end": 41.24
+        },
+        {
+          "text": "them",
+          "start": 41.24,
+          "end": 41.42
+        },
+        {
+          "text": "alphabetically",
+          "start": 41.42,
+          "end": 42.0
+        },
+        {
+          "text": "North",
+          "start": 42.68,
+          "end": 42.71
+        },
+        {
+          "text": "Dakota",
+          "start": 42.68,
+          "end": 42.9
+        },
+        {
+          "text": "39th",
+          "start": 42.9,
+          "end": 43.7
+        },
+        {
+          "text": "South",
+          "start": 44.08,
+          "end": 44.24
+        },
+        {
+          "text": "Dakota",
+          "start": 44.24,
+          "end": 44.56
+        },
+        {
+          "text": "40th",
+          "start": 44.56,
+          "end": 45.18
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment SPLIT if the two Dakotas should stay separate forever\u2014and now you know...",
+      "start_sec": 45.6,
+      "speech_end_sec": 49.64,
+      "end_sec": 49.925,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 45.66,
+          "end": 45.92
+        },
+        {
+          "text": "SPLIT",
+          "start": 45.92,
+          "end": 46.3
+        },
+        {
+          "text": "if",
+          "start": 46.3,
+          "end": 46.7
+        },
+        {
+          "text": "the",
+          "start": 46.7,
+          "end": 46.8
+        },
+        {
+          "text": "two",
+          "start": 46.8,
+          "end": 46.96
+        },
+        {
+          "text": "Dakotas",
+          "start": 46.96,
+          "end": 47.34
+        },
+        {
+          "text": "should",
+          "start": 47.34,
+          "end": 47.5
+        },
+        {
+          "text": "stay",
+          "start": 47.5,
+          "end": 47.76
+        },
+        {
+          "text": "separate",
+          "start": 47.76,
+          "end": 48.08
+        },
+        {
+          "text": "forever",
+          "start": 48.08,
+          "end": 48.32
+        },
+        {
+          "text": "and",
+          "start": 48.92,
+          "end": 49.08
+        },
+        {
+          "text": "now",
+          "start": 49.08,
+          "end": 49.3
+        },
+        {
+          "text": "you",
+          "start": 49.3,
+          "end": 49.44
+        },
+        {
+          "text": "know",
+          "start": 49.44,
+          "end": 49.64
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Why",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "does",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "nobody",
+      "start": 0.26,
+      "end": 0.44
+    },
+    {
+      "text": "on",
+      "start": 0.44,
+      "end": 0.76
+    },
+    {
+      "text": "Earth",
+      "start": 0.76,
+      "end": 0.9
+    },
+    {
+      "text": "actually",
+      "start": 0.9,
+      "end": 1.16
+    },
+    {
+      "text": "know",
+      "start": 1.16,
+      "end": 1.52
+    },
+    {
+      "text": "whether",
+      "start": 1.52,
+      "end": 1.74
+    },
+    {
+      "text": "North",
+      "start": 1.74,
+      "end": 1.98
+    },
+    {
+      "text": "Dakota",
+      "start": 1.98,
+      "end": 2.24
+    },
+    {
+      "text": "or",
+      "start": 2.24,
+      "end": 2.64
+    },
+    {
+      "text": "South",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "text": "Dakota",
+      "start": 2.88,
+      "end": 3.22
+    },
+    {
+      "text": "became",
+      "start": 3.22,
+      "end": 3.52
+    },
+    {
+      "text": "a",
+      "start": 3.52,
+      "end": 3.66
+    },
+    {
+      "text": "state",
+      "start": 3.66,
+      "end": 3.84
+    },
+    {
+      "text": "first",
+      "start": 3.84,
+      "end": 4.14
+    },
+    {
+      "text": "Back",
+      "start": 5.06,
+      "end": 5.24
+    },
+    {
+      "text": "in",
+      "start": 5.24,
+      "end": 5.38
+    },
+    {
+      "text": "1889",
+      "start": 5.38,
+      "end": 5.8
+    },
+    {
+      "text": "giant",
+      "start": 6.32,
+      "end": 6.64
+    },
+    {
+      "text": "Dakota",
+      "start": 6.64,
+      "end": 6.86
+    },
+    {
+      "text": "Territory",
+      "start": 6.86,
+      "end": 7.36
+    },
+    {
+      "text": "had",
+      "start": 7.36,
+      "end": 7.68
+    },
+    {
+      "text": "grown",
+      "start": 7.68,
+      "end": 7.86
+    },
+    {
+      "text": "so",
+      "start": 7.86,
+      "end": 8.16
+    },
+    {
+      "text": "fiercely",
+      "start": 8.16,
+      "end": 8.56
+    },
+    {
+      "text": "divided",
+      "start": 8.56,
+      "end": 8.9
+    },
+    {
+      "text": "between",
+      "start": 8.9,
+      "end": 9.3
+    },
+    {
+      "text": "north",
+      "start": 9.3,
+      "end": 9.56
+    },
+    {
+      "text": "and",
+      "start": 9.56,
+      "end": 9.74
+    },
+    {
+      "text": "south",
+      "start": 9.74,
+      "end": 9.98
+    },
+    {
+      "text": "that",
+      "start": 9.98,
+      "end": 10.54
+    },
+    {
+      "text": "settlers",
+      "start": 10.54,
+      "end": 10.76
+    },
+    {
+      "text": "demanded",
+      "start": 10.76,
+      "end": 11.36
+    },
+    {
+      "text": "two",
+      "start": 11.36,
+      "end": 11.64
+    },
+    {
+      "text": "states",
+      "start": 11.64,
+      "end": 11.94
+    },
+    {
+      "text": "Northern",
+      "start": 12.74,
+      "end": 12.78
+    },
+    {
+      "text": "railroad",
+      "start": 12.78,
+      "end": 13.04
+    },
+    {
+      "text": "hubs",
+      "start": 13.04,
+      "end": 13.38
+    },
+    {
+      "text": "clashed",
+      "start": 13.38,
+      "end": 13.66
+    },
+    {
+      "text": "with",
+      "start": 13.66,
+      "end": 14.04
+    },
+    {
+      "text": "southern",
+      "start": 14.04,
+      "end": 14.3
+    },
+    {
+      "text": "prairie",
+      "start": 14.3,
+      "end": 14.52
+    },
+    {
+      "text": "towns",
+      "start": 14.52,
+      "end": 14.94
+    },
+    {
+      "text": "and",
+      "start": 14.94,
+      "end": 15.52
+    },
+    {
+      "text": "Congress",
+      "start": 15.52,
+      "end": 15.88
+    },
+    {
+      "text": "loved",
+      "start": 15.88,
+      "end": 16.2
+    },
+    {
+      "text": "gaining",
+      "start": 16.2,
+      "end": 16.52
+    },
+    {
+      "text": "four",
+      "start": 16.52,
+      "end": 16.86
+    },
+    {
+      "text": "Senate",
+      "start": 16.86,
+      "end": 17.18
+    },
+    {
+      "text": "seats",
+      "start": 17.18,
+      "end": 17.42
+    },
+    {
+      "text": "instead",
+      "start": 17.42,
+      "end": 17.74
+    },
+    {
+      "text": "of",
+      "start": 17.74,
+      "end": 17.9
+    },
+    {
+      "text": "two",
+      "start": 17.9,
+      "end": 18.08
+    },
+    {
+      "text": "On",
+      "start": 19.0,
+      "end": 19.06
+    },
+    {
+      "text": "November",
+      "start": 19.06,
+      "end": 19.18
+    },
+    {
+      "text": "2",
+      "start": 19.18,
+      "end": 19.78
+    },
+    {
+      "text": "1889",
+      "start": 20.24,
+      "end": 20.27
+    },
+    {
+      "text": "both",
+      "start": 20.94,
+      "end": 21.24
+    },
+    {
+      "text": "statehood",
+      "start": 21.24,
+      "end": 21.68
+    },
+    {
+      "text": "proclamations",
+      "start": 21.68,
+      "end": 22.22
+    },
+    {
+      "text": "landed",
+      "start": 22.22,
+      "end": 22.54
+    },
+    {
+      "text": "side",
+      "start": 22.54,
+      "end": 22.88
+    },
+    {
+      "text": "by",
+      "start": 22.88,
+      "end": 23.14
+    },
+    {
+      "text": "side",
+      "start": 23.14,
+      "end": 23.52
+    },
+    {
+      "text": "on",
+      "start": 23.52,
+      "end": 23.68
+    },
+    {
+      "text": "President",
+      "start": 23.68,
+      "end": 23.94
+    },
+    {
+      "text": "Benjamin",
+      "start": 23.94,
+      "end": 24.34
+    },
+    {
+      "text": "Harrison's",
+      "start": 24.34,
+      "end": 24.9
+    },
+    {
+      "text": "desk",
+      "start": 24.9,
+      "end": 25.1
+    },
+    {
+      "text": "Refusing",
+      "start": 25.94,
+      "end": 26.42
+    },
+    {
+      "text": "to",
+      "start": 26.42,
+      "end": 26.62
+    },
+    {
+      "text": "play",
+      "start": 26.62,
+      "end": 26.78
+    },
+    {
+      "text": "favorites",
+      "start": 26.78,
+      "end": 27.12
+    },
+    {
+      "text": "Harrison",
+      "start": 27.52,
+      "end": 27.76
+    },
+    {
+      "text": "covered",
+      "start": 27.76,
+      "end": 28.14
+    },
+    {
+      "text": "both",
+      "start": 28.14,
+      "end": 28.42
+    },
+    {
+      "text": "top",
+      "start": 28.42,
+      "end": 28.72
+    },
+    {
+      "text": "headers",
+      "start": 28.72,
+      "end": 28.92
+    },
+    {
+      "text": "with",
+      "start": 28.92,
+      "end": 29.18
+    },
+    {
+      "text": "paper",
+      "start": 29.18,
+      "end": 29.38
+    },
+    {
+      "text": "and",
+      "start": 29.38,
+      "end": 29.9
+    },
+    {
+      "text": "shuffled",
+      "start": 29.9,
+      "end": 30.28
+    },
+    {
+      "text": "them",
+      "start": 30.28,
+      "end": 30.38
+    },
+    {
+      "text": "blindly",
+      "start": 30.38,
+      "end": 30.64
+    },
+    {
+      "text": "before",
+      "start": 30.64,
+      "end": 31.06
+    },
+    {
+      "text": "signing",
+      "start": 31.06,
+      "end": 31.4
+    },
+    {
+      "text": "He",
+      "start": 32.12,
+      "end": 32.18
+    },
+    {
+      "text": "famously",
+      "start": 32.18,
+      "end": 32.46
+    },
+    {
+      "text": "declared",
+      "start": 32.46,
+      "end": 32.88
+    },
+    {
+      "text": "They",
+      "start": 33.56,
+      "end": 33.6
+    },
+    {
+      "text": "were",
+      "start": 33.6,
+      "end": 33.72
+    },
+    {
+      "text": "born",
+      "start": 33.72,
+      "end": 33.94
+    },
+    {
+      "text": "together",
+      "start": 33.94,
+      "end": 34.28
+    },
+    {
+      "text": "they",
+      "start": 34.74,
+      "end": 34.88
+    },
+    {
+      "text": "are",
+      "start": 34.88,
+      "end": 35.0
+    },
+    {
+      "text": "one",
+      "start": 35.0,
+      "end": 35.24
+    },
+    {
+      "text": "and",
+      "start": 35.64,
+      "end": 35.84
+    },
+    {
+      "text": "I",
+      "start": 35.84,
+      "end": 36.02
+    },
+    {
+      "text": "will",
+      "start": 36.02,
+      "end": 36.14
+    },
+    {
+      "text": "make",
+      "start": 36.14,
+      "end": 36.3
+    },
+    {
+      "text": "them",
+      "start": 36.3,
+      "end": 36.48
+    },
+    {
+      "text": "twins",
+      "start": 36.48,
+      "end": 36.7
+    },
+    {
+      "text": "Because",
+      "start": 37.58,
+      "end": 37.8
+    },
+    {
+      "text": "the",
+      "start": 37.8,
+      "end": 37.96
+    },
+    {
+      "text": "true",
+      "start": 37.96,
+      "end": 38.1
+    },
+    {
+      "text": "signing",
+      "start": 38.1,
+      "end": 38.46
+    },
+    {
+      "text": "order",
+      "start": 38.46,
+      "end": 38.74
+    },
+    {
+      "text": "was",
+      "start": 38.74,
+      "end": 38.92
+    },
+    {
+      "text": "deliberately",
+      "start": 38.92,
+      "end": 39.22
+    },
+    {
+      "text": "erased",
+      "start": 39.22,
+      "end": 39.86
+    },
+    {
+      "text": "historians",
+      "start": 40.26,
+      "end": 40.46
+    },
+    {
+      "text": "simply",
+      "start": 40.46,
+      "end": 40.96
+    },
+    {
+      "text": "list",
+      "start": 40.96,
+      "end": 41.24
+    },
+    {
+      "text": "them",
+      "start": 41.24,
+      "end": 41.42
+    },
+    {
+      "text": "alphabetically",
+      "start": 41.42,
+      "end": 42.0
+    },
+    {
+      "text": "North",
+      "start": 42.68,
+      "end": 42.71
+    },
+    {
+      "text": "Dakota",
+      "start": 42.68,
+      "end": 42.9
+    },
+    {
+      "text": "39th",
+      "start": 42.9,
+      "end": 43.7
+    },
+    {
+      "text": "South",
+      "start": 44.08,
+      "end": 44.24
+    },
+    {
+      "text": "Dakota",
+      "start": 44.24,
+      "end": 44.56
+    },
+    {
+      "text": "40th",
+      "start": 44.56,
+      "end": 45.18
+    },
+    {
+      "text": "Comment",
+      "start": 45.66,
+      "end": 45.92
+    },
+    {
+      "text": "SPLIT",
+      "start": 45.92,
+      "end": 46.3
+    },
+    {
+      "text": "if",
+      "start": 46.3,
+      "end": 46.7
+    },
+    {
+      "text": "the",
+      "start": 46.7,
+      "end": 46.8
+    },
+    {
+      "text": "two",
+      "start": 46.8,
+      "end": 46.96
+    },
+    {
+      "text": "Dakotas",
+      "start": 46.96,
+      "end": 47.34
+    },
+    {
+      "text": "should",
+      "start": 47.34,
+      "end": 47.5
+    },
+    {
+      "text": "stay",
+      "start": 47.5,
+      "end": 47.76
+    },
+    {
+      "text": "separate",
+      "start": 47.76,
+      "end": 48.08
+    },
+    {
+      "text": "forever",
+      "start": 48.08,
+      "end": 48.32
+    },
+    {
+      "text": "and",
+      "start": 48.92,
+      "end": 49.08
+    },
+    {
+      "text": "now",
+      "start": 49.08,
+      "end": 49.3
+    },
+    {
+      "text": "you",
+      "start": 49.3,
+      "end": 49.44
+    },
+    {
+      "text": "know",
+      "start": 49.44,
+      "end": 49.64
+    }
+  ]
+}

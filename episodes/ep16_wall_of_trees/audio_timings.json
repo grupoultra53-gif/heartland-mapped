@@ -1,0 +1,1420 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 51.554,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "America built a 1,300-mile wall of 220 million trees to stop the Dust Bowl\u2014and almost nobody remembers it.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.58,
+      "end_sec": 7.3,
+      "words": [
+        {
+          "text": "America",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "built",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "text": "a",
+          "start": 0.56,
+          "end": 0.66
+        },
+        {
+          "text": "1,300-mile",
+          "start": 0.66,
+          "end": 1.58
+        },
+        {
+          "text": "wall",
+          "start": 1.58,
+          "end": 1.9
+        },
+        {
+          "text": "of",
+          "start": 1.9,
+          "end": 2.1
+        },
+        {
+          "text": "220",
+          "start": 2.1,
+          "end": 2.36
+        },
+        {
+          "text": "million",
+          "start": 2.36,
+          "end": 3.2
+        },
+        {
+          "text": "trees",
+          "start": 3.2,
+          "end": 3.56
+        },
+        {
+          "text": "to",
+          "start": 3.56,
+          "end": 3.86
+        },
+        {
+          "text": "stop",
+          "start": 3.86,
+          "end": 4.08
+        },
+        {
+          "text": "the",
+          "start": 4.08,
+          "end": 4.24
+        },
+        {
+          "text": "Dust",
+          "start": 4.24,
+          "end": 4.42
+        },
+        {
+          "text": "Bowl",
+          "start": 4.42,
+          "end": 4.64
+        },
+        {
+          "text": "and",
+          "start": 5.12,
+          "end": 5.22
+        },
+        {
+          "text": "almost",
+          "start": 5.22,
+          "end": 5.52
+        },
+        {
+          "text": "nobody",
+          "start": 5.52,
+          "end": 5.86
+        },
+        {
+          "text": "remembers",
+          "start": 5.86,
+          "end": 6.26
+        },
+        {
+          "text": "it",
+          "start": 6.26,
+          "end": 6.58
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "In 1934, ferocious prairie winds were ripping millions of tons of Heartland topsoil right into the sky.",
+      "start_sec": 7.3,
+      "speech_end_sec": 12.96,
+      "end_sec": 13.7,
+      "words": [
+        {
+          "text": "In",
+          "start": 7.36,
+          "end": 7.46
+        },
+        {
+          "text": "1934",
+          "start": 7.46,
+          "end": 7.96
+        },
+        {
+          "text": "ferocious",
+          "start": 8.6,
+          "end": 8.88
+        },
+        {
+          "text": "prairie",
+          "start": 8.88,
+          "end": 9.5
+        },
+        {
+          "text": "winds",
+          "start": 9.5,
+          "end": 9.7
+        },
+        {
+          "text": "were",
+          "start": 9.7,
+          "end": 9.94
+        },
+        {
+          "text": "ripping",
+          "start": 9.94,
+          "end": 10.14
+        },
+        {
+          "text": "millions",
+          "start": 10.14,
+          "end": 10.58
+        },
+        {
+          "text": "of",
+          "start": 10.58,
+          "end": 10.78
+        },
+        {
+          "text": "tons",
+          "start": 10.78,
+          "end": 10.94
+        },
+        {
+          "text": "of",
+          "start": 10.94,
+          "end": 11.2
+        },
+        {
+          "text": "Heartland",
+          "start": 11.2,
+          "end": 11.54
+        },
+        {
+          "text": "topsoil",
+          "start": 11.54,
+          "end": 12.18
+        },
+        {
+          "text": "right",
+          "start": 12.18,
+          "end": 12.4
+        },
+        {
+          "text": "into",
+          "start": 12.4,
+          "end": 12.64
+        },
+        {
+          "text": "the",
+          "start": 12.64,
+          "end": 12.74
+        },
+        {
+          "text": "sky",
+          "start": 12.74,
+          "end": 12.96
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "President Franklin Roosevelt ordered a daring New Deal gamble: the Great Plains Shelterbelt.",
+      "start_sec": 13.7,
+      "speech_end_sec": 18.08,
+      "end_sec": 18.68,
+      "words": [
+        {
+          "text": "President",
+          "start": 13.76,
+          "end": 14.02
+        },
+        {
+          "text": "Franklin",
+          "start": 14.02,
+          "end": 14.26
+        },
+        {
+          "text": "Roosevelt",
+          "start": 14.26,
+          "end": 14.64
+        },
+        {
+          "text": "ordered",
+          "start": 14.64,
+          "end": 15.04
+        },
+        {
+          "text": "a",
+          "start": 15.04,
+          "end": 15.18
+        },
+        {
+          "text": "daring",
+          "start": 15.18,
+          "end": 15.52
+        },
+        {
+          "text": "New",
+          "start": 15.52,
+          "end": 15.76
+        },
+        {
+          "text": "Deal",
+          "start": 15.76,
+          "end": 16.0
+        },
+        {
+          "text": "gamble",
+          "start": 16.0,
+          "end": 16.32
+        },
+        {
+          "text": "the",
+          "start": 16.86,
+          "end": 16.94
+        },
+        {
+          "text": "Great",
+          "start": 16.94,
+          "end": 17.16
+        },
+        {
+          "text": "Plains",
+          "start": 17.16,
+          "end": 17.48
+        },
+        {
+          "text": "Shelterbelt",
+          "start": 17.48,
+          "end": 18.08
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Critics mocked the plan, insisting trees could never survive on dry windy plains\u2014so crews proved them wrong.",
+      "start_sec": 18.68,
+      "speech_end_sec": 24.52,
+      "end_sec": 24.52,
+      "words": [
+        {
+          "text": "Critics",
+          "start": 18.74,
+          "end": 18.94
+        },
+        {
+          "text": "mocked",
+          "start": 18.94,
+          "end": 19.24
+        },
+        {
+          "text": "the",
+          "start": 19.24,
+          "end": 19.48
+        },
+        {
+          "text": "plan",
+          "start": 19.48,
+          "end": 19.7
+        },
+        {
+          "text": "insisting",
+          "start": 20.16,
+          "end": 20.28
+        },
+        {
+          "text": "trees",
+          "start": 20.28,
+          "end": 20.72
+        },
+        {
+          "text": "could",
+          "start": 20.72,
+          "end": 20.96
+        },
+        {
+          "text": "never",
+          "start": 20.96,
+          "end": 21.18
+        },
+        {
+          "text": "survive",
+          "start": 21.18,
+          "end": 21.52
+        },
+        {
+          "text": "on",
+          "start": 21.52,
+          "end": 21.78
+        },
+        {
+          "text": "dry",
+          "start": 21.78,
+          "end": 22.04
+        },
+        {
+          "text": "windy",
+          "start": 22.2,
+          "end": 22.5
+        },
+        {
+          "text": "plains",
+          "start": 22.5,
+          "end": 22.68
+        },
+        {
+          "text": "so",
+          "start": 23.36,
+          "end": 23.48
+        },
+        {
+          "text": "crews",
+          "start": 23.48,
+          "end": 23.72
+        },
+        {
+          "text": "proved",
+          "start": 23.72,
+          "end": 24.1
+        },
+        {
+          "text": "them",
+          "start": 24.1,
+          "end": 24.3
+        },
+        {
+          "text": "wrong",
+          "start": 24.3,
+          "end": 24.52
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "From 1935 to 1942, workers planted 220 million hardy trees stretching from North Dakota straight down to Texas.",
+      "start_sec": 24.52,
+      "speech_end_sec": 32.78,
+      "end_sec": 33.48,
+      "words": [
+        {
+          "text": "From",
+          "start": 24.52,
+          "end": 25.12
+        },
+        {
+          "text": "1935",
+          "start": 25.12,
+          "end": 25.74
+        },
+        {
+          "text": "to",
+          "start": 25.74,
+          "end": 26.34
+        },
+        {
+          "text": "1942",
+          "start": 26.34,
+          "end": 26.9
+        },
+        {
+          "text": "workers",
+          "start": 27.08,
+          "end": 27.82
+        },
+        {
+          "text": "planted",
+          "start": 27.82,
+          "end": 28.14
+        },
+        {
+          "text": "220",
+          "start": 28.14,
+          "end": 28.6
+        },
+        {
+          "text": "million",
+          "start": 28.6,
+          "end": 29.52
+        },
+        {
+          "text": "hardy",
+          "start": 29.52,
+          "end": 29.98
+        },
+        {
+          "text": "trees",
+          "start": 29.98,
+          "end": 30.16
+        },
+        {
+          "text": "stretching",
+          "start": 30.16,
+          "end": 30.92
+        },
+        {
+          "text": "from",
+          "start": 30.92,
+          "end": 31.16
+        },
+        {
+          "text": "North",
+          "start": 31.16,
+          "end": 31.36
+        },
+        {
+          "text": "Dakota",
+          "start": 31.36,
+          "end": 31.66
+        },
+        {
+          "text": "straight",
+          "start": 31.66,
+          "end": 32.06
+        },
+        {
+          "text": "down",
+          "start": 32.06,
+          "end": 32.38
+        },
+        {
+          "text": "to",
+          "start": 32.38,
+          "end": 32.52
+        },
+        {
+          "text": "Texas",
+          "start": 32.52,
+          "end": 32.78
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Together, those living windbreaks ran over 18,600 miles across tens of thousands of struggling family farms.",
+      "start_sec": 33.48,
+      "speech_end_sec": 40.4,
+      "end_sec": 41.16,
+      "words": [
+        {
+          "text": "Together",
+          "start": 33.54,
+          "end": 33.74
+        },
+        {
+          "text": "those",
+          "start": 34.2,
+          "end": 34.46
+        },
+        {
+          "text": "living",
+          "start": 34.46,
+          "end": 34.78
+        },
+        {
+          "text": "windbreaks",
+          "start": 34.78,
+          "end": 35.22
+        },
+        {
+          "text": "ran",
+          "start": 35.22,
+          "end": 35.5
+        },
+        {
+          "text": "over",
+          "start": 35.5,
+          "end": 35.74
+        },
+        {
+          "text": "18,600",
+          "start": 35.74,
+          "end": 36.66
+        },
+        {
+          "text": "miles",
+          "start": 36.66,
+          "end": 37.42
+        },
+        {
+          "text": "across",
+          "start": 37.42,
+          "end": 38.1
+        },
+        {
+          "text": "tens",
+          "start": 38.1,
+          "end": 38.5
+        },
+        {
+          "text": "of",
+          "start": 38.5,
+          "end": 38.74
+        },
+        {
+          "text": "thousands",
+          "start": 38.74,
+          "end": 39.06
+        },
+        {
+          "text": "of",
+          "start": 39.06,
+          "end": 39.32
+        },
+        {
+          "text": "struggling",
+          "start": 39.32,
+          "end": 39.62
+        },
+        {
+          "text": "family",
+          "start": 39.62,
+          "end": 39.96
+        },
+        {
+          "text": "farms",
+          "start": 39.96,
+          "end": 40.4
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "The green barrier slashed brutal prairie winds, trapped winter snow, and helped keep the Dust Bowl from returning.",
+      "start_sec": 41.16,
+      "speech_end_sec": 46.46,
+      "end_sec": 47.28,
+      "words": [
+        {
+          "text": "The",
+          "start": 41.22,
+          "end": 41.3
+        },
+        {
+          "text": "green",
+          "start": 41.3,
+          "end": 41.46
+        },
+        {
+          "text": "barrier",
+          "start": 41.46,
+          "end": 41.78
+        },
+        {
+          "text": "slashed",
+          "start": 41.78,
+          "end": 42.16
+        },
+        {
+          "text": "brutal",
+          "start": 42.16,
+          "end": 42.62
+        },
+        {
+          "text": "prairie",
+          "start": 42.62,
+          "end": 43.04
+        },
+        {
+          "text": "winds",
+          "start": 43.04,
+          "end": 43.28
+        },
+        {
+          "text": "trapped",
+          "start": 43.78,
+          "end": 43.96
+        },
+        {
+          "text": "winter",
+          "start": 43.96,
+          "end": 44.18
+        },
+        {
+          "text": "snow",
+          "start": 44.18,
+          "end": 44.6
+        },
+        {
+          "text": "and",
+          "start": 44.96,
+          "end": 45.1
+        },
+        {
+          "text": "helped",
+          "start": 45.1,
+          "end": 45.26
+        },
+        {
+          "text": "keep",
+          "start": 45.26,
+          "end": 45.48
+        },
+        {
+          "text": "the",
+          "start": 45.48,
+          "end": 45.62
+        },
+        {
+          "text": "Dust",
+          "start": 45.62,
+          "end": 45.86
+        },
+        {
+          "text": "Bowl",
+          "start": 45.86,
+          "end": 46.04
+        },
+        {
+          "text": "from",
+          "start": 46.04,
+          "end": 46.24
+        },
+        {
+          "text": "returning",
+          "start": 46.24,
+          "end": 46.46
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment TREES if you've seen those old shelterbelts across the Plains\u2014and now you know...",
+      "start_sec": 47.28,
+      "speech_end_sec": 51.3,
+      "end_sec": 51.554,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.34,
+          "end": 47.62
+        },
+        {
+          "text": "TREES",
+          "start": 47.62,
+          "end": 47.9
+        },
+        {
+          "text": "if",
+          "start": 47.9,
+          "end": 48.24
+        },
+        {
+          "text": "you've",
+          "start": 48.24,
+          "end": 48.36
+        },
+        {
+          "text": "seen",
+          "start": 48.36,
+          "end": 48.54
+        },
+        {
+          "text": "those",
+          "start": 48.54,
+          "end": 48.7
+        },
+        {
+          "text": "old",
+          "start": 48.7,
+          "end": 48.92
+        },
+        {
+          "text": "shelterbelts",
+          "start": 48.92,
+          "end": 49.46
+        },
+        {
+          "text": "across",
+          "start": 49.46,
+          "end": 49.66
+        },
+        {
+          "text": "the",
+          "start": 49.66,
+          "end": 49.94
+        },
+        {
+          "text": "Plains",
+          "start": 49.94,
+          "end": 50.14
+        },
+        {
+          "text": "and",
+          "start": 50.56,
+          "end": 50.78
+        },
+        {
+          "text": "now",
+          "start": 50.78,
+          "end": 50.96
+        },
+        {
+          "text": "you",
+          "start": 50.96,
+          "end": 51.12
+        },
+        {
+          "text": "know",
+          "start": 51.12,
+          "end": 51.3
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "America",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "text": "built",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "text": "a",
+      "start": 0.56,
+      "end": 0.66
+    },
+    {
+      "text": "1,300-mile",
+      "start": 0.66,
+      "end": 1.58
+    },
+    {
+      "text": "wall",
+      "start": 1.58,
+      "end": 1.9
+    },
+    {
+      "text": "of",
+      "start": 1.9,
+      "end": 2.1
+    },
+    {
+      "text": "220",
+      "start": 2.1,
+      "end": 2.36
+    },
+    {
+      "text": "million",
+      "start": 2.36,
+      "end": 3.2
+    },
+    {
+      "text": "trees",
+      "start": 3.2,
+      "end": 3.56
+    },
+    {
+      "text": "to",
+      "start": 3.56,
+      "end": 3.86
+    },
+    {
+      "text": "stop",
+      "start": 3.86,
+      "end": 4.08
+    },
+    {
+      "text": "the",
+      "start": 4.08,
+      "end": 4.24
+    },
+    {
+      "text": "Dust",
+      "start": 4.24,
+      "end": 4.42
+    },
+    {
+      "text": "Bowl",
+      "start": 4.42,
+      "end": 4.64
+    },
+    {
+      "text": "and",
+      "start": 5.12,
+      "end": 5.22
+    },
+    {
+      "text": "almost",
+      "start": 5.22,
+      "end": 5.52
+    },
+    {
+      "text": "nobody",
+      "start": 5.52,
+      "end": 5.86
+    },
+    {
+      "text": "remembers",
+      "start": 5.86,
+      "end": 6.26
+    },
+    {
+      "text": "it",
+      "start": 6.26,
+      "end": 6.58
+    },
+    {
+      "text": "In",
+      "start": 7.36,
+      "end": 7.46
+    },
+    {
+      "text": "1934",
+      "start": 7.46,
+      "end": 7.96
+    },
+    {
+      "text": "ferocious",
+      "start": 8.6,
+      "end": 8.88
+    },
+    {
+      "text": "prairie",
+      "start": 8.88,
+      "end": 9.5
+    },
+    {
+      "text": "winds",
+      "start": 9.5,
+      "end": 9.7
+    },
+    {
+      "text": "were",
+      "start": 9.7,
+      "end": 9.94
+    },
+    {
+      "text": "ripping",
+      "start": 9.94,
+      "end": 10.14
+    },
+    {
+      "text": "millions",
+      "start": 10.14,
+      "end": 10.58
+    },
+    {
+      "text": "of",
+      "start": 10.58,
+      "end": 10.78
+    },
+    {
+      "text": "tons",
+      "start": 10.78,
+      "end": 10.94
+    },
+    {
+      "text": "of",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "text": "Heartland",
+      "start": 11.2,
+      "end": 11.54
+    },
+    {
+      "text": "topsoil",
+      "start": 11.54,
+      "end": 12.18
+    },
+    {
+      "text": "right",
+      "start": 12.18,
+      "end": 12.4
+    },
+    {
+      "text": "into",
+      "start": 12.4,
+      "end": 12.64
+    },
+    {
+      "text": "the",
+      "start": 12.64,
+      "end": 12.74
+    },
+    {
+      "text": "sky",
+      "start": 12.74,
+      "end": 12.96
+    },
+    {
+      "text": "President",
+      "start": 13.76,
+      "end": 14.02
+    },
+    {
+      "text": "Franklin",
+      "start": 14.02,
+      "end": 14.26
+    },
+    {
+      "text": "Roosevelt",
+      "start": 14.26,
+      "end": 14.64
+    },
+    {
+      "text": "ordered",
+      "start": 14.64,
+      "end": 15.04
+    },
+    {
+      "text": "a",
+      "start": 15.04,
+      "end": 15.18
+    },
+    {
+      "text": "daring",
+      "start": 15.18,
+      "end": 15.52
+    },
+    {
+      "text": "New",
+      "start": 15.52,
+      "end": 15.76
+    },
+    {
+      "text": "Deal",
+      "start": 15.76,
+      "end": 16.0
+    },
+    {
+      "text": "gamble",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "text": "the",
+      "start": 16.86,
+      "end": 16.94
+    },
+    {
+      "text": "Great",
+      "start": 16.94,
+      "end": 17.16
+    },
+    {
+      "text": "Plains",
+      "start": 17.16,
+      "end": 17.48
+    },
+    {
+      "text": "Shelterbelt",
+      "start": 17.48,
+      "end": 18.08
+    },
+    {
+      "text": "Critics",
+      "start": 18.74,
+      "end": 18.94
+    },
+    {
+      "text": "mocked",
+      "start": 18.94,
+      "end": 19.24
+    },
+    {
+      "text": "the",
+      "start": 19.24,
+      "end": 19.48
+    },
+    {
+      "text": "plan",
+      "start": 19.48,
+      "end": 19.7
+    },
+    {
+      "text": "insisting",
+      "start": 20.16,
+      "end": 20.28
+    },
+    {
+      "text": "trees",
+      "start": 20.28,
+      "end": 20.72
+    },
+    {
+      "text": "could",
+      "start": 20.72,
+      "end": 20.96
+    },
+    {
+      "text": "never",
+      "start": 20.96,
+      "end": 21.18
+    },
+    {
+      "text": "survive",
+      "start": 21.18,
+      "end": 21.52
+    },
+    {
+      "text": "on",
+      "start": 21.52,
+      "end": 21.78
+    },
+    {
+      "text": "dry",
+      "start": 21.78,
+      "end": 22.04
+    },
+    {
+      "text": "windy",
+      "start": 22.2,
+      "end": 22.5
+    },
+    {
+      "text": "plains",
+      "start": 22.5,
+      "end": 22.68
+    },
+    {
+      "text": "so",
+      "start": 23.36,
+      "end": 23.48
+    },
+    {
+      "text": "crews",
+      "start": 23.48,
+      "end": 23.72
+    },
+    {
+      "text": "proved",
+      "start": 23.72,
+      "end": 24.1
+    },
+    {
+      "text": "them",
+      "start": 24.1,
+      "end": 24.3
+    },
+    {
+      "text": "wrong",
+      "start": 24.3,
+      "end": 24.52
+    },
+    {
+      "text": "From",
+      "start": 24.52,
+      "end": 25.12
+    },
+    {
+      "text": "1935",
+      "start": 25.12,
+      "end": 25.74
+    },
+    {
+      "text": "to",
+      "start": 25.74,
+      "end": 26.34
+    },
+    {
+      "text": "1942",
+      "start": 26.34,
+      "end": 26.9
+    },
+    {
+      "text": "workers",
+      "start": 27.08,
+      "end": 27.82
+    },
+    {
+      "text": "planted",
+      "start": 27.82,
+      "end": 28.14
+    },
+    {
+      "text": "220",
+      "start": 28.14,
+      "end": 28.6
+    },
+    {
+      "text": "million",
+      "start": 28.6,
+      "end": 29.52
+    },
+    {
+      "text": "hardy",
+      "start": 29.52,
+      "end": 29.98
+    },
+    {
+      "text": "trees",
+      "start": 29.98,
+      "end": 30.16
+    },
+    {
+      "text": "stretching",
+      "start": 30.16,
+      "end": 30.92
+    },
+    {
+      "text": "from",
+      "start": 30.92,
+      "end": 31.16
+    },
+    {
+      "text": "North",
+      "start": 31.16,
+      "end": 31.36
+    },
+    {
+      "text": "Dakota",
+      "start": 31.36,
+      "end": 31.66
+    },
+    {
+      "text": "straight",
+      "start": 31.66,
+      "end": 32.06
+    },
+    {
+      "text": "down",
+      "start": 32.06,
+      "end": 32.38
+    },
+    {
+      "text": "to",
+      "start": 32.38,
+      "end": 32.52
+    },
+    {
+      "text": "Texas",
+      "start": 32.52,
+      "end": 32.78
+    },
+    {
+      "text": "Together",
+      "start": 33.54,
+      "end": 33.74
+    },
+    {
+      "text": "those",
+      "start": 34.2,
+      "end": 34.46
+    },
+    {
+      "text": "living",
+      "start": 34.46,
+      "end": 34.78
+    },
+    {
+      "text": "windbreaks",
+      "start": 34.78,
+      "end": 35.22
+    },
+    {
+      "text": "ran",
+      "start": 35.22,
+      "end": 35.5
+    },
+    {
+      "text": "over",
+      "start": 35.5,
+      "end": 35.74
+    },
+    {
+      "text": "18,600",
+      "start": 35.74,
+      "end": 36.66
+    },
+    {
+      "text": "miles",
+      "start": 36.66,
+      "end": 37.42
+    },
+    {
+      "text": "across",
+      "start": 37.42,
+      "end": 38.1
+    },
+    {
+      "text": "tens",
+      "start": 38.1,
+      "end": 38.5
+    },
+    {
+      "text": "of",
+      "start": 38.5,
+      "end": 38.74
+    },
+    {
+      "text": "thousands",
+      "start": 38.74,
+      "end": 39.06
+    },
+    {
+      "text": "of",
+      "start": 39.06,
+      "end": 39.32
+    },
+    {
+      "text": "struggling",
+      "start": 39.32,
+      "end": 39.62
+    },
+    {
+      "text": "family",
+      "start": 39.62,
+      "end": 39.96
+    },
+    {
+      "text": "farms",
+      "start": 39.96,
+      "end": 40.4
+    },
+    {
+      "text": "The",
+      "start": 41.22,
+      "end": 41.3
+    },
+    {
+      "text": "green",
+      "start": 41.3,
+      "end": 41.46
+    },
+    {
+      "text": "barrier",
+      "start": 41.46,
+      "end": 41.78
+    },
+    {
+      "text": "slashed",
+      "start": 41.78,
+      "end": 42.16
+    },
+    {
+      "text": "brutal",
+      "start": 42.16,
+      "end": 42.62
+    },
+    {
+      "text": "prairie",
+      "start": 42.62,
+      "end": 43.04
+    },
+    {
+      "text": "winds",
+      "start": 43.04,
+      "end": 43.28
+    },
+    {
+      "text": "trapped",
+      "start": 43.78,
+      "end": 43.96
+    },
+    {
+      "text": "winter",
+      "start": 43.96,
+      "end": 44.18
+    },
+    {
+      "text": "snow",
+      "start": 44.18,
+      "end": 44.6
+    },
+    {
+      "text": "and",
+      "start": 44.96,
+      "end": 45.1
+    },
+    {
+      "text": "helped",
+      "start": 45.1,
+      "end": 45.26
+    },
+    {
+      "text": "keep",
+      "start": 45.26,
+      "end": 45.48
+    },
+    {
+      "text": "the",
+      "start": 45.48,
+      "end": 45.62
+    },
+    {
+      "text": "Dust",
+      "start": 45.62,
+      "end": 45.86
+    },
+    {
+      "text": "Bowl",
+      "start": 45.86,
+      "end": 46.04
+    },
+    {
+      "text": "from",
+      "start": 46.04,
+      "end": 46.24
+    },
+    {
+      "text": "returning",
+      "start": 46.24,
+      "end": 46.46
+    },
+    {
+      "text": "Comment",
+      "start": 47.34,
+      "end": 47.62
+    },
+    {
+      "text": "TREES",
+      "start": 47.62,
+      "end": 47.9
+    },
+    {
+      "text": "if",
+      "start": 47.9,
+      "end": 48.24
+    },
+    {
+      "text": "you've",
+      "start": 48.24,
+      "end": 48.36
+    },
+    {
+      "text": "seen",
+      "start": 48.36,
+      "end": 48.54
+    },
+    {
+      "text": "those",
+      "start": 48.54,
+      "end": 48.7
+    },
+    {
+      "text": "old",
+      "start": 48.7,
+      "end": 48.92
+    },
+    {
+      "text": "shelterbelts",
+      "start": 48.92,
+      "end": 49.46
+    },
+    {
+      "text": "across",
+      "start": 49.46,
+      "end": 49.66
+    },
+    {
+      "text": "the",
+      "start": 49.66,
+      "end": 49.94
+    },
+    {
+      "text": "Plains",
+      "start": 49.94,
+      "end": 50.14
+    },
+    {
+      "text": "and",
+      "start": 50.56,
+      "end": 50.78
+    },
+    {
+      "text": "now",
+      "start": 50.78,
+      "end": 50.96
+    },
+    {
+      "text": "you",
+      "start": 50.96,
+      "end": 51.12
+    },
+    {
+      "text": "know",
+      "start": 51.12,
+      "end": 51.3
+    }
+  ]
+}

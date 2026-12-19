@@ -17,15 +17,15 @@
 
 | Data | Dia | YouTube Shorts (`14h RR`) & FB Reels (`07h RR`) | Vídeo Longo `16:9` (`12h RR`) | Status |
 | :--- | :---: | :--- | :--- | :--- |
-| **17/12** | **Qui** | **Short #14** (`v2 · 68s`): *Why Does Michigan Own Land Glued to Wisconsin?* (`UP`) | **FB Nativo — Longo #02:** *Chicago & Peshtigo, 1871* (`8:18`) | **Pronto em `POSTAR/` (programar agora!)** |
-| **18/12** | **Sex** | *(folga de Short — foco no Longo!)* | **YT Longo #03:** *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`, `17/17 PASS`) | **Pronto em `POSTAR/` (programar agora!)** |
-| **19/12** | **Sáb** | **Short #15** (`v3 · ~44s`): *Why the Middle of the US Empties Out Past This Line (100th Meridian)* (`LINE`) | **FB Nativo — Longo #03:** *The Edmund Fitzgerald & 1913 Storm* (`8:14`) | **FB Longo #03 pronto em `POSTAR/` · Short #15 em produção agora!** |
-| **21/12** | **Seg** | **Short #16** (`v3 · ~44s`): *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* (`TREES`) | — | Próximo (ganho de folga) |
-| **23/12** | **Qua** | **Short #17** (`v3 · ~44s`): *How the Oklahoma Panhandle Became America's No Man's Land* (`STRIP`) | — | Próximo (ganho de folga) |
-| **25/12** | **Sex** | — | **YT Longo #04:** *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* | Próximo Longo |
-| **26/12** | **Sáb** | **Short #18** (`v3 · ~44s`): *Why the Great Lakes States Banned Selling Water to the Desert* (`WATER`) | **FB Nativo — Longo #04:** *The 1811 New Madrid Earthquakes* | Próximo (ganho de folga) |
-| **28/12** | **Seg** | **Short #19** (`v3 · ~44s`): *Why Indiana Fought Daylight Saving Time for 35 Years* (`TIME`) | — | Próximo (ganho de folga) |
-| **30/12** | **Qua** | **Short #20** (`v3 · ~44s`): *Why North & South Dakota Were Split Into Two States (1889)* (`SPLIT`) | — | Próximo (ganho de folga) |
+| **17/12** | **Qui** | **Short #14** (`v2 · 68s`): *Why Does Michigan Own Land Glued to Wisconsin?* (`UP`) | **FB Nativo — Longo #02:** *Chicago & Peshtigo, 1871* (`8:18` — **7.261 views, +14 seg.!**) | **Publicado (YT `NQUnDKnsn1Y` + FB)** |
+| **18/12** | **Sex** | *(folga de Short — foco no Longo!)* | **YT Longo #03:** *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`, `17/17 PASS`) | **Publicado (YT `OAJTLhXhajY`)** |
+| **19/12** | **Sáb** | **Short #15** (`v3 · 48s`): *Why the Middle of the US Empties Out Past This Line (100th Meridian)* (`LINE`) | **FB Nativo — Longo #03:** *The Edmund Fitzgerald & 1913 Storm* (`8:14`) | **Pronto em `POSTAR/01` (`7/7 PASS`) + Drive** |
+| **21/12** | **Seg** | **Short #16** (`v3 · 52s`): *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* (`TREES`) | — | **Pronto em `POSTAR/02` (`7/7 PASS`) + Drive** |
+| **23/12** | **Qua** | **Short #17** (`v3 · 51s`): *How the Oklahoma Panhandle Became America's No Man's Land* (`STRIP`) | — | **Pronto em `POSTAR/03` (`7/7 PASS`) + Drive** |
+| **25/12** | **Sex** | — | **YT Longo #04:** *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* (`8:39`) | **Pronto em `POSTAR/04` + Drive LF04** |
+| **26/12** | **Sáb** | **Short #18** (`v3 · 50s`): *Why the Great Lakes States Banned Selling Water to the Desert* (`WATER`) | **FB Nativo — Longo #04:** *The 1811 New Madrid Earthquakes* (`8:39`) | **Pronto em `POSTAR/05` e `06` + Drive** |
+| **28/12** | **Seg** | **Short #19** (`v3 · 51s`): *Why Indiana Fought Daylight Saving Time for 35 Years* (`TIME`) | — | **Pronto em `POSTAR/07` (`7/7 PASS`) + Drive** |
+| **30/12** | **Qua** | **Short #20** (`v3 · 50s`): *Why North & South Dakota Were Split Into Two States (1889)* (`SPLIT`) | — | **Pronto em `POSTAR/08` (`7/7 PASS`) + Drive** |
 | **01/01** | **Sex** | — | **YT Longo #05:** *How Chicago Lifted an Entire City & Reversed a River* | Próximo Longo |
 
 ---
@@ -48,16 +48,22 @@
 | **11** | 03/12 | Publicado | v2 · Ethan | *The Edmund Fitzgerald & Lake Superior's Deadliest Storm (1975)* | 147 YT (+1 sub) · 240 FB |
 | **12** | 04/12 | Publicado | v2 · Ethan | *How the Mackinac Bridge Ended 20-Mile Ferry Lines (1957)* | 117 YT · **904 FB** (+2,6x, +2 seg.) |
 | **13** | 05/12 | Publicado | v2 · Ethan | *Black Sunday: The Day Daylight Vanished on the Plains (1935)* | 195 YT (68% ret.) · 256 FB |
-| **14** | **17/12** | **Pronto em `POSTAR/`** | v2 · Ethan | *Why Michigan's Upper Peninsula Doesn't Belong to Wisconsin* | CTA `UP` · [Drive](https://drive.google.com/file/d/1iU2zLMvc8MQ8kza50DogTjbZatPEA0DZ/view?usp=drivesdk) |
+| **14** | **17/12** | **Publicado** | v2 · Ethan | *Why Michigan's Upper Peninsula Doesn't Belong to Wisconsin* | YT `NQUnDKnsn1Y` · CTA `UP` · [Drive](https://drive.google.com/file/d/1iU2zLMvc8MQ8kza50DogTjbZatPEA0DZ/view?usp=drivesdk) |
+| **15** | **19/12** | **Pronto `POSTAR/01`** | **v3 · Ethan (48s)** | *Why the Middle of the US Empties Out Past This Line (100th Meridian)* | `7/7 PASS` · CTA `LINE` · [Drive](https://drive.google.com/file/d/1_4WbuMDhCn-ZLQ1cJ6BcOSRTejB4MSjz/view) |
+| **16** | **21/12** | **Pronto `POSTAR/02`** | **v3 · Ethan (52s)** | *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* | `7/7 PASS` · CTA `TREES` · [Drive](https://drive.google.com/file/d/1a0FYy-Ilijrrz9JfK2fvnfSWaxOGSPfV/view) |
+| **17** | **23/12** | **Pronto `POSTAR/03`** | **v3 · Ethan (51s)** | *How the Oklahoma Panhandle Became America's No Man's Land* | `7/7 PASS` · CTA `STRIP` · [Drive](https://drive.google.com/file/d/1gehAXbx7rkE-yTSyJW67-LO1R4OzOHiF/view) |
+| **18** | **26/12** | **Pronto `POSTAR/06`** | **v3 · Ethan (50s)** | *Why the Great Lakes States Banned Selling Water to the Desert* | `7/7 PASS` · CTA `WATER` · [Drive](https://drive.google.com/file/d/1BGhXwjp5JhlYaumvK8LCPmveV22Sv2RW/view) |
+| **19** | **28/12** | **Pronto `POSTAR/07`** | **v3 · Ethan (51s)** | *Why Indiana Fought Daylight Saving Time for 35 Years* | `7/7 PASS` · CTA `TIME` · [Drive](https://drive.google.com/file/d/1lQVIB-WZTVAclSKqiD72cK879JeaGqf_/view) |
+| **20** | **30/12** | **Pronto `POSTAR/08`** | **v3 · Ethan (50s)** | *Why North & South Dakota Were Split Into Two States (1889)* | `7/7 PASS` · CTA `SPLIT` · [Drive](https://drive.google.com/file/d/1lz-nvG1zSB7RUf2Qy9Vv10Fo1EJnIbrJ/view) |
 
 ### Webdocs Longos (`16:9`, 8–11 min · Auditoria 17/17 PASS)
 | Longo | Data YT | Data FB | Status | Título | Shorts Conectados | Pasta / Drive |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | 27/11 | *Pendente* | Publicado YT (`17/17`) | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03–07, 14 | [Drive LF01](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
-| **02** | 01/12 | **17/12** | Publicado YT · **Pronto FB em `POSTAR/`** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09 | [Drive LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
-| **03** | **18/12** | **19/12** | **Pronto YT + FB em `POSTAR/` (`17/17`)** | *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`) | Eps. 11, 12 | [Drive LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
-| **04** | **25/12** | **26/12** | Planejado | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* | Eps. 10, 13 | Próximo |
-| **05** | **01/01** | **02/01** | Planejado | *How Chicago Lifted an Entire City & Reversed a River* | Eps. 02, 08 | Próximo |
+| **01** | 27/11 | *Pendente* | Publicado YT (`17/17`) | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03–07, 14, 17, 19, 20 | [Drive LF01](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
+| **02** | 01/12 | **17/12** | Publicado YT + **FB Viral (7.261 views, +14 seg.!)** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09 | [Drive LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
+| **03** | **18/12** | **19/12** | **Publicado YT (`OAJTLhXhajY`) + FB (`17/17`)** | *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`) | Eps. 11, 12, 18 | [Drive LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
+| **04** | **25/12** | **26/12** | **Pronto YT + FB em `POSTAR/04` e `05` (`17/17`)** | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* (`8:39`) | Eps. 10, 13, 15, 16 | [Drive LF04](https://drive.google.com/drive/folders/1-1rdWw3RHdGqIswmREzstDg1Gix2JfA7) |
+| **05** | **01/01** | **02/01** | Próximo | *How Chicago Lifted an Entire City & Reversed a River* | Eps. 02, 08 | Próximo |
 
 ---
 

@@ -1,0 +1,1500 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.869,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "Eight Midwest states passed a federal law banning the dry West from taking a single drop of their water\u2014and here's why.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.64,
+      "end_sec": 6.4,
+      "words": [
+        {
+          "text": "Eight",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "Midwest",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "text": "states",
+          "start": 0.38,
+          "end": 0.82
+        },
+        {
+          "text": "passed",
+          "start": 0.82,
+          "end": 1.12
+        },
+        {
+          "text": "a",
+          "start": 1.12,
+          "end": 1.3
+        },
+        {
+          "text": "federal",
+          "start": 1.3,
+          "end": 1.54
+        },
+        {
+          "text": "law",
+          "start": 1.54,
+          "end": 1.88
+        },
+        {
+          "text": "banning",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "text": "the",
+          "start": 2.2,
+          "end": 2.4
+        },
+        {
+          "text": "dry",
+          "start": 2.4,
+          "end": 2.6
+        },
+        {
+          "text": "West",
+          "start": 2.6,
+          "end": 2.92
+        },
+        {
+          "text": "from",
+          "start": 2.92,
+          "end": 3.14
+        },
+        {
+          "text": "taking",
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "text": "a",
+          "start": 3.38,
+          "end": 3.48
+        },
+        {
+          "text": "single",
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "text": "drop",
+          "start": 3.72,
+          "end": 4.08
+        },
+        {
+          "text": "of",
+          "start": 4.08,
+          "end": 4.22
+        },
+        {
+          "text": "their",
+          "start": 4.22,
+          "end": 4.34
+        },
+        {
+          "text": "water",
+          "start": 4.34,
+          "end": 4.58
+        },
+        {
+          "text": "and",
+          "start": 5.1,
+          "end": 5.2
+        },
+        {
+          "text": "here's",
+          "start": 5.2,
+          "end": 5.44
+        },
+        {
+          "text": "why",
+          "start": 5.44,
+          "end": 5.64
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "The five Great Lakes hold twenty-one percent of the planet's surface fresh water\u2014and drought-hit states took notice.",
+      "start_sec": 6.4,
+      "speech_end_sec": 11.78,
+      "end_sec": 12.4,
+      "words": [
+        {
+          "text": "The",
+          "start": 6.46,
+          "end": 6.56
+        },
+        {
+          "text": "five",
+          "start": 6.56,
+          "end": 6.82
+        },
+        {
+          "text": "Great",
+          "start": 6.82,
+          "end": 7.04
+        },
+        {
+          "text": "Lakes",
+          "start": 7.04,
+          "end": 7.26
+        },
+        {
+          "text": "hold",
+          "start": 7.26,
+          "end": 7.54
+        },
+        {
+          "text": "twenty-one",
+          "start": 7.54,
+          "end": 7.98
+        },
+        {
+          "text": "percent",
+          "start": 7.98,
+          "end": 8.42
+        },
+        {
+          "text": "of",
+          "start": 8.42,
+          "end": 8.6
+        },
+        {
+          "text": "the",
+          "start": 8.6,
+          "end": 8.64
+        },
+        {
+          "text": "planet's",
+          "start": 8.64,
+          "end": 9.02
+        },
+        {
+          "text": "surface",
+          "start": 9.02,
+          "end": 9.24
+        },
+        {
+          "text": "fresh",
+          "start": 9.24,
+          "end": 9.54
+        },
+        {
+          "text": "water",
+          "start": 9.54,
+          "end": 9.88
+        },
+        {
+          "text": "and",
+          "start": 10.24,
+          "end": 10.48
+        },
+        {
+          "text": "drought-hit",
+          "start": 10.48,
+          "end": 10.9
+        },
+        {
+          "text": "states",
+          "start": 10.9,
+          "end": 11.2
+        },
+        {
+          "text": "took",
+          "start": 11.2,
+          "end": 11.52
+        },
+        {
+          "text": "notice",
+          "start": 11.52,
+          "end": 11.78
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "In 1998, a Canadian firm even won a permit to ship Lake Superior water to Asia by giant tanker.",
+      "start_sec": 12.4,
+      "speech_end_sec": 17.76,
+      "end_sec": 18.62,
+      "words": [
+        {
+          "text": "In",
+          "start": 12.46,
+          "end": 12.54
+        },
+        {
+          "text": "1998",
+          "start": 12.54,
+          "end": 13.1
+        },
+        {
+          "text": "a",
+          "start": 13.22,
+          "end": 13.56
+        },
+        {
+          "text": "Canadian",
+          "start": 13.56,
+          "end": 13.74
+        },
+        {
+          "text": "firm",
+          "start": 13.74,
+          "end": 14.16
+        },
+        {
+          "text": "even",
+          "start": 14.16,
+          "end": 14.48
+        },
+        {
+          "text": "won",
+          "start": 14.48,
+          "end": 14.68
+        },
+        {
+          "text": "a",
+          "start": 14.68,
+          "end": 14.76
+        },
+        {
+          "text": "permit",
+          "start": 14.76,
+          "end": 15.0
+        },
+        {
+          "text": "to",
+          "start": 15.0,
+          "end": 15.26
+        },
+        {
+          "text": "ship",
+          "start": 15.26,
+          "end": 15.4
+        },
+        {
+          "text": "Lake",
+          "start": 15.4,
+          "end": 15.64
+        },
+        {
+          "text": "Superior",
+          "start": 15.64,
+          "end": 15.96
+        },
+        {
+          "text": "water",
+          "start": 15.96,
+          "end": 16.36
+        },
+        {
+          "text": "to",
+          "start": 16.36,
+          "end": 16.62
+        },
+        {
+          "text": "Asia",
+          "start": 16.62,
+          "end": 16.82
+        },
+        {
+          "text": "by",
+          "start": 16.82,
+          "end": 17.14
+        },
+        {
+          "text": "giant",
+          "start": 17.14,
+          "end": 17.38
+        },
+        {
+          "text": "tanker",
+          "start": 17.38,
+          "end": 17.76
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Midwestern governors were outraged\u2014realizing nothing stopped massive pipelines from draining the lakes dry.",
+      "start_sec": 18.62,
+      "speech_end_sec": 23.88,
+      "end_sec": 23.88,
+      "words": [
+        {
+          "text": "Midwestern",
+          "start": 18.68,
+          "end": 19.06
+        },
+        {
+          "text": "governors",
+          "start": 19.06,
+          "end": 19.34
+        },
+        {
+          "text": "were",
+          "start": 19.34,
+          "end": 19.66
+        },
+        {
+          "text": "outraged",
+          "start": 19.66,
+          "end": 19.96
+        },
+        {
+          "text": "realizing",
+          "start": 20.56,
+          "end": 20.86
+        },
+        {
+          "text": "nothing",
+          "start": 20.86,
+          "end": 21.3
+        },
+        {
+          "text": "stopped",
+          "start": 21.3,
+          "end": 21.6
+        },
+        {
+          "text": "massive",
+          "start": 21.6,
+          "end": 22.04
+        },
+        {
+          "text": "pipelines",
+          "start": 22.04,
+          "end": 22.42
+        },
+        {
+          "text": "from",
+          "start": 22.42,
+          "end": 22.86
+        },
+        {
+          "text": "draining",
+          "start": 22.86,
+          "end": 23.12
+        },
+        {
+          "text": "the",
+          "start": 23.12,
+          "end": 23.36
+        },
+        {
+          "text": "lakes",
+          "start": 23.36,
+          "end": 23.56
+        },
+        {
+          "text": "dry",
+          "start": 23.56,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "So eight Great Lakes states and two Canadian provinces forged an ironclad shield: the 2008 Great Lakes Compact.",
+      "start_sec": 23.88,
+      "speech_end_sec": 31.02,
+      "end_sec": 31.84,
+      "words": [
+        {
+          "text": "So",
+          "start": 23.88,
+          "end": 24.86
+        },
+        {
+          "text": "eight",
+          "start": 24.86,
+          "end": 25.1
+        },
+        {
+          "text": "Great",
+          "start": 25.1,
+          "end": 25.34
+        },
+        {
+          "text": "Lakes",
+          "start": 25.34,
+          "end": 25.58
+        },
+        {
+          "text": "states",
+          "start": 25.58,
+          "end": 25.88
+        },
+        {
+          "text": "and",
+          "start": 25.88,
+          "end": 26.16
+        },
+        {
+          "text": "two",
+          "start": 26.16,
+          "end": 26.36
+        },
+        {
+          "text": "Canadian",
+          "start": 26.36,
+          "end": 26.66
+        },
+        {
+          "text": "provinces",
+          "start": 26.66,
+          "end": 27.04
+        },
+        {
+          "text": "forged",
+          "start": 27.04,
+          "end": 27.54
+        },
+        {
+          "text": "an",
+          "start": 27.54,
+          "end": 27.78
+        },
+        {
+          "text": "ironclad",
+          "start": 27.78,
+          "end": 28.3
+        },
+        {
+          "text": "shield",
+          "start": 28.3,
+          "end": 28.7
+        },
+        {
+          "text": "the",
+          "start": 29.36,
+          "end": 29.4
+        },
+        {
+          "text": "2008",
+          "start": 29.4,
+          "end": 30.06
+        },
+        {
+          "text": "Great",
+          "start": 30.06,
+          "end": 30.42
+        },
+        {
+          "text": "Lakes",
+          "start": 30.42,
+          "end": 30.7
+        },
+        {
+          "text": "Compact",
+          "start": 30.7,
+          "end": 31.02
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Signed into law, it strictly bans piping water outside the basin\u2014except rare border towns that return every treated drop.",
+      "start_sec": 31.84,
+      "speech_end_sec": 38.74,
+      "end_sec": 39.46,
+      "words": [
+        {
+          "text": "Signed",
+          "start": 31.9,
+          "end": 32.12
+        },
+        {
+          "text": "into",
+          "start": 32.12,
+          "end": 32.36
+        },
+        {
+          "text": "law",
+          "start": 32.36,
+          "end": 32.62
+        },
+        {
+          "text": "it",
+          "start": 32.98,
+          "end": 33.08
+        },
+        {
+          "text": "strictly",
+          "start": 33.08,
+          "end": 33.38
+        },
+        {
+          "text": "bans",
+          "start": 33.38,
+          "end": 33.8
+        },
+        {
+          "text": "piping",
+          "start": 33.8,
+          "end": 34.16
+        },
+        {
+          "text": "water",
+          "start": 34.16,
+          "end": 34.52
+        },
+        {
+          "text": "outside",
+          "start": 34.52,
+          "end": 34.86
+        },
+        {
+          "text": "the",
+          "start": 34.86,
+          "end": 35.16
+        },
+        {
+          "text": "basin",
+          "start": 35.16,
+          "end": 35.42
+        },
+        {
+          "text": "except",
+          "start": 35.8,
+          "end": 36.1
+        },
+        {
+          "text": "rare",
+          "start": 36.1,
+          "end": 36.36
+        },
+        {
+          "text": "border",
+          "start": 36.36,
+          "end": 36.74
+        },
+        {
+          "text": "towns",
+          "start": 36.74,
+          "end": 37.06
+        },
+        {
+          "text": "that",
+          "start": 37.06,
+          "end": 37.28
+        },
+        {
+          "text": "return",
+          "start": 37.28,
+          "end": 37.52
+        },
+        {
+          "text": "every",
+          "start": 37.52,
+          "end": 38.06
+        },
+        {
+          "text": "treated",
+          "start": 38.06,
+          "end": 38.38
+        },
+        {
+          "text": "drop",
+          "start": 38.38,
+          "end": 38.74
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "With western reservoirs shrinking, that pact may become the most fiercely defended border in North America.",
+      "start_sec": 39.46,
+      "speech_end_sec": 44.48,
+      "end_sec": 45.18,
+      "words": [
+        {
+          "text": "With",
+          "start": 39.52,
+          "end": 39.6
+        },
+        {
+          "text": "western",
+          "start": 39.6,
+          "end": 39.92
+        },
+        {
+          "text": "reservoirs",
+          "start": 39.92,
+          "end": 40.26
+        },
+        {
+          "text": "shrinking",
+          "start": 40.26,
+          "end": 40.7
+        },
+        {
+          "text": "that",
+          "start": 41.2,
+          "end": 41.44
+        },
+        {
+          "text": "pact",
+          "start": 41.44,
+          "end": 41.66
+        },
+        {
+          "text": "may",
+          "start": 41.66,
+          "end": 41.94
+        },
+        {
+          "text": "become",
+          "start": 41.94,
+          "end": 42.2
+        },
+        {
+          "text": "the",
+          "start": 42.2,
+          "end": 42.34
+        },
+        {
+          "text": "most",
+          "start": 42.34,
+          "end": 42.54
+        },
+        {
+          "text": "fiercely",
+          "start": 42.54,
+          "end": 42.82
+        },
+        {
+          "text": "defended",
+          "start": 42.82,
+          "end": 43.3
+        },
+        {
+          "text": "border",
+          "start": 43.3,
+          "end": 43.68
+        },
+        {
+          "text": "in",
+          "start": 43.68,
+          "end": 43.92
+        },
+        {
+          "text": "North",
+          "start": 43.92,
+          "end": 44.08
+        },
+        {
+          "text": "America",
+          "start": 44.08,
+          "end": 44.48
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment WATER if the Midwest should guard the Great Lakes forever\u2014and now you know...",
+      "start_sec": 45.18,
+      "speech_end_sec": 49.58,
+      "end_sec": 49.869,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 45.24,
+          "end": 45.42
+        },
+        {
+          "text": "WATER",
+          "start": 45.42,
+          "end": 45.82
+        },
+        {
+          "text": "if",
+          "start": 45.82,
+          "end": 46.3
+        },
+        {
+          "text": "the",
+          "start": 46.3,
+          "end": 46.44
+        },
+        {
+          "text": "Midwest",
+          "start": 46.44,
+          "end": 46.66
+        },
+        {
+          "text": "should",
+          "start": 46.66,
+          "end": 47.08
+        },
+        {
+          "text": "guard",
+          "start": 47.08,
+          "end": 47.28
+        },
+        {
+          "text": "the",
+          "start": 47.28,
+          "end": 47.46
+        },
+        {
+          "text": "Great",
+          "start": 47.46,
+          "end": 47.64
+        },
+        {
+          "text": "Lakes",
+          "start": 47.64,
+          "end": 47.88
+        },
+        {
+          "text": "forever",
+          "start": 47.88,
+          "end": 48.14
+        },
+        {
+          "text": "and",
+          "start": 48.98,
+          "end": 49.02
+        },
+        {
+          "text": "now",
+          "start": 49.02,
+          "end": 49.2
+        },
+        {
+          "text": "you",
+          "start": 49.2,
+          "end": 49.38
+        },
+        {
+          "text": "know",
+          "start": 49.38,
+          "end": 49.58
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Eight",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "Midwest",
+      "start": 0.14,
+      "end": 0.38
+    },
+    {
+      "text": "states",
+      "start": 0.38,
+      "end": 0.82
+    },
+    {
+      "text": "passed",
+      "start": 0.82,
+      "end": 1.12
+    },
+    {
+      "text": "a",
+      "start": 1.12,
+      "end": 1.3
+    },
+    {
+      "text": "federal",
+      "start": 1.3,
+      "end": 1.54
+    },
+    {
+      "text": "law",
+      "start": 1.54,
+      "end": 1.88
+    },
+    {
+      "text": "banning",
+      "start": 1.88,
+      "end": 2.2
+    },
+    {
+      "text": "the",
+      "start": 2.2,
+      "end": 2.4
+    },
+    {
+      "text": "dry",
+      "start": 2.4,
+      "end": 2.6
+    },
+    {
+      "text": "West",
+      "start": 2.6,
+      "end": 2.92
+    },
+    {
+      "text": "from",
+      "start": 2.92,
+      "end": 3.14
+    },
+    {
+      "text": "taking",
+      "start": 3.14,
+      "end": 3.38
+    },
+    {
+      "text": "a",
+      "start": 3.38,
+      "end": 3.48
+    },
+    {
+      "text": "single",
+      "start": 3.48,
+      "end": 3.72
+    },
+    {
+      "text": "drop",
+      "start": 3.72,
+      "end": 4.08
+    },
+    {
+      "text": "of",
+      "start": 4.08,
+      "end": 4.22
+    },
+    {
+      "text": "their",
+      "start": 4.22,
+      "end": 4.34
+    },
+    {
+      "text": "water",
+      "start": 4.34,
+      "end": 4.58
+    },
+    {
+      "text": "and",
+      "start": 5.1,
+      "end": 5.2
+    },
+    {
+      "text": "here's",
+      "start": 5.2,
+      "end": 5.44
+    },
+    {
+      "text": "why",
+      "start": 5.44,
+      "end": 5.64
+    },
+    {
+      "text": "The",
+      "start": 6.46,
+      "end": 6.56
+    },
+    {
+      "text": "five",
+      "start": 6.56,
+      "end": 6.82
+    },
+    {
+      "text": "Great",
+      "start": 6.82,
+      "end": 7.04
+    },
+    {
+      "text": "Lakes",
+      "start": 7.04,
+      "end": 7.26
+    },
+    {
+      "text": "hold",
+      "start": 7.26,
+      "end": 7.54
+    },
+    {
+      "text": "twenty-one",
+      "start": 7.54,
+      "end": 7.98
+    },
+    {
+      "text": "percent",
+      "start": 7.98,
+      "end": 8.42
+    },
+    {
+      "text": "of",
+      "start": 8.42,
+      "end": 8.6
+    },
+    {
+      "text": "the",
+      "start": 8.6,
+      "end": 8.64
+    },
+    {
+      "text": "planet's",
+      "start": 8.64,
+      "end": 9.02
+    },
+    {
+      "text": "surface",
+      "start": 9.02,
+      "end": 9.24
+    },
+    {
+      "text": "fresh",
+      "start": 9.24,
+      "end": 9.54
+    },
+    {
+      "text": "water",
+      "start": 9.54,
+      "end": 9.88
+    },
+    {
+      "text": "and",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "text": "drought-hit",
+      "start": 10.48,
+      "end": 10.9
+    },
+    {
+      "text": "states",
+      "start": 10.9,
+      "end": 11.2
+    },
+    {
+      "text": "took",
+      "start": 11.2,
+      "end": 11.52
+    },
+    {
+      "text": "notice",
+      "start": 11.52,
+      "end": 11.78
+    },
+    {
+      "text": "In",
+      "start": 12.46,
+      "end": 12.54
+    },
+    {
+      "text": "1998",
+      "start": 12.54,
+      "end": 13.1
+    },
+    {
+      "text": "a",
+      "start": 13.22,
+      "end": 13.56
+    },
+    {
+      "text": "Canadian",
+      "start": 13.56,
+      "end": 13.74
+    },
+    {
+      "text": "firm",
+      "start": 13.74,
+      "end": 14.16
+    },
+    {
+      "text": "even",
+      "start": 14.16,
+      "end": 14.48
+    },
+    {
+      "text": "won",
+      "start": 14.48,
+      "end": 14.68
+    },
+    {
+      "text": "a",
+      "start": 14.68,
+      "end": 14.76
+    },
+    {
+      "text": "permit",
+      "start": 14.76,
+      "end": 15.0
+    },
+    {
+      "text": "to",
+      "start": 15.0,
+      "end": 15.26
+    },
+    {
+      "text": "ship",
+      "start": 15.26,
+      "end": 15.4
+    },
+    {
+      "text": "Lake",
+      "start": 15.4,
+      "end": 15.64
+    },
+    {
+      "text": "Superior",
+      "start": 15.64,
+      "end": 15.96
+    },
+    {
+      "text": "water",
+      "start": 15.96,
+      "end": 16.36
+    },
+    {
+      "text": "to",
+      "start": 16.36,
+      "end": 16.62
+    },
+    {
+      "text": "Asia",
+      "start": 16.62,
+      "end": 16.82
+    },
+    {
+      "text": "by",
+      "start": 16.82,
+      "end": 17.14
+    },
+    {
+      "text": "giant",
+      "start": 17.14,
+      "end": 17.38
+    },
+    {
+      "text": "tanker",
+      "start": 17.38,
+      "end": 17.76
+    },
+    {
+      "text": "Midwestern",
+      "start": 18.68,
+      "end": 19.06
+    },
+    {
+      "text": "governors",
+      "start": 19.06,
+      "end": 19.34
+    },
+    {
+      "text": "were",
+      "start": 19.34,
+      "end": 19.66
+    },
+    {
+      "text": "outraged",
+      "start": 19.66,
+      "end": 19.96
+    },
+    {
+      "text": "realizing",
+      "start": 20.56,
+      "end": 20.86
+    },
+    {
+      "text": "nothing",
+      "start": 20.86,
+      "end": 21.3
+    },
+    {
+      "text": "stopped",
+      "start": 21.3,
+      "end": 21.6
+    },
+    {
+      "text": "massive",
+      "start": 21.6,
+      "end": 22.04
+    },
+    {
+      "text": "pipelines",
+      "start": 22.04,
+      "end": 22.42
+    },
+    {
+      "text": "from",
+      "start": 22.42,
+      "end": 22.86
+    },
+    {
+      "text": "draining",
+      "start": 22.86,
+      "end": 23.12
+    },
+    {
+      "text": "the",
+      "start": 23.12,
+      "end": 23.36
+    },
+    {
+      "text": "lakes",
+      "start": 23.36,
+      "end": 23.56
+    },
+    {
+      "text": "dry",
+      "start": 23.56,
+      "end": 23.88
+    },
+    {
+      "text": "So",
+      "start": 23.88,
+      "end": 24.86
+    },
+    {
+      "text": "eight",
+      "start": 24.86,
+      "end": 25.1
+    },
+    {
+      "text": "Great",
+      "start": 25.1,
+      "end": 25.34
+    },
+    {
+      "text": "Lakes",
+      "start": 25.34,
+      "end": 25.58
+    },
+    {
+      "text": "states",
+      "start": 25.58,
+      "end": 25.88
+    },
+    {
+      "text": "and",
+      "start": 25.88,
+      "end": 26.16
+    },
+    {
+      "text": "two",
+      "start": 26.16,
+      "end": 26.36
+    },
+    {
+      "text": "Canadian",
+      "start": 26.36,
+      "end": 26.66
+    },
+    {
+      "text": "provinces",
+      "start": 26.66,
+      "end": 27.04
+    },
+    {
+      "text": "forged",
+      "start": 27.04,
+      "end": 27.54
+    },
+    {
+      "text": "an",
+      "start": 27.54,
+      "end": 27.78
+    },
+    {
+      "text": "ironclad",
+      "start": 27.78,
+      "end": 28.3
+    },
+    {
+      "text": "shield",
+      "start": 28.3,
+      "end": 28.7
+    },
+    {
+      "text": "the",
+      "start": 29.36,
+      "end": 29.4
+    },
+    {
+      "text": "2008",
+      "start": 29.4,
+      "end": 30.06
+    },
+    {
+      "text": "Great",
+      "start": 30.06,
+      "end": 30.42
+    },
+    {
+      "text": "Lakes",
+      "start": 30.42,
+      "end": 30.7
+    },
+    {
+      "text": "Compact",
+      "start": 30.7,
+      "end": 31.02
+    },
+    {
+      "text": "Signed",
+      "start": 31.9,
+      "end": 32.12
+    },
+    {
+      "text": "into",
+      "start": 32.12,
+      "end": 32.36
+    },
+    {
+      "text": "law",
+      "start": 32.36,
+      "end": 32.62
+    },
+    {
+      "text": "it",
+      "start": 32.98,
+      "end": 33.08
+    },
+    {
+      "text": "strictly",
+      "start": 33.08,
+      "end": 33.38
+    },
+    {
+      "text": "bans",
+      "start": 33.38,
+      "end": 33.8
+    },
+    {
+      "text": "piping",
+      "start": 33.8,
+      "end": 34.16
+    },
+    {
+      "text": "water",
+      "start": 34.16,
+      "end": 34.52
+    },
+    {
+      "text": "outside",
+      "start": 34.52,
+      "end": 34.86
+    },
+    {
+      "text": "the",
+      "start": 34.86,
+      "end": 35.16
+    },
+    {
+      "text": "basin",
+      "start": 35.16,
+      "end": 35.42
+    },
+    {
+      "text": "except",
+      "start": 35.8,
+      "end": 36.1
+    },
+    {
+      "text": "rare",
+      "start": 36.1,
+      "end": 36.36
+    },
+    {
+      "text": "border",
+      "start": 36.36,
+      "end": 36.74
+    },
+    {
+      "text": "towns",
+      "start": 36.74,
+      "end": 37.06
+    },
+    {
+      "text": "that",
+      "start": 37.06,
+      "end": 37.28
+    },
+    {
+      "text": "return",
+      "start": 37.28,
+      "end": 37.52
+    },
+    {
+      "text": "every",
+      "start": 37.52,
+      "end": 38.06
+    },
+    {
+      "text": "treated",
+      "start": 38.06,
+      "end": 38.38
+    },
+    {
+      "text": "drop",
+      "start": 38.38,
+      "end": 38.74
+    },
+    {
+      "text": "With",
+      "start": 39.52,
+      "end": 39.6
+    },
+    {
+      "text": "western",
+      "start": 39.6,
+      "end": 39.92
+    },
+    {
+      "text": "reservoirs",
+      "start": 39.92,
+      "end": 40.26
+    },
+    {
+      "text": "shrinking",
+      "start": 40.26,
+      "end": 40.7
+    },
+    {
+      "text": "that",
+      "start": 41.2,
+      "end": 41.44
+    },
+    {
+      "text": "pact",
+      "start": 41.44,
+      "end": 41.66
+    },
+    {
+      "text": "may",
+      "start": 41.66,
+      "end": 41.94
+    },
+    {
+      "text": "become",
+      "start": 41.94,
+      "end": 42.2
+    },
+    {
+      "text": "the",
+      "start": 42.2,
+      "end": 42.34
+    },
+    {
+      "text": "most",
+      "start": 42.34,
+      "end": 42.54
+    },
+    {
+      "text": "fiercely",
+      "start": 42.54,
+      "end": 42.82
+    },
+    {
+      "text": "defended",
+      "start": 42.82,
+      "end": 43.3
+    },
+    {
+      "text": "border",
+      "start": 43.3,
+      "end": 43.68
+    },
+    {
+      "text": "in",
+      "start": 43.68,
+      "end": 43.92
+    },
+    {
+      "text": "North",
+      "start": 43.92,
+      "end": 44.08
+    },
+    {
+      "text": "America",
+      "start": 44.08,
+      "end": 44.48
+    },
+    {
+      "text": "Comment",
+      "start": 45.24,
+      "end": 45.42
+    },
+    {
+      "text": "WATER",
+      "start": 45.42,
+      "end": 45.82
+    },
+    {
+      "text": "if",
+      "start": 45.82,
+      "end": 46.3
+    },
+    {
+      "text": "the",
+      "start": 46.3,
+      "end": 46.44
+    },
+    {
+      "text": "Midwest",
+      "start": 46.44,
+      "end": 46.66
+    },
+    {
+      "text": "should",
+      "start": 46.66,
+      "end": 47.08
+    },
+    {
+      "text": "guard",
+      "start": 47.08,
+      "end": 47.28
+    },
+    {
+      "text": "the",
+      "start": 47.28,
+      "end": 47.46
+    },
+    {
+      "text": "Great",
+      "start": 47.46,
+      "end": 47.64
+    },
+    {
+      "text": "Lakes",
+      "start": 47.64,
+      "end": 47.88
+    },
+    {
+      "text": "forever",
+      "start": 47.88,
+      "end": 48.14
+    },
+    {
+      "text": "and",
+      "start": 48.98,
+      "end": 49.02
+    },
+    {
+      "text": "now",
+      "start": 49.02,
+      "end": 49.2
+    },
+    {
+      "text": "you",
+      "start": 49.2,
+      "end": 49.38
+    },
+    {
+      "text": "know",
+      "start": 49.38,
+      "end": 49.58
+    }
+  ]
+}

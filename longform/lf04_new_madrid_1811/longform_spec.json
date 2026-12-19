@@ -1,0 +1,1560 @@
+{
+  "episode": "lf04_new_madrid_1811",
+  "title": "The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: 10X Larger Than 1906 San Francisco"
+    },
+    {
+      "start": 76.45,
+      "title": "1. December 16, 1811: The Night the Earth Roared"
+    },
+    {
+      "start": 178.21,
+      "title": "2. Feb 7, 1812: The River Ran Backwards & Reelfoot Lake"
+    },
+    {
+      "start": 290.69,
+      "title": "3. The Science: Why 10X Wider Than 1906 San Francisco"
+    },
+    {
+      "start": 392.5,
+      "title": "4. What's Left Today: The Sleeping Fault Beneath Millions"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.6,
+      "type": "fire_crackle",
+      "gain": 0.24
+    },
+    {
+      "t": 16.95,
+      "type": "bell",
+      "gain": 0.48
+    },
+    {
+      "t": 41.71,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 76.6,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 151.8,
+      "type": "bell",
+      "gain": 0.5
+    },
+    {
+      "t": 178.36,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 214.56,
+      "type": "whoosh",
+      "gain": 0.48
+    },
+    {
+      "t": 290.84,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 392.65,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      36.06,
+      37.56
+    ],
+    [
+      284.74,
+      286.34
+    ],
+    [
+      386.55,
+      388.15
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_10x_map",
+      "type": "map",
+      "duration": 15.183,
+      "image": "maps/map_01_10x_san_francisco_compare.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.05,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.05,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.74,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "10X LARGER",
+          "label": "STRONG SHAKING AREA VS. 1906 SAN FRANCISCO",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_sf_1906",
+      "type": "archive",
+      "duration": 12.471,
+      "image": "archive/arc_03_sf_1906_sacramento_st.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.24,
+          "zoom": 1.16,
+          "pan_x": -0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Everyone Remembers 1906 San Francisco",
+          "subtitle": "Yet 95 years earlier, three Missouri quakes shook half the nation",
+          "start": 0.6,
+          "end": 11.97
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_flatboat_waud",
+      "type": "archive",
+      "duration": 13.556,
+      "image": "archive/arc_14_flatboat_waud.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.52,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.04,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"At 2:15 AM, the earth roared like cannon fire.\""
+          ],
+          "attribution": "New Madrid, Missouri — December 16, 1811",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 13.06
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_reelfoot_historic",
+      "type": "archive",
+      "duration": 17.622,
+      "image": "archive/arc_16_reelfoot_nara_historic.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.87,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.75,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "3 QUAKES M7+",
+          "label": "DECEMBER 1811 – FEBRUARY 1812",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 17.12
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_three_mainshocks",
+      "type": "map",
+      "duration": 17.622,
+      "image": "maps/map_02_three_mainshocks_valley.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.87,
+          "zoom": 1.16,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.75,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "The Forgotten Winter That Rewrote the Mississippi Valley",
+          "start": 0.6,
+          "end": 17.12
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "DEC 16, 1811",
+        "title": "THE NIGHT THE EARTH ROARED",
+        "subtitle": "2:15 AM Along the Mississippi Frontier"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_new_madrid_1854",
+      "type": "archive",
+      "duration": 14.109,
+      "image": "archive/arc_05_new_madrid_1854_litho.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.7,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.41,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "New Madrid, Missouri (1811)",
+          "subtitle": "A quiet Mississippi River trading post of roughly 1,000 settlers",
+          "start": 0.6,
+          "end": 13.61
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_dec16_epicenter_map",
+      "type": "map",
+      "duration": 16.032,
+      "image": "maps/map_02_three_mainshocks_valley.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.04,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.036
+        },
+        {
+          "t": 5.34,
+          "zoom": 1.18,
+          "pan_x": -0.01,
+          "pan_y": 0.03,
+          "end_zoom": 1.34,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.06
+        },
+        {
+          "t": 10.69,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.04,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.036
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.4,
+          "cy": 0.69,
+          "radius": 0.11,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.8
+        },
+        {
+          "type": "stat",
+          "big": "2:15 AM · M~7.5",
+          "label": "DECEMBER 16, 1811 · FIRST MAINSHOCK",
+          "pos": "top_left",
+          "start": 0.6,
+          "end": 15.53
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_eliza_bryan_lewis",
+      "type": "archive",
+      "duration": 17.315,
+      "image": "archive/arc_07_mississippi_valley_lewis.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.77,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.54,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Solid forest ground rolled\"",
+            "\"in waves like a stormy sea.\""
+          ],
+          "attribution": "Eliza Bryan — New Madrid Eyewitness (1816)",
+          "pos": "bottom",
+          "start": 0.8,
+          "end": 16.82
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_fissures_tilted_pair",
+      "type": "composite_pair",
+      "duration": 19.88,
+      "image": "archive/arc_08_usgs_earthquake_crack.jpg",
+      "image_b": "archive/arc_09_usgs_tilted_trees.jpg",
+      "label_a": "USGS: New Madrid Ground Crack",
+      "label_b": "USGS: Trees Tilted by Quake",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.97,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.94,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.91,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Deep Fissures & 10-Foot Sand Blows",
+          "subtitle": "Pressurized wet sand erupted straight upward across frozen farmland",
+          "start": 0.6,
+          "end": 19.38
+        }
+      ]
+    },
+    {
+      "id": "s11_ch1_charleston_sc",
+      "type": "archive",
+      "duration": 14.75,
+      "image": "archive/arc_13_charleston_historic.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.92,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.83,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Charleston, South Carolina",
+          "subtitle": "Pendulum clocks stopped and church bells rang hundreds of miles east",
+          "start": 0.6,
+          "end": 14.25
+        }
+      ]
+    },
+    {
+      "id": "s12_ch1_madison_whitehouse_pair",
+      "type": "composite_pair",
+      "duration": 17.315,
+      "image": "archive/arc_11_james_madison_1811.jpg",
+      "image_b": "archive/arc_12_white_house_early_1800s.jpg",
+      "label_a": "President James Madison (1811)",
+      "label_b": "The White House, Early 1800s",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.77,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.54,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Rattling the White House in Washington",
+          "subtitle": "President Madison felt the trembling walls — and two more shocks waited",
+          "start": 0.6,
+          "end": 16.82
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "FEB 7, 1812",
+        "title": "THE RIVER RAN BACKWARDS",
+        "subtitle": "Three Mainshocks & the Birth of Reelfoot Lake"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s14_ch2_aftershocks_flatboat",
+      "type": "archive",
+      "duration": 16.292,
+      "image": "archive/arc_01_mississippi_frontier_1826.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.43,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.86,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Thousands of Relentless Aftershocks",
+          "subtitle": "Settlers hung small weights from cabin beams just to measure tremors",
+          "start": 0.6,
+          "end": 15.79
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_jan23_feb7_map",
+      "type": "map",
+      "duration": 17.596,
+      "image": "maps/map_02_three_mainshocks_valley.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.06,
+          "pan_x": 0.02,
+          "pan_y": 0.02,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.048
+        },
+        {
+          "t": 5.87,
+          "zoom": 1.2,
+          "pan_x": 0.025,
+          "pan_y": 0.04,
+          "end_zoom": 1.36,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.08
+        },
+        {
+          "t": 11.73,
+          "zoom": 1.06,
+          "pan_x": 0.02,
+          "pan_y": 0.02,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.048
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.56,
+          "cy": 0.64,
+          "radius": 0.1,
+          "color": "red",
+          "start": 1.2,
+          "end": 6.2
+        },
+        {
+          "type": "stat",
+          "big": "FEB 7 · M~7.5",
+          "label": "3:45 AM · REELFOOT FAULT RUPTURE",
+          "pos": "top_left",
+          "start": 0.6,
+          "end": 17.1
+        }
+      ]
+    },
+    {
+      "id": "s16_ch2_river_backwards_cutaway",
+      "type": "map",
+      "duration": 21.506,
+      "image": "maps/map_03_river_backwards_reelfoot.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.38,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.75,
+          "zoom": 1.0,
+          "pan_x": -0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.13,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Mississippi Surged Upstream",
+          "subtitle": "Fault uplift formed temporary waterfalls and sent seismic waves backwards",
+          "start": 0.6,
+          "end": 21.01
+        }
+      ]
+    },
+    {
+      "id": "s17_ch2_bingham_river_crews",
+      "type": "archive",
+      "duration": 16.292,
+      "image": "archive/arc_15_bingham_flatboatmen.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": -0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.43,
+          "zoom": 1.16,
+          "pan_x": -0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": -0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.86,
+          "zoom": 1.02,
+          "pan_x": 0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": -0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Flatboat Crews Caught in the Chaos",
+          "subtitle": "Waves snapped anchor lines, tossed boats into trees & drowned dozens",
+          "start": 0.6,
+          "end": 15.79
+        }
+      ]
+    },
+    {
+      "id": "s18_ch2_reelfoot_born_then_now",
+      "type": "then_now",
+      "duration": 20.202,
+      "image": "archive/arc_10_usgs_reelfoot_cypress_1906.jpg",
+      "image_b": "today/today_03_reelfoot_lake_modern.jpg",
+      "frame_style_a": "photo",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 9.7,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.05,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.1,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.15,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "15,000 ACRES",
+          "label": "REELFOOT LAKE, TENNESSEE — BORN OVERNIGHT",
+          "pos": "top_left",
+          "start": 0.6,
+          "end": 19.7
+        }
+      ]
+    },
+    {
+      "id": "s19_ch2_relief_act_1815",
+      "type": "archive",
+      "duration": 18.247,
+      "image": "archive/arc_17_st_louis_riverfront_1874.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.56,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.12,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "New Madrid Relief Act of 1815",
+          "subtitle": "Congress issued land certificates — an early federal disaster relief law",
+          "start": 0.6,
+          "end": 17.75
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE SCIENCE",
+        "title": "10X WIDER THAN 1906",
+        "subtitle": "Ancient Bedrock & a Buried Continental Scar"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s21_ch3_10x_map_callback",
+      "type": "map",
+      "duration": 15.945,
+      "image": "maps/map_01_10x_san_francisco_compare.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.32,
+          "zoom": 1.18,
+          "pan_x": -0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.34,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.63,
+          "zoom": 1.04,
+          "pan_x": 0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.62,
+          "cy": 0.56,
+          "radius": 0.18,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.8
+        },
+        {
+          "type": "rodape",
+          "title": "1,000 Miles From Any Plate Boundary",
+          "subtitle": "USGS: New Madrid shook 10X the area of 1906 San Francisco",
+          "start": 0.6,
+          "end": 15.45
+        }
+      ]
+    },
+    {
+      "id": "s22_ch3_sf_compare_pair",
+      "type": "composite_pair",
+      "duration": 22.778,
+      "image": "archive/arc_02_sf_1906_genthe_ruins.jpg",
+      "image_b": "archive/arc_04_sf_1906_union_st.jpg",
+      "label_a": "1906 San Francisco Ruins",
+      "label_b": "Union Street Damage, 1906",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.39,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.08,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "California's Young, Fractured Crust",
+          "subtitle": "Cracked coastal strata dampen and absorb seismic shockwaves quickly",
+          "start": 0.6,
+          "end": 22.28
+        }
+      ]
+    },
+    {
+      "id": "s23_ch3_bedrock_cutaway",
+      "type": "map",
+      "duration": 22.019,
+      "image": "maps/map_04_bedrock_bell_cross_section.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.5,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.01,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.51,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "500M+ YRS",
+          "label": "SOLID MIDWEST BEDROCK RINGS LIKE A STEEL BELL",
+          "pos": "top_left",
+          "start": 0.6,
+          "end": 21.52
+        }
+      ]
+    },
+    {
+      "id": "s24_ch3_scale_compare_graphic",
+      "type": "graphic",
+      "duration": 16.704,
+      "graphic_type": "scale_compare",
+      "headline": "WHY MIDWEST QUAKES TRAVEL 10X FARTHER",
+      "left": {
+        "title": "CALIFORNIA CRUST (1906)",
+        "value": "FRACTURED",
+        "subtitle": "Young rock absorbs waves fast"
+      },
+      "right": {
+        "title": "MIDWEST BEDROCK (1811)",
+        "value": "10X AREA",
+        "subtitle": "Ancient rock carries waves far"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.57,
+          "zoom": 1.02
+        },
+        {
+          "t": 11.14,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s25_ch3_reelfoot_rift_hazard",
+      "type": "oldmap_to_map",
+      "duration": 22.018,
+      "image": "archive/arc_06_new_madrid_point_pleasant.jpg",
+      "image_b": "maps/map_05_modern_corridor_hazard.jpg",
+      "frame_style_a": "photo",
+      "dissolve_at": 10.57,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.5,
+          "zoom": 1.16,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.01,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.51,
+          "zoom": 1.16,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Buried Reelfoot Rift (600M Years Old)",
+          "subtitle": "An ancient failed continental split still squeezed beneath five states",
+          "start": 0.6,
+          "end": 21.52
+        }
+      ]
+    },
+    {
+      "id": "s26_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHAT'S LEFT TODAY",
+        "subtitle": "The Sleeping Fault Beneath Millions of Homes"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s27_ch4_memphis_1870_to_today",
+      "type": "then_now",
+      "duration": 17.606,
+      "image": "archive/arc_18_memphis_airview_1870.jpg",
+      "image_b": "today/today_02_memphis_skyline.jpg",
+      "frame_style_a": "photo",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 8.45,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.87,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.74,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "From Frontier Cabins to Modern Cities",
+          "subtitle": "In 1811 few cities stood here — today millions live along the corridor",
+          "start": 0.6,
+          "end": 17.11
+        }
+      ]
+    },
+    {
+      "id": "s28_ch4_memphis_bridge",
+      "type": "today",
+      "duration": 15.178,
+      "image": "today/today_01_memphis_bridge.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.06,
+          "zoom": 1.16,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.12,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Memphis & St. Louis Shipping Corridor",
+          "subtitle": "Bridges, rail lines, pipelines & older brick downtowns cross the zone",
+          "start": 0.6,
+          "end": 14.68
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Antony-22 (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 14.88
+        }
+      ]
+    },
+    {
+      "id": "s29_ch4_usgs_hazard_callback",
+      "type": "map",
+      "duration": 13.356,
+      "image": "maps/map_05_modern_corridor_hazard.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.02,
+          "pan_y": 0.04,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": -0.012
+        },
+        {
+          "t": 4.45,
+          "zoom": 1.18,
+          "pan_x": -0.01,
+          "pan_y": -0.01,
+          "end_zoom": 1.32,
+          "end_pan_x": -0.02,
+          "end_pan_y": -0.02
+        },
+        {
+          "t": 8.9,
+          "zoom": 1.04,
+          "pan_x": 0.02,
+          "pan_y": 0.04,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.012,
+          "end_pan_y": -0.012
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "25–40%",
+          "label": "USGS 50-YR CHANCE OF M6+ · 7–10% M7.5+",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 12.86
+        }
+      ]
+    },
+    {
+      "id": "s30_ch4_scars_trail_map",
+      "type": "map",
+      "duration": 13.964,
+      "image": "maps/map_06_visit_scars_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.65,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.31,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Stand Directly Inside the 1811 Story",
+          "subtitle": "Missouri Bootheel Sand Blows · Reelfoot Lake · New Madrid Museum",
+          "start": 0.6,
+          "end": 13.46
+        }
+      ]
+    },
+    {
+      "id": "s31_ch4_reelfoot_modern_samburg",
+      "type": "today",
+      "duration": 13.964,
+      "image": "today/today_04_reelfoot_cypress_samburg.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.65,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.31,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Reelfoot Lake, Tennessee",
+          "subtitle": "Ancient submerged cypress stumps still rise through tranquil water",
+          "start": 0.6,
+          "end": 13.46
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Brian Stansberry (CC BY 4.0)",
+          "start": 0.4,
+          "end": 13.66
+        }
+      ]
+    },
+    {
+      "id": "s32_ch4_new_madrid_today_pair",
+      "type": "composite_pair",
+      "duration": 16.392,
+      "image": "today/today_05_new_madrid_fault_sign.jpg",
+      "image_b": "today/today_07_new_madrid_downtown.jpg",
+      "label_a": "New Madrid Fault Line Sign",
+      "label_b": "Downtown New Madrid, MO",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.93,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · New Madrid, Missouri",
+          "subtitle": "Preserving firsthand letters and artifacts from the winter of 1811",
+          "start": 0.6,
+          "end": 15.89
+        }
+      ]
+    },
+    {
+      "id": "s33_ch4_mississippi_clouds",
+      "type": "today",
+      "duration": 13.963,
+      "image": "today/today_06_new_madrid_mississippi_bend.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.65,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.31,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Sleeping Giant of the Heartland",
+          "subtitle": "Monitored around the clock by USGS & University of Memphis CERI",
+          "start": 0.6,
+          "end": 13.46
+        }
+      ]
+    },
+    {
+      "id": "s34_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Did you ever learn about the 1811 New Madrid quakes? Tell us your state below!",
+      "left_label": "WATCH NEXT: EDMUND FITZGERALD (1975)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "lf05_chicago_lifted_reversed",
+  "title": "How Chicago Lifted an Entire City & Reversed a River",
+  "scheduled_date": "2027-01-01",
+  "scheduled_time_rr": "12:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.00,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 540,
+  "pronunciation_notes": {
+    "Chesbrough": "CHEZ-bro",
+    "Des Plaines": "des PLAYNZ",
+    "Tremont": "TREE-mont"
+  },
+  "research_sources": [
+    {
+      "topic": "Raising of Chicago (1856–1860s) & Ellis Chesbrough Sewerage Plan",
+      "label": "Encyclopedia of Chicago / Chicago Historical Society — Raising of Chicago",
+      "url": "http://www.encyclopedia.chicagohistory.org/"
+    },
+    {
+      "topic": "Chicago Sanitary and Ship Canal (Opened January 2, 1900)",
+      "label": "Metropolitan Water Reclamation District of Greater Chicago (MWRD) & American Society of Civil Engineers (ASCE)",
+      "url": "https://mwrd.org/"
+    },
+    {
+      "topic": "Missouri v. Illinois (1906) Supreme Court River Reversal Lawsuit",
+      "label": "Library of Congress / U.S. Supreme Court — Missouri v. Illinois, 200 U.S. 496 (1906)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep200/usrep200496/usrep200496.pdf"
+    },
+    {
+      "topic": "Modern Chicago River & Electric Aquatic Nuisance Barriers",
+      "label": "U.S. Army Corps of Engineers — Chicago District",
+      "url": "https://www.lrc.usace.army.mil/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Most cities move away when geography turns against them. Nineteenth-century Chicago did the exact opposite—pulling off two engineering stunts so outrageous that no American city has ever dared repeat them. First, engineers physically jacked up entire city blocks—hotels, stone storefronts, and all—up to ten feet out of the mud without closing businesses for a single day. Then, when deadly sewage still poisoned their drinking water, Chicago dug a twenty-eight-mile trench and forced an entire river to flow backwards—sparking a bitter Supreme Court war with St. Louis.",
+      "fish_text": "Most cities move away when geography turns against them. Nineteenth-century Chicago did the exact opposite, pulling off two engineering stunts so outrageous that no American city has ever dared repeat them. First, engineers physically jacked up entire city blocks, hotels, stone storefronts, and all, up to ten feet out of the mud without closing businesses for a single day. Then, when deadly sewage still poisoned their drinking water, Chicago dug a twenty-eight-mile trench and forced an entire river to flow backwards, sparking a bitter Supreme Court war with St. Louis."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.70,
+      "mood": "curiosity",
+      "display_text": "Perched barely above Lake Michigan on flat, waterlogged prairie swamp, early Chicago had an impossible survival problem: gravity refused to carry its wastewater away. Over the next nine minutes, we trace how one visionary engineer raised an entire booming metropolis off the swamp floor, how six hundred men lifted a whole downtown block in unison with iron jackscrews, why Chicago secretly flipped its river at dawn in January 1900 before St. Louis could stop them, and how those Victorian decisions still reshape the Great Lakes today.",
+      "fish_text": "Perched barely above Lake Michigan on flat, waterlogged prairie swamp, early Chicago had an impossible survival problem: gravity refused to carry its wastewater away. Over the next nine minutes, we trace how one visionary engineer raised an entire booming metropolis off the swamp floor, how six hundred men lifted a whole downtown block in unison with iron jackscrews, why Chicago secretly flipped its river at dawn in January 1900 before St. Louis could stop them, and how those Victorian decisions still reshape the Great Lakes today."
+    },
+    {
+      "id": "03_cap1_mud_and_cholera",
+      "chapter": "Chapter 1: A City Built on Mud (1850s)",
+      "chapter_card": {
+        "number": "1",
+        "year": "1850s",
+        "title": "A CITY BUILT ON MUD",
+        "subtitle": "Swamp Streets, Cholera & Ellis Chesbrough's Plan"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "By the mid-1850s, Chicago was the fastest-growing boomtown in America—yet every spring rain turned its downtown avenues into knee-deep rivers of black mud. Wagon wheels sank up to their axles, residents nailed joke signs reading 'No Bottom Here' beside flooded intersections, and standing filth bred terrifying outbreaks of cholera and typhoid. In 1854 alone, cholera killed roughly five percent of Chicago's entire population. The root problem was sheer elevation: the flat marsh sat only a few feet above Lake Michigan, leaving almost no downhill slope to dig underground gravity sewers. In 1855, desperate city leaders hired Boston's chief water engineer, Ellis Chesbrough. After surveying the soggy terrain, Chesbrough delivered an astonishing verdict: if Chicago could not dig sewers down into the swamp, Chicago would lay its brick sewer pipes directly on top of the existing streets—bury them under mountains of soil—and physically lift the entire city up to meet the new street grade.",
+      "fish_text": "By the mid-1850s, Chicago was the fastest-growing boomtown in America, yet every spring rain turned its downtown avenues into knee-deep rivers of black mud. Wagon wheels sank up to their axles, residents nailed joke signs reading 'No Bottom Here' beside flooded intersections, and standing filth bred terrifying outbreaks of cholera and typhoid. In 1854 alone, cholera killed roughly five percent of Chicago's entire population. The root problem was sheer elevation: the flat marsh sat only a few feet above Lake Michigan, leaving almost no downhill slope to dig underground gravity sewers. In 1855, desperate city leaders hired Boston's chief water engineer, Ellis CHEZ-bro. After surveying the soggy terrain, CHEZ-bro delivered an astonishing verdict: if Chicago could not dig sewers down into the swamp, Chicago would lay its brick sewer pipes directly on top of the existing streets, bury them under mountains of soil, and physically lift the entire city up to meet the new street grade."
+    },
+    {
+      "id": "04_cap2_raising_chicago",
+      "chapter": "Chapter 2: Jacking Up Downtown (1857–1861)",
+      "chapter_card": {
+        "number": "2",
+        "year": "1857 - 1861",
+        "title": "JACKING UP DOWNTOWN",
+        "subtitle": "6,000 Jackscrews, Half-Blocks & Open Hotels"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "warm",
+      "display_text": "What followed across the late 1850s and early 1860s looked like pure science fiction. Timber houses were simply rolled onto new foundations, while massive brick commercial buildings faced an unprecedented surgical lift. In 1857, contractor James Brown raised the four-story brick Briggs House hotel without cracking a single pane of glass. Three years later, in 1860, a young contractor named George Pullman—years before his famous sleeping cars—helped orchestrate one of the boldest lifts in history along Lake Street. Crews wedged six thousand iron jackscrews beneath an entire half-block of connected four- and five-story stone and brick buildings weighing tens of thousands of tons. At the blow of a foreman's whistle, six hundred men turned ten jackscrews each a single quarter-turn in unison, inching an entire commercial street four feet and eight inches skyward over five days while shoppers strolled straight through the front doors. In 1861, five hundred men using five thousand jackscrews lifted the luxurious Tremont House hotel six feet while guests kept eating dinner upstairs—barely feeling the floor rise beneath their chairs.",
+      "fish_text": "What followed across the late 1850s and early 1860s looked like pure science fiction. Timber houses were simply rolled onto new foundations, while massive brick commercial buildings faced an unprecedented surgical lift. In 1857, contractor James Brown raised the four-story brick Briggs House hotel without cracking a single pane of glass. Three years later, in 1860, a young contractor named George Pullman, years before his famous sleeping cars, helped orchestrate one of the boldest lifts in history along Lake Street. Crews wedged six thousand iron jackscrews beneath an entire half-block of connected four- and five-story stone and brick buildings weighing tens of thousands of tons. At the blow of a foreman's whistle, six hundred men turned ten jackscrews each a single quarter-turn in unison, inching an entire commercial street four feet and eight inches skyward over five days while shoppers strolled straight through the front doors. In 1861, five hundred men using five thousand jackscrews lifted the luxurious TREE-mont House hotel six feet while guests kept eating dinner upstairs, barely feeling the floor rise beneath their chairs."
+    },
+    {
+      "id": "05_cap3_reversing_the_river",
+      "chapter": "Chapter 3: Reversing the Chicago River (1900)",
+      "chapter_card": {
+        "number": "3",
+        "year": "JAN 2, 1900",
+        "title": "REVERSING THE RIVER",
+        "subtitle": "28 Miles of Rock & a Dawn Race Against St. Louis"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Raising downtown solved muddy streets—yet created a lethal boomerang. Those brand-new brick sewers drained straight into the Chicago River, which flowed naturally east into Lake Michigan—the exact same lake supplying Chicago's drinking water. Even two-mile intake tunnels failed when heavy storms flushed slaughterhouse waste and sewage far out into the lake, keeping typhoid death rates tragically high. Chicago's answer was even more audacious than lifting its buildings: reverse the river itself. Starting in 1892, engineers blasted a massive twenty-eight-mile canal—the Chicago Sanitary and Ship Canal—cutting straight across the low continental divide to connect the Chicago River to the Des Plaines, Illinois, and Mississippi rivers. Downstream, Missouri officials were furious, preparing an urgent U.S. Supreme Court injunction to block Chicago from flushing its waste toward St. Louis. Hearing word of the looming legal strike, Chicago trustees moved in freezing predawn darkness on January 2, 1900. Crewmen dynamited the final earthen dam at Kedzie Avenue, and Lake Michigan's water surged inland—permanently reversing the Chicago River before St. Louis's lawyers could file their papers. Six years later, in Missouri versus Illinois, the Supreme Court allowed the reversed flow to stand.",
+      "fish_text": "Raising downtown solved muddy streets, yet created a lethal boomerang. Those brand-new brick sewers drained straight into the Chicago River, which flowed naturally east into Lake Michigan, the exact same lake supplying Chicago's drinking water. Even two-mile intake tunnels failed when heavy storms flushed slaughterhouse waste and sewage far out into the lake, keeping typhoid death rates tragically high. Chicago's answer was even more audacious than lifting its buildings: reverse the river itself. Starting in 1892, engineers blasted a massive twenty-eight-mile canal, the Chicago Sanitary and Ship Canal, cutting straight across the low continental divide to connect the Chicago River to the des PLAYNZ, Illinois, and Mississippi rivers. Downstream, Missouri officials were furious, preparing an urgent U.S. Supreme Court injunction to block Chicago from flushing its waste toward St. Louis. Hearing word of the looming legal strike, Chicago trustees moved in freezing predawn darkness on January 2, 1900. Crewmen dynamited the final earthen dam at Kedzie Avenue, and Lake Michigan's water surged inland, permanently reversing the Chicago River before St. Louis's lawyers could file their papers. Six years later, in Missouri versus Illinois, the Supreme Court allowed the reversed flow to stand."
+    },
+    {
+      "id": "06_cap4_legacy_today",
+      "chapter": "Chapter 4: Chicago's Engineering Legacy Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "THE LEGACY TODAY",
+        "subtitle": "Sunken Sidewalks, Electric Barriers & Clean Waters"
+      },
+      "pause_after_sec": 0.50,
+      "mood": "nostalgia",
+      "display_text": "More than a century later, both Victorian gambles still shape everyday life in Chicago. Because modern sewage treatment plants eventually cleaned up the waterways—and the American Society of Civil Engineers named the canal a Civil Engineering Monument of the Millennium—Chicago's downtown riverfront transformed from an open industrial trench into the gleaming Riverwalk millions stroll every year. Yet slicing through the natural divide between the Great Lakes and the Mississippi River left an unintended ecological doorway. Today, the U.S. Army Corps of Engineers operates powerful underwater electric barriers along the canal near Romeoville to keep invasive carp from swimming north into Lake Michigan. And if you wander older neighborhoods outside the Loop today, you can still spot quiet clues of the 1850s lift: old brick houses whose front doors sit half a story below modern sidewalks—silent reminders of the decade Chicago literally picked itself up off the mud. Which of Chicago's two feats amazes you more: jacking up entire downtown blocks or reversing an entire river? Tell us which Midwest city you're watching from down in the comments, and subscribe to Heartland Mapped for more hidden stories of the American Heartland.",
+      "fish_text": "More than a century later, both Victorian gambles still shape everyday life in Chicago. Because modern sewage treatment plants eventually cleaned up the waterways, and the American Society of Civil Engineers named the canal a Civil Engineering Monument of the Millennium, Chicago's downtown riverfront transformed from an open industrial trench into the gleaming Riverwalk millions stroll every year. Yet slicing through the natural divide between the Great Lakes and the Mississippi River left an unintended ecological doorway. Today, the U.S. Army Corps of Engineers operates powerful underwater electric barriers along the canal near Romeoville to keep invasive carp from swimming north into Lake Michigan. And if you wander older neighborhoods outside the Loop today, you can still spot quiet clues of the 1850s lift: old brick houses whose front doors sit half a story below modern sidewalks, silent reminders of the decade Chicago literally picked itself up off the mud. Which of Chicago's two feats amazes you more: jacking up entire downtown blocks or reversing an entire river? Tell us which Midwest city you're watching from down in the comments, and subscribe to Heartland Mapped for more hidden stories of the American Heartland."
+    }
+  ]
+}

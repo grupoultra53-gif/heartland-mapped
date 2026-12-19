@@ -1,0 +1,1460 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 51.177,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "For thirty-five straight years, Indiana refused to change its clocks\u2014creating the wildest time-zone mess in America.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.86,
+      "end_sec": 6.54,
+      "words": [
+        {
+          "text": "For",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "thirty-five",
+          "start": 0.1,
+          "end": 0.38
+        },
+        {
+          "text": "straight",
+          "start": 0.38,
+          "end": 0.9
+        },
+        {
+          "text": "years",
+          "start": 0.9,
+          "end": 1.34
+        },
+        {
+          "text": "Indiana",
+          "start": 1.76,
+          "end": 1.88
+        },
+        {
+          "text": "refused",
+          "start": 1.88,
+          "end": 2.32
+        },
+        {
+          "text": "to",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "text": "change",
+          "start": 2.64,
+          "end": 2.86
+        },
+        {
+          "text": "its",
+          "start": 2.86,
+          "end": 2.98
+        },
+        {
+          "text": "clocks",
+          "start": 2.98,
+          "end": 3.2
+        },
+        {
+          "text": "creating",
+          "start": 3.72,
+          "end": 4.02
+        },
+        {
+          "text": "the",
+          "start": 4.02,
+          "end": 4.2
+        },
+        {
+          "text": "wildest",
+          "start": 4.2,
+          "end": 4.66
+        },
+        {
+          "text": "time-zone",
+          "start": 4.66,
+          "end": 5.14
+        },
+        {
+          "text": "mess",
+          "start": 5.14,
+          "end": 5.4
+        },
+        {
+          "text": "in",
+          "start": 5.4,
+          "end": 5.58
+        },
+        {
+          "text": "America",
+          "start": 5.58,
+          "end": 5.86
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "After Congress passed the Uniform Time Act in 1966, most Indiana counties simply opted out of Daylight Saving Time.",
+      "start_sec": 6.54,
+      "speech_end_sec": 12.58,
+      "end_sec": 13.38,
+      "words": [
+        {
+          "text": "After",
+          "start": 6.6,
+          "end": 6.76
+        },
+        {
+          "text": "Congress",
+          "start": 6.76,
+          "end": 7.08
+        },
+        {
+          "text": "passed",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "text": "the",
+          "start": 7.32,
+          "end": 7.52
+        },
+        {
+          "text": "Uniform",
+          "start": 7.52,
+          "end": 7.68
+        },
+        {
+          "text": "Time",
+          "start": 7.68,
+          "end": 8.12
+        },
+        {
+          "text": "Act",
+          "start": 8.12,
+          "end": 8.38
+        },
+        {
+          "text": "in",
+          "start": 8.38,
+          "end": 8.52
+        },
+        {
+          "text": "1966",
+          "start": 8.52,
+          "end": 9.06
+        },
+        {
+          "text": "most",
+          "start": 9.78,
+          "end": 10.06
+        },
+        {
+          "text": "Indiana",
+          "start": 10.06,
+          "end": 10.32
+        },
+        {
+          "text": "counties",
+          "start": 10.32,
+          "end": 10.74
+        },
+        {
+          "text": "simply",
+          "start": 10.74,
+          "end": 11.04
+        },
+        {
+          "text": "opted",
+          "start": 11.04,
+          "end": 11.3
+        },
+        {
+          "text": "out",
+          "start": 11.3,
+          "end": 11.6
+        },
+        {
+          "text": "of",
+          "start": 11.6,
+          "end": 11.74
+        },
+        {
+          "text": "Daylight",
+          "start": 11.74,
+          "end": 11.88
+        },
+        {
+          "text": "Saving",
+          "start": 11.88,
+          "end": 12.3
+        },
+        {
+          "text": "Time",
+          "start": 12.3,
+          "end": 12.58
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Half the year, Indianapolis matched New York\u2014and the other half, it suddenly matched Chicago instead.",
+      "start_sec": 13.38,
+      "speech_end_sec": 18.7,
+      "end_sec": 19.84,
+      "words": [
+        {
+          "text": "Half",
+          "start": 13.44,
+          "end": 13.68
+        },
+        {
+          "text": "the",
+          "start": 13.68,
+          "end": 13.86
+        },
+        {
+          "text": "year",
+          "start": 13.86,
+          "end": 14.08
+        },
+        {
+          "text": "Indianapolis",
+          "start": 14.4,
+          "end": 14.68
+        },
+        {
+          "text": "matched",
+          "start": 14.68,
+          "end": 15.26
+        },
+        {
+          "text": "New",
+          "start": 15.26,
+          "end": 15.48
+        },
+        {
+          "text": "York",
+          "start": 15.48,
+          "end": 15.74
+        },
+        {
+          "text": "and",
+          "start": 16.18,
+          "end": 16.36
+        },
+        {
+          "text": "the",
+          "start": 16.36,
+          "end": 16.46
+        },
+        {
+          "text": "other",
+          "start": 16.46,
+          "end": 16.6
+        },
+        {
+          "text": "half",
+          "start": 16.6,
+          "end": 16.82
+        },
+        {
+          "text": "it",
+          "start": 17.16,
+          "end": 17.26
+        },
+        {
+          "text": "suddenly",
+          "start": 17.26,
+          "end": 17.48
+        },
+        {
+          "text": "matched",
+          "start": 17.48,
+          "end": 17.9
+        },
+        {
+          "text": "Chicago",
+          "start": 17.9,
+          "end": 18.22
+        },
+        {
+          "text": "instead",
+          "start": 18.22,
+          "end": 18.7
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Neighboring counties ran on different clocks, forcing Hoosiers to check the calendar before checking their watch.",
+      "start_sec": 19.84,
+      "speech_end_sec": 24.22,
+      "end_sec": 24.96,
+      "words": [
+        {
+          "text": "Neighboring",
+          "start": 19.9,
+          "end": 20.0
+        },
+        {
+          "text": "counties",
+          "start": 20.0,
+          "end": 20.22
+        },
+        {
+          "text": "ran",
+          "start": 20.22,
+          "end": 20.5
+        },
+        {
+          "text": "on",
+          "start": 20.5,
+          "end": 20.7
+        },
+        {
+          "text": "different",
+          "start": 20.7,
+          "end": 20.94
+        },
+        {
+          "text": "clocks",
+          "start": 20.94,
+          "end": 21.24
+        },
+        {
+          "text": "forcing",
+          "start": 21.72,
+          "end": 22.08
+        },
+        {
+          "text": "Hoosiers",
+          "start": 22.08,
+          "end": 22.42
+        },
+        {
+          "text": "to",
+          "start": 22.42,
+          "end": 22.62
+        },
+        {
+          "text": "check",
+          "start": 22.62,
+          "end": 22.76
+        },
+        {
+          "text": "the",
+          "start": 22.76,
+          "end": 22.88
+        },
+        {
+          "text": "calendar",
+          "start": 22.88,
+          "end": 23.18
+        },
+        {
+          "text": "before",
+          "start": 23.18,
+          "end": 23.48
+        },
+        {
+          "text": "checking",
+          "start": 23.48,
+          "end": 23.78
+        },
+        {
+          "text": "their",
+          "start": 23.78,
+          "end": 23.98
+        },
+        {
+          "text": "watch",
+          "start": 23.98,
+          "end": 24.22
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Rural farmers hated losing dark summer evenings, while city businesses claimed the clock chaos cost millions.",
+      "start_sec": 24.96,
+      "speech_end_sec": 30.3,
+      "end_sec": 31.3,
+      "words": [
+        {
+          "text": "Rural",
+          "start": 25.02,
+          "end": 25.2
+        },
+        {
+          "text": "farmers",
+          "start": 25.2,
+          "end": 25.56
+        },
+        {
+          "text": "hated",
+          "start": 25.56,
+          "end": 25.94
+        },
+        {
+          "text": "losing",
+          "start": 25.94,
+          "end": 26.28
+        },
+        {
+          "text": "dark",
+          "start": 26.28,
+          "end": 26.58
+        },
+        {
+          "text": "summer",
+          "start": 26.58,
+          "end": 26.84
+        },
+        {
+          "text": "evenings",
+          "start": 26.84,
+          "end": 27.12
+        },
+        {
+          "text": "while",
+          "start": 27.58,
+          "end": 27.86
+        },
+        {
+          "text": "city",
+          "start": 27.86,
+          "end": 28.06
+        },
+        {
+          "text": "businesses",
+          "start": 28.06,
+          "end": 28.42
+        },
+        {
+          "text": "claimed",
+          "start": 28.42,
+          "end": 28.78
+        },
+        {
+          "text": "the",
+          "start": 28.78,
+          "end": 28.98
+        },
+        {
+          "text": "clock",
+          "start": 28.98,
+          "end": 29.16
+        },
+        {
+          "text": "chaos",
+          "start": 29.16,
+          "end": 29.6
+        },
+        {
+          "text": "cost",
+          "start": 29.6,
+          "end": 29.94
+        },
+        {
+          "text": "millions",
+          "start": 29.94,
+          "end": 30.3
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Finally, in 2005, Governor Mitch Daniels pushed a statewide Daylight Saving bill through the House by a single vote: 51 to 50.",
+      "start_sec": 31.3,
+      "speech_end_sec": 39.22,
+      "end_sec": 39.86,
+      "words": [
+        {
+          "text": "Finally",
+          "start": 31.36,
+          "end": 31.72
+        },
+        {
+          "text": "in",
+          "start": 32.08,
+          "end": 32.22
+        },
+        {
+          "text": "2005",
+          "start": 32.22,
+          "end": 32.88
+        },
+        {
+          "text": "Governor",
+          "start": 33.4,
+          "end": 33.68
+        },
+        {
+          "text": "Mitch",
+          "start": 33.68,
+          "end": 33.94
+        },
+        {
+          "text": "Daniels",
+          "start": 33.94,
+          "end": 34.2
+        },
+        {
+          "text": "pushed",
+          "start": 34.2,
+          "end": 34.58
+        },
+        {
+          "text": "a",
+          "start": 34.58,
+          "end": 34.76
+        },
+        {
+          "text": "statewide",
+          "start": 34.76,
+          "end": 35.14
+        },
+        {
+          "text": "Daylight",
+          "start": 35.14,
+          "end": 35.52
+        },
+        {
+          "text": "Saving",
+          "start": 35.52,
+          "end": 35.92
+        },
+        {
+          "text": "bill",
+          "start": 35.92,
+          "end": 36.18
+        },
+        {
+          "text": "through",
+          "start": 36.18,
+          "end": 36.4
+        },
+        {
+          "text": "the",
+          "start": 36.4,
+          "end": 36.54
+        },
+        {
+          "text": "House",
+          "start": 36.54,
+          "end": 36.76
+        },
+        {
+          "text": "by",
+          "start": 36.76,
+          "end": 37.0
+        },
+        {
+          "text": "a",
+          "start": 37.0,
+          "end": 37.1
+        },
+        {
+          "text": "single",
+          "start": 37.1,
+          "end": 37.34
+        },
+        {
+          "text": "vote",
+          "start": 37.34,
+          "end": 37.62
+        },
+        {
+          "text": "51",
+          "start": 38.26,
+          "end": 38.52
+        },
+        {
+          "text": "to",
+          "start": 38.52,
+          "end": 38.92
+        },
+        {
+          "text": "50",
+          "start": 38.92,
+          "end": 39.22
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Clocks shifted in April 2006\u2014though twelve Indiana counties near Chicago and Evansville still live in Central Time today.",
+      "start_sec": 39.86,
+      "speech_end_sec": 46.22,
+      "end_sec": 46.98,
+      "words": [
+        {
+          "text": "Clocks",
+          "start": 39.92,
+          "end": 40.14
+        },
+        {
+          "text": "shifted",
+          "start": 40.14,
+          "end": 40.4
+        },
+        {
+          "text": "in",
+          "start": 40.4,
+          "end": 40.62
+        },
+        {
+          "text": "April",
+          "start": 40.62,
+          "end": 40.88
+        },
+        {
+          "text": "2006",
+          "start": 40.88,
+          "end": 41.38
+        },
+        {
+          "text": "though",
+          "start": 42.14,
+          "end": 42.26
+        },
+        {
+          "text": "twelve",
+          "start": 42.26,
+          "end": 42.52
+        },
+        {
+          "text": "Indiana",
+          "start": 42.52,
+          "end": 42.8
+        },
+        {
+          "text": "counties",
+          "start": 42.8,
+          "end": 43.22
+        },
+        {
+          "text": "near",
+          "start": 43.22,
+          "end": 43.44
+        },
+        {
+          "text": "Chicago",
+          "start": 43.44,
+          "end": 43.74
+        },
+        {
+          "text": "and",
+          "start": 43.74,
+          "end": 44.02
+        },
+        {
+          "text": "Evansville",
+          "start": 44.02,
+          "end": 44.42
+        },
+        {
+          "text": "still",
+          "start": 44.42,
+          "end": 44.96
+        },
+        {
+          "text": "live",
+          "start": 44.96,
+          "end": 45.26
+        },
+        {
+          "text": "in",
+          "start": 45.26,
+          "end": 45.36
+        },
+        {
+          "text": "Central",
+          "start": 45.36,
+          "end": 45.58
+        },
+        {
+          "text": "Time",
+          "start": 45.58,
+          "end": 45.92
+        },
+        {
+          "text": "today",
+          "start": 45.92,
+          "end": 46.22
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment TIME if America should stop changing clocks forever\u2014and now you know...",
+      "start_sec": 46.98,
+      "speech_end_sec": 50.92,
+      "end_sec": 51.177,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.04,
+          "end": 47.22
+        },
+        {
+          "text": "TIME",
+          "start": 47.22,
+          "end": 47.58
+        },
+        {
+          "text": "if",
+          "start": 47.58,
+          "end": 47.88
+        },
+        {
+          "text": "America",
+          "start": 47.88,
+          "end": 48.06
+        },
+        {
+          "text": "should",
+          "start": 48.06,
+          "end": 48.38
+        },
+        {
+          "text": "stop",
+          "start": 48.38,
+          "end": 48.66
+        },
+        {
+          "text": "changing",
+          "start": 48.66,
+          "end": 48.92
+        },
+        {
+          "text": "clocks",
+          "start": 48.92,
+          "end": 49.22
+        },
+        {
+          "text": "forever",
+          "start": 49.22,
+          "end": 49.56
+        },
+        {
+          "text": "and",
+          "start": 50.18,
+          "end": 50.34
+        },
+        {
+          "text": "now",
+          "start": 50.34,
+          "end": 50.56
+        },
+        {
+          "text": "you",
+          "start": 50.56,
+          "end": 50.72
+        },
+        {
+          "text": "know",
+          "start": 50.72,
+          "end": 50.92
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "For",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "text": "thirty-five",
+      "start": 0.1,
+      "end": 0.38
+    },
+    {
+      "text": "straight",
+      "start": 0.38,
+      "end": 0.9
+    },
+    {
+      "text": "years",
+      "start": 0.9,
+      "end": 1.34
+    },
+    {
+      "text": "Indiana",
+      "start": 1.76,
+      "end": 1.88
+    },
+    {
+      "text": "refused",
+      "start": 1.88,
+      "end": 2.32
+    },
+    {
+      "text": "to",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "text": "change",
+      "start": 2.64,
+      "end": 2.86
+    },
+    {
+      "text": "its",
+      "start": 2.86,
+      "end": 2.98
+    },
+    {
+      "text": "clocks",
+      "start": 2.98,
+      "end": 3.2
+    },
+    {
+      "text": "creating",
+      "start": 3.72,
+      "end": 4.02
+    },
+    {
+      "text": "the",
+      "start": 4.02,
+      "end": 4.2
+    },
+    {
+      "text": "wildest",
+      "start": 4.2,
+      "end": 4.66
+    },
+    {
+      "text": "time-zone",
+      "start": 4.66,
+      "end": 5.14
+    },
+    {
+      "text": "mess",
+      "start": 5.14,
+      "end": 5.4
+    },
+    {
+      "text": "in",
+      "start": 5.4,
+      "end": 5.58
+    },
+    {
+      "text": "America",
+      "start": 5.58,
+      "end": 5.86
+    },
+    {
+      "text": "After",
+      "start": 6.6,
+      "end": 6.76
+    },
+    {
+      "text": "Congress",
+      "start": 6.76,
+      "end": 7.08
+    },
+    {
+      "text": "passed",
+      "start": 7.08,
+      "end": 7.32
+    },
+    {
+      "text": "the",
+      "start": 7.32,
+      "end": 7.52
+    },
+    {
+      "text": "Uniform",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "text": "Time",
+      "start": 7.68,
+      "end": 8.12
+    },
+    {
+      "text": "Act",
+      "start": 8.12,
+      "end": 8.38
+    },
+    {
+      "text": "in",
+      "start": 8.38,
+      "end": 8.52
+    },
+    {
+      "text": "1966",
+      "start": 8.52,
+      "end": 9.06
+    },
+    {
+      "text": "most",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "text": "Indiana",
+      "start": 10.06,
+      "end": 10.32
+    },
+    {
+      "text": "counties",
+      "start": 10.32,
+      "end": 10.74
+    },
+    {
+      "text": "simply",
+      "start": 10.74,
+      "end": 11.04
+    },
+    {
+      "text": "opted",
+      "start": 11.04,
+      "end": 11.3
+    },
+    {
+      "text": "out",
+      "start": 11.3,
+      "end": 11.6
+    },
+    {
+      "text": "of",
+      "start": 11.6,
+      "end": 11.74
+    },
+    {
+      "text": "Daylight",
+      "start": 11.74,
+      "end": 11.88
+    },
+    {
+      "text": "Saving",
+      "start": 11.88,
+      "end": 12.3
+    },
+    {
+      "text": "Time",
+      "start": 12.3,
+      "end": 12.58
+    },
+    {
+      "text": "Half",
+      "start": 13.44,
+      "end": 13.68
+    },
+    {
+      "text": "the",
+      "start": 13.68,
+      "end": 13.86
+    },
+    {
+      "text": "year",
+      "start": 13.86,
+      "end": 14.08
+    },
+    {
+      "text": "Indianapolis",
+      "start": 14.4,
+      "end": 14.68
+    },
+    {
+      "text": "matched",
+      "start": 14.68,
+      "end": 15.26
+    },
+    {
+      "text": "New",
+      "start": 15.26,
+      "end": 15.48
+    },
+    {
+      "text": "York",
+      "start": 15.48,
+      "end": 15.74
+    },
+    {
+      "text": "and",
+      "start": 16.18,
+      "end": 16.36
+    },
+    {
+      "text": "the",
+      "start": 16.36,
+      "end": 16.46
+    },
+    {
+      "text": "other",
+      "start": 16.46,
+      "end": 16.6
+    },
+    {
+      "text": "half",
+      "start": 16.6,
+      "end": 16.82
+    },
+    {
+      "text": "it",
+      "start": 17.16,
+      "end": 17.26
+    },
+    {
+      "text": "suddenly",
+      "start": 17.26,
+      "end": 17.48
+    },
+    {
+      "text": "matched",
+      "start": 17.48,
+      "end": 17.9
+    },
+    {
+      "text": "Chicago",
+      "start": 17.9,
+      "end": 18.22
+    },
+    {
+      "text": "instead",
+      "start": 18.22,
+      "end": 18.7
+    },
+    {
+      "text": "Neighboring",
+      "start": 19.9,
+      "end": 20.0
+    },
+    {
+      "text": "counties",
+      "start": 20.0,
+      "end": 20.22
+    },
+    {
+      "text": "ran",
+      "start": 20.22,
+      "end": 20.5
+    },
+    {
+      "text": "on",
+      "start": 20.5,
+      "end": 20.7
+    },
+    {
+      "text": "different",
+      "start": 20.7,
+      "end": 20.94
+    },
+    {
+      "text": "clocks",
+      "start": 20.94,
+      "end": 21.24
+    },
+    {
+      "text": "forcing",
+      "start": 21.72,
+      "end": 22.08
+    },
+    {
+      "text": "Hoosiers",
+      "start": 22.08,
+      "end": 22.42
+    },
+    {
+      "text": "to",
+      "start": 22.42,
+      "end": 22.62
+    },
+    {
+      "text": "check",
+      "start": 22.62,
+      "end": 22.76
+    },
+    {
+      "text": "the",
+      "start": 22.76,
+      "end": 22.88
+    },
+    {
+      "text": "calendar",
+      "start": 22.88,
+      "end": 23.18
+    },
+    {
+      "text": "before",
+      "start": 23.18,
+      "end": 23.48
+    },
+    {
+      "text": "checking",
+      "start": 23.48,
+      "end": 23.78
+    },
+    {
+      "text": "their",
+      "start": 23.78,
+      "end": 23.98
+    },
+    {
+      "text": "watch",
+      "start": 23.98,
+      "end": 24.22
+    },
+    {
+      "text": "Rural",
+      "start": 25.02,
+      "end": 25.2
+    },
+    {
+      "text": "farmers",
+      "start": 25.2,
+      "end": 25.56
+    },
+    {
+      "text": "hated",
+      "start": 25.56,
+      "end": 25.94
+    },
+    {
+      "text": "losing",
+      "start": 25.94,
+      "end": 26.28
+    },
+    {
+      "text": "dark",
+      "start": 26.28,
+      "end": 26.58
+    },
+    {
+      "text": "summer",
+      "start": 26.58,
+      "end": 26.84
+    },
+    {
+      "text": "evenings",
+      "start": 26.84,
+      "end": 27.12
+    },
+    {
+      "text": "while",
+      "start": 27.58,
+      "end": 27.86
+    },
+    {
+      "text": "city",
+      "start": 27.86,
+      "end": 28.06
+    },
+    {
+      "text": "businesses",
+      "start": 28.06,
+      "end": 28.42
+    },
+    {
+      "text": "claimed",
+      "start": 28.42,
+      "end": 28.78
+    },
+    {
+      "text": "the",
+      "start": 28.78,
+      "end": 28.98
+    },
+    {
+      "text": "clock",
+      "start": 28.98,
+      "end": 29.16
+    },
+    {
+      "text": "chaos",
+      "start": 29.16,
+      "end": 29.6
+    },
+    {
+      "text": "cost",
+      "start": 29.6,
+      "end": 29.94
+    },
+    {
+      "text": "millions",
+      "start": 29.94,
+      "end": 30.3
+    },
+    {
+      "text": "Finally",
+      "start": 31.36,
+      "end": 31.72
+    },
+    {
+      "text": "in",
+      "start": 32.08,
+      "end": 32.22
+    },
+    {
+      "text": "2005",
+      "start": 32.22,
+      "end": 32.88
+    },
+    {
+      "text": "Governor",
+      "start": 33.4,
+      "end": 33.68
+    },
+    {
+      "text": "Mitch",
+      "start": 33.68,
+      "end": 33.94
+    },
+    {
+      "text": "Daniels",
+      "start": 33.94,
+      "end": 34.2
+    },
+    {
+      "text": "pushed",
+      "start": 34.2,
+      "end": 34.58
+    },
+    {
+      "text": "a",
+      "start": 34.58,
+      "end": 34.76
+    },
+    {
+      "text": "statewide",
+      "start": 34.76,
+      "end": 35.14
+    },
+    {
+      "text": "Daylight",
+      "start": 35.14,
+      "end": 35.52
+    },
+    {
+      "text": "Saving",
+      "start": 35.52,
+      "end": 35.92
+    },
+    {
+      "text": "bill",
+      "start": 35.92,
+      "end": 36.18
+    },
+    {
+      "text": "through",
+      "start": 36.18,
+      "end": 36.4
+    },
+    {
+      "text": "the",
+      "start": 36.4,
+      "end": 36.54
+    },
+    {
+      "text": "House",
+      "start": 36.54,
+      "end": 36.76
+    },
+    {
+      "text": "by",
+      "start": 36.76,
+      "end": 37.0
+    },
+    {
+      "text": "a",
+      "start": 37.0,
+      "end": 37.1
+    },
+    {
+      "text": "single",
+      "start": 37.1,
+      "end": 37.34
+    },
+    {
+      "text": "vote",
+      "start": 37.34,
+      "end": 37.62
+    },
+    {
+      "text": "51",
+      "start": 38.26,
+      "end": 38.52
+    },
+    {
+      "text": "to",
+      "start": 38.52,
+      "end": 38.92
+    },
+    {
+      "text": "50",
+      "start": 38.92,
+      "end": 39.22
+    },
+    {
+      "text": "Clocks",
+      "start": 39.92,
+      "end": 40.14
+    },
+    {
+      "text": "shifted",
+      "start": 40.14,
+      "end": 40.4
+    },
+    {
+      "text": "in",
+      "start": 40.4,
+      "end": 40.62
+    },
+    {
+      "text": "April",
+      "start": 40.62,
+      "end": 40.88
+    },
+    {
+      "text": "2006",
+      "start": 40.88,
+      "end": 41.38
+    },
+    {
+      "text": "though",
+      "start": 42.14,
+      "end": 42.26
+    },
+    {
+      "text": "twelve",
+      "start": 42.26,
+      "end": 42.52
+    },
+    {
+      "text": "Indiana",
+      "start": 42.52,
+      "end": 42.8
+    },
+    {
+      "text": "counties",
+      "start": 42.8,
+      "end": 43.22
+    },
+    {
+      "text": "near",
+      "start": 43.22,
+      "end": 43.44
+    },
+    {
+      "text": "Chicago",
+      "start": 43.44,
+      "end": 43.74
+    },
+    {
+      "text": "and",
+      "start": 43.74,
+      "end": 44.02
+    },
+    {
+      "text": "Evansville",
+      "start": 44.02,
+      "end": 44.42
+    },
+    {
+      "text": "still",
+      "start": 44.42,
+      "end": 44.96
+    },
+    {
+      "text": "live",
+      "start": 44.96,
+      "end": 45.26
+    },
+    {
+      "text": "in",
+      "start": 45.26,
+      "end": 45.36
+    },
+    {
+      "text": "Central",
+      "start": 45.36,
+      "end": 45.58
+    },
+    {
+      "text": "Time",
+      "start": 45.58,
+      "end": 45.92
+    },
+    {
+      "text": "today",
+      "start": 45.92,
+      "end": 46.22
+    },
+    {
+      "text": "Comment",
+      "start": 47.04,
+      "end": 47.22
+    },
+    {
+      "text": "TIME",
+      "start": 47.22,
+      "end": 47.58
+    },
+    {
+      "text": "if",
+      "start": 47.58,
+      "end": 47.88
+    },
+    {
+      "text": "America",
+      "start": 47.88,
+      "end": 48.06
+    },
+    {
+      "text": "should",
+      "start": 48.06,
+      "end": 48.38
+    },
+    {
+      "text": "stop",
+      "start": 48.38,
+      "end": 48.66
+    },
+    {
+      "text": "changing",
+      "start": 48.66,
+      "end": 48.92
+    },
+    {
+      "text": "clocks",
+      "start": 48.92,
+      "end": 49.22
+    },
+    {
+      "text": "forever",
+      "start": 49.22,
+      "end": 49.56
+    },
+    {
+      "text": "and",
+      "start": 50.18,
+      "end": 50.34
+    },
+    {
+      "text": "now",
+      "start": 50.34,
+      "end": 50.56
+    },
+    {
+      "text": "you",
+      "start": 50.56,
+      "end": 50.72
+    },
+    {
+      "text": "know",
+      "start": 50.72,
+      "end": 50.92
+    }
+  ]
+}

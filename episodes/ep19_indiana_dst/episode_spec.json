@@ -1,0 +1,154 @@
+{
+  "slug": "indiana_dst",
+  "output_mp4": "heartland_mapped_ep19_indiana_dst.mp4",
+  "bed_bpm": 100.0,
+  "bed_seed": 1919,
+  "highlight_words": [
+    "THIRTY-FIVE", "YEARS", "INDIANA", "REFUSED", "CLOCKS", "TIME-ZONE", "MESS",
+    "1966", "UNIFORM", "TIME", "DAYLIGHT", "SAVING", "INDIANAPOLIS", "NEW", "YORK",
+    "CHICAGO", "HOOSIERS", "CALENDAR", "WATCH", "FARMERS", "BUSINESSES", "MILLIONS",
+    "2005", "DANIELS", "SINGLE", "VOTE", "51", "50", "2006", "TWELVE", "CENTRAL"
+  ],
+  "qa_points": {
+    "scene_01_wide": {"scene": "scene_01", "rel": 2.40},
+    "scene_03_seasonal": {"scene": "scene_03", "rel": 2.40},
+    "scene_05_farmers": {"scene": "scene_05", "rel": 2.40},
+    "scene_06_vote": {"scene": "scene_06", "rel": 3.00},
+    "scene_07_split": {"scene": "scene_07", "rel": 2.60}
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.08, "pan_x": 0.00, "pan_y": -0.09, "tilt_deg": 0.0, "end_zoom": 2.22, "end_pan_x": 0.00, "end_pan_y": -0.09, "end_tilt_deg": 0.4},
+        {"t": 2.20, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.02, "end_tilt_deg": 0.3},
+        {"t": 4.40, "zoom": 2.04, "pan_x": 0.02, "pan_y": -0.34, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": 0.02, "end_pan_y": -0.34, "end_tilt_deg": 0.3}
+      ],
+      "sprites": [
+        {"bbox": [0.360, 0.360, 0.645, 0.475], "motion": "shudder", "pop_delay": 0.0}
+      ],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.02, "type": "cork_pop", "gain": 0.62},
+        {"rel": 2.25, "type": "camera_whoosh", "gain": 0.48}
+      ]
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.02, "pan_x": 0.00, "pan_y": -0.30, "tilt_deg": -0.3, "end_zoom": 2.14, "end_pan_x": 0.00, "end_pan_y": -0.30, "end_tilt_deg": 0.3},
+        {"t": 2.30, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.60, "zoom": 2.06, "pan_x": 0.04, "pan_y": -0.02, "tilt_deg": 0.3, "end_zoom": 2.18, "end_pan_x": 0.04, "end_pan_y": -0.02, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "parchment_brush", "gain": 0.62},
+        {"rel": 2.35, "type": "map_crack", "gain": 0.56}
+      ]
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.02, "pan_x": 0.00, "pan_y": -0.24, "tilt_deg": -0.3, "end_zoom": 2.14, "end_pan_x": 0.04, "end_pan_y": -0.24, "end_tilt_deg": 0.3},
+        {"t": 2.15, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.02, "end_tilt_deg": 0.3},
+        {"t": 4.30, "zoom": 2.04, "pan_x": -0.06, "pan_y": 0.08, "tilt_deg": 0.3, "end_zoom": 2.16, "end_pan_x": -0.06, "end_pan_y": 0.08, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 4.30, "type": "cork_pop", "gain": 0.58}
+      ]
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.06, "pan_x": 0.00, "pan_y": -0.08, "tilt_deg": -0.3, "end_zoom": 2.18, "end_pan_x": 0.00, "end_pan_y": -0.08, "end_tilt_deg": 0.3},
+        {"t": 1.70, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 3.40, "zoom": 2.08, "pan_x": 0.14, "pan_y": -0.10, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.14, "end_pan_y": -0.10, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "jaw_drop", "gain": 0.54},
+        {"rel": 1.75, "type": "camera_whoosh", "gain": 0.46}
+      ]
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.06, "pan_x": -0.22, "pan_y": -0.04, "tilt_deg": -0.3, "end_zoom": 2.18, "end_pan_x": -0.22, "end_pan_y": -0.04, "end_tilt_deg": 0.3},
+        {"t": 2.10, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.20, "zoom": 2.08, "pan_x": 0.22, "pan_y": -0.04, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.22, "end_pan_y": -0.04, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "sword_clash", "gain": 0.48},
+        {"rel": 4.20, "type": "coins_check", "gain": 0.58}
+      ]
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.02, "pan_x": 0.00, "pan_y": -0.26, "tilt_deg": -0.3, "end_zoom": 2.14, "end_pan_x": 0.00, "end_pan_y": -0.26, "end_tilt_deg": 0.3},
+        {"t": 2.85, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.02, "end_tilt_deg": 0.3},
+        {"t": 5.75, "zoom": 2.12, "pan_x": 0.06, "pan_y": -0.04, "tilt_deg": 0.3, "end_zoom": 2.24, "end_pan_x": 0.06, "end_pan_y": -0.04, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 5.75, "type": "celesta_chime", "gain": 0.62}
+      ]
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.02, "pan_x": 0.00, "pan_y": -0.28, "tilt_deg": -0.3, "end_zoom": 2.14, "end_pan_x": 0.00, "end_pan_y": -0.28, "end_tilt_deg": 0.3},
+        {"t": 2.40, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.80, "zoom": 2.06, "pan_x": -0.14, "pan_y": 0.06, "tilt_deg": 0.3, "end_zoom": 2.18, "end_pan_x": -0.14, "end_pan_y": 0.06, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 2.45, "type": "cork_pop", "gain": 0.56}
+      ]
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 1.01, "pan_x": 0.0, "pan_y": 0.0, "tilt_deg": 0.0, "end_zoom": 1.06, "end_pan_x": 0.0, "end_pan_y": -0.02, "end_tilt_deg": 0.2},
+        {"t": 1.40, "zoom": 1.08, "pan_x": 0.0, "pan_y": -0.03, "tilt_deg": -0.2, "end_zoom": 1.13, "end_pan_x": 0.0, "end_pan_y": -0.04, "end_tilt_deg": 0.2}
+      ],
+      "sprites": [
+        {"bbox": [0.195, 0.275, 0.365, 0.440], "motion": "football_hop_l", "pop_delay": 0.0},
+        {"bbox": [0.620, 0.275, 0.855, 0.440], "motion": "football_hop_r", "pop_delay": 0.0}
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "TIME",
+        "comments": [
+          {"handle": "@HoosierRoads", "text": "TIME! Indiana had it right for 35 years!", "likes": "3.2K ♥", "color": [186, 82, 24]},
+          {"handle": "@MidwestWatches", "text": "TIME — stop changing clocks twice a year!", "likes": "2.4K ♥", "color": [24, 108, 168]}
+        ]
+      },
+      "loop_return_sec": 0.30,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 0.18, "type": "stadium_swell", "gain": 0.44}
+      ]
+    }
+  ]
+}

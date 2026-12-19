@@ -1,0 +1,14 @@
+{
+  "episode": "ep16_wall_of_trees",
+  "video_file": "heartland_mapped_ep16_wall_of_trees.mp4",
+  "duration_sec": 51.55,
+  "visual_jumps_per_10s": 24.05,
+  "planned_shots_per_10s": 4.46,
+  "closeup_pct": 61.7,
+  "frame0_zoom": 2.06,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.57,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

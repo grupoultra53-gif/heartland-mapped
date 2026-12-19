@@ -1,0 +1,14 @@
+{
+  "episode": "ep18_great_lakes_water_ban",
+  "video_file": "heartland_mapped_ep18_great_lakes_water_ban.mp4",
+  "duration_sec": 49.87,
+  "visual_jumps_per_10s": 25.27,
+  "planned_shots_per_10s": 4.61,
+  "closeup_pct": 60.3,
+  "frame0_zoom": 2.04,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.84,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

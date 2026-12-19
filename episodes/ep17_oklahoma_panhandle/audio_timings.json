@@ -1,0 +1,1450 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 51.413,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "For forty straight years, an entire strip of America belonged to NO state, had ZERO laws, and nobody wanted it.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.24,
+      "end_sec": 6.88,
+      "words": [
+        {
+          "text": "For",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "forty",
+          "start": 0.1,
+          "end": 0.42
+        },
+        {
+          "text": "straight",
+          "start": 0.42,
+          "end": 0.66
+        },
+        {
+          "text": "years",
+          "start": 0.66,
+          "end": 1.0
+        },
+        {
+          "text": "an",
+          "start": 1.4,
+          "end": 1.48
+        },
+        {
+          "text": "entire",
+          "start": 1.48,
+          "end": 1.7
+        },
+        {
+          "text": "strip",
+          "start": 1.7,
+          "end": 2.1
+        },
+        {
+          "text": "of",
+          "start": 2.1,
+          "end": 2.26
+        },
+        {
+          "text": "America",
+          "start": 2.26,
+          "end": 2.52
+        },
+        {
+          "text": "belonged",
+          "start": 2.52,
+          "end": 2.88
+        },
+        {
+          "text": "to",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "text": "NO",
+          "start": 3.12,
+          "end": 3.32
+        },
+        {
+          "text": "state",
+          "start": 3.32,
+          "end": 3.6
+        },
+        {
+          "text": "had",
+          "start": 4.02,
+          "end": 4.14
+        },
+        {
+          "text": "ZERO",
+          "start": 4.14,
+          "end": 4.44
+        },
+        {
+          "text": "laws",
+          "start": 4.44,
+          "end": 4.8
+        },
+        {
+          "text": "and",
+          "start": 5.18,
+          "end": 5.34
+        },
+        {
+          "text": "nobody",
+          "start": 5.34,
+          "end": 5.6
+        },
+        {
+          "text": "wanted",
+          "start": 5.6,
+          "end": 6.02
+        },
+        {
+          "text": "it",
+          "start": 6.02,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "In 1850, Texas wanted to keep slavery\u2014but federal law banned it north of the 36-30 line.",
+      "start_sec": 6.88,
+      "speech_end_sec": 12.34,
+      "end_sec": 12.96,
+      "words": [
+        {
+          "text": "In",
+          "start": 6.94,
+          "end": 7.06
+        },
+        {
+          "text": "1850",
+          "start": 7.06,
+          "end": 7.36
+        },
+        {
+          "text": "Texas",
+          "start": 8.02,
+          "end": 8.34
+        },
+        {
+          "text": "wanted",
+          "start": 8.34,
+          "end": 8.62
+        },
+        {
+          "text": "to",
+          "start": 8.62,
+          "end": 8.76
+        },
+        {
+          "text": "keep",
+          "start": 8.76,
+          "end": 8.92
+        },
+        {
+          "text": "slavery",
+          "start": 8.92,
+          "end": 9.14
+        },
+        {
+          "text": "but",
+          "start": 9.64,
+          "end": 9.86
+        },
+        {
+          "text": "federal",
+          "start": 9.86,
+          "end": 10.06
+        },
+        {
+          "text": "law",
+          "start": 10.06,
+          "end": 10.38
+        },
+        {
+          "text": "banned",
+          "start": 10.38,
+          "end": 10.72
+        },
+        {
+          "text": "it",
+          "start": 10.72,
+          "end": 10.86
+        },
+        {
+          "text": "north",
+          "start": 10.86,
+          "end": 11.06
+        },
+        {
+          "text": "of",
+          "start": 11.06,
+          "end": 11.28
+        },
+        {
+          "text": "the",
+          "start": 11.28,
+          "end": 11.36
+        },
+        {
+          "text": "36-30",
+          "start": 11.36,
+          "end": 12.1
+        },
+        {
+          "text": "line",
+          "start": 12.1,
+          "end": 12.34
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "So Texas sliced off its own northern tip and handed it straight back to Washington.",
+      "start_sec": 12.96,
+      "speech_end_sec": 16.9,
+      "end_sec": 17.68,
+      "words": [
+        {
+          "text": "So",
+          "start": 13.02,
+          "end": 13.16
+        },
+        {
+          "text": "Texas",
+          "start": 13.16,
+          "end": 13.42
+        },
+        {
+          "text": "sliced",
+          "start": 13.42,
+          "end": 13.74
+        },
+        {
+          "text": "off",
+          "start": 13.74,
+          "end": 14.08
+        },
+        {
+          "text": "its",
+          "start": 14.08,
+          "end": 14.26
+        },
+        {
+          "text": "own",
+          "start": 14.26,
+          "end": 14.46
+        },
+        {
+          "text": "northern",
+          "start": 14.46,
+          "end": 14.74
+        },
+        {
+          "text": "tip",
+          "start": 14.74,
+          "end": 15.08
+        },
+        {
+          "text": "and",
+          "start": 15.08,
+          "end": 15.5
+        },
+        {
+          "text": "handed",
+          "start": 15.5,
+          "end": 15.8
+        },
+        {
+          "text": "it",
+          "start": 15.8,
+          "end": 15.92
+        },
+        {
+          "text": "straight",
+          "start": 15.92,
+          "end": 16.16
+        },
+        {
+          "text": "back",
+          "start": 16.16,
+          "end": 16.48
+        },
+        {
+          "text": "to",
+          "start": 16.48,
+          "end": 16.66
+        },
+        {
+          "text": "Washington",
+          "start": 16.66,
+          "end": 16.9
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Four years later, lawmakers drew Kansas's southern border slightly higher at the 37th parallel instead.",
+      "start_sec": 17.68,
+      "speech_end_sec": 22.7,
+      "end_sec": 23.48,
+      "words": [
+        {
+          "text": "Four",
+          "start": 17.74,
+          "end": 17.86
+        },
+        {
+          "text": "years",
+          "start": 17.86,
+          "end": 18.04
+        },
+        {
+          "text": "later",
+          "start": 18.04,
+          "end": 18.4
+        },
+        {
+          "text": "lawmakers",
+          "start": 18.66,
+          "end": 18.98
+        },
+        {
+          "text": "drew",
+          "start": 18.98,
+          "end": 19.34
+        },
+        {
+          "text": "Kansas's",
+          "start": 19.34,
+          "end": 19.64
+        },
+        {
+          "text": "southern",
+          "start": 19.86,
+          "end": 20.06
+        },
+        {
+          "text": "border",
+          "start": 20.06,
+          "end": 20.38
+        },
+        {
+          "text": "slightly",
+          "start": 20.38,
+          "end": 20.76
+        },
+        {
+          "text": "higher",
+          "start": 20.76,
+          "end": 21.18
+        },
+        {
+          "text": "at",
+          "start": 21.18,
+          "end": 21.44
+        },
+        {
+          "text": "the",
+          "start": 21.44,
+          "end": 21.52
+        },
+        {
+          "text": "37th",
+          "start": 21.52,
+          "end": 22.08
+        },
+        {
+          "text": "parallel",
+          "start": 22.08,
+          "end": 22.34
+        },
+        {
+          "text": "instead",
+          "start": 22.34,
+          "end": 22.7
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "That accidental gap left a lonely 166-mile rectangle belonging to zero states and zero territories.",
+      "start_sec": 23.48,
+      "speech_end_sec": 29.86,
+      "end_sec": 30.66,
+      "words": [
+        {
+          "text": "That",
+          "start": 23.54,
+          "end": 23.7
+        },
+        {
+          "text": "accidental",
+          "start": 23.7,
+          "end": 24.1
+        },
+        {
+          "text": "gap",
+          "start": 24.1,
+          "end": 24.46
+        },
+        {
+          "text": "left",
+          "start": 24.46,
+          "end": 24.7
+        },
+        {
+          "text": "a",
+          "start": 24.7,
+          "end": 24.88
+        },
+        {
+          "text": "lonely",
+          "start": 24.88,
+          "end": 25.1
+        },
+        {
+          "text": "166-mile",
+          "start": 25.1,
+          "end": 26.68
+        },
+        {
+          "text": "rectangle",
+          "start": 26.68,
+          "end": 27.16
+        },
+        {
+          "text": "belonging",
+          "start": 27.16,
+          "end": 27.8
+        },
+        {
+          "text": "to",
+          "start": 27.8,
+          "end": 28.06
+        },
+        {
+          "text": "zero",
+          "start": 28.06,
+          "end": 28.36
+        },
+        {
+          "text": "states",
+          "start": 28.36,
+          "end": 28.68
+        },
+        {
+          "text": "and",
+          "start": 28.68,
+          "end": 29.08
+        },
+        {
+          "text": "zero",
+          "start": 29.08,
+          "end": 29.4
+        },
+        {
+          "text": "territories",
+          "start": 29.4,
+          "end": 29.86
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Known as No Man's Land, the strip had no courts, no sheriffs, and no federal law for four decades\u2014drawing outlaws and squatters.",
+      "start_sec": 30.66,
+      "speech_end_sec": 38.74,
+      "end_sec": 39.42,
+      "words": [
+        {
+          "text": "Known",
+          "start": 30.72,
+          "end": 30.88
+        },
+        {
+          "text": "as",
+          "start": 30.88,
+          "end": 31.12
+        },
+        {
+          "text": "No",
+          "start": 31.12,
+          "end": 31.32
+        },
+        {
+          "text": "Man's",
+          "start": 31.32,
+          "end": 31.72
+        },
+        {
+          "text": "Land",
+          "start": 31.72,
+          "end": 31.84
+        },
+        {
+          "text": "the",
+          "start": 32.38,
+          "end": 32.46
+        },
+        {
+          "text": "strip",
+          "start": 32.46,
+          "end": 32.66
+        },
+        {
+          "text": "had",
+          "start": 32.66,
+          "end": 32.86
+        },
+        {
+          "text": "no",
+          "start": 32.86,
+          "end": 33.08
+        },
+        {
+          "text": "courts",
+          "start": 33.08,
+          "end": 33.36
+        },
+        {
+          "text": "no",
+          "start": 33.86,
+          "end": 34.0
+        },
+        {
+          "text": "sheriffs",
+          "start": 34.0,
+          "end": 34.46
+        },
+        {
+          "text": "and",
+          "start": 34.78,
+          "end": 34.92
+        },
+        {
+          "text": "no",
+          "start": 34.92,
+          "end": 35.18
+        },
+        {
+          "text": "federal",
+          "start": 35.18,
+          "end": 35.46
+        },
+        {
+          "text": "law",
+          "start": 35.46,
+          "end": 35.82
+        },
+        {
+          "text": "for",
+          "start": 35.82,
+          "end": 36.04
+        },
+        {
+          "text": "four",
+          "start": 36.04,
+          "end": 36.3
+        },
+        {
+          "text": "decades",
+          "start": 36.3,
+          "end": 36.76
+        },
+        {
+          "text": "drawing",
+          "start": 37.22,
+          "end": 37.54
+        },
+        {
+          "text": "outlaws",
+          "start": 37.54,
+          "end": 38.2
+        },
+        {
+          "text": "and",
+          "start": 38.2,
+          "end": 38.26
+        },
+        {
+          "text": "squatters",
+          "start": 38.26,
+          "end": 38.74
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Finally, in 1890, Congress tacked the forgotten orphan strip onto Oklahoma Territory, giving the state its famous handle.",
+      "start_sec": 39.42,
+      "speech_end_sec": 46.46,
+      "end_sec": 47.2,
+      "words": [
+        {
+          "text": "Finally",
+          "start": 39.48,
+          "end": 39.88
+        },
+        {
+          "text": "in",
+          "start": 40.12,
+          "end": 40.22
+        },
+        {
+          "text": "1890",
+          "start": 40.22,
+          "end": 40.78
+        },
+        {
+          "text": "Congress",
+          "start": 41.34,
+          "end": 41.6
+        },
+        {
+          "text": "tacked",
+          "start": 41.6,
+          "end": 42.04
+        },
+        {
+          "text": "the",
+          "start": 42.04,
+          "end": 42.24
+        },
+        {
+          "text": "forgotten",
+          "start": 42.24,
+          "end": 42.54
+        },
+        {
+          "text": "orphan",
+          "start": 42.54,
+          "end": 42.88
+        },
+        {
+          "text": "strip",
+          "start": 42.88,
+          "end": 43.28
+        },
+        {
+          "text": "onto",
+          "start": 43.28,
+          "end": 43.5
+        },
+        {
+          "text": "Oklahoma",
+          "start": 43.5,
+          "end": 43.92
+        },
+        {
+          "text": "Territory",
+          "start": 43.92,
+          "end": 44.34
+        },
+        {
+          "text": "giving",
+          "start": 45.02,
+          "end": 45.28
+        },
+        {
+          "text": "the",
+          "start": 45.28,
+          "end": 45.42
+        },
+        {
+          "text": "state",
+          "start": 45.42,
+          "end": 45.64
+        },
+        {
+          "text": "its",
+          "start": 45.64,
+          "end": 45.88
+        },
+        {
+          "text": "famous",
+          "start": 45.88,
+          "end": 46.14
+        },
+        {
+          "text": "handle",
+          "start": 46.14,
+          "end": 46.46
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment STRIP if you'd have survived lawless No Man's Land\u2014and now you know...",
+      "start_sec": 47.2,
+      "speech_end_sec": 51.14,
+      "end_sec": 51.413,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.26,
+          "end": 47.44
+        },
+        {
+          "text": "STRIP",
+          "start": 47.44,
+          "end": 47.74
+        },
+        {
+          "text": "if",
+          "start": 47.74,
+          "end": 48.1
+        },
+        {
+          "text": "you'd",
+          "start": 48.1,
+          "end": 48.28
+        },
+        {
+          "text": "have",
+          "start": 48.28,
+          "end": 48.32
+        },
+        {
+          "text": "survived",
+          "start": 48.32,
+          "end": 48.74
+        },
+        {
+          "text": "lawless",
+          "start": 48.74,
+          "end": 49.22
+        },
+        {
+          "text": "No",
+          "start": 49.22,
+          "end": 49.42
+        },
+        {
+          "text": "Man's",
+          "start": 49.42,
+          "end": 49.76
+        },
+        {
+          "text": "Land",
+          "start": 49.76,
+          "end": 49.94
+        },
+        {
+          "text": "and",
+          "start": 50.24,
+          "end": 50.58
+        },
+        {
+          "text": "now",
+          "start": 50.58,
+          "end": 50.8
+        },
+        {
+          "text": "you",
+          "start": 50.8,
+          "end": 50.96
+        },
+        {
+          "text": "know",
+          "start": 50.96,
+          "end": 51.14
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "For",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "text": "forty",
+      "start": 0.1,
+      "end": 0.42
+    },
+    {
+      "text": "straight",
+      "start": 0.42,
+      "end": 0.66
+    },
+    {
+      "text": "years",
+      "start": 0.66,
+      "end": 1.0
+    },
+    {
+      "text": "an",
+      "start": 1.4,
+      "end": 1.48
+    },
+    {
+      "text": "entire",
+      "start": 1.48,
+      "end": 1.7
+    },
+    {
+      "text": "strip",
+      "start": 1.7,
+      "end": 2.1
+    },
+    {
+      "text": "of",
+      "start": 2.1,
+      "end": 2.26
+    },
+    {
+      "text": "America",
+      "start": 2.26,
+      "end": 2.52
+    },
+    {
+      "text": "belonged",
+      "start": 2.52,
+      "end": 2.88
+    },
+    {
+      "text": "to",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "text": "NO",
+      "start": 3.12,
+      "end": 3.32
+    },
+    {
+      "text": "state",
+      "start": 3.32,
+      "end": 3.6
+    },
+    {
+      "text": "had",
+      "start": 4.02,
+      "end": 4.14
+    },
+    {
+      "text": "ZERO",
+      "start": 4.14,
+      "end": 4.44
+    },
+    {
+      "text": "laws",
+      "start": 4.44,
+      "end": 4.8
+    },
+    {
+      "text": "and",
+      "start": 5.18,
+      "end": 5.34
+    },
+    {
+      "text": "nobody",
+      "start": 5.34,
+      "end": 5.6
+    },
+    {
+      "text": "wanted",
+      "start": 5.6,
+      "end": 6.02
+    },
+    {
+      "text": "it",
+      "start": 6.02,
+      "end": 6.24
+    },
+    {
+      "text": "In",
+      "start": 6.94,
+      "end": 7.06
+    },
+    {
+      "text": "1850",
+      "start": 7.06,
+      "end": 7.36
+    },
+    {
+      "text": "Texas",
+      "start": 8.02,
+      "end": 8.34
+    },
+    {
+      "text": "wanted",
+      "start": 8.34,
+      "end": 8.62
+    },
+    {
+      "text": "to",
+      "start": 8.62,
+      "end": 8.76
+    },
+    {
+      "text": "keep",
+      "start": 8.76,
+      "end": 8.92
+    },
+    {
+      "text": "slavery",
+      "start": 8.92,
+      "end": 9.14
+    },
+    {
+      "text": "but",
+      "start": 9.64,
+      "end": 9.86
+    },
+    {
+      "text": "federal",
+      "start": 9.86,
+      "end": 10.06
+    },
+    {
+      "text": "law",
+      "start": 10.06,
+      "end": 10.38
+    },
+    {
+      "text": "banned",
+      "start": 10.38,
+      "end": 10.72
+    },
+    {
+      "text": "it",
+      "start": 10.72,
+      "end": 10.86
+    },
+    {
+      "text": "north",
+      "start": 10.86,
+      "end": 11.06
+    },
+    {
+      "text": "of",
+      "start": 11.06,
+      "end": 11.28
+    },
+    {
+      "text": "the",
+      "start": 11.28,
+      "end": 11.36
+    },
+    {
+      "text": "36-30",
+      "start": 11.36,
+      "end": 12.1
+    },
+    {
+      "text": "line",
+      "start": 12.1,
+      "end": 12.34
+    },
+    {
+      "text": "So",
+      "start": 13.02,
+      "end": 13.16
+    },
+    {
+      "text": "Texas",
+      "start": 13.16,
+      "end": 13.42
+    },
+    {
+      "text": "sliced",
+      "start": 13.42,
+      "end": 13.74
+    },
+    {
+      "text": "off",
+      "start": 13.74,
+      "end": 14.08
+    },
+    {
+      "text": "its",
+      "start": 14.08,
+      "end": 14.26
+    },
+    {
+      "text": "own",
+      "start": 14.26,
+      "end": 14.46
+    },
+    {
+      "text": "northern",
+      "start": 14.46,
+      "end": 14.74
+    },
+    {
+      "text": "tip",
+      "start": 14.74,
+      "end": 15.08
+    },
+    {
+      "text": "and",
+      "start": 15.08,
+      "end": 15.5
+    },
+    {
+      "text": "handed",
+      "start": 15.5,
+      "end": 15.8
+    },
+    {
+      "text": "it",
+      "start": 15.8,
+      "end": 15.92
+    },
+    {
+      "text": "straight",
+      "start": 15.92,
+      "end": 16.16
+    },
+    {
+      "text": "back",
+      "start": 16.16,
+      "end": 16.48
+    },
+    {
+      "text": "to",
+      "start": 16.48,
+      "end": 16.66
+    },
+    {
+      "text": "Washington",
+      "start": 16.66,
+      "end": 16.9
+    },
+    {
+      "text": "Four",
+      "start": 17.74,
+      "end": 17.86
+    },
+    {
+      "text": "years",
+      "start": 17.86,
+      "end": 18.04
+    },
+    {
+      "text": "later",
+      "start": 18.04,
+      "end": 18.4
+    },
+    {
+      "text": "lawmakers",
+      "start": 18.66,
+      "end": 18.98
+    },
+    {
+      "text": "drew",
+      "start": 18.98,
+      "end": 19.34
+    },
+    {
+      "text": "Kansas's",
+      "start": 19.34,
+      "end": 19.64
+    },
+    {
+      "text": "southern",
+      "start": 19.86,
+      "end": 20.06
+    },
+    {
+      "text": "border",
+      "start": 20.06,
+      "end": 20.38
+    },
+    {
+      "text": "slightly",
+      "start": 20.38,
+      "end": 20.76
+    },
+    {
+      "text": "higher",
+      "start": 20.76,
+      "end": 21.18
+    },
+    {
+      "text": "at",
+      "start": 21.18,
+      "end": 21.44
+    },
+    {
+      "text": "the",
+      "start": 21.44,
+      "end": 21.52
+    },
+    {
+      "text": "37th",
+      "start": 21.52,
+      "end": 22.08
+    },
+    {
+      "text": "parallel",
+      "start": 22.08,
+      "end": 22.34
+    },
+    {
+      "text": "instead",
+      "start": 22.34,
+      "end": 22.7
+    },
+    {
+      "text": "That",
+      "start": 23.54,
+      "end": 23.7
+    },
+    {
+      "text": "accidental",
+      "start": 23.7,
+      "end": 24.1
+    },
+    {
+      "text": "gap",
+      "start": 24.1,
+      "end": 24.46
+    },
+    {
+      "text": "left",
+      "start": 24.46,
+      "end": 24.7
+    },
+    {
+      "text": "a",
+      "start": 24.7,
+      "end": 24.88
+    },
+    {
+      "text": "lonely",
+      "start": 24.88,
+      "end": 25.1
+    },
+    {
+      "text": "166-mile",
+      "start": 25.1,
+      "end": 26.68
+    },
+    {
+      "text": "rectangle",
+      "start": 26.68,
+      "end": 27.16
+    },
+    {
+      "text": "belonging",
+      "start": 27.16,
+      "end": 27.8
+    },
+    {
+      "text": "to",
+      "start": 27.8,
+      "end": 28.06
+    },
+    {
+      "text": "zero",
+      "start": 28.06,
+      "end": 28.36
+    },
+    {
+      "text": "states",
+      "start": 28.36,
+      "end": 28.68
+    },
+    {
+      "text": "and",
+      "start": 28.68,
+      "end": 29.08
+    },
+    {
+      "text": "zero",
+      "start": 29.08,
+      "end": 29.4
+    },
+    {
+      "text": "territories",
+      "start": 29.4,
+      "end": 29.86
+    },
+    {
+      "text": "Known",
+      "start": 30.72,
+      "end": 30.88
+    },
+    {
+      "text": "as",
+      "start": 30.88,
+      "end": 31.12
+    },
+    {
+      "text": "No",
+      "start": 31.12,
+      "end": 31.32
+    },
+    {
+      "text": "Man's",
+      "start": 31.32,
+      "end": 31.72
+    },
+    {
+      "text": "Land",
+      "start": 31.72,
+      "end": 31.84
+    },
+    {
+      "text": "the",
+      "start": 32.38,
+      "end": 32.46
+    },
+    {
+      "text": "strip",
+      "start": 32.46,
+      "end": 32.66
+    },
+    {
+      "text": "had",
+      "start": 32.66,
+      "end": 32.86
+    },
+    {
+      "text": "no",
+      "start": 32.86,
+      "end": 33.08
+    },
+    {
+      "text": "courts",
+      "start": 33.08,
+      "end": 33.36
+    },
+    {
+      "text": "no",
+      "start": 33.86,
+      "end": 34.0
+    },
+    {
+      "text": "sheriffs",
+      "start": 34.0,
+      "end": 34.46
+    },
+    {
+      "text": "and",
+      "start": 34.78,
+      "end": 34.92
+    },
+    {
+      "text": "no",
+      "start": 34.92,
+      "end": 35.18
+    },
+    {
+      "text": "federal",
+      "start": 35.18,
+      "end": 35.46
+    },
+    {
+      "text": "law",
+      "start": 35.46,
+      "end": 35.82
+    },
+    {
+      "text": "for",
+      "start": 35.82,
+      "end": 36.04
+    },
+    {
+      "text": "four",
+      "start": 36.04,
+      "end": 36.3
+    },
+    {
+      "text": "decades",
+      "start": 36.3,
+      "end": 36.76
+    },
+    {
+      "text": "drawing",
+      "start": 37.22,
+      "end": 37.54
+    },
+    {
+      "text": "outlaws",
+      "start": 37.54,
+      "end": 38.2
+    },
+    {
+      "text": "and",
+      "start": 38.2,
+      "end": 38.26
+    },
+    {
+      "text": "squatters",
+      "start": 38.26,
+      "end": 38.74
+    },
+    {
+      "text": "Finally",
+      "start": 39.48,
+      "end": 39.88
+    },
+    {
+      "text": "in",
+      "start": 40.12,
+      "end": 40.22
+    },
+    {
+      "text": "1890",
+      "start": 40.22,
+      "end": 40.78
+    },
+    {
+      "text": "Congress",
+      "start": 41.34,
+      "end": 41.6
+    },
+    {
+      "text": "tacked",
+      "start": 41.6,
+      "end": 42.04
+    },
+    {
+      "text": "the",
+      "start": 42.04,
+      "end": 42.24
+    },
+    {
+      "text": "forgotten",
+      "start": 42.24,
+      "end": 42.54
+    },
+    {
+      "text": "orphan",
+      "start": 42.54,
+      "end": 42.88
+    },
+    {
+      "text": "strip",
+      "start": 42.88,
+      "end": 43.28
+    },
+    {
+      "text": "onto",
+      "start": 43.28,
+      "end": 43.5
+    },
+    {
+      "text": "Oklahoma",
+      "start": 43.5,
+      "end": 43.92
+    },
+    {
+      "text": "Territory",
+      "start": 43.92,
+      "end": 44.34
+    },
+    {
+      "text": "giving",
+      "start": 45.02,
+      "end": 45.28
+    },
+    {
+      "text": "the",
+      "start": 45.28,
+      "end": 45.42
+    },
+    {
+      "text": "state",
+      "start": 45.42,
+      "end": 45.64
+    },
+    {
+      "text": "its",
+      "start": 45.64,
+      "end": 45.88
+    },
+    {
+      "text": "famous",
+      "start": 45.88,
+      "end": 46.14
+    },
+    {
+      "text": "handle",
+      "start": 46.14,
+      "end": 46.46
+    },
+    {
+      "text": "Comment",
+      "start": 47.26,
+      "end": 47.44
+    },
+    {
+      "text": "STRIP",
+      "start": 47.44,
+      "end": 47.74
+    },
+    {
+      "text": "if",
+      "start": 47.74,
+      "end": 48.1
+    },
+    {
+      "text": "you'd",
+      "start": 48.1,
+      "end": 48.28
+    },
+    {
+      "text": "have",
+      "start": 48.28,
+      "end": 48.32
+    },
+    {
+      "text": "survived",
+      "start": 48.32,
+      "end": 48.74
+    },
+    {
+      "text": "lawless",
+      "start": 48.74,
+      "end": 49.22
+    },
+    {
+      "text": "No",
+      "start": 49.22,
+      "end": 49.42
+    },
+    {
+      "text": "Man's",
+      "start": 49.42,
+      "end": 49.76
+    },
+    {
+      "text": "Land",
+      "start": 49.76,
+      "end": 49.94
+    },
+    {
+      "text": "and",
+      "start": 50.24,
+      "end": 50.58
+    },
+    {
+      "text": "now",
+      "start": 50.58,
+      "end": 50.8
+    },
+    {
+      "text": "you",
+      "start": 50.8,
+      "end": 50.96
+    },
+    {
+      "text": "know",
+      "start": 50.96,
+      "end": 51.14
+    }
+  ]
+}

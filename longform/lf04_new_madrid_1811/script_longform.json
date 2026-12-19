@@ -1,0 +1,121 @@
+{
+  "id": "lf04_new_madrid_1811",
+  "title": "The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards",
+  "scheduled_date": "2026-12-25",
+  "scheduled_time_rr": "12:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.00,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 540,
+  "pronunciation_notes": {
+    "New Madrid": "New MAD-rid",
+    "Reelfoot": "REEL-foot",
+    "Eliza Bryan": "Eliza Bryan"
+  },
+  "research_sources": [
+    {
+      "topic": "1811-1812 New Madrid Earthquakes Overview & 10x Area vs. 1906 San Francisco",
+      "label": "U.S. Geological Survey (USGS) — The New Madrid Seismic Zone & 1811-1812 Earthquakes",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/new-madrid-seismic-zone"
+    },
+    {
+      "topic": "Eyewitness Account — Eliza Bryan (1816 Letter)",
+      "label": "Center for Earthquake Research and Information (CERI), University of Memphis — Eliza Bryan Account",
+      "url": "https://www.memphis.edu/ceri/"
+    },
+    {
+      "topic": "Reelfoot Lake Formation (1812)",
+      "label": "Tennessee State Parks — Reelfoot Lake History & Geology",
+      "url": "https://tnstateparks.com/parks/reelfoot-lake"
+    },
+    {
+      "topic": "New Madrid Relief Act of 1815",
+      "label": "Missouri Secretary of State / State Historical Society of Missouri — New Madrid Earthquakes",
+      "url": "https://shsmo.org/"
+    },
+    {
+      "topic": "Modern Seismic Hazard Estimates",
+      "label": "USGS — Earthquake Hazards in the Central and Eastern United States",
+      "url": "https://www.usgs.gov/natural-hazards/earthquake-hazards"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Everyone knows the 1906 San Francisco earthquake. Almost nobody remembers that nearly a century earlier, three monster earthquakes in the American Midwest shook an area ten times larger—rattling President James Madison inside the White House, ringing church bells in South Carolina, and forcing the mighty Mississippi River to surge backwards. At 2:15 in the morning on December 16, 1811, the tiny frontier town of New Madrid, Missouri woke to the earth roaring like cannon fire. For the next two freezing months, the Heartland simply would not stop shaking.",
+      "fish_text": "Everyone knows the 1906 San Francisco earthquake. Almost nobody remembers that nearly a century earlier, three monster earthquakes in the American Midwest shook an area ten times larger, rattling President James Madison inside the White House, ringing church bells in South Carolina, and forcing the mighty Mississippi River to surge backwards. At 2:15 in the morning on December 16, 1811, the tiny frontier town of New MAD-rid, Missouri woke to the earth roaring like cannon fire. For the next two freezing months, the Heartland simply would not stop shaking."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.70,
+      "mood": "curiosity",
+      "display_text": "Between December 1811 and February 1812, three magnitude-seven-plus earthquakes tore through the heart of North America—carving out a brand-new lake in Tennessee, swallowing riverboats whole, and cracking open the frontier far from any ocean fault line. Over the next nine minutes, we uncover the forgotten winter that rewrote the Mississippi Valley, why a quake in Missouri shakes ten times farther than one in California, and why geologists warn that this sleeping giant beneath the Midwest is still awake today.",
+      "fish_text": "Between December 1811 and February 1812, three magnitude-seven-plus earthquakes tore through the heart of North America, carving out a brand-new lake in Tennessee, swallowing riverboats whole, and cracking open the frontier far from any ocean fault line. Over the next nine minutes, we uncover the forgotten winter that rewrote the Mississippi Valley, why a quake in Missouri shakes ten times farther than one in California, and why geologists warn that this sleeping giant beneath the Midwest is still awake today."
+    },
+    {
+      "id": "03_cap1_midnight_dec16",
+      "chapter": "Chapter 1: December 16, 1811",
+      "chapter_card": {
+        "number": "1",
+        "year": "DEC 16, 1811",
+        "title": "THE NIGHT THE EARTH ROARED",
+        "subtitle": "2:15 AM Along the Mississippi Frontier"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "In the winter of 1811, New Madrid, Missouri was a quiet river trading post of roughly a thousand settlers perched along a sweeping bend of the Mississippi River. At 2:15 AM on December 16, without a second of warning, a violent earthquake—estimated around magnitude 7.5—ripped open beneath northeast Arkansas and the Missouri Bootheel. Frontier resident Eliza Bryan later wrote one of the most vivid eyewitness letters in American history. She recalled a deafening roar like distant thunder, thick sulfurous vapors choking the pitch-black night, and solid forest ground rolling in terrifying waves like a stormy sea. Chimneys toppled across log cabins, tall timber snapped in half, and deep fissures split open across the frozen soil. Beneath the river valley, pressurized wet sand burst straight upward through the crust in violent geysers called sand blows—leaving pale craters ten feet wide scattered across miles of farmland. Far to the east, astonished Americans felt the Heartland shaking. Pendulum clocks stopped and church bells rang out in Charleston, South Carolina; President James Madison woke to trembling walls inside the White House; and frontier legends even claimed bells rang a thousand miles away in Boston. Terrified settlers hoped the nightmare was over—not knowing two more monster shocks were still waiting beneath their feet.",
+      "fish_text": "In the winter of 1811, New MAD-rid, Missouri was a quiet river trading post of roughly a thousand settlers perched along a sweeping bend of the Mississippi River. At 2:15 AM on December 16, without a second of warning, a violent earthquake, estimated around magnitude 7.5, ripped open beneath northeast Arkansas and the Missouri Bootheel. Frontier resident Eliza Bryan later wrote one of the most vivid eyewitness letters in American history. She recalled a deafening roar like distant thunder, thick sulfurous vapors choking the pitch-black night, and solid forest ground rolling in terrifying waves like a stormy sea. Chimneys toppled across log cabins, tall timber snapped in half, and deep fissures split open across the frozen soil. Beneath the river valley, pressurized wet sand burst straight upward through the crust in violent geysers called sand blows, leaving pale craters ten feet wide scattered across miles of farmland. Far to the east, astonished Americans felt the Heartland shaking. Pendulum clocks stopped and church bells rang out in Charleston, South Carolina; President James Madison woke to trembling walls inside the White House; and frontier legends even claimed bells rang a thousand miles away in Boston. Terrified settlers hoped the nightmare was over, not knowing two more monster shocks were still waiting beneath their feet."
+    },
+    {
+      "id": "04_cap2_river_backwards",
+      "chapter": "Chapter 2: The River Runs Backwards (Feb 1812)",
+      "chapter_card": {
+        "number": "2",
+        "year": "FEB 7, 1812",
+        "title": "THE RIVER RAN BACKWARDS",
+        "subtitle": "Three Mainshocks & the Birth of Reelfoot Lake"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "For weeks, relentless aftershocks rattled the valley day and night—thousands of tremors so frequent that settlers hung small objects from cabin ceilings just to gauge how hard the earth was moving. On January 23, 1812, a second huge mainshock estimated around magnitude 7.3 tore through southeastern Missouri. Then, at 3:45 in the morning on February 7, 1812, came the fiercest blow of all: a magnitude 7.5 rupture directly beneath the Mississippi along the Reelfoot Fault. This time, the river itself turned upside down. Tectonic uplift suddenly thrust the riverbed skyward, forming temporary roaring waterfalls across the Mississippi and sending towering seismic waves surging upstream. Flatboat crews watched in sheer terror as the mighty Mississippi appeared to rush backwards for hours, snapping anchor lines, tossing boats onto forest treetops, and drowning dozens of travelers. Across the water in northwestern Tennessee, a vast forested lowland sank dramatically downward—pulling in rushing river water to form Reelfoot Lake, a fifteen-thousand-acre cypress wilderness that had not existed the night before. New Madrid itself lay shattered, its riverfront crumbling steadily into the current. Three years later, in 1815, Congress passed the New Madrid Relief Act—granting displaced settlers land certificates elsewhere in Missouri in one of the earliest federal disaster relief laws in American history.",
+      "fish_text": "For weeks, relentless aftershocks rattled the valley day and night, thousands of tremors so frequent that settlers hung small objects from cabin ceilings just to gauge how hard the earth was moving. On January 23, 1812, a second huge mainshock estimated around magnitude 7.3 tore through southeastern Missouri. Then, at 3:45 in the morning on February 7, 1812, came the fiercest blow of all: a magnitude 7.5 rupture directly beneath the Mississippi along the REEL-foot Fault. This time, the river itself turned upside down. Tectonic uplift suddenly thrust the riverbed skyward, forming temporary roaring waterfalls across the Mississippi and sending towering seismic waves surging upstream. Flatboat crews watched in sheer terror as the mighty Mississippi appeared to rush backwards for hours, snapping anchor lines, tossing boats onto forest treetops, and drowning dozens of travelers. Across the water in northwestern Tennessee, a vast forested lowland sank dramatically downward, pulling in rushing river water to form REEL-foot Lake, a fifteen-thousand-acre cypress wilderness that had not existed the night before. New MAD-rid itself lay shattered, its riverfront crumbling steadily into the current. Three years later, in 1815, Congress passed the New MAD-rid Relief Act, granting displaced settlers land certificates elsewhere in Missouri in one of the earliest federal disaster relief laws in American history."
+    },
+    {
+      "id": "05_cap3_ten_times_san_francisco",
+      "chapter": "Chapter 3: Why 10X Wider Than California",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE SCIENCE",
+        "title": "10X WIDER THAN 1906",
+        "subtitle": "Ancient Bedrock & a Buried Continental Scar"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "Here is the question that stuns most Americans: how could an earthquake in Missouri—a thousand miles from the nearest tectonic plate boundary—produce strong shaking across an area ten times larger than the famous 1906 San Francisco earthquake? The U.S. Geological Survey points to two hidden forces beneath the Heartland. First is the bedrock itself. California sits on relatively young, warm, heavily fractured crust that absorbs seismic energy quickly, like shockwaves fading through cracked glass. The American Midwest, by contrast, rests on ancient, cold, solid continental rock more than five hundred million years old. Strike that dense bedrock, and it rings like a giant steel bell—carrying fierce ground motion across half the United States. Second is why a fault exists there at all. Miles beneath the fertile mud of the Mississippi Valley lies the Reelfoot Rift—a massive six-hundred-million-year-old scar where ancient North America nearly tore apart into two continents before the split stalled. Although the continent held together, that deep scar never fully healed. Today, slow tectonic pressure from the North American plate still squeezes the buried rift—building strain silently across Missouri, Arkansas, Tennessee, Kentucky, and southern Illinois.",
+      "fish_text": "Here is the question that stuns most Americans: how could an earthquake in Missouri, a thousand miles from the nearest tectonic plate boundary, produce strong shaking across an area ten times larger than the famous 1906 San Francisco earthquake? The U.S. Geological Survey points to two hidden forces beneath the Heartland. First is the bedrock itself. California sits on relatively young, warm, heavily fractured crust that absorbs seismic energy quickly, like shockwaves fading through cracked glass. The American Midwest, by contrast, rests on ancient, cold, solid continental rock more than five hundred million years old. Strike that dense bedrock, and it rings like a giant steel bell, carrying fierce ground motion across half the United States. Second is why a fault exists there at all. Miles beneath the fertile mud of the Mississippi Valley lies the REEL-foot Rift, a massive six-hundred-million-year-old scar where ancient North America nearly tore apart into two continents before the split stalled. Although the continent held together, that deep scar never fully healed. Today, slow tectonic pressure from the North American plate still squeezes the buried rift, building strain silently across Missouri, Arkansas, Tennessee, Kentucky, and southern Illinois."
+    },
+    {
+      "id": "06_cap4_sleeping_giant_today",
+      "chapter": "Chapter 4: What's Left Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHAT'S LEFT TODAY",
+        "subtitle": "The Sleeping Fault Beneath Millions of Homes"
+      },
+      "pause_after_sec": 0.50,
+      "mood": "nostalgia",
+      "display_text": "If the 1811 and 1812 earthquakes shook ten times more ground than 1906 San Francisco, why did almost every American history textbook barely give them a paragraph? Timing and population. In 1811, the Mississippi frontier held scattered log cabins instead of brick skylines—keeping the known death toll relatively small, likely in the hundreds including unrecorded river crews, whereas San Francisco burned a modern metropolis on front pages worldwide. Today, however, that quiet frontier is home to millions of people across Memphis, St. Louis, and the entire Mississippi shipping corridor—packed with highway bridges, rail lines, pipelines, and older brick downtowns never engineered for California-style shaking. Modern USGS scientists monitor hundreds of tiny tremors along the New Madrid Seismic Zone every single year. They estimate a twenty-five to forty percent chance of a damaging magnitude-six earthquake over any fifty-year period—and roughly a seven to ten percent chance of another 1811-scale giant. Even two centuries later, you can still stand directly inside the story. Fly over Missouri's Bootheel and pale 1811 sand blows still scar the dark farm fields. Paddle across Tennessee's Reelfoot Lake and ancient submerged cypress stumps still rise through quiet water. And in downtown New Madrid, Missouri, a local museum preserves firsthand letters and artifacts from the winter the river ran backwards. Did you ever learn about the 1811 New Madrid earthquakes in school—or have you ever felt a tremor in the Midwest? Tell us which state you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland.",
+      "fish_text": "If the 1811 and 1812 earthquakes shook ten times more ground than 1906 San Francisco, why did almost every American history textbook barely give them a paragraph? Timing and population. In 1811, the Mississippi frontier held scattered log cabins instead of brick skylines, keeping the known death toll relatively small, likely in the hundreds including unrecorded river crews, whereas San Francisco burned a modern metropolis on front pages worldwide. Today, however, that quiet frontier is home to millions of people across Memphis, St. Louis, and the entire Mississippi shipping corridor, packed with highway bridges, rail lines, pipelines, and older brick downtowns never engineered for California-style shaking. Modern USGS scientists monitor hundreds of tiny tremors along the New MAD-rid Seismic Zone every single year. They estimate a twenty-five to forty percent chance of a damaging magnitude-six earthquake over any fifty-year period, and roughly a seven to ten percent chance of another 1811-scale giant. Even two centuries later, you can still stand directly inside the story. Fly over Missouri's Bootheel and pale 1811 sand blows still scar the dark farm fields. Paddle across Tennessee's REEL-foot Lake and ancient submerged cypress stumps still rise through quiet water. And in downtown New MAD-rid, Missouri, a local museum preserves firsthand letters and artifacts from the winter the river ran backwards. Did you ever learn about the 1811 New MAD-rid earthquakes in school, or have you ever felt a tremor in the Midwest? Tell us which state you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland."
+    }
+  ]
+}

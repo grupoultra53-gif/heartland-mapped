@@ -1,0 +1,14 @@
+{
+  "episode": "ep19_indiana_dst",
+  "video_file": "heartland_mapped_ep19_indiana_dst.mp4",
+  "duration_sec": 51.18,
+  "visual_jumps_per_10s": 24.62,
+  "planned_shots_per_10s": 4.49,
+  "closeup_pct": 61.0,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.25,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

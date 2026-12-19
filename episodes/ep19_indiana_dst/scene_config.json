@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 51.177,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": 0.0,
+          "pan_y": -0.09,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.09,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.2,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.4,
+          "zoom": 2.04,
+          "pan_x": 0.02,
+          "pan_y": -0.34,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.34,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.36,
+            0.36,
+            0.645,
+            0.475
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.25,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.54,
+      "narration": "For thirty-five straight years, Indiana refused to change its clocks\u2014creating the wildest time-zone mess in America."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.3,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.3,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.06,
+          "pan_x": 0.04,
+          "pan_y": -0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.35,
+          "type": "map_crack",
+          "gain": 0.56
+        }
+      ],
+      "start_sec": 6.54,
+      "end_sec": 13.38,
+      "narration": "After Congress passed the Uniform Time Act in 1966, most Indiana counties simply opted out of Daylight Saving Time."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.24,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.24,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.15,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.3,
+          "zoom": 2.04,
+          "pan_x": -0.06,
+          "pan_y": 0.08,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.08,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 4.3,
+          "type": "cork_pop",
+          "gain": 0.58
+        }
+      ],
+      "start_sec": 13.38,
+      "end_sec": 19.84,
+      "narration": "Half the year, Indianapolis matched New York\u2014and the other half, it suddenly matched Chicago instead."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": 0.0,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.7,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.4,
+          "zoom": 2.08,
+          "pan_x": 0.14,
+          "pan_y": -0.1,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.14,
+          "end_pan_y": -0.1,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.75,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 19.84,
+      "end_sec": 24.96,
+      "narration": "Neighboring counties ran on different clocks, forcing Hoosiers to check the calendar before checking their watch."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.22,
+          "pan_y": -0.04,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.22,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.1,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.2,
+          "zoom": 2.08,
+          "pan_x": 0.22,
+          "pan_y": -0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.22,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "sword_clash",
+          "gain": 0.48
+        },
+        {
+          "rel": 4.2,
+          "type": "coins_check",
+          "gain": 0.58
+        }
+      ],
+      "start_sec": 24.96,
+      "end_sec": 31.3,
+      "narration": "Rural farmers hated losing dark summer evenings, while city businesses claimed the clock chaos cost millions."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.26,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.26,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.85,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.75,
+          "zoom": 2.12,
+          "pan_x": 0.06,
+          "pan_y": -0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.24,
+          "end_pan_x": 0.06,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 5.75,
+          "type": "celesta_chime",
+          "gain": 0.62
+        }
+      ],
+      "start_sec": 31.3,
+      "end_sec": 39.86,
+      "narration": "Finally, in 2005, Governor Mitch Daniels pushed a statewide Daylight Saving bill through the House by a single vote: 51 to 50."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.28,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.28,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.06,
+          "pan_x": -0.14,
+          "pan_y": 0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.14,
+          "end_pan_y": 0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.45,
+          "type": "cork_pop",
+          "gain": 0.56
+        }
+      ],
+      "start_sec": 39.86,
+      "end_sec": 46.98,
+      "narration": "Clocks shifted in April 2006\u2014though twelve Indiana counties near Chicago and Evansville still live in Central Time today."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.4,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.195,
+            0.275,
+            0.365,
+            0.44
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.62,
+            0.275,
+            0.855,
+            0.44
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "TIME",
+        "comments": [
+          {
+            "handle": "@HoosierRoads",
+            "text": "TIME! Indiana had it right for 35 years!",
+            "likes": "3.2K \u2665",
+            "color": [
+              186,
+              82,
+              24
+            ]
+          },
+          {
+            "handle": "@MidwestWatches",
+            "text": "TIME \u2014 stop changing clocks twice a year!",
+            "likes": "2.4K \u2665",
+            "color": [
+              24,
+              108,
+              168
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.98,
+      "end_sec": 51.177,
+      "narration": "Comment TIME if America should stop changing clocks forever\u2014and now you know..."
+    }
+  ]
+}

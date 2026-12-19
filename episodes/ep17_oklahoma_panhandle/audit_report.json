@@ -1,0 +1,14 @@
+{
+  "episode": "ep17_oklahoma_panhandle",
+  "video_file": "heartland_mapped_ep17_oklahoma_panhandle.mp4",
+  "duration_sec": 51.41,
+  "visual_jumps_per_10s": 17.31,
+  "planned_shots_per_10s": 4.47,
+  "closeup_pct": 61.9,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.29,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}
