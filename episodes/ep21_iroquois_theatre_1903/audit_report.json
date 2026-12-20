@@ -1,0 +1,14 @@
+{
+  "episode": "ep21_iroquois_theatre_1903",
+  "video_file": "heartland_mapped_ep21_iroquois_theatre_1903.mp4",
+  "duration_sec": 51.78,
+  "visual_jumps_per_10s": 26.65,
+  "planned_shots_per_10s": 4.44,
+  "closeup_pct": 61.5,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.76,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

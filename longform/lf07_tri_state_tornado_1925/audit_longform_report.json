@@ -1,0 +1,114 @@
+{
+  "episode": "lf07_tri_state_tornado_1925",
+  "video": "video.mp4",
+  "duration_sec": 484.58,
+  "lufs": -14.49,
+  "true_peak_dbtp": -1.68,
+  "archive_today_pct": 67.3,
+  "house_map_pct": 27.0,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "1. Duration",
+      "target": "480 - 660 s",
+      "measured": "484.58 s (8:04)",
+      "pass": true
+    },
+    {
+      "name": "2. Opening Hook",
+      "target": "voice <= 1s, cut <= 3s",
+      "measured": "voice=0.00s, cut=2.30s",
+      "pass": true
+    },
+    {
+      "name": "3. Max Static Hold",
+      "target": "<= 8.0 s",
+      "measured": "6.87 s",
+      "pass": true
+    },
+    {
+      "name": "4. Visual Rhythm",
+      "target": "median 4.0 - 7.0 s",
+      "measured": "median=5.03 s (92 changes)",
+      "pass": true
+    },
+    {
+      "name": "5. Smart TV Text",
+      "target": "15-35 plates, dwell>=3s",
+      "measured": "31 plates, viol=0",
+      "pass": true
+    },
+    {
+      "name": "6. Loudness",
+      "target": "-14 +/- 1 LUFS, TP<=-1",
+      "measured": "-14.49 LUFS, TP=-1.68 dBTP",
+      "pass": true
+    },
+    {
+      "name": "7. Dead Audio Holes",
+      "target": "<= 2.5 s (< -48 dBFS)",
+      "measured": "max_hole=0.00 s",
+      "pass": true
+    },
+    {
+      "name": "8. Music vs Voice",
+      "target": ">= 18.0 dB below voice",
+      "measured": "19.6 dB below voice",
+      "pass": true
+    },
+    {
+      "name": "9. Seams & Sync",
+      "target": "diff<=0.15s, 0 black",
+      "measured": "diff=0.000s, black=0",
+      "pass": true
+    },
+    {
+      "name": "10. YT Chapters",
+      "target": ">=3, start 0:00, >=10s",
+      "measured": "5 chapters",
+      "pass": true
+    },
+    {
+      "name": "11. Clean .SRT",
+      "target": "<=2 lines, <=42 chars",
+      "measured": "121 cues, violations=0",
+      "pass": true
+    },
+    {
+      "name": "12. Visual Mix",
+      "target": "arch>=55%, map 20-35%, gap<=90s",
+      "measured": "arch=67.3%, map=27.0%, gap=67.0s",
+      "pass": true
+    },
+    {
+      "name": "13. Image Licenses",
+      "target": "100% in fontes_imagens.txt",
+      "measured": "missing=0",
+      "pass": true
+    },
+    {
+      "name": "14. Archive Resolution",
+      "target": "no upscale > 150%",
+      "measured": "over_scaled=0",
+      "pass": true
+    },
+    {
+      "name": "15. QA Contact Sheets",
+      "target": "10s + all texts sheets",
+      "measured": "48 + 31 tiles",
+      "pass": true
+    },
+    {
+      "name": "16. Speech Pace (WPM)",
+      "target": "avg<=170, max<=175 wpm",
+      "measured": "avg=125.6 wpm (max=135.5)",
+      "pass": true
+    },
+    {
+      "name": "17. No Early Repeat",
+      "target": "gap >= 120 s (or callback)",
+      "measured": "violations=0",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "episode": "ep23_armistice_day_blizzard_1940",
+  "video_file": "heartland_mapped_ep23_armistice_day_blizzard_1940.mp4",
+  "duration_sec": 51.44,
+  "visual_jumps_per_10s": 22.16,
+  "planned_shots_per_10s": 4.47,
+  "closeup_pct": 61.3,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.8,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

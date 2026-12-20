@@ -1,0 +1,1590 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 51.965,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1925, one monster tornado killed 695 Americans across three states\u2014and the government had literally BANNED the word \"tornado.\"",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.62,
+      "end_sec": 7.34,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "1925",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "text": "one",
+          "start": 0.98,
+          "end": 1.26
+        },
+        {
+          "text": "monster",
+          "start": 1.26,
+          "end": 1.6
+        },
+        {
+          "text": "tornado",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "text": "killed",
+          "start": 1.78,
+          "end": 2.18
+        },
+        {
+          "text": "695",
+          "start": 2.18,
+          "end": 2.92
+        },
+        {
+          "text": "Americans",
+          "start": 2.92,
+          "end": 3.4
+        },
+        {
+          "text": "across",
+          "start": 3.4,
+          "end": 3.7
+        },
+        {
+          "text": "three",
+          "start": 3.7,
+          "end": 4.02
+        },
+        {
+          "text": "states",
+          "start": 4.02,
+          "end": 4.24
+        },
+        {
+          "text": "and",
+          "start": 4.82,
+          "end": 4.85
+        },
+        {
+          "text": "the",
+          "start": 4.84,
+          "end": 4.92
+        },
+        {
+          "text": "government",
+          "start": 4.92,
+          "end": 5.12
+        },
+        {
+          "text": "had",
+          "start": 5.12,
+          "end": 5.3
+        },
+        {
+          "text": "literally",
+          "start": 5.3,
+          "end": 5.58
+        },
+        {
+          "text": "BANNED",
+          "start": 5.58,
+          "end": 5.94
+        },
+        {
+          "text": "the",
+          "start": 5.94,
+          "end": 6.16
+        },
+        {
+          "text": "word",
+          "start": 6.16,
+          "end": 6.3
+        },
+        {
+          "text": "tornado",
+          "start": 6.3,
+          "end": 6.62
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On March 18, 1925, a mile-wide funnel touched down in Missouri and raced across Illinois and Indiana for 219 unbroken miles.",
+      "start_sec": 7.34,
+      "speech_end_sec": 14.56,
+      "end_sec": 15.08,
+      "words": [
+        {
+          "text": "On",
+          "start": 7.4,
+          "end": 7.56
+        },
+        {
+          "text": "March",
+          "start": 7.56,
+          "end": 7.7
+        },
+        {
+          "text": "18",
+          "start": 7.7,
+          "end": 7.98
+        },
+        {
+          "text": "1925",
+          "start": 8.18,
+          "end": 8.62
+        },
+        {
+          "text": "a",
+          "start": 8.7,
+          "end": 9.32
+        },
+        {
+          "text": "mile-wide",
+          "start": 9.32,
+          "end": 9.84
+        },
+        {
+          "text": "funnel",
+          "start": 9.84,
+          "end": 10.04
+        },
+        {
+          "text": "touched",
+          "start": 10.04,
+          "end": 10.28
+        },
+        {
+          "text": "down",
+          "start": 10.28,
+          "end": 10.52
+        },
+        {
+          "text": "in",
+          "start": 10.52,
+          "end": 10.64
+        },
+        {
+          "text": "Missouri",
+          "start": 10.64,
+          "end": 10.82
+        },
+        {
+          "text": "and",
+          "start": 10.82,
+          "end": 11.3
+        },
+        {
+          "text": "raced",
+          "start": 11.3,
+          "end": 11.48
+        },
+        {
+          "text": "across",
+          "start": 11.48,
+          "end": 11.74
+        },
+        {
+          "text": "Illinois",
+          "start": 11.74,
+          "end": 12.0
+        },
+        {
+          "text": "and",
+          "start": 12.0,
+          "end": 12.03
+        },
+        {
+          "text": "Indiana",
+          "start": 12.0,
+          "end": 12.54
+        },
+        {
+          "text": "for",
+          "start": 12.54,
+          "end": 12.86
+        },
+        {
+          "text": "219",
+          "start": 12.86,
+          "end": 13.18
+        },
+        {
+          "text": "unbroken",
+          "start": 13.18,
+          "end": 14.3
+        },
+        {
+          "text": "miles",
+          "start": 14.3,
+          "end": 14.56
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Moving at seventy-three miles per hour inside a boiling black fog, it looked nothing like a classic funnel cloud.",
+      "start_sec": 15.08,
+      "speech_end_sec": 20.0,
+      "end_sec": 20.62,
+      "words": [
+        {
+          "text": "Moving",
+          "start": 15.14,
+          "end": 15.62
+        },
+        {
+          "text": "at",
+          "start": 15.62,
+          "end": 15.74
+        },
+        {
+          "text": "seventy-three",
+          "start": 15.74,
+          "end": 15.905
+        },
+        {
+          "text": "miles",
+          "start": 15.905,
+          "end": 16.07
+        },
+        {
+          "text": "per",
+          "start": 16.07,
+          "end": 16.235
+        },
+        {
+          "text": "hour",
+          "start": 16.235,
+          "end": 16.4
+        },
+        {
+          "text": "inside",
+          "start": 16.4,
+          "end": 17.0
+        },
+        {
+          "text": "a",
+          "start": 17.0,
+          "end": 17.16
+        },
+        {
+          "text": "boiling",
+          "start": 17.16,
+          "end": 17.42
+        },
+        {
+          "text": "black",
+          "start": 17.42,
+          "end": 17.72
+        },
+        {
+          "text": "fog",
+          "start": 17.72,
+          "end": 18.0
+        },
+        {
+          "text": "it",
+          "start": 18.46,
+          "end": 18.56
+        },
+        {
+          "text": "looked",
+          "start": 18.56,
+          "end": 18.7
+        },
+        {
+          "text": "nothing",
+          "start": 18.7,
+          "end": 18.94
+        },
+        {
+          "text": "like",
+          "start": 18.94,
+          "end": 19.22
+        },
+        {
+          "text": "a",
+          "start": 19.22,
+          "end": 19.3
+        },
+        {
+          "text": "classic",
+          "start": 19.3,
+          "end": 19.58
+        },
+        {
+          "text": "funnel",
+          "start": 19.58,
+          "end": 19.84
+        },
+        {
+          "text": "cloud",
+          "start": 19.84,
+          "end": 20.0
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Even worse, the U.S. Weather Bureau had banned forecasters from printing \"tornado\" since 1887\u2014fearing the word would cause panic.",
+      "start_sec": 20.62,
+      "speech_end_sec": 26.74,
+      "end_sec": 27.3,
+      "words": [
+        {
+          "text": "Even",
+          "start": 20.68,
+          "end": 20.86
+        },
+        {
+          "text": "worse",
+          "start": 20.86,
+          "end": 21.06
+        },
+        {
+          "text": "the",
+          "start": 21.48,
+          "end": 21.56
+        },
+        {
+          "text": "U.S",
+          "start": 21.56,
+          "end": 21.78
+        },
+        {
+          "text": "Weather",
+          "start": 22.0,
+          "end": 22.03
+        },
+        {
+          "text": "Bureau",
+          "start": 22.0,
+          "end": 22.24
+        },
+        {
+          "text": "had",
+          "start": 22.24,
+          "end": 22.42
+        },
+        {
+          "text": "banned",
+          "start": 22.42,
+          "end": 22.64
+        },
+        {
+          "text": "forecasters",
+          "start": 22.64,
+          "end": 23.14
+        },
+        {
+          "text": "from",
+          "start": 23.14,
+          "end": 23.38
+        },
+        {
+          "text": "printing",
+          "start": 23.38,
+          "end": 23.58
+        },
+        {
+          "text": "tornado",
+          "start": 23.58,
+          "end": 23.88
+        },
+        {
+          "text": "since",
+          "start": 23.88,
+          "end": 24.34
+        },
+        {
+          "text": "1887",
+          "start": 24.34,
+          "end": 25.22
+        },
+        {
+          "text": "fearing",
+          "start": 25.72,
+          "end": 25.76
+        },
+        {
+          "text": "the",
+          "start": 25.76,
+          "end": 25.96
+        },
+        {
+          "text": "word",
+          "start": 25.96,
+          "end": 26.1
+        },
+        {
+          "text": "would",
+          "start": 26.1,
+          "end": 26.26
+        },
+        {
+          "text": "cause",
+          "start": 26.26,
+          "end": 26.44
+        },
+        {
+          "text": "panic",
+          "start": 26.44,
+          "end": 26.74
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "So the official forecast only mentioned rain and shifting winds, catching entire towns completely blind at midday.",
+      "start_sec": 27.3,
+      "speech_end_sec": 32.34,
+      "end_sec": 33.18,
+      "words": [
+        {
+          "text": "So",
+          "start": 27.36,
+          "end": 27.62
+        },
+        {
+          "text": "the",
+          "start": 27.62,
+          "end": 27.7
+        },
+        {
+          "text": "official",
+          "start": 27.7,
+          "end": 27.9
+        },
+        {
+          "text": "forecast",
+          "start": 27.9,
+          "end": 28.2
+        },
+        {
+          "text": "only",
+          "start": 28.2,
+          "end": 28.54
+        },
+        {
+          "text": "mentioned",
+          "start": 28.54,
+          "end": 28.84
+        },
+        {
+          "text": "rain",
+          "start": 28.84,
+          "end": 29.08
+        },
+        {
+          "text": "and",
+          "start": 29.08,
+          "end": 29.34
+        },
+        {
+          "text": "shifting",
+          "start": 29.34,
+          "end": 29.52
+        },
+        {
+          "text": "winds",
+          "start": 29.52,
+          "end": 29.84
+        },
+        {
+          "text": "catching",
+          "start": 30.28,
+          "end": 30.48
+        },
+        {
+          "text": "entire",
+          "start": 30.48,
+          "end": 30.72
+        },
+        {
+          "text": "towns",
+          "start": 30.72,
+          "end": 31.26
+        },
+        {
+          "text": "completely",
+          "start": 31.26,
+          "end": 31.62
+        },
+        {
+          "text": "blind",
+          "start": 31.62,
+          "end": 32.0
+        },
+        {
+          "text": "at",
+          "start": 32.0,
+          "end": 32.2
+        },
+        {
+          "text": "midday",
+          "start": 32.2,
+          "end": 32.34
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Gorham, Illinois was flattened 100 percent; Murphysboro lost 234 neighbors in three minutes; Griffin, Indiana was wiped off the map.",
+      "start_sec": 33.18,
+      "speech_end_sec": 40.58,
+      "end_sec": 41.24,
+      "words": [
+        {
+          "text": "Gorham",
+          "start": 33.24,
+          "end": 33.56
+        },
+        {
+          "text": "Illinois",
+          "start": 33.62,
+          "end": 33.8
+        },
+        {
+          "text": "was",
+          "start": 33.8,
+          "end": 34.08
+        },
+        {
+          "text": "flattened",
+          "start": 34.08,
+          "end": 34.36
+        },
+        {
+          "text": "100",
+          "start": 34.36,
+          "end": 35.56
+        },
+        {
+          "text": "percent",
+          "start": 35.56,
+          "end": 35.95
+        },
+        {
+          "text": "Murphysboro",
+          "start": 35.95,
+          "end": 36.34
+        },
+        {
+          "text": "lost",
+          "start": 36.34,
+          "end": 36.6
+        },
+        {
+          "text": "234",
+          "start": 36.6,
+          "end": 37.12
+        },
+        {
+          "text": "neighbors",
+          "start": 37.12,
+          "end": 37.72
+        },
+        {
+          "text": "in",
+          "start": 37.72,
+          "end": 37.98
+        },
+        {
+          "text": "three",
+          "start": 37.98,
+          "end": 38.18
+        },
+        {
+          "text": "minutes",
+          "start": 38.18,
+          "end": 38.44
+        },
+        {
+          "text": "Griffin",
+          "start": 39.14,
+          "end": 39.17
+        },
+        {
+          "text": "Indiana",
+          "start": 39.38,
+          "end": 39.52
+        },
+        {
+          "text": "was",
+          "start": 39.52,
+          "end": 39.82
+        },
+        {
+          "text": "wiped",
+          "start": 39.82,
+          "end": 40.06
+        },
+        {
+          "text": "off",
+          "start": 40.06,
+          "end": 40.28
+        },
+        {
+          "text": "the",
+          "start": 40.28,
+          "end": 40.42
+        },
+        {
+          "text": "map",
+          "start": 40.42,
+          "end": 40.58
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "No tornado in U.S. history has ever come close\u2014and the tragedy finally broke the silence, creating modern tornado warnings.",
+      "start_sec": 41.24,
+      "speech_end_sec": 47.24,
+      "end_sec": 47.96,
+      "words": [
+        {
+          "text": "No",
+          "start": 41.3,
+          "end": 41.33
+        },
+        {
+          "text": "tornado",
+          "start": 41.32,
+          "end": 41.54
+        },
+        {
+          "text": "in",
+          "start": 41.54,
+          "end": 41.9
+        },
+        {
+          "text": "U.S",
+          "start": 41.9,
+          "end": 42.24
+        },
+        {
+          "text": "history",
+          "start": 42.98,
+          "end": 43.01
+        },
+        {
+          "text": "has",
+          "start": 42.98,
+          "end": 43.1
+        },
+        {
+          "text": "ever",
+          "start": 43.1,
+          "end": 43.34
+        },
+        {
+          "text": "come",
+          "start": 43.34,
+          "end": 43.5
+        },
+        {
+          "text": "close",
+          "start": 43.5,
+          "end": 43.76
+        },
+        {
+          "text": "and",
+          "start": 44.16,
+          "end": 44.26
+        },
+        {
+          "text": "the",
+          "start": 44.26,
+          "end": 44.34
+        },
+        {
+          "text": "tragedy",
+          "start": 44.34,
+          "end": 44.56
+        },
+        {
+          "text": "finally",
+          "start": 44.56,
+          "end": 44.94
+        },
+        {
+          "text": "broke",
+          "start": 44.94,
+          "end": 45.24
+        },
+        {
+          "text": "the",
+          "start": 45.24,
+          "end": 45.4
+        },
+        {
+          "text": "silence",
+          "start": 45.4,
+          "end": 45.62
+        },
+        {
+          "text": "creating",
+          "start": 46.06,
+          "end": 46.28
+        },
+        {
+          "text": "modern",
+          "start": 46.28,
+          "end": 46.56
+        },
+        {
+          "text": "tornado",
+          "start": 46.56,
+          "end": 46.86
+        },
+        {
+          "text": "warnings",
+          "start": 46.86,
+          "end": 47.24
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment WARNING if you never learned about America's deadliest tornado\u2014and now you know...",
+      "start_sec": 47.96,
+      "speech_end_sec": 51.72,
+      "end_sec": 51.965,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 48.02,
+          "end": 48.14
+        },
+        {
+          "text": "WARNING",
+          "start": 48.14,
+          "end": 48.44
+        },
+        {
+          "text": "if",
+          "start": 48.44,
+          "end": 48.9
+        },
+        {
+          "text": "you",
+          "start": 48.9,
+          "end": 48.98
+        },
+        {
+          "text": "never",
+          "start": 48.98,
+          "end": 49.14
+        },
+        {
+          "text": "learned",
+          "start": 49.14,
+          "end": 49.42
+        },
+        {
+          "text": "about",
+          "start": 49.42,
+          "end": 49.58
+        },
+        {
+          "text": "America's",
+          "start": 49.58,
+          "end": 49.94
+        },
+        {
+          "text": "deadliest",
+          "start": 49.94,
+          "end": 50.2
+        },
+        {
+          "text": "tornado",
+          "start": 50.2,
+          "end": 50.58
+        },
+        {
+          "text": "and",
+          "start": 51.0,
+          "end": 51.18
+        },
+        {
+          "text": "now",
+          "start": 51.18,
+          "end": 51.38
+        },
+        {
+          "text": "you",
+          "start": 51.38,
+          "end": 51.54
+        },
+        {
+          "text": "know",
+          "start": 51.54,
+          "end": 51.72
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.06
+    },
+    {
+      "text": "1925",
+      "start": 0.06,
+      "end": 0.32
+    },
+    {
+      "text": "one",
+      "start": 0.98,
+      "end": 1.26
+    },
+    {
+      "text": "monster",
+      "start": 1.26,
+      "end": 1.6
+    },
+    {
+      "text": "tornado",
+      "start": 1.6,
+      "end": 1.78
+    },
+    {
+      "text": "killed",
+      "start": 1.78,
+      "end": 2.18
+    },
+    {
+      "text": "695",
+      "start": 2.18,
+      "end": 2.92
+    },
+    {
+      "text": "Americans",
+      "start": 2.92,
+      "end": 3.4
+    },
+    {
+      "text": "across",
+      "start": 3.4,
+      "end": 3.7
+    },
+    {
+      "text": "three",
+      "start": 3.7,
+      "end": 4.02
+    },
+    {
+      "text": "states",
+      "start": 4.02,
+      "end": 4.24
+    },
+    {
+      "text": "and",
+      "start": 4.82,
+      "end": 4.85
+    },
+    {
+      "text": "the",
+      "start": 4.84,
+      "end": 4.92
+    },
+    {
+      "text": "government",
+      "start": 4.92,
+      "end": 5.12
+    },
+    {
+      "text": "had",
+      "start": 5.12,
+      "end": 5.3
+    },
+    {
+      "text": "literally",
+      "start": 5.3,
+      "end": 5.58
+    },
+    {
+      "text": "BANNED",
+      "start": 5.58,
+      "end": 5.94
+    },
+    {
+      "text": "the",
+      "start": 5.94,
+      "end": 6.16
+    },
+    {
+      "text": "word",
+      "start": 6.16,
+      "end": 6.3
+    },
+    {
+      "text": "tornado",
+      "start": 6.3,
+      "end": 6.62
+    },
+    {
+      "text": "On",
+      "start": 7.4,
+      "end": 7.56
+    },
+    {
+      "text": "March",
+      "start": 7.56,
+      "end": 7.7
+    },
+    {
+      "text": "18",
+      "start": 7.7,
+      "end": 7.98
+    },
+    {
+      "text": "1925",
+      "start": 8.18,
+      "end": 8.62
+    },
+    {
+      "text": "a",
+      "start": 8.7,
+      "end": 9.32
+    },
+    {
+      "text": "mile-wide",
+      "start": 9.32,
+      "end": 9.84
+    },
+    {
+      "text": "funnel",
+      "start": 9.84,
+      "end": 10.04
+    },
+    {
+      "text": "touched",
+      "start": 10.04,
+      "end": 10.28
+    },
+    {
+      "text": "down",
+      "start": 10.28,
+      "end": 10.52
+    },
+    {
+      "text": "in",
+      "start": 10.52,
+      "end": 10.64
+    },
+    {
+      "text": "Missouri",
+      "start": 10.64,
+      "end": 10.82
+    },
+    {
+      "text": "and",
+      "start": 10.82,
+      "end": 11.3
+    },
+    {
+      "text": "raced",
+      "start": 11.3,
+      "end": 11.48
+    },
+    {
+      "text": "across",
+      "start": 11.48,
+      "end": 11.74
+    },
+    {
+      "text": "Illinois",
+      "start": 11.74,
+      "end": 12.0
+    },
+    {
+      "text": "and",
+      "start": 12.0,
+      "end": 12.03
+    },
+    {
+      "text": "Indiana",
+      "start": 12.0,
+      "end": 12.54
+    },
+    {
+      "text": "for",
+      "start": 12.54,
+      "end": 12.86
+    },
+    {
+      "text": "219",
+      "start": 12.86,
+      "end": 13.18
+    },
+    {
+      "text": "unbroken",
+      "start": 13.18,
+      "end": 14.3
+    },
+    {
+      "text": "miles",
+      "start": 14.3,
+      "end": 14.56
+    },
+    {
+      "text": "Moving",
+      "start": 15.14,
+      "end": 15.62
+    },
+    {
+      "text": "at",
+      "start": 15.62,
+      "end": 15.74
+    },
+    {
+      "text": "seventy-three",
+      "start": 15.74,
+      "end": 15.905
+    },
+    {
+      "text": "miles",
+      "start": 15.905,
+      "end": 16.07
+    },
+    {
+      "text": "per",
+      "start": 16.07,
+      "end": 16.235
+    },
+    {
+      "text": "hour",
+      "start": 16.235,
+      "end": 16.4
+    },
+    {
+      "text": "inside",
+      "start": 16.4,
+      "end": 17.0
+    },
+    {
+      "text": "a",
+      "start": 17.0,
+      "end": 17.16
+    },
+    {
+      "text": "boiling",
+      "start": 17.16,
+      "end": 17.42
+    },
+    {
+      "text": "black",
+      "start": 17.42,
+      "end": 17.72
+    },
+    {
+      "text": "fog",
+      "start": 17.72,
+      "end": 18.0
+    },
+    {
+      "text": "it",
+      "start": 18.46,
+      "end": 18.56
+    },
+    {
+      "text": "looked",
+      "start": 18.56,
+      "end": 18.7
+    },
+    {
+      "text": "nothing",
+      "start": 18.7,
+      "end": 18.94
+    },
+    {
+      "text": "like",
+      "start": 18.94,
+      "end": 19.22
+    },
+    {
+      "text": "a",
+      "start": 19.22,
+      "end": 19.3
+    },
+    {
+      "text": "classic",
+      "start": 19.3,
+      "end": 19.58
+    },
+    {
+      "text": "funnel",
+      "start": 19.58,
+      "end": 19.84
+    },
+    {
+      "text": "cloud",
+      "start": 19.84,
+      "end": 20.0
+    },
+    {
+      "text": "Even",
+      "start": 20.68,
+      "end": 20.86
+    },
+    {
+      "text": "worse",
+      "start": 20.86,
+      "end": 21.06
+    },
+    {
+      "text": "the",
+      "start": 21.48,
+      "end": 21.56
+    },
+    {
+      "text": "U.S",
+      "start": 21.56,
+      "end": 21.78
+    },
+    {
+      "text": "Weather",
+      "start": 22.0,
+      "end": 22.03
+    },
+    {
+      "text": "Bureau",
+      "start": 22.0,
+      "end": 22.24
+    },
+    {
+      "text": "had",
+      "start": 22.24,
+      "end": 22.42
+    },
+    {
+      "text": "banned",
+      "start": 22.42,
+      "end": 22.64
+    },
+    {
+      "text": "forecasters",
+      "start": 22.64,
+      "end": 23.14
+    },
+    {
+      "text": "from",
+      "start": 23.14,
+      "end": 23.38
+    },
+    {
+      "text": "printing",
+      "start": 23.38,
+      "end": 23.58
+    },
+    {
+      "text": "tornado",
+      "start": 23.58,
+      "end": 23.88
+    },
+    {
+      "text": "since",
+      "start": 23.88,
+      "end": 24.34
+    },
+    {
+      "text": "1887",
+      "start": 24.34,
+      "end": 25.22
+    },
+    {
+      "text": "fearing",
+      "start": 25.72,
+      "end": 25.76
+    },
+    {
+      "text": "the",
+      "start": 25.76,
+      "end": 25.96
+    },
+    {
+      "text": "word",
+      "start": 25.96,
+      "end": 26.1
+    },
+    {
+      "text": "would",
+      "start": 26.1,
+      "end": 26.26
+    },
+    {
+      "text": "cause",
+      "start": 26.26,
+      "end": 26.44
+    },
+    {
+      "text": "panic",
+      "start": 26.44,
+      "end": 26.74
+    },
+    {
+      "text": "So",
+      "start": 27.36,
+      "end": 27.62
+    },
+    {
+      "text": "the",
+      "start": 27.62,
+      "end": 27.7
+    },
+    {
+      "text": "official",
+      "start": 27.7,
+      "end": 27.9
+    },
+    {
+      "text": "forecast",
+      "start": 27.9,
+      "end": 28.2
+    },
+    {
+      "text": "only",
+      "start": 28.2,
+      "end": 28.54
+    },
+    {
+      "text": "mentioned",
+      "start": 28.54,
+      "end": 28.84
+    },
+    {
+      "text": "rain",
+      "start": 28.84,
+      "end": 29.08
+    },
+    {
+      "text": "and",
+      "start": 29.08,
+      "end": 29.34
+    },
+    {
+      "text": "shifting",
+      "start": 29.34,
+      "end": 29.52
+    },
+    {
+      "text": "winds",
+      "start": 29.52,
+      "end": 29.84
+    },
+    {
+      "text": "catching",
+      "start": 30.28,
+      "end": 30.48
+    },
+    {
+      "text": "entire",
+      "start": 30.48,
+      "end": 30.72
+    },
+    {
+      "text": "towns",
+      "start": 30.72,
+      "end": 31.26
+    },
+    {
+      "text": "completely",
+      "start": 31.26,
+      "end": 31.62
+    },
+    {
+      "text": "blind",
+      "start": 31.62,
+      "end": 32.0
+    },
+    {
+      "text": "at",
+      "start": 32.0,
+      "end": 32.2
+    },
+    {
+      "text": "midday",
+      "start": 32.2,
+      "end": 32.34
+    },
+    {
+      "text": "Gorham",
+      "start": 33.24,
+      "end": 33.56
+    },
+    {
+      "text": "Illinois",
+      "start": 33.62,
+      "end": 33.8
+    },
+    {
+      "text": "was",
+      "start": 33.8,
+      "end": 34.08
+    },
+    {
+      "text": "flattened",
+      "start": 34.08,
+      "end": 34.36
+    },
+    {
+      "text": "100",
+      "start": 34.36,
+      "end": 35.56
+    },
+    {
+      "text": "percent",
+      "start": 35.56,
+      "end": 35.95
+    },
+    {
+      "text": "Murphysboro",
+      "start": 35.95,
+      "end": 36.34
+    },
+    {
+      "text": "lost",
+      "start": 36.34,
+      "end": 36.6
+    },
+    {
+      "text": "234",
+      "start": 36.6,
+      "end": 37.12
+    },
+    {
+      "text": "neighbors",
+      "start": 37.12,
+      "end": 37.72
+    },
+    {
+      "text": "in",
+      "start": 37.72,
+      "end": 37.98
+    },
+    {
+      "text": "three",
+      "start": 37.98,
+      "end": 38.18
+    },
+    {
+      "text": "minutes",
+      "start": 38.18,
+      "end": 38.44
+    },
+    {
+      "text": "Griffin",
+      "start": 39.14,
+      "end": 39.17
+    },
+    {
+      "text": "Indiana",
+      "start": 39.38,
+      "end": 39.52
+    },
+    {
+      "text": "was",
+      "start": 39.52,
+      "end": 39.82
+    },
+    {
+      "text": "wiped",
+      "start": 39.82,
+      "end": 40.06
+    },
+    {
+      "text": "off",
+      "start": 40.06,
+      "end": 40.28
+    },
+    {
+      "text": "the",
+      "start": 40.28,
+      "end": 40.42
+    },
+    {
+      "text": "map",
+      "start": 40.42,
+      "end": 40.58
+    },
+    {
+      "text": "No",
+      "start": 41.3,
+      "end": 41.33
+    },
+    {
+      "text": "tornado",
+      "start": 41.32,
+      "end": 41.54
+    },
+    {
+      "text": "in",
+      "start": 41.54,
+      "end": 41.9
+    },
+    {
+      "text": "U.S",
+      "start": 41.9,
+      "end": 42.24
+    },
+    {
+      "text": "history",
+      "start": 42.98,
+      "end": 43.01
+    },
+    {
+      "text": "has",
+      "start": 42.98,
+      "end": 43.1
+    },
+    {
+      "text": "ever",
+      "start": 43.1,
+      "end": 43.34
+    },
+    {
+      "text": "come",
+      "start": 43.34,
+      "end": 43.5
+    },
+    {
+      "text": "close",
+      "start": 43.5,
+      "end": 43.76
+    },
+    {
+      "text": "and",
+      "start": 44.16,
+      "end": 44.26
+    },
+    {
+      "text": "the",
+      "start": 44.26,
+      "end": 44.34
+    },
+    {
+      "text": "tragedy",
+      "start": 44.34,
+      "end": 44.56
+    },
+    {
+      "text": "finally",
+      "start": 44.56,
+      "end": 44.94
+    },
+    {
+      "text": "broke",
+      "start": 44.94,
+      "end": 45.24
+    },
+    {
+      "text": "the",
+      "start": 45.24,
+      "end": 45.4
+    },
+    {
+      "text": "silence",
+      "start": 45.4,
+      "end": 45.62
+    },
+    {
+      "text": "creating",
+      "start": 46.06,
+      "end": 46.28
+    },
+    {
+      "text": "modern",
+      "start": 46.28,
+      "end": 46.56
+    },
+    {
+      "text": "tornado",
+      "start": 46.56,
+      "end": 46.86
+    },
+    {
+      "text": "warnings",
+      "start": 46.86,
+      "end": 47.24
+    },
+    {
+      "text": "Comment",
+      "start": 48.02,
+      "end": 48.14
+    },
+    {
+      "text": "WARNING",
+      "start": 48.14,
+      "end": 48.44
+    },
+    {
+      "text": "if",
+      "start": 48.44,
+      "end": 48.9
+    },
+    {
+      "text": "you",
+      "start": 48.9,
+      "end": 48.98
+    },
+    {
+      "text": "never",
+      "start": 48.98,
+      "end": 49.14
+    },
+    {
+      "text": "learned",
+      "start": 49.14,
+      "end": 49.42
+    },
+    {
+      "text": "about",
+      "start": 49.42,
+      "end": 49.58
+    },
+    {
+      "text": "America's",
+      "start": 49.58,
+      "end": 49.94
+    },
+    {
+      "text": "deadliest",
+      "start": 49.94,
+      "end": 50.2
+    },
+    {
+      "text": "tornado",
+      "start": 50.2,
+      "end": 50.58
+    },
+    {
+      "text": "and",
+      "start": 51.0,
+      "end": 51.18
+    },
+    {
+      "text": "now",
+      "start": 51.18,
+      "end": 51.38
+    },
+    {
+      "text": "you",
+      "start": 51.38,
+      "end": 51.54
+    },
+    {
+      "text": "know",
+      "start": 51.54,
+      "end": 51.72
+    }
+  ]
+}

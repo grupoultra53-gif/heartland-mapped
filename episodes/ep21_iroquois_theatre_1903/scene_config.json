@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 51.785,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": 0.0,
+          "pan_y": 0.14,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.14,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.05,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.15,
+          "zoom": 2.04,
+          "pan_x": 0.22,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.22,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.415,
+            0.575,
+            0.585,
+            0.75
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.1,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.2,
+      "narration": "Everyone knows the Great Chicago Fire\u2014yet thirty years later, one Chicago building killed TWICE as many people in fifteen minutes."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.26,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.26,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.85,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.75,
+          "zoom": 2.06,
+          "pan_x": 0.0,
+          "pan_y": -0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.6
+        },
+        {
+          "rel": 2.9,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 6.2,
+      "end_sec": 14.8,
+      "narration": "On December 30, 1903, nearly two thousand holiday theatergoers packed the brand-new Iroquois Theatre, advertised as \"Absolutely Fireproof.\""
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.18,
+          "pan_y": -0.1,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.14,
+          "end_pan_y": -0.1,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.04,
+          "pan_y": -0.08,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.35,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 14.8,
+      "end_sec": 21.68,
+      "narration": "At 3:15 PM, a shorted stage spotlight ignited a muslin curtain\u2014and the fireproof asbestos drop curtain jammed halfway down."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.1,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.95,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.9,
+          "zoom": 2.06,
+          "pan_x": 0.14,
+          "pan_y": -0.08,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.14,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.5
+        },
+        {
+          "rel": 2.0,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 21.68,
+      "end_sec": 27.56,
+      "narration": "Within seconds, a roaring fireball swept straight into the balcony as terrified families sprinted for the exits."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": 0.0,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.1,
+          "pan_x": 0.08,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.08,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.45,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 27.56,
+      "end_sec": 34.74,
+      "narration": "Here was the deadly trap: exit doors were locked, hidden behind curtains, or designed to swing INWARD\u2014jamming shut under the crushing crowd."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.2,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.2,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.0,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.0,
+          "zoom": 2.08,
+          "pan_x": 0.2,
+          "pan_y": -0.08,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.2,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.05,
+          "type": "map_crack",
+          "gain": 0.56
+        }
+      ],
+      "start_sec": 34.74,
+      "end_sec": 40.68,
+      "narration": "Six hundred and two people died in fifteen minutes\u2014double the Great Chicago Fire's death toll\u2014mostly women and children."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.24,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.24,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.08,
+          "pan_x": 0.02,
+          "pan_y": -0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.45,
+          "type": "celesta_chime",
+          "gain": 0.62
+        }
+      ],
+      "start_sec": 40.68,
+      "end_sec": 47.9,
+      "narration": "Outraged cities rewrote building laws nationwide, inventing the push panic bar and mandating that public exit doors ALWAYS open outward."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.35,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.215,
+            0.235,
+            0.365,
+            0.4
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.66,
+            0.25,
+            0.825,
+            0.395
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "DOORS",
+        "comments": [
+          {
+            "handle": "@ChicagoLoop",
+            "text": "DOORS! Every safety rule is written in blood!",
+            "likes": "4.2K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@FireSafetyUSA",
+            "text": "DOORS \u2014 602 lost & schools barely teach it!",
+            "likes": "2.9K \u2665",
+            "color": [
+              24,
+              128,
+              66
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 47.9,
+      "end_sec": 51.785,
+      "narration": "Comment DOORS if you never knew this Chicago tragedy saved your life\u2014and now you know..."
+    }
+  ]
+}

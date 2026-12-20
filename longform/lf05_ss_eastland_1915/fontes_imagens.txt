@@ -1,0 +1,142 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf05_ss_eastland_1915)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_eastland_1911_upright] (ARCHIVE) — archive/arc_01_eastland_1911_upright.jpg (2600x1662)
+  Descricao : SS Eastland Underway on the Great Lakes, c. 1911 (Public Domain)
+  Autor     : Detroit Publishing Company
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:S.S._Eastland_c.1911.jpg
+
+[arc_02_eastland_satterfield_capsize] (ARCHIVE) — archive/arc_02_eastland_satterfield_capsize.jpg (2600x1285)
+  Descricao : Capsizing of the SS Eastland on the Chicago River, July 24, 1915
+  Autor     : Bob Satterfield
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Capsizing_of_the_SS_Eastland,_as_witnessed_by_Satterfield.jpg
+
+[arc_03_eastland_fire_tug] (ARCHIVE) — archive/arc_03_eastland_fire_tug.jpg (2600x1648)
+  Descricao : View of the Capsized SS Eastland Taken From a Chicago Fire Tug, July 24, 1915
+  Autor     : Max Rigot Selling Company, Chicago
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_View_of_Eastland_taken_from_Fire_Tug_in_river.png
+
+[arc_04_eastland_rescue_decks] (ARCHIVE) — archive/arc_04_eastland_rescue_decks.jpg (2600x1588)
+  Descricao : Rescue Crews and Police Working Atop the Upturned Hull of the SS Eastland (1915)
+  Autor     : Max Rigot Selling Company, Chicago
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Eastland_Postcard_-_Police_recover_bodies_from_between_decks.png
+
+[arc_05_tribune_amazing_photo] (ARCHIVE) — archive/arc_05_tribune_amazing_photo.jpg (2600x1828)
+  Descricao : Chicago Tribune Front-Section Photograph of the Overturned SS Eastland (July 25, 1915)
+  Autor     : Chicago Tribune
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:%22Amazing_Photograph_of_Eastland_Disaster%22_(Chicago_Tribune_Jul_25_1915_page_3).jpg
+
+[arc_06_tribune_mourners] (ARCHIVE) — archive/arc_06_tribune_mourners.jpg (2600x1089)
+  Descricao : Chicago Tribune Photographs of Families and Mourners Following the Eastland Tragedy (1915)
+  Autor     : Chicago Tribune
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Tribune_photographs_of_Eastland_disaster_mourners.jpg
+
+[arc_10_eastland_nara_upright] (ARCHIVE) — archive/arc_10_eastland_nara_upright.jpg (2076x2600)
+  Descricao : The Narrow Five-Deck Profile of the SS Eastland Moored at Port (National Archives)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Photograph_of_The_Eastland_(upright)_at_port._-_NARA_-_281840.jpg
+
+[arc_11_tribune_1913_warning] (ARCHIVE) — archive/arc_11_tribune_1913_warning.jpg (1585x1977)
+  Descricao : Chicago Tribune (July 26, 1915) Exposing a 1913 Safety Warning Letter About the Eastland
+  Autor     : Chicago Tribune
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:%22Here_Is_The_Evidence!%22_(Chicago_Tribune_Jul_26,_1915_reprint_of_a_1913_letter_by_engineer_to_government_inspectors_regarding_The_Eastland).jpg
+
+[arc_12_titanic_1912] (ARCHIVE) — archive/arc_12_titanic_1912.jpg (2600x1592)
+  Descricao : RMS Titanic Departing Southampton in April 1912 — Triggering the 1915 Seamen's Act
+  Autor     : Francis Godolphin Osbourne Stuart
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg
+
+[arc_13_titanic_nyt_1912] (ARCHIVE) — archive/arc_13_titanic_nyt_1912.jpg (1021x1747)
+  Descricao : The New York Times Headline Following the April 1912 Sinking of the RMS Titanic
+  Autor     : The New York Times
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:19120415_New_Liner_Titanic_Hits_an_Iceberg_-_The_New_York_Times.png
+
+[arc_14_hawthorne_works_1925] (ARCHIVE) — archive/arc_14_hawthorne_works_1925.jpg (2600x957)
+  Descricao : Western Electric Company's Hawthorne Works Factory in Cicero, Illinois
+  Autor     : Western Electric Company
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Hawthorne,_Illinois_Works_of_the_Western_Electric_Company,_1925.jpg
+
+[arc_15_helen_repa_nurse] (ARCHIVE) — archive/arc_15_helen_repa_nurse.jpg (1786x920)
+  Descricao : Nurse Helen Repa and Medical Responders During the July 24, 1915 Eastland Rescue
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Helen_Repa_Eastland_Disaster_photo.png
+
+[arc_16_clarence_darrow] (ARCHIVE) — archive/arc_16_clarence_darrow.jpg (1146x1506)
+  Descricao : Attorney Clarence Darrow, Who Defended Key Figures in the Eastland Legal Battles (LOC)
+  Autor     : Underwood & Underwood
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Clarence_Darrow_cph.3b31130.jpg
+
+[arc_17_lusitania_nyt_1915] (ARCHIVE) — archive/arc_17_lusitania_nyt_1915.jpg (2291x1500)
+  Descricao : May 1915 Lusitania Headlines — World War I Rapidly Overshadowed the Eastland Tragedy
+  Autor     : The New York Times (newspaper)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:19150508_Lusitania_Sunk_By_a_Submarine_-_The_New_York_Times.png
+
+[arc_18_eastland_state_bridge_1908] (ARCHIVE) — archive/arc_18_eastland_state_bridge_1908.jpg (1064x682)
+  Descricao : 1908 Postcard of the SS Eastland Passing Through the Open State Street Bridge in Chicago
+  Autor     : Raketelli
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Postcard-chicago-chicago-river-state-street-bridge-open-for-steamer-eastland-ship-rolled-over-in-1915-killing-844-people-1908.jpg
+
+[arc_19_titanic_senate_inquiry] (ARCHIVE) — archive/arc_19_titanic_senate_inquiry.jpg (2521x2500)
+  Descricao : 1912 U.S. Senate Titanic Inquiry That Led to Post-Titanic Lifeboat Mandates
+  Autor     : The New York Times on April 20, 1912
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:19120420_J._Bruce_Ismay_Testifying_at_the_Senate_Inquiry_-_The_New_York_Times.png
+
+[today_01_chicago_riverwalk] (TODAY) — today/today_01_chicago_riverwalk.jpg (2600x1721)
+  Descricao : The Modern Chicago Riverwalk Just Yards From Where the SS Eastland Capsized
+  Autor     : MK Feeney
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Along_the_Chicago_Riverwalk_(16173233441).jpg
+
+[today_02_eastland_plaque_clean] (TODAY) — today/today_02_eastland_plaque_clean.jpg (1950x2600)
+  Descricao : Official Bronze Historical Marker Commemorating the SS Eastland Along the Chicago River
+  Autor     : Ken Lund from Reno, Nevada, USA
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:The_SS_Eastland_Disaster,_Chicago_River,_Chicago,_Illinois_(9181647188).jpg
+
+[today_03_clark_street_bridge] (TODAY) — today/today_03_clark_street_bridge.jpg (2600x1733)
+  Descricao : The Modern Clark Street Bridge Directly Beside the 1915 SS Eastland Capsizing Site
+  Autor     : Giorgio Galeotti
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Clark_Street_Bridge_-_Chicago,_Illinois,_USA_-_October_8,_2023_01.jpg
+
+[today_04_view_from_clark_bridge] (TODAY) — today/today_04_view_from_clark_bridge.jpg (2600x1733)
+  Descricao : Looking East Along the Chicago River From the Clark Street Bridge Today
+  Autor     : Chris Rycroft from Cambridge, Massachusetts, United States
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Looking_east_along_the_Chicago_River_from_the_Clark_Street_Bridge_(52040123434).jpg
+
+[today_05_hawthorne_tower] (TODAY) — today/today_05_hawthorne_tower.jpg (1364x1848)
+  Descricao : The Surviving Brick Clock Tower of the Former Western Electric Hawthorne Works in Cicero
+  Autor     : MrHarman
+  Licenca   : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Hawthorne_Works_tower_2012_1.JPG
+
+[today_06_chicago_river_bridge] (TODAY) — today/today_06_chicago_river_bridge.jpg (2600x1463)
+  Descricao : Looking West Down the Modern Chicago River Corridor Through Downtown Chicago
+  Autor     : Ndshankar
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_river_from_Michigan_Avenue_bridge.jpg
+
+[today_07_clark_bridge_river_theater] (TODAY) — today/today_07_clark_bridge_river_theater.jpg (2600x1733)
+  Descricao : The Chicago Riverwalk and Clark Street Bridge Where Millions Stroll Past History Today
+  Autor     : Chris Rycroft from Madison, Wisconsin, United States
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_in_2022_Looking_toward_the_Clark_Street_Bridge_and_the_River_Theater_(52056719123).jpg

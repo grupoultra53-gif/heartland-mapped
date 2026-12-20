@@ -1,0 +1,5583 @@
+{
+  "duration": 510.353,
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 0.45,
+      "speech_end": 46.309,
+      "block_end": 46.959,
+      "mood": "tension"
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 46.959,
+      "speech_end": 85.827,
+      "block_end": 86.527,
+      "mood": "curiosity"
+    },
+    {
+      "id": "03_cap1_floating_trap",
+      "chapter": "Chapter 1: A Top-Heavy Speedboat (1903–1915)",
+      "chapter_card": {
+        "number": "1",
+        "year": "1903 - 1915",
+        "title": "A TOP-HEAVY TRAP",
+        "subtitle": "Built for Speed, Haunted by Stability Flaws"
+      },
+      "chapter_card_start": 86.527,
+      "chapter_card_end": 88.877,
+      "speech_start": 88.877,
+      "speech_end": 186.702,
+      "block_end": 187.452,
+      "mood": "curiosity"
+    },
+    {
+      "id": "04_cap2_fifteen_minutes",
+      "chapter": "Chapter 2: Fifteen Minutes on the Chicago River (July 24, 1915)",
+      "chapter_card": {
+        "number": "2",
+        "year": "JULY 24, 1915",
+        "title": "7:28 AM AT THE DOCK",
+        "subtitle": "2,572 Aboard · 20 Feet From Downtown Chicago"
+      },
+      "chapter_card_start": 187.452,
+      "chapter_card_end": 189.802,
+      "speech_start": 189.802,
+      "speech_end": 291.799,
+      "block_end": 292.549,
+      "mood": "tension"
+    },
+    {
+      "id": "05_cap3_aftermath_injustice",
+      "chapter": "Chapter 3: Zero Convictions & The Forgotten Victims",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE AFTERMATH",
+        "title": "ZERO CONVICTIONS",
+        "subtitle": "844 Dead, Clarence Darrow & A Ship Reborn"
+      },
+      "chapter_card_start": 292.549,
+      "chapter_card_end": 294.899,
+      "speech_start": 294.899,
+      "speech_end": 397.444,
+      "block_end": 398.194,
+      "mood": "tension"
+    },
+    {
+      "id": "06_cap4_why_forgotten_today",
+      "chapter": "Chapter 4: Why America Forgot & What's Left Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHY AMERICA FORGOT",
+        "subtitle": "A Quiet Plaque Along Chicago's Riverwalk"
+      },
+      "chapter_card_start": 398.194,
+      "chapter_card_end": 400.544,
+      "speech_start": 400.544,
+      "speech_end": 505.853,
+      "block_end": 506.353,
+      "mood": "nostalgia"
+    }
+  ],
+  "words": [
+    {
+      "word": "Everyone",
+      "start": 0.0,
+      "end": 0.82
+    },
+    {
+      "word": "knows",
+      "start": 0.82,
+      "end": 1.06
+    },
+    {
+      "word": "the",
+      "start": 1.06,
+      "end": 1.3
+    },
+    {
+      "word": "Titanic.",
+      "start": 1.3,
+      "end": 1.5
+    },
+    {
+      "word": "Almost",
+      "start": 2.9,
+      "end": 2.9
+    },
+    {
+      "word": "nobody",
+      "start": 2.9,
+      "end": 3.24
+    },
+    {
+      "word": "remembers",
+      "start": 3.24,
+      "end": 3.78
+    },
+    {
+      "word": "that",
+      "start": 3.78,
+      "end": 4.14
+    },
+    {
+      "word": "three",
+      "start": 4.14,
+      "end": 4.46
+    },
+    {
+      "word": "years",
+      "start": 4.46,
+      "end": 4.76
+    },
+    {
+      "word": "later,",
+      "start": 4.76,
+      "end": 5.14
+    },
+    {
+      "word": "an",
+      "start": 5.72,
+      "end": 5.72
+    },
+    {
+      "word": "American",
+      "start": 5.72,
+      "end": 6.14
+    },
+    {
+      "word": "passenger",
+      "start": 6.14,
+      "end": 6.52
+    },
+    {
+      "word": "ship",
+      "start": 6.52,
+      "end": 7.08
+    },
+    {
+      "word": "killed",
+      "start": 7.08,
+      "end": 7.32
+    },
+    {
+      "word": "more",
+      "start": 7.32,
+      "end": 7.66
+    },
+    {
+      "word": "passengers",
+      "start": 7.66,
+      "end": 8.14
+    },
+    {
+      "word": "than",
+      "start": 8.14,
+      "end": 8.56
+    },
+    {
+      "word": "the",
+      "start": 8.56,
+      "end": 8.66
+    },
+    {
+      "word": "Titanic,",
+      "start": 8.66,
+      "end": 8.94
+    },
+    {
+      "word": "while",
+      "start": 9.7,
+      "end": 9.88
+    },
+    {
+      "word": "still",
+      "start": 9.88,
+      "end": 10.18
+    },
+    {
+      "word": "tied",
+      "start": 10.18,
+      "end": 10.58
+    },
+    {
+      "word": "to",
+      "start": 10.58,
+      "end": 10.86
+    },
+    {
+      "word": "a",
+      "start": 10.86,
+      "end": 10.96
+    },
+    {
+      "word": "downtown",
+      "start": 10.96,
+      "end": 11.3
+    },
+    {
+      "word": "dock",
+      "start": 11.3,
+      "end": 11.86
+    },
+    {
+      "word": "in",
+      "start": 11.86,
+      "end": 12.14
+    },
+    {
+      "word": "20",
+      "start": 12.14,
+      "end": 12.44
+    },
+    {
+      "word": "feet",
+      "start": 12.44,
+      "end": 12.84
+    },
+    {
+      "word": "of",
+      "start": 12.84,
+      "end": 13.02
+    },
+    {
+      "word": "muddy",
+      "start": 13.02,
+      "end": 13.28
+    },
+    {
+      "word": "water.",
+      "start": 13.28,
+      "end": 13.7
+    },
+    {
+      "word": "At",
+      "start": 14.54,
+      "end": 14.62
+    },
+    {
+      "word": "728",
+      "start": 14.62,
+      "end": 15.3
+    },
+    {
+      "word": "in",
+      "start": 15.3,
+      "end": 15.6
+    },
+    {
+      "word": "the",
+      "start": 15.6,
+      "end": 15.66
+    },
+    {
+      "word": "morning",
+      "start": 15.66,
+      "end": 15.94
+    },
+    {
+      "word": "on",
+      "start": 15.94,
+      "end": 16.16
+    },
+    {
+      "word": "July",
+      "start": 16.16,
+      "end": 16.3
+    },
+    {
+      "word": "24,",
+      "start": 16.3,
+      "end": 16.76
+    },
+    {
+      "word": "1915,",
+      "start": 17.3,
+      "end": 18.16
+    },
+    {
+      "word": "the",
+      "start": 18.9,
+      "end": 18.98
+    },
+    {
+      "word": "excursion",
+      "start": 18.98,
+      "end": 19.42
+    },
+    {
+      "word": "steamer",
+      "start": 19.42,
+      "end": 20.0
+    },
+    {
+      "word": "SS",
+      "start": 20.0,
+      "end": 20.38
+    },
+    {
+      "word": "Eastland",
+      "start": 20.38,
+      "end": 21.12
+    },
+    {
+      "word": "was",
+      "start": 21.12,
+      "end": 21.66
+    },
+    {
+      "word": "packed",
+      "start": 21.66,
+      "end": 22.0
+    },
+    {
+      "word": "with",
+      "start": 22.0,
+      "end": 22.32
+    },
+    {
+      "word": "2",
+      "start": 22.32,
+      "end": 22.7
+    },
+    {
+      "word": ",572",
+      "start": 22.7,
+      "end": 24.22
+    },
+    {
+      "word": "factory",
+      "start": 24.22,
+      "end": 24.86
+    },
+    {
+      "word": "workers",
+      "start": 24.86,
+      "end": 25.4
+    },
+    {
+      "word": "and",
+      "start": 25.4,
+      "end": 25.66
+    },
+    {
+      "word": "children",
+      "start": 25.66,
+      "end": 26.06
+    },
+    {
+      "word": "boarding",
+      "start": 26.06,
+      "end": 26.88
+    },
+    {
+      "word": "for",
+      "start": 26.88,
+      "end": 27.2
+    },
+    {
+      "word": "a",
+      "start": 27.2,
+      "end": 27.3
+    },
+    {
+      "word": "summer",
+      "start": 27.3,
+      "end": 27.56
+    },
+    {
+      "word": "company",
+      "start": 27.56,
+      "end": 28.06
+    },
+    {
+      "word": "picnic",
+      "start": 28.06,
+      "end": 28.32
+    },
+    {
+      "word": "on",
+      "start": 28.32,
+      "end": 28.68
+    },
+    {
+      "word": "the",
+      "start": 28.68,
+      "end": 28.76
+    },
+    {
+      "word": "Chicago",
+      "start": 28.76,
+      "end": 28.94
+    },
+    {
+      "word": "River.",
+      "start": 28.94,
+      "end": 29.48
+    },
+    {
+      "word": "Without",
+      "start": 30.0,
+      "end": 30.5
+    },
+    {
+      "word": "ever",
+      "start": 30.5,
+      "end": 30.92
+    },
+    {
+      "word": "leaving",
+      "start": 30.92,
+      "end": 31.2
+    },
+    {
+      "word": "the",
+      "start": 31.2,
+      "end": 31.4
+    },
+    {
+      "word": "wharf,",
+      "start": 31.4,
+      "end": 31.74
+    },
+    {
+      "word": "the",
+      "start": 32.28,
+      "end": 32.34
+    },
+    {
+      "word": "five",
+      "start": 32.34,
+      "end": 32.66
+    },
+    {
+      "word": "deck",
+      "start": 32.66,
+      "end": 32.94
+    },
+    {
+      "word": "vessels",
+      "start": 32.94,
+      "end": 33.36
+    },
+    {
+      "word": "slowly",
+      "start": 33.36,
+      "end": 33.9
+    },
+    {
+      "word": "rolled",
+      "start": 33.9,
+      "end": 34.34
+    },
+    {
+      "word": "onto",
+      "start": 34.34,
+      "end": 34.72
+    },
+    {
+      "word": "its",
+      "start": 34.72,
+      "end": 35.02
+    },
+    {
+      "word": "side,",
+      "start": 35.02,
+      "end": 35.42
+    },
+    {
+      "word": "drowning",
+      "start": 35.86,
+      "end": 36.42
+    },
+    {
+      "word": "844",
+      "start": 36.42,
+      "end": 37.6
+    },
+    {
+      "word": "people,",
+      "start": 37.6,
+      "end": 38.46
+    },
+    {
+      "word": "wiping",
+      "start": 38.84,
+      "end": 39.34
+    },
+    {
+      "word": "out",
+      "start": 39.34,
+      "end": 39.66
+    },
+    {
+      "word": "22",
+      "start": 39.66,
+      "end": 40.08
+    },
+    {
+      "word": "entire",
+      "start": 40.08,
+      "end": 40.88
+    },
+    {
+      "word": "families",
+      "start": 40.88,
+      "end": 41.54
+    },
+    {
+      "word": "and",
+      "start": 41.54,
+      "end": 42.34
+    },
+    {
+      "word": "leaving",
+      "start": 42.34,
+      "end": 42.6
+    },
+    {
+      "word": "behind",
+      "start": 42.6,
+      "end": 43.16
+    },
+    {
+      "word": "the",
+      "start": 43.16,
+      "end": 43.36
+    },
+    {
+      "word": "deadliest",
+      "start": 43.36,
+      "end": 43.8
+    },
+    {
+      "word": "shipwreck",
+      "start": 43.8,
+      "end": 44.6
+    },
+    {
+      "word": "in",
+      "start": 44.6,
+      "end": 44.84
+    },
+    {
+      "word": "Great",
+      "start": 44.84,
+      "end": 45.12
+    },
+    {
+      "word": "Lakes",
+      "start": 45.12,
+      "end": 45.46
+    },
+    {
+      "word": "history.",
+      "start": 45.46,
+      "end": 46.0
+    },
+    {
+      "word": "Here",
+      "start": 46.96,
+      "end": 47.14
+    },
+    {
+      "word": "is",
+      "start": 47.14,
+      "end": 47.32
+    },
+    {
+      "word": "the",
+      "start": 47.32,
+      "end": 47.46
+    },
+    {
+      "word": "cruelest",
+      "start": 47.46,
+      "end": 48.0
+    },
+    {
+      "word": "twist",
+      "start": 48.0,
+      "end": 48.26
+    },
+    {
+      "word": "in",
+      "start": 48.26,
+      "end": 48.58
+    },
+    {
+      "word": "American",
+      "start": 48.58,
+      "end": 48.88
+    },
+    {
+      "word": "maritime",
+      "start": 48.88,
+      "end": 49.26
+    },
+    {
+      "word": "history.",
+      "start": 49.26,
+      "end": 49.92
+    },
+    {
+      "word": "The",
+      "start": 50.74,
+      "end": 50.92
+    },
+    {
+      "word": "disaster",
+      "start": 50.92,
+      "end": 51.16
+    },
+    {
+      "word": "was",
+      "start": 51.16,
+      "end": 51.58
+    },
+    {
+      "word": "triggered",
+      "start": 51.58,
+      "end": 51.96
+    },
+    {
+      "word": "in",
+      "start": 51.96,
+      "end": 52.16
+    },
+    {
+      "word": "part",
+      "start": 52.16,
+      "end": 52.4
+    },
+    {
+      "word": "by",
+      "start": 52.4,
+      "end": 52.74
+    },
+    {
+      "word": "safety",
+      "start": 52.74,
+      "end": 53.16
+    },
+    {
+      "word": "laws",
+      "start": 53.16,
+      "end": 53.5
+    },
+    {
+      "word": "written",
+      "start": 53.5,
+      "end": 53.84
+    },
+    {
+      "word": "to",
+      "start": 53.84,
+      "end": 54.14
+    },
+    {
+      "word": "prevent",
+      "start": 54.14,
+      "end": 54.42
+    },
+    {
+      "word": "another",
+      "start": 54.42,
+      "end": 54.94
+    },
+    {
+      "word": "Titanic.",
+      "start": 54.94,
+      "end": 55.28
+    },
+    {
+      "word": "Over",
+      "start": 56.26,
+      "end": 56.96
+    },
+    {
+      "word": "the",
+      "start": 56.96,
+      "end": 57.1
+    },
+    {
+      "word": "next",
+      "start": 57.1,
+      "end": 57.34
+    },
+    {
+      "word": "9",
+      "start": 57.34,
+      "end": 57.68
+    },
+    {
+      "word": "minutes,",
+      "start": 57.68,
+      "end": 57.98
+    },
+    {
+      "word": "we",
+      "start": 57.98,
+      "end": 58.66
+    },
+    {
+      "word": "uncover",
+      "start": 58.66,
+      "end": 58.94
+    },
+    {
+      "word": "why",
+      "start": 58.94,
+      "end": 59.44
+    },
+    {
+      "word": "a",
+      "start": 59.44,
+      "end": 59.54
+    },
+    {
+      "word": "sleek",
+      "start": 59.54,
+      "end": 59.9
+    },
+    {
+      "word": "Great",
+      "start": 59.9,
+      "end": 60.4
+    },
+    {
+      "word": "Lakes",
+      "start": 60.4,
+      "end": 60.68
+    },
+    {
+      "word": "steamer",
+      "start": 60.68,
+      "end": 61.24
+    },
+    {
+      "word": "was",
+      "start": 61.24,
+      "end": 61.42
+    },
+    {
+      "word": "already",
+      "start": 61.42,
+      "end": 61.92
+    },
+    {
+      "word": "a",
+      "start": 61.92,
+      "end": 62.14
+    },
+    {
+      "word": "floating",
+      "start": 62.14,
+      "end": 62.44
+    },
+    {
+      "word": "trap",
+      "start": 62.44,
+      "end": 62.94
+    },
+    {
+      "word": "long",
+      "start": 62.94,
+      "end": 63.44
+    },
+    {
+      "word": "before",
+      "start": 63.44,
+      "end": 63.78
+    },
+    {
+      "word": "1915.",
+      "start": 63.78,
+      "end": 64.66
+    },
+    {
+      "word": "How",
+      "start": 65.6,
+      "end": 65.76
+    },
+    {
+      "word": "extra",
+      "start": 65.76,
+      "end": 66.12
+    },
+    {
+      "word": "lifeboats",
+      "start": 66.12,
+      "end": 66.7
+    },
+    {
+      "word": "bolted",
+      "start": 66.7,
+      "end": 67.14
+    },
+    {
+      "word": "onto",
+      "start": 67.14,
+      "end": 67.46
+    },
+    {
+      "word": "her",
+      "start": 67.46,
+      "end": 67.72
+    },
+    {
+      "word": "upper",
+      "start": 67.72,
+      "end": 67.88
+    },
+    {
+      "word": "decks",
+      "start": 67.88,
+      "end": 68.26
+    },
+    {
+      "word": "made",
+      "start": 68.26,
+      "end": 68.62
+    },
+    {
+      "word": "her",
+      "start": 68.62,
+      "end": 68.78
+    },
+    {
+      "word": "fatally",
+      "start": 68.78,
+      "end": 69.26
+    },
+    {
+      "word": "top",
+      "start": 69.26,
+      "end": 69.64
+    },
+    {
+      "word": "heavy.",
+      "start": 69.64,
+      "end": 69.9
+    },
+    {
+      "word": "What",
+      "start": 70.86,
+      "end": 71.04
+    },
+    {
+      "word": "unfolded",
+      "start": 71.04,
+      "end": 71.54
+    },
+    {
+      "word": "during",
+      "start": 71.54,
+      "end": 71.92
+    },
+    {
+      "word": "15",
+      "start": 71.92,
+      "end": 72.46
+    },
+    {
+      "word": "horrifying",
+      "start": 72.46,
+      "end": 72.98
+    },
+    {
+      "word": "minutes",
+      "start": 72.98,
+      "end": 73.76
+    },
+    {
+      "word": "between",
+      "start": 73.76,
+      "end": 74.16
+    },
+    {
+      "word": "Clark",
+      "start": 74.16,
+      "end": 74.48
+    },
+    {
+      "word": "and",
+      "start": 74.48,
+      "end": 74.82
+    },
+    {
+      "word": "Lucile",
+      "start": 74.82,
+      "end": 75.36
+    },
+    {
+      "word": "Streets",
+      "start": 75.36,
+      "end": 75.72
+    },
+    {
+      "word": "in",
+      "start": 75.72,
+      "end": 76.02
+    },
+    {
+      "word": "downtown",
+      "start": 76.02,
+      "end": 76.2
+    },
+    {
+      "word": "Chicago,",
+      "start": 76.2,
+      "end": 76.9
+    },
+    {
+      "word": "and",
+      "start": 77.74,
+      "end": 77.92
+    },
+    {
+      "word": "why",
+      "start": 77.92,
+      "end": 78.12
+    },
+    {
+      "word": "not",
+      "start": 78.12,
+      "end": 78.3
+    },
+    {
+      "word": "a",
+      "start": 78.3,
+      "end": 78.44
+    },
+    {
+      "word": "single",
+      "start": 78.44,
+      "end": 78.76
+    },
+    {
+      "word": "person",
+      "start": 78.76,
+      "end": 79.4
+    },
+    {
+      "word": "ever",
+      "start": 79.4,
+      "end": 79.8
+    },
+    {
+      "word": "went",
+      "start": 79.8,
+      "end": 80.18
+    },
+    {
+      "word": "to",
+      "start": 80.18,
+      "end": 80.34
+    },
+    {
+      "word": "prison,",
+      "start": 80.34,
+      "end": 80.58
+    },
+    {
+      "word": "even",
+      "start": 81.3,
+      "end": 81.6
+    },
+    {
+      "word": "as",
+      "start": 81.6,
+      "end": 81.76
+    },
+    {
+      "word": "the",
+      "start": 81.76,
+      "end": 81.9
+    },
+    {
+      "word": "ship",
+      "start": 81.9,
+      "end": 82.12
+    },
+    {
+      "word": "itself",
+      "start": 82.12,
+      "end": 82.52
+    },
+    {
+      "word": "returned",
+      "start": 82.52,
+      "end": 82.9
+    },
+    {
+      "word": "to",
+      "start": 82.9,
+      "end": 83.34
+    },
+    {
+      "word": "sail",
+      "start": 83.34,
+      "end": 83.56
+    },
+    {
+      "word": "the",
+      "start": 83.56,
+      "end": 83.82
+    },
+    {
+      "word": "Great",
+      "start": 83.82,
+      "end": 84.06
+    },
+    {
+      "word": "Lakes",
+      "start": 84.06,
+      "end": 84.34
+    },
+    {
+      "word": "under",
+      "start": 84.34,
+      "end": 84.78
+    },
+    {
+      "word": "a",
+      "start": 84.78,
+      "end": 84.94
+    },
+    {
+      "word": "new",
+      "start": 84.94,
+      "end": 85.16
+    },
+    {
+      "word": "name.",
+      "start": 85.16,
+      "end": 85.48
+    },
+    {
+      "word": "Launched",
+      "start": 88.54,
+      "end": 89.26
+    },
+    {
+      "word": "in",
+      "start": 89.26,
+      "end": 89.36
+    },
+    {
+      "word": "Port",
+      "start": 89.36,
+      "end": 89.58
+    },
+    {
+      "word": "Huron,",
+      "start": 89.58,
+      "end": 90.02
+    },
+    {
+      "word": "Michigan",
+      "start": 90.16,
+      "end": 90.38
+    },
+    {
+      "word": "in",
+      "start": 90.38,
+      "end": 90.58
+    },
+    {
+      "word": "1903,",
+      "start": 90.58,
+      "end": 91.22
+    },
+    {
+      "word": "the",
+      "start": 92.16,
+      "end": 92.22
+    },
+    {
+      "word": "265",
+      "start": 92.22,
+      "end": 92.72
+    },
+    {
+      "word": "-foot",
+      "start": 92.72,
+      "end": 93.74
+    },
+    {
+      "word": "SS",
+      "start": 93.74,
+      "end": 94.02
+    },
+    {
+      "word": "Eastland",
+      "start": 94.02,
+      "end": 94.78
+    },
+    {
+      "word": "was",
+      "start": 94.78,
+      "end": 95.26
+    },
+    {
+      "word": "marketed",
+      "start": 95.26,
+      "end": 95.72
+    },
+    {
+      "word": "as",
+      "start": 95.72,
+      "end": 96.02
+    },
+    {
+      "word": "the",
+      "start": 96.02,
+      "end": 96.16
+    },
+    {
+      "word": "speed",
+      "start": 96.16,
+      "end": 96.5
+    },
+    {
+      "word": "queen",
+      "start": 96.5,
+      "end": 96.9
+    },
+    {
+      "word": "of",
+      "start": 96.9,
+      "end": 97.2
+    },
+    {
+      "word": "the",
+      "start": 97.2,
+      "end": 97.3
+    },
+    {
+      "word": "Great",
+      "start": 97.3,
+      "end": 97.52
+    },
+    {
+      "word": "Lakes,",
+      "start": 97.52,
+      "end": 97.84
+    },
+    {
+      "word": "designed",
+      "start": 98.3,
+      "end": 98.7
+    },
+    {
+      "word": "with",
+      "start": 98.7,
+      "end": 99.02
+    },
+    {
+      "word": "an",
+      "start": 99.02,
+      "end": 99.14
+    },
+    {
+      "word": "unusually",
+      "start": 99.14,
+      "end": 99.58
+    },
+    {
+      "word": "narrow",
+      "start": 99.58,
+      "end": 100.32
+    },
+    {
+      "word": "shallow",
+      "start": 100.32,
+      "end": 100.86
+    },
+    {
+      "word": "hull",
+      "start": 100.86,
+      "end": 101.3
+    },
+    {
+      "word": "to",
+      "start": 101.3,
+      "end": 101.84
+    },
+    {
+      "word": "slice",
+      "start": 101.84,
+      "end": 102.06
+    },
+    {
+      "word": "rapidly",
+      "start": 102.06,
+      "end": 102.74
+    },
+    {
+      "word": "through",
+      "start": 102.74,
+      "end": 103.1
+    },
+    {
+      "word": "Lake",
+      "start": 103.1,
+      "end": 103.32
+    },
+    {
+      "word": "Michigan",
+      "start": 103.32,
+      "end": 103.72
+    },
+    {
+      "word": "waves",
+      "start": 103.72,
+      "end": 103.96
+    },
+    {
+      "word": "and",
+      "start": 103.96,
+      "end": 104.66
+    },
+    {
+      "word": "slip",
+      "start": 104.66,
+      "end": 104.92
+    },
+    {
+      "word": "easily",
+      "start": 104.92,
+      "end": 105.3
+    },
+    {
+      "word": "into",
+      "start": 105.3,
+      "end": 105.7
+    },
+    {
+      "word": "crowded",
+      "start": 105.7,
+      "end": 106.02
+    },
+    {
+      "word": "river",
+      "start": 106.02,
+      "end": 106.38
+    },
+    {
+      "word": "harbors.",
+      "start": 106.38,
+      "end": 106.84
+    },
+    {
+      "word": "She",
+      "start": 107.58,
+      "end": 107.68
+    },
+    {
+      "word": "looked",
+      "start": 107.68,
+      "end": 107.84
+    },
+    {
+      "word": "glamorous",
+      "start": 107.84,
+      "end": 108.32
+    },
+    {
+      "word": "on",
+      "start": 108.32,
+      "end": 108.7
+    },
+    {
+      "word": "postcards,",
+      "start": 108.7,
+      "end": 109.26
+    },
+    {
+      "word": "yet",
+      "start": 109.88,
+      "end": 110.2
+    },
+    {
+      "word": "maritime",
+      "start": 110.2,
+      "end": 110.38
+    },
+    {
+      "word": "engineers",
+      "start": 110.38,
+      "end": 111.06
+    },
+    {
+      "word": "noticed",
+      "start": 111.06,
+      "end": 111.6
+    },
+    {
+      "word": "a",
+      "start": 111.6,
+      "end": 111.8
+    },
+    {
+      "word": "terrifying",
+      "start": 111.8,
+      "end": 112.22
+    },
+    {
+      "word": "flaw",
+      "start": 112.22,
+      "end": 112.86
+    },
+    {
+      "word": "almost",
+      "start": 112.86,
+      "end": 113.46
+    },
+    {
+      "word": "immediately.",
+      "start": 113.46,
+      "end": 114.04
+    },
+    {
+      "word": "Her",
+      "start": 115.06,
+      "end": 115.2
+    },
+    {
+      "word": "center",
+      "start": 115.2,
+      "end": 115.48
+    },
+    {
+      "word": "of",
+      "start": 115.48,
+      "end": 115.74
+    },
+    {
+      "word": "gravity",
+      "start": 115.74,
+      "end": 116.02
+    },
+    {
+      "word": "sat",
+      "start": 116.02,
+      "end": 116.52
+    },
+    {
+      "word": "dangerously",
+      "start": 116.52,
+      "end": 117.1
+    },
+    {
+      "word": "high.",
+      "start": 117.1,
+      "end": 117.7
+    },
+    {
+      "word": "Whenever",
+      "start": 118.2,
+      "end": 118.24
+    },
+    {
+      "word": "crowds",
+      "start": 118.24,
+      "end": 118.72
+    },
+    {
+      "word": "shifted",
+      "start": 118.72,
+      "end": 119.18
+    },
+    {
+      "word": "to",
+      "start": 119.18,
+      "end": 119.46
+    },
+    {
+      "word": "one",
+      "start": 119.46,
+      "end": 119.68
+    },
+    {
+      "word": "railing,",
+      "start": 119.68,
+      "end": 120.0
+    },
+    {
+      "word": "the",
+      "start": 120.66,
+      "end": 120.72
+    },
+    {
+      "word": "Eastland",
+      "start": 120.72,
+      "end": 121.16
+    },
+    {
+      "word": "tilted",
+      "start": 121.16,
+      "end": 121.46
+    },
+    {
+      "word": "sharply",
+      "start": 121.46,
+      "end": 121.98
+    },
+    {
+      "word": "like",
+      "start": 121.98,
+      "end": 122.5
+    },
+    {
+      "word": "a",
+      "start": 122.5,
+      "end": 122.58
+    },
+    {
+      "word": "top",
+      "start": 122.58,
+      "end": 122.86
+    },
+    {
+      "word": "heavy",
+      "start": 122.86,
+      "end": 123.22
+    },
+    {
+      "word": "canoe.",
+      "start": 123.22,
+      "end": 123.4
+    },
+    {
+      "word": "As",
+      "start": 124.22,
+      "end": 124.5
+    },
+    {
+      "word": "early",
+      "start": 124.5,
+      "end": 124.78
+    },
+    {
+      "word": "as",
+      "start": 124.78,
+      "end": 124.94
+    },
+    {
+      "word": "1904",
+      "start": 124.94,
+      "end": 125.58
+    },
+    {
+      "word": "and",
+      "start": 125.58,
+      "end": 126.4
+    },
+    {
+      "word": "again",
+      "start": 126.4,
+      "end": 126.68
+    },
+    {
+      "word": "in",
+      "start": 126.68,
+      "end": 126.88
+    },
+    {
+      "word": "1906,",
+      "start": 126.88,
+      "end": 127.54
+    },
+    {
+      "word": "the",
+      "start": 128.36,
+      "end": 128.52
+    },
+    {
+      "word": "steamer",
+      "start": 128.52,
+      "end": 128.9
+    },
+    {
+      "word": "listed",
+      "start": 128.9,
+      "end": 129.14
+    },
+    {
+      "word": "so",
+      "start": 129.14,
+      "end": 129.7
+    },
+    {
+      "word": "violently",
+      "start": 129.7,
+      "end": 130.26
+    },
+    {
+      "word": "during",
+      "start": 130.26,
+      "end": 130.68
+    },
+    {
+      "word": "routine",
+      "start": 130.68,
+      "end": 130.94
+    },
+    {
+      "word": "trips",
+      "start": 130.94,
+      "end": 131.64
+    },
+    {
+      "word": "that",
+      "start": 131.64,
+      "end": 132.24
+    },
+    {
+      "word": "terrified",
+      "start": 132.24,
+      "end": 132.62
+    },
+    {
+      "word": "passengers",
+      "start": 132.62,
+      "end": 133.42
+    },
+    {
+      "word": "scrambled",
+      "start": 133.42,
+      "end": 133.9
+    },
+    {
+      "word": "for",
+      "start": 133.9,
+      "end": 134.38
+    },
+    {
+      "word": "life",
+      "start": 134.38,
+      "end": 134.62
+    },
+    {
+      "word": "jackets",
+      "start": 134.62,
+      "end": 134.94
+    },
+    {
+      "word": "and",
+      "start": 134.94,
+      "end": 135.72
+    },
+    {
+      "word": "water",
+      "start": 135.72,
+      "end": 136.06
+    },
+    {
+      "word": "poured",
+      "start": 136.06,
+      "end": 136.52
+    },
+    {
+      "word": "across",
+      "start": 136.52,
+      "end": 136.84
+    },
+    {
+      "word": "her",
+      "start": 136.84,
+      "end": 137.16
+    },
+    {
+      "word": "lower",
+      "start": 137.16,
+      "end": 137.4
+    },
+    {
+      "word": "deck.",
+      "start": 137.4,
+      "end": 137.8
+    },
+    {
+      "word": "Owners",
+      "start": 138.46,
+      "end": 138.7
+    },
+    {
+      "word": "repeatedly",
+      "start": 138.7,
+      "end": 139.12
+    },
+    {
+      "word": "patched",
+      "start": 139.12,
+      "end": 139.68
+    },
+    {
+      "word": "the",
+      "start": 139.68,
+      "end": 139.96
+    },
+    {
+      "word": "problem",
+      "start": 139.96,
+      "end": 140.32
+    },
+    {
+      "word": "with",
+      "start": 140.32,
+      "end": 140.5
+    },
+    {
+      "word": "temporary",
+      "start": 140.5,
+      "end": 140.82
+    },
+    {
+      "word": "ballast",
+      "start": 140.82,
+      "end": 141.56
+    },
+    {
+      "word": "tanks,",
+      "start": 141.56,
+      "end": 141.84
+    },
+    {
+      "word": "heavy",
+      "start": 142.36,
+      "end": 142.66
+    },
+    {
+      "word": "cement",
+      "start": 142.66,
+      "end": 142.98
+    },
+    {
+      "word": "flooring,",
+      "start": 142.98,
+      "end": 143.58
+    },
+    {
+      "word": "and",
+      "start": 143.96,
+      "end": 144.08
+    },
+    {
+      "word": "trimmed",
+      "start": 144.08,
+      "end": 144.34
+    },
+    {
+      "word": "upper",
+      "start": 144.34,
+      "end": 144.72
+    },
+    {
+      "word": "cabins,",
+      "start": 144.72,
+      "end": 145.32
+    },
+    {
+      "word": "yet",
+      "start": 145.72,
+      "end": 146.08
+    },
+    {
+      "word": "never",
+      "start": 146.08,
+      "end": 146.52
+    },
+    {
+      "word": "rebuilt",
+      "start": 146.52,
+      "end": 146.9
+    },
+    {
+      "word": "the",
+      "start": 146.9,
+      "end": 147.24
+    },
+    {
+      "word": "flawed",
+      "start": 147.24,
+      "end": 147.46
+    },
+    {
+      "word": "hull.",
+      "start": 147.46,
+      "end": 147.86
+    },
+    {
+      "word": "Then",
+      "start": 148.86,
+      "end": 149.1
+    },
+    {
+      "word": "came",
+      "start": 149.1,
+      "end": 149.38
+    },
+    {
+      "word": "the",
+      "start": 149.38,
+      "end": 149.58
+    },
+    {
+      "word": "sinking",
+      "start": 149.58,
+      "end": 149.84
+    },
+    {
+      "word": "of",
+      "start": 149.84,
+      "end": 150.12
+    },
+    {
+      "word": "the",
+      "start": 150.12,
+      "end": 150.22
+    },
+    {
+      "word": "RMS",
+      "start": 150.22,
+      "end": 150.68
+    },
+    {
+      "word": "Titanic",
+      "start": 150.68,
+      "end": 151.04
+    },
+    {
+      "word": "in",
+      "start": 151.04,
+      "end": 151.58
+    },
+    {
+      "word": "April",
+      "start": 151.58,
+      "end": 151.82
+    },
+    {
+      "word": "1912.",
+      "start": 151.82,
+      "end": 152.84
+    },
+    {
+      "word": "Outraged",
+      "start": 153.44,
+      "end": 153.78
+    },
+    {
+      "word": "by",
+      "start": 153.78,
+      "end": 154.14
+    },
+    {
+      "word": "the",
+      "start": 154.14,
+      "end": 154.26
+    },
+    {
+      "word": "shortage",
+      "start": 154.26,
+      "end": 154.48
+    },
+    {
+      "word": "of",
+      "start": 154.48,
+      "end": 154.8
+    },
+    {
+      "word": "lifeboats",
+      "start": 154.8,
+      "end": 155.28
+    },
+    {
+      "word": "in",
+      "start": 155.28,
+      "end": 155.5
+    },
+    {
+      "word": "the",
+      "start": 155.5,
+      "end": 155.6
+    },
+    {
+      "word": "North",
+      "start": 155.6,
+      "end": 155.82
+    },
+    {
+      "word": "Atlantic,",
+      "start": 155.82,
+      "end": 156.2
+    },
+    {
+      "word": "Congress",
+      "start": 156.78,
+      "end": 157.28
+    },
+    {
+      "word": "passed",
+      "start": 157.28,
+      "end": 157.66
+    },
+    {
+      "word": "the",
+      "start": 157.66,
+      "end": 157.98
+    },
+    {
+      "word": "Luft",
+      "start": 157.98,
+      "end": 158.36
+    },
+    {
+      "word": "-Fallett",
+      "start": 158.36,
+      "end": 158.86
+    },
+    {
+      "word": "Siemens",
+      "start": 158.86,
+      "end": 159.28
+    },
+    {
+      "word": "Act",
+      "start": 159.28,
+      "end": 159.56
+    },
+    {
+      "word": "of",
+      "start": 159.56,
+      "end": 159.74
+    },
+    {
+      "word": "1915,",
+      "start": 159.74,
+      "end": 160.8
+    },
+    {
+      "word": "ordering",
+      "start": 161.2,
+      "end": 161.84
+    },
+    {
+      "word": "passenger",
+      "start": 161.84,
+      "end": 162.18
+    },
+    {
+      "word": "vessels",
+      "start": 162.18,
+      "end": 162.62
+    },
+    {
+      "word": "to",
+      "start": 162.62,
+      "end": 162.98
+    },
+    {
+      "word": "carry",
+      "start": 162.98,
+      "end": 163.22
+    },
+    {
+      "word": "far",
+      "start": 163.22,
+      "end": 163.66
+    },
+    {
+      "word": "more",
+      "start": 163.66,
+      "end": 164.0
+    },
+    {
+      "word": "heavy",
+      "start": 164.0,
+      "end": 164.36
+    },
+    {
+      "word": "wooden",
+      "start": 164.36,
+      "end": 164.76
+    },
+    {
+      "word": "lifeboats",
+      "start": 164.76,
+      "end": 165.38
+    },
+    {
+      "word": "and",
+      "start": 165.38,
+      "end": 165.62
+    },
+    {
+      "word": "rafts",
+      "start": 165.62,
+      "end": 166.24
+    },
+    {
+      "word": "on",
+      "start": 166.24,
+      "end": 166.3
+    },
+    {
+      "word": "their",
+      "start": 166.3,
+      "end": 166.44
+    },
+    {
+      "word": "upper",
+      "start": 166.44,
+      "end": 166.6
+    },
+    {
+      "word": "decks.",
+      "start": 166.6,
+      "end": 166.98
+    },
+    {
+      "word": "Naval",
+      "start": 167.76,
+      "end": 167.76
+    },
+    {
+      "word": "inspectors",
+      "start": 167.76,
+      "end": 168.26
+    },
+    {
+      "word": "warned",
+      "start": 168.26,
+      "end": 168.62
+    },
+    {
+      "word": "that",
+      "start": 168.62,
+      "end": 168.92
+    },
+    {
+      "word": "piling",
+      "start": 168.92,
+      "end": 169.24
+    },
+    {
+      "word": "tons",
+      "start": 169.24,
+      "end": 169.68
+    },
+    {
+      "word": "of",
+      "start": 169.68,
+      "end": 169.98
+    },
+    {
+      "word": "extra",
+      "start": 169.98,
+      "end": 170.32
+    },
+    {
+      "word": "iron",
+      "start": 170.32,
+      "end": 170.78
+    },
+    {
+      "word": "and",
+      "start": 170.78,
+      "end": 170.9
+    },
+    {
+      "word": "timber",
+      "start": 170.9,
+      "end": 171.28
+    },
+    {
+      "word": "onto",
+      "start": 171.28,
+      "end": 171.58
+    },
+    {
+      "word": "the",
+      "start": 171.58,
+      "end": 171.78
+    },
+    {
+      "word": "top",
+      "start": 171.78,
+      "end": 172.04
+    },
+    {
+      "word": "of",
+      "start": 172.04,
+      "end": 172.2
+    },
+    {
+      "word": "an",
+      "start": 172.2,
+      "end": 172.3
+    },
+    {
+      "word": "unstable",
+      "start": 172.3,
+      "end": 172.7
+    },
+    {
+      "word": "hull",
+      "start": 172.7,
+      "end": 173.22
+    },
+    {
+      "word": "could",
+      "start": 173.22,
+      "end": 173.78
+    },
+    {
+      "word": "prove",
+      "start": 173.78,
+      "end": 174.04
+    },
+    {
+      "word": "fatal.",
+      "start": 174.04,
+      "end": 174.42
+    },
+    {
+      "word": "On",
+      "start": 175.5,
+      "end": 175.64
+    },
+    {
+      "word": "the",
+      "start": 175.64,
+      "end": 175.74
+    },
+    {
+      "word": "Eastland,",
+      "start": 175.74,
+      "end": 176.2
+    },
+    {
+      "word": "those",
+      "start": 176.64,
+      "end": 176.86
+    },
+    {
+      "word": "warnings",
+      "start": 176.86,
+      "end": 177.22
+    },
+    {
+      "word": "went",
+      "start": 177.22,
+      "end": 177.5
+    },
+    {
+      "word": "ignored,",
+      "start": 177.5,
+      "end": 177.96
+    },
+    {
+      "word": "and",
+      "start": 178.58,
+      "end": 178.66
+    },
+    {
+      "word": "federal",
+      "start": 178.66,
+      "end": 178.96
+    },
+    {
+      "word": "regulators",
+      "start": 178.96,
+      "end": 179.42
+    },
+    {
+      "word": "actually",
+      "start": 179.42,
+      "end": 180.0
+    },
+    {
+      "word": "raised",
+      "start": 180.0,
+      "end": 180.48
+    },
+    {
+      "word": "her",
+      "start": 180.48,
+      "end": 180.72
+    },
+    {
+      "word": "legal",
+      "start": 180.72,
+      "end": 180.92
+    },
+    {
+      "word": "capacity",
+      "start": 180.92,
+      "end": 181.48
+    },
+    {
+      "word": "to",
+      "start": 181.48,
+      "end": 181.84
+    },
+    {
+      "word": "2",
+      "start": 181.84,
+      "end": 182.22
+    },
+    {
+      "word": ",500",
+      "start": 182.22,
+      "end": 183.06
+    },
+    {
+      "word": "passengers",
+      "start": 183.06,
+      "end": 183.76
+    },
+    {
+      "word": "just",
+      "start": 183.76,
+      "end": 184.36
+    },
+    {
+      "word": "weeks",
+      "start": 184.36,
+      "end": 184.98
+    },
+    {
+      "word": "before",
+      "start": 184.98,
+      "end": 185.46
+    },
+    {
+      "word": "her",
+      "start": 185.46,
+      "end": 185.68
+    },
+    {
+      "word": "final",
+      "start": 185.68,
+      "end": 185.96
+    },
+    {
+      "word": "morning.",
+      "start": 185.96,
+      "end": 186.4
+    },
+    {
+      "word": "Saturday",
+      "start": 189.34,
+      "end": 190.08
+    },
+    {
+      "word": "morning,",
+      "start": 190.08,
+      "end": 190.48
+    },
+    {
+      "word": "July",
+      "start": 190.82,
+      "end": 190.94
+    },
+    {
+      "word": "24,",
+      "start": 190.94,
+      "end": 191.58
+    },
+    {
+      "word": "1915,",
+      "start": 191.94,
+      "end": 192.56
+    },
+    {
+      "word": "was",
+      "start": 192.56,
+      "end": 193.5
+    },
+    {
+      "word": "supposed",
+      "start": 193.5,
+      "end": 193.74
+    },
+    {
+      "word": "to",
+      "start": 193.74,
+      "end": 194.04
+    },
+    {
+      "word": "be",
+      "start": 194.04,
+      "end": 194.14
+    },
+    {
+      "word": "the",
+      "start": 194.14,
+      "end": 194.24
+    },
+    {
+      "word": "happiest",
+      "start": 194.24,
+      "end": 194.74
+    },
+    {
+      "word": "day",
+      "start": 194.74,
+      "end": 195.04
+    },
+    {
+      "word": "of",
+      "start": 195.04,
+      "end": 195.14
+    },
+    {
+      "word": "the",
+      "start": 195.14,
+      "end": 195.26
+    },
+    {
+      "word": "year",
+      "start": 195.26,
+      "end": 195.54
+    },
+    {
+      "word": "for",
+      "start": 195.54,
+      "end": 195.78
+    },
+    {
+      "word": "immigrant",
+      "start": 195.78,
+      "end": 196.02
+    },
+    {
+      "word": "families",
+      "start": 196.02,
+      "end": 196.6
+    },
+    {
+      "word": "employed",
+      "start": 196.6,
+      "end": 197.04
+    },
+    {
+      "word": "at",
+      "start": 197.04,
+      "end": 197.28
+    },
+    {
+      "word": "Western",
+      "start": 197.28,
+      "end": 197.6
+    },
+    {
+      "word": "Electric's",
+      "start": 197.6,
+      "end": 198.3
+    },
+    {
+      "word": "giant",
+      "start": 198.3,
+      "end": 198.74
+    },
+    {
+      "word": "Wathorn",
+      "start": 198.74,
+      "end": 199.5
+    },
+    {
+      "word": "Works",
+      "start": 199.5,
+      "end": 199.72
+    },
+    {
+      "word": "factory",
+      "start": 199.72,
+      "end": 200.12
+    },
+    {
+      "word": "in",
+      "start": 200.12,
+      "end": 200.56
+    },
+    {
+      "word": "Cicero,",
+      "start": 200.56,
+      "end": 201.02
+    },
+    {
+      "word": "Illinois.",
+      "start": 201.26,
+      "end": 201.54
+    },
+    {
+      "word": "Five",
+      "start": 202.52,
+      "end": 203.04
+    },
+    {
+      "word": "chartered",
+      "start": 203.04,
+      "end": 203.48
+    },
+    {
+      "word": "steamers",
+      "start": 203.48,
+      "end": 204.0
+    },
+    {
+      "word": "waited",
+      "start": 204.0,
+      "end": 204.26
+    },
+    {
+      "word": "along",
+      "start": 204.26,
+      "end": 204.64
+    },
+    {
+      "word": "the",
+      "start": 204.64,
+      "end": 204.84
+    },
+    {
+      "word": "south",
+      "start": 204.84,
+      "end": 205.08
+    },
+    {
+      "word": "bank",
+      "start": 205.08,
+      "end": 205.42
+    },
+    {
+      "word": "of",
+      "start": 205.42,
+      "end": 205.6
+    },
+    {
+      "word": "the",
+      "start": 205.6,
+      "end": 205.7
+    },
+    {
+      "word": "Chicago",
+      "start": 205.7,
+      "end": 205.88
+    },
+    {
+      "word": "River",
+      "start": 205.88,
+      "end": 206.38
+    },
+    {
+      "word": "to",
+      "start": 206.38,
+      "end": 207.0
+    },
+    {
+      "word": "carry",
+      "start": 207.0,
+      "end": 207.22
+    },
+    {
+      "word": "7",
+      "start": 207.22,
+      "end": 207.68
+    },
+    {
+      "word": ",000",
+      "start": 207.68,
+      "end": 208.16
+    },
+    {
+      "word": "picnickers",
+      "start": 208.16,
+      "end": 208.64
+    },
+    {
+      "word": "across",
+      "start": 208.64,
+      "end": 209.0
+    },
+    {
+      "word": "Lake",
+      "start": 209.0,
+      "end": 209.36
+    },
+    {
+      "word": "Michigan",
+      "start": 209.36,
+      "end": 209.8
+    },
+    {
+      "word": "to",
+      "start": 209.8,
+      "end": 210.26
+    },
+    {
+      "word": "Michigan",
+      "start": 210.26,
+      "end": 210.48
+    },
+    {
+      "word": "City,",
+      "start": 210.48,
+      "end": 210.96
+    },
+    {
+      "word": "Indiana.",
+      "start": 211.28,
+      "end": 211.6
+    },
+    {
+      "word": "The",
+      "start": 212.7,
+      "end": 212.82
+    },
+    {
+      "word": "Eastland",
+      "start": 212.82,
+      "end": 213.26
+    },
+    {
+      "word": "boarded",
+      "start": 213.26,
+      "end": 213.6
+    },
+    {
+      "word": "first",
+      "start": 213.6,
+      "end": 214.0
+    },
+    {
+      "word": "at",
+      "start": 214.0,
+      "end": 214.32
+    },
+    {
+      "word": "the",
+      "start": 214.32,
+      "end": 214.42
+    },
+    {
+      "word": "Clark",
+      "start": 214.42,
+      "end": 214.64
+    },
+    {
+      "word": "Street",
+      "start": 214.64,
+      "end": 215.02
+    },
+    {
+      "word": "Wharf.",
+      "start": 215.02,
+      "end": 215.46
+    },
+    {
+      "word": "By",
+      "start": 216.36,
+      "end": 216.64
+    },
+    {
+      "word": "710",
+      "start": 216.64,
+      "end": 217.22
+    },
+    {
+      "word": "AM,",
+      "start": 217.22,
+      "end": 217.6
+    },
+    {
+      "word": "more",
+      "start": 218.16,
+      "end": 218.28
+    },
+    {
+      "word": "than",
+      "start": 218.28,
+      "end": 218.44
+    },
+    {
+      "word": "2",
+      "start": 218.44,
+      "end": 218.8
+    },
+    {
+      "word": ",500",
+      "start": 218.8,
+      "end": 219.66
+    },
+    {
+      "word": "men,",
+      "start": 219.66,
+      "end": 220.38
+    },
+    {
+      "word": "women,",
+      "start": 220.64,
+      "end": 220.9
+    },
+    {
+      "word": "and",
+      "start": 221.24,
+      "end": 221.28
+    },
+    {
+      "word": "young",
+      "start": 221.28,
+      "end": 221.52
+    },
+    {
+      "word": "children,",
+      "start": 221.52,
+      "end": 222.02
+    },
+    {
+      "word": "mostly",
+      "start": 222.42,
+      "end": 222.94
+    },
+    {
+      "word": "Czech,",
+      "start": 222.94,
+      "end": 223.32
+    },
+    {
+      "word": "Polish,",
+      "start": 223.62,
+      "end": 223.94
+    },
+    {
+      "word": "and",
+      "start": 224.2,
+      "end": 224.3
+    },
+    {
+      "word": "German",
+      "start": 224.3,
+      "end": 224.6
+    },
+    {
+      "word": "working",
+      "start": 224.6,
+      "end": 225.02
+    },
+    {
+      "word": "-class",
+      "start": 225.02,
+      "end": 225.34
+    },
+    {
+      "word": "families",
+      "start": 225.34,
+      "end": 225.9
+    },
+    {
+      "word": "crowded",
+      "start": 225.9,
+      "end": 226.72
+    },
+    {
+      "word": "shoulder",
+      "start": 226.72,
+      "end": 227.22
+    },
+    {
+      "word": "-to",
+      "start": 227.22,
+      "end": 227.58
+    },
+    {
+      "word": "-shoulder",
+      "start": 227.58,
+      "end": 227.98
+    },
+    {
+      "word": "onto",
+      "start": 227.98,
+      "end": 228.3
+    },
+    {
+      "word": "her",
+      "start": 228.3,
+      "end": 228.6
+    },
+    {
+      "word": "rain",
+      "start": 228.6,
+      "end": 228.88
+    },
+    {
+      "word": "-damp",
+      "start": 228.88,
+      "end": 229.28
+    },
+    {
+      "word": "upper",
+      "start": 229.28,
+      "end": 229.54
+    },
+    {
+      "word": "decks",
+      "start": 229.54,
+      "end": 229.9
+    },
+    {
+      "word": "while",
+      "start": 229.9,
+      "end": 230.7
+    },
+    {
+      "word": "a",
+      "start": 230.7,
+      "end": 230.82
+    },
+    {
+      "word": "brass",
+      "start": 230.82,
+      "end": 231.04
+    },
+    {
+      "word": "band",
+      "start": 231.04,
+      "end": 231.52
+    },
+    {
+      "word": "played",
+      "start": 231.52,
+      "end": 231.98
+    },
+    {
+      "word": "ragtime",
+      "start": 231.98,
+      "end": 232.54
+    },
+    {
+      "word": "music.",
+      "start": 232.54,
+      "end": 233.02
+    },
+    {
+      "word": "Almost",
+      "start": 233.66,
+      "end": 234.4
+    },
+    {
+      "word": "immediately,",
+      "start": 234.4,
+      "end": 234.98
+    },
+    {
+      "word": "the",
+      "start": 235.38,
+      "end": 235.78
+    },
+    {
+      "word": "ship",
+      "start": 235.78,
+      "end": 236.04
+    },
+    {
+      "word": "began",
+      "start": 236.04,
+      "end": 236.38
+    },
+    {
+      "word": "rocking",
+      "start": 236.38,
+      "end": 236.84
+    },
+    {
+      "word": "lazily",
+      "start": 236.84,
+      "end": 237.66
+    },
+    {
+      "word": "away",
+      "start": 237.66,
+      "end": 237.94
+    },
+    {
+      "word": "from",
+      "start": 237.94,
+      "end": 238.26
+    },
+    {
+      "word": "the",
+      "start": 238.26,
+      "end": 238.38
+    },
+    {
+      "word": "dock.",
+      "start": 238.38,
+      "end": 238.66
+    },
+    {
+      "word": "Below",
+      "start": 239.38,
+      "end": 239.66
+    },
+    {
+      "word": "decks,",
+      "start": 239.66,
+      "end": 239.98
+    },
+    {
+      "word": "Chief",
+      "start": 240.36,
+      "end": 240.76
+    },
+    {
+      "word": "Engineer",
+      "start": 240.76,
+      "end": 241.18
+    },
+    {
+      "word": "Joseph",
+      "start": 241.18,
+      "end": 241.64
+    },
+    {
+      "word": "Erickson",
+      "start": 241.64,
+      "end": 242.3
+    },
+    {
+      "word": "frantically",
+      "start": 242.3,
+      "end": 243.2
+    },
+    {
+      "word": "pumped",
+      "start": 243.2,
+      "end": 243.62
+    },
+    {
+      "word": "ballast",
+      "start": 243.62,
+      "end": 244.2
+    },
+    {
+      "word": "water",
+      "start": 244.2,
+      "end": 244.54
+    },
+    {
+      "word": "in",
+      "start": 244.54,
+      "end": 244.88
+    },
+    {
+      "word": "and",
+      "start": 244.88,
+      "end": 245.04
+    },
+    {
+      "word": "out",
+      "start": 245.04,
+      "end": 245.32
+    },
+    {
+      "word": "to",
+      "start": 245.32,
+      "end": 245.54
+    },
+    {
+      "word": "straighten",
+      "start": 245.54,
+      "end": 246.04
+    },
+    {
+      "word": "the",
+      "start": 246.04,
+      "end": 246.14
+    },
+    {
+      "word": "keel.",
+      "start": 246.14,
+      "end": 246.56
+    },
+    {
+      "word": "Around",
+      "start": 247.16,
+      "end": 247.7
+    },
+    {
+      "word": "7",
+      "start": 247.7,
+      "end": 248.1
+    },
+    {
+      "word": ".23",
+      "start": 248.1,
+      "end": 248.54
+    },
+    {
+      "word": "AM,",
+      "start": 248.54,
+      "end": 249.06
+    },
+    {
+      "word": "the",
+      "start": 249.6,
+      "end": 249.66
+    },
+    {
+      "word": "Eastland",
+      "start": 249.66,
+      "end": 250.14
+    },
+    {
+      "word": "lurched",
+      "start": 250.14,
+      "end": 250.66
+    },
+    {
+      "word": "25",
+      "start": 250.66,
+      "end": 251.1
+    },
+    {
+      "word": "degrees",
+      "start": 251.1,
+      "end": 251.76
+    },
+    {
+      "word": "toward",
+      "start": 251.76,
+      "end": 252.16
+    },
+    {
+      "word": "the",
+      "start": 252.16,
+      "end": 252.36
+    },
+    {
+      "word": "open",
+      "start": 252.36,
+      "end": 252.64
+    },
+    {
+      "word": "river.",
+      "start": 252.64,
+      "end": 252.92
+    },
+    {
+      "word": "Piano,",
+      "start": 253.96,
+      "end": 254.34
+    },
+    {
+      "word": "ice",
+      "start": 254.78,
+      "end": 255.1
+    },
+    {
+      "word": "boxes,",
+      "start": 255.1,
+      "end": 255.44
+    },
+    {
+      "word": "and",
+      "start": 255.9,
+      "end": 255.92
+    },
+    {
+      "word": "dishes",
+      "start": 255.92,
+      "end": 256.22
+    },
+    {
+      "word": "slid",
+      "start": 256.22,
+      "end": 257.08
+    },
+    {
+      "word": "crashing",
+      "start": 257.08,
+      "end": 257.42
+    },
+    {
+      "word": "down",
+      "start": 257.42,
+      "end": 258.04
+    },
+    {
+      "word": "the",
+      "start": 258.04,
+      "end": 258.2
+    },
+    {
+      "word": "cabins",
+      "start": 258.2,
+      "end": 258.66
+    },
+    {
+      "word": "as",
+      "start": 258.66,
+      "end": 259.14
+    },
+    {
+      "word": "murky",
+      "start": 259.14,
+      "end": 259.46
+    },
+    {
+      "word": "river",
+      "start": 259.46,
+      "end": 259.86
+    },
+    {
+      "word": "water",
+      "start": 259.86,
+      "end": 260.3
+    },
+    {
+      "word": "flooded",
+      "start": 260.3,
+      "end": 260.8
+    },
+    {
+      "word": "through",
+      "start": 260.8,
+      "end": 261.18
+    },
+    {
+      "word": "open",
+      "start": 261.18,
+      "end": 261.66
+    },
+    {
+      "word": "lower",
+      "start": 261.66,
+      "end": 261.96
+    },
+    {
+      "word": "portholes.",
+      "start": 261.96,
+      "end": 262.78
+    },
+    {
+      "word": "Five",
+      "start": 263.32,
+      "end": 263.76
+    },
+    {
+      "word": "minutes",
+      "start": 263.76,
+      "end": 263.98
+    },
+    {
+      "word": "later,",
+      "start": 263.98,
+      "end": 264.32
+    },
+    {
+      "word": "at",
+      "start": 264.64,
+      "end": 264.8
+    },
+    {
+      "word": "7",
+      "start": 264.8,
+      "end": 265.08
+    },
+    {
+      "word": ".28",
+      "start": 265.08,
+      "end": 265.62
+    },
+    {
+      "word": "AM,",
+      "start": 265.62,
+      "end": 266.04
+    },
+    {
+      "word": "the",
+      "start": 266.6,
+      "end": 266.66
+    },
+    {
+      "word": "mooring",
+      "start": 266.66,
+      "end": 267.06
+    },
+    {
+      "word": "lines",
+      "start": 267.06,
+      "end": 267.26
+    },
+    {
+      "word": "snapped",
+      "start": 267.26,
+      "end": 267.74
+    },
+    {
+      "word": "like",
+      "start": 267.74,
+      "end": 268.18
+    },
+    {
+      "word": "pistol",
+      "start": 268.18,
+      "end": 268.46
+    },
+    {
+      "word": "shots,",
+      "start": 268.46,
+      "end": 268.9
+    },
+    {
+      "word": "and",
+      "start": 269.46,
+      "end": 269.68
+    },
+    {
+      "word": "the",
+      "start": 269.68,
+      "end": 269.8
+    },
+    {
+      "word": "Eastland",
+      "start": 269.8,
+      "end": 270.24
+    },
+    {
+      "word": "rolled",
+      "start": 270.24,
+      "end": 270.48
+    },
+    {
+      "word": "completely",
+      "start": 270.48,
+      "end": 271.22
+    },
+    {
+      "word": "onto",
+      "start": 271.22,
+      "end": 271.62
+    },
+    {
+      "word": "her",
+      "start": 271.62,
+      "end": 271.88
+    },
+    {
+      "word": "port",
+      "start": 271.88,
+      "end": 272.06
+    },
+    {
+      "word": "side,",
+      "start": 272.06,
+      "end": 272.54
+    },
+    {
+      "word": "coming",
+      "start": 273.04,
+      "end": 273.34
+    },
+    {
+      "word": "to",
+      "start": 273.34,
+      "end": 273.5
+    },
+    {
+      "word": "rest",
+      "start": 273.5,
+      "end": 273.74
+    },
+    {
+      "word": "on",
+      "start": 273.74,
+      "end": 274.02
+    },
+    {
+      "word": "the",
+      "start": 274.02,
+      "end": 274.1
+    },
+    {
+      "word": "muddy",
+      "start": 274.1,
+      "end": 274.36
+    },
+    {
+      "word": "riverbed",
+      "start": 274.36,
+      "end": 274.96
+    },
+    {
+      "word": "just",
+      "start": 274.96,
+      "end": 275.26
+    },
+    {
+      "word": "20",
+      "start": 275.26,
+      "end": 275.68
+    },
+    {
+      "word": "feet",
+      "start": 275.68,
+      "end": 276.04
+    },
+    {
+      "word": "from",
+      "start": 276.04,
+      "end": 276.3
+    },
+    {
+      "word": "dry",
+      "start": 276.3,
+      "end": 276.5
+    },
+    {
+      "word": "land.",
+      "start": 276.5,
+      "end": 276.98
+    },
+    {
+      "word": "Hundreds",
+      "start": 277.96,
+      "end": 278.5
+    },
+    {
+      "word": "were",
+      "start": 278.5,
+      "end": 278.76
+    },
+    {
+      "word": "flung",
+      "start": 278.76,
+      "end": 279.06
+    },
+    {
+      "word": "into",
+      "start": 279.06,
+      "end": 279.42
+    },
+    {
+      "word": "the",
+      "start": 279.42,
+      "end": 279.56
+    },
+    {
+      "word": "narrow",
+      "start": 279.56,
+      "end": 279.78
+    },
+    {
+      "word": "river.",
+      "start": 279.78,
+      "end": 280.24
+    },
+    {
+      "word": "Hundreds",
+      "start": 280.82,
+      "end": 281.08
+    },
+    {
+      "word": "more",
+      "start": 281.08,
+      "end": 281.36
+    },
+    {
+      "word": "were",
+      "start": 281.36,
+      "end": 281.64
+    },
+    {
+      "word": "trapped",
+      "start": 281.64,
+      "end": 281.92
+    },
+    {
+      "word": "underwater",
+      "start": 281.92,
+      "end": 282.3
+    },
+    {
+      "word": "inside",
+      "start": 282.3,
+      "end": 283.02
+    },
+    {
+      "word": "dark",
+      "start": 283.02,
+      "end": 283.48
+    },
+    {
+      "word": "steel",
+      "start": 283.48,
+      "end": 283.9
+    },
+    {
+      "word": "decks,",
+      "start": 283.9,
+      "end": 284.34
+    },
+    {
+      "word": "while",
+      "start": 284.84,
+      "end": 285.1
+    },
+    {
+      "word": "frantic",
+      "start": 285.1,
+      "end": 285.56
+    },
+    {
+      "word": "bystanders",
+      "start": 285.56,
+      "end": 285.84
+    },
+    {
+      "word": "threw",
+      "start": 285.84,
+      "end": 286.6
+    },
+    {
+      "word": "ladders,",
+      "start": 286.6,
+      "end": 287.1
+    },
+    {
+      "word": "crates,",
+      "start": 287.48,
+      "end": 287.68
+    },
+    {
+      "word": "and",
+      "start": 287.68,
+      "end": 288.12
+    },
+    {
+      "word": "wooden",
+      "start": 288.12,
+      "end": 288.36
+    },
+    {
+      "word": "planks",
+      "start": 288.36,
+      "end": 289.0
+    },
+    {
+      "word": "from",
+      "start": 289.0,
+      "end": 289.12
+    },
+    {
+      "word": "the",
+      "start": 289.12,
+      "end": 289.24
+    },
+    {
+      "word": "Clark",
+      "start": 289.24,
+      "end": 289.44
+    },
+    {
+      "word": "Street",
+      "start": 289.44,
+      "end": 289.82
+    },
+    {
+      "word": "Bridge",
+      "start": 289.82,
+      "end": 290.2
+    },
+    {
+      "word": "just",
+      "start": 290.2,
+      "end": 290.66
+    },
+    {
+      "word": "yards",
+      "start": 290.66,
+      "end": 290.9
+    },
+    {
+      "word": "away.",
+      "start": 290.9,
+      "end": 291.42
+    },
+    {
+      "word": "Downtown",
+      "start": 294.42,
+      "end": 295.14
+    },
+    {
+      "word": "Chicago",
+      "start": 295.14,
+      "end": 295.72
+    },
+    {
+      "word": "transformed",
+      "start": 295.72,
+      "end": 296.2
+    },
+    {
+      "word": "into",
+      "start": 296.2,
+      "end": 296.9
+    },
+    {
+      "word": "a",
+      "start": 296.9,
+      "end": 297.0
+    },
+    {
+      "word": "nightmare",
+      "start": 297.0,
+      "end": 297.38
+    },
+    {
+      "word": "in",
+      "start": 297.38,
+      "end": 297.72
+    },
+    {
+      "word": "broad",
+      "start": 297.72,
+      "end": 298.0
+    },
+    {
+      "word": "daylight.",
+      "start": 298.0,
+      "end": 298.5
+    },
+    {
+      "word": "Welder",
+      "start": 299.34,
+      "end": 299.7
+    },
+    {
+      "word": "crews",
+      "start": 299.7,
+      "end": 299.94
+    },
+    {
+      "word": "raced",
+      "start": 299.94,
+      "end": 300.38
+    },
+    {
+      "word": "onto",
+      "start": 300.38,
+      "end": 300.72
+    },
+    {
+      "word": "the",
+      "start": 300.72,
+      "end": 300.94
+    },
+    {
+      "word": "upturned",
+      "start": 300.94,
+      "end": 301.38
+    },
+    {
+      "word": "steel",
+      "start": 301.38,
+      "end": 301.74
+    },
+    {
+      "word": "hull",
+      "start": 301.74,
+      "end": 302.08
+    },
+    {
+      "word": "with",
+      "start": 302.08,
+      "end": 302.34
+    },
+    {
+      "word": "acetylene",
+      "start": 302.34,
+      "end": 302.82
+    },
+    {
+      "word": "torches,",
+      "start": 302.82,
+      "end": 303.12
+    },
+    {
+      "word": "cutting",
+      "start": 303.76,
+      "end": 304.08
+    },
+    {
+      "word": "jagged",
+      "start": 304.08,
+      "end": 304.62
+    },
+    {
+      "word": "rescue",
+      "start": 304.62,
+      "end": 304.96
+    },
+    {
+      "word": "holes",
+      "start": 304.96,
+      "end": 305.3
+    },
+    {
+      "word": "while",
+      "start": 305.3,
+      "end": 305.66
+    },
+    {
+      "word": "tugboats",
+      "start": 305.66,
+      "end": 306.2
+    },
+    {
+      "word": "pulled",
+      "start": 306.2,
+      "end": 306.54
+    },
+    {
+      "word": "survivors",
+      "start": 306.54,
+      "end": 306.88
+    },
+    {
+      "word": "from",
+      "start": 306.88,
+      "end": 307.42
+    },
+    {
+      "word": "the",
+      "start": 307.42,
+      "end": 307.52
+    },
+    {
+      "word": "river.",
+      "start": 307.52,
+      "end": 307.74
+    },
+    {
+      "word": "Across",
+      "start": 308.76,
+      "end": 309.12
+    },
+    {
+      "word": "the",
+      "start": 309.12,
+      "end": 309.44
+    },
+    {
+      "word": "street,",
+      "start": 309.44,
+      "end": 309.76
+    },
+    {
+      "word": "the",
+      "start": 310.12,
+      "end": 310.3
+    },
+    {
+      "word": "second",
+      "start": 310.3,
+      "end": 310.62
+    },
+    {
+      "word": "regiment",
+      "start": 310.62,
+      "end": 310.94
+    },
+    {
+      "word": "armory",
+      "start": 310.94,
+      "end": 317.66
+    },
+    {
+      "word": "became",
+      "start": 317.66,
+      "end": 317.66
+    },
+    {
+      "word": "a",
+      "start": 317.66,
+      "end": 317.66
+    },
+    {
+      "word": "more",
+      "start": 317.66,
+      "end": 318.08
+    },
+    {
+      "word": "passengers",
+      "start": 318.08,
+      "end": 318.56
+    },
+    {
+      "word": "lost",
+      "start": 318.56,
+      "end": 318.96
+    },
+    {
+      "word": "than",
+      "start": 318.96,
+      "end": 319.3
+    },
+    {
+      "word": "on",
+      "start": 319.3,
+      "end": 319.38
+    },
+    {
+      "word": "the",
+      "start": 319.38,
+      "end": 319.48
+    },
+    {
+      "word": "Titanic,",
+      "start": 319.48,
+      "end": 319.74
+    },
+    {
+      "word": "including",
+      "start": 320.54,
+      "end": 320.88
+    },
+    {
+      "word": "22",
+      "start": 320.88,
+      "end": 321.46
+    },
+    {
+      "word": "entire",
+      "start": 321.46,
+      "end": 322.1
+    },
+    {
+      "word": "families",
+      "start": 322.1,
+      "end": 322.88
+    },
+    {
+      "word": "erased",
+      "start": 322.88,
+      "end": 323.18
+    },
+    {
+      "word": "without",
+      "start": 323.18,
+      "end": 323.8
+    },
+    {
+      "word": "a",
+      "start": 323.8,
+      "end": 323.98
+    },
+    {
+      "word": "single",
+      "start": 323.98,
+      "end": 324.24
+    },
+    {
+      "word": "survivor.",
+      "start": 324.24,
+      "end": 324.88
+    },
+    {
+      "word": "70",
+      "start": 325.78,
+      "end": 326.16
+    },
+    {
+      "word": "%",
+      "start": 326.16,
+      "end": 326.48
+    },
+    {
+      "word": "of",
+      "start": 326.48,
+      "end": 326.76
+    },
+    {
+      "word": "the",
+      "start": 326.76,
+      "end": 326.86
+    },
+    {
+      "word": "dead",
+      "start": 326.86,
+      "end": 327.12
+    },
+    {
+      "word": "were",
+      "start": 327.12,
+      "end": 327.38
+    },
+    {
+      "word": "under",
+      "start": 327.38,
+      "end": 327.62
+    },
+    {
+      "word": "25",
+      "start": 327.62,
+      "end": 328.1
+    },
+    {
+      "word": "years",
+      "start": 328.1,
+      "end": 328.6
+    },
+    {
+      "word": "old.",
+      "start": 328.6,
+      "end": 328.9
+    },
+    {
+      "word": "Outraged",
+      "start": 329.72,
+      "end": 330.14
+    },
+    {
+      "word": "Chicagoans",
+      "start": 330.14,
+      "end": 331.0
+    },
+    {
+      "word": "demanded",
+      "start": 331.0,
+      "end": 331.3
+    },
+    {
+      "word": "swift",
+      "start": 331.3,
+      "end": 331.88
+    },
+    {
+      "word": "justice.",
+      "start": 331.88,
+      "end": 332.44
+    },
+    {
+      "word": "Federal",
+      "start": 333.34,
+      "end": 333.56
+    },
+    {
+      "word": "prosecutors",
+      "start": 333.56,
+      "end": 334.24
+    },
+    {
+      "word": "indicted",
+      "start": 334.24,
+      "end": 334.64
+    },
+    {
+      "word": "Captain",
+      "start": 334.64,
+      "end": 335.24
+    },
+    {
+      "word": "Harry",
+      "start": 335.24,
+      "end": 335.64
+    },
+    {
+      "word": "Pederson,",
+      "start": 335.64,
+      "end": 336.18
+    },
+    {
+      "word": "Chief",
+      "start": 336.72,
+      "end": 336.94
+    },
+    {
+      "word": "Engineer",
+      "start": 336.94,
+      "end": 337.38
+    },
+    {
+      "word": "Joseph",
+      "start": 337.38,
+      "end": 337.9
+    },
+    {
+      "word": "Erickson,",
+      "start": 337.9,
+      "end": 338.5
+    },
+    {
+      "word": "and",
+      "start": 339.1,
+      "end": 339.12
+    },
+    {
+      "word": "four",
+      "start": 339.12,
+      "end": 339.42
+    },
+    {
+      "word": "company",
+      "start": 339.42,
+      "end": 339.86
+    },
+    {
+      "word": "executives",
+      "start": 339.86,
+      "end": 340.36
+    },
+    {
+      "word": "for",
+      "start": 340.36,
+      "end": 340.84
+    },
+    {
+      "word": "criminal",
+      "start": 340.84,
+      "end": 341.2
+    },
+    {
+      "word": "negligence.",
+      "start": 341.2,
+      "end": 341.66
+    },
+    {
+      "word": "Yet",
+      "start": 342.72,
+      "end": 342.96
+    },
+    {
+      "word": "over",
+      "start": 342.96,
+      "end": 343.2
+    },
+    {
+      "word": "two",
+      "start": 343.2,
+      "end": 343.48
+    },
+    {
+      "word": "decades",
+      "start": 343.48,
+      "end": 343.88
+    },
+    {
+      "word": "of",
+      "start": 343.88,
+      "end": 344.14
+    },
+    {
+      "word": "legal",
+      "start": 344.14,
+      "end": 344.32
+    },
+    {
+      "word": "battles,",
+      "start": 344.32,
+      "end": 344.8
+    },
+    {
+      "word": "with",
+      "start": 344.8,
+      "end": 345.46
+    },
+    {
+      "word": "famed",
+      "start": 345.46,
+      "end": 345.8
+    },
+    {
+      "word": "attorney",
+      "start": 345.8,
+      "end": 346.12
+    },
+    {
+      "word": "Clarence",
+      "start": 346.12,
+      "end": 346.54
+    },
+    {
+      "word": "Darrow",
+      "start": 346.54,
+      "end": 347.16
+    },
+    {
+      "word": "defending",
+      "start": 347.16,
+      "end": 347.62
+    },
+    {
+      "word": "key",
+      "start": 347.62,
+      "end": 347.98
+    },
+    {
+      "word": "figures,",
+      "start": 347.98,
+      "end": 348.44
+    },
+    {
+      "word": "the",
+      "start": 349.12,
+      "end": 349.2
+    },
+    {
+      "word": "charges",
+      "start": 349.2,
+      "end": 349.52
+    },
+    {
+      "word": "collapsed",
+      "start": 349.52,
+      "end": 349.88
+    },
+    {
+      "word": "one",
+      "start": 349.88,
+      "end": 350.58
+    },
+    {
+      "word": "by",
+      "start": 350.58,
+      "end": 350.86
+    },
+    {
+      "word": "one.",
+      "start": 350.86,
+      "end": 351.16
+    },
+    {
+      "word": "In",
+      "start": 351.9,
+      "end": 352.06
+    },
+    {
+      "word": "1935,",
+      "start": 352.06,
+      "end": 352.62
+    },
+    {
+      "word": "20",
+      "start": 353.52,
+      "end": 353.92
+    },
+    {
+      "word": "years",
+      "start": 353.92,
+      "end": 354.3
+    },
+    {
+      "word": "after",
+      "start": 354.3,
+      "end": 354.62
+    },
+    {
+      "word": "the",
+      "start": 354.62,
+      "end": 354.8
+    },
+    {
+      "word": "disaster,",
+      "start": 354.8,
+      "end": 355.18
+    },
+    {
+      "word": "a",
+      "start": 355.94,
+      "end": 355.98
+    },
+    {
+      "word": "federal",
+      "start": 355.98,
+      "end": 356.26
+    },
+    {
+      "word": "appeals",
+      "start": 356.26,
+      "end": 356.64
+    },
+    {
+      "word": "court",
+      "start": 356.64,
+      "end": 357.14
+    },
+    {
+      "word": "finally",
+      "start": 357.14,
+      "end": 357.62
+    },
+    {
+      "word": "cleared",
+      "start": 357.62,
+      "end": 358.14
+    },
+    {
+      "word": "the",
+      "start": 358.14,
+      "end": 358.34
+    },
+    {
+      "word": "ship's",
+      "start": 358.34,
+      "end": 358.68
+    },
+    {
+      "word": "owners.",
+      "start": 358.68,
+      "end": 358.86
+    },
+    {
+      "word": "Ruling",
+      "start": 359.72,
+      "end": 360.02
+    },
+    {
+      "word": "the",
+      "start": 360.02,
+      "end": 360.22
+    },
+    {
+      "word": "catastrophe",
+      "start": 360.22,
+      "end": 360.58
+    },
+    {
+      "word": "had",
+      "start": 360.58,
+      "end": 361.1
+    },
+    {
+      "word": "been",
+      "start": 361.1,
+      "end": 361.24
+    },
+    {
+      "word": "triggered",
+      "start": 361.24,
+      "end": 361.52
+    },
+    {
+      "word": "by",
+      "start": 361.52,
+      "end": 361.9
+    },
+    {
+      "word": "an",
+      "start": 361.9,
+      "end": 362.02
+    },
+    {
+      "word": "operational",
+      "start": 362.02,
+      "end": 362.5
+    },
+    {
+      "word": "mistake",
+      "start": 362.5,
+      "end": 363.22
+    },
+    {
+      "word": "in",
+      "start": 363.22,
+      "end": 363.46
+    },
+    {
+      "word": "ballast",
+      "start": 363.46,
+      "end": 363.94
+    },
+    {
+      "word": "handling,",
+      "start": 363.94,
+      "end": 364.18
+    },
+    {
+      "word": "rather",
+      "start": 364.76,
+      "end": 365.08
+    },
+    {
+      "word": "than",
+      "start": 365.08,
+      "end": 365.42
+    },
+    {
+      "word": "corporate",
+      "start": 365.42,
+      "end": 365.76
+    },
+    {
+      "word": "fraud.",
+      "start": 365.76,
+      "end": 366.16
+    },
+    {
+      "word": "Not",
+      "start": 366.94,
+      "end": 367.12
+    },
+    {
+      "word": "a",
+      "start": 367.12,
+      "end": 367.22
+    },
+    {
+      "word": "single",
+      "start": 367.22,
+      "end": 367.48
+    },
+    {
+      "word": "executive,",
+      "start": 367.48,
+      "end": 368.18
+    },
+    {
+      "word": "inspector",
+      "start": 368.54,
+      "end": 368.76
+    },
+    {
+      "word": "or",
+      "start": 368.76,
+      "end": 369.32
+    },
+    {
+      "word": "officer",
+      "start": 369.32,
+      "end": 369.76
+    },
+    {
+      "word": "ever",
+      "start": 369.76,
+      "end": 370.14
+    },
+    {
+      "word": "spent",
+      "start": 370.14,
+      "end": 370.54
+    },
+    {
+      "word": "one",
+      "start": 370.54,
+      "end": 370.86
+    },
+    {
+      "word": "day",
+      "start": 370.86,
+      "end": 371.2
+    },
+    {
+      "word": "in",
+      "start": 371.2,
+      "end": 371.36
+    },
+    {
+      "word": "prison,",
+      "start": 371.36,
+      "end": 371.7
+    },
+    {
+      "word": "and",
+      "start": 372.15,
+      "end": 372.5
+    },
+    {
+      "word": "victim",
+      "start": 372.5,
+      "end": 372.72
+    },
+    {
+      "word": "families",
+      "start": 372.72,
+      "end": 373.32
+    },
+    {
+      "word": "never",
+      "start": 373.32,
+      "end": 373.68
+    },
+    {
+      "word": "received",
+      "start": 373.68,
+      "end": 374.16
+    },
+    {
+      "word": "court",
+      "start": 374.16,
+      "end": 374.6
+    },
+    {
+      "word": "-ordered",
+      "start": 374.6,
+      "end": 374.92
+    },
+    {
+      "word": "damages",
+      "start": 374.92,
+      "end": 375.32
+    },
+    {
+      "word": "from",
+      "start": 375.32,
+      "end": 375.72
+    },
+    {
+      "word": "the",
+      "start": 375.72,
+      "end": 375.84
+    },
+    {
+      "word": "shipping",
+      "start": 375.84,
+      "end": 376.0
+    },
+    {
+      "word": "company.",
+      "start": 376.0,
+      "end": 376.44
+    },
+    {
+      "word": "Even",
+      "start": 377.1,
+      "end": 377.36
+    },
+    {
+      "word": "more",
+      "start": 377.36,
+      "end": 377.6
+    },
+    {
+      "word": "startling,",
+      "start": 377.6,
+      "end": 377.92
+    },
+    {
+      "word": "just",
+      "start": 378.58,
+      "end": 378.86
+    },
+    {
+      "word": "weeks",
+      "start": 378.86,
+      "end": 379.16
+    },
+    {
+      "word": "after",
+      "start": 379.16,
+      "end": 379.5
+    },
+    {
+      "word": "the",
+      "start": 379.5,
+      "end": 379.72
+    },
+    {
+      "word": "disaster,",
+      "start": 379.72,
+      "end": 380.06
+    },
+    {
+      "word": "salvage",
+      "start": 380.8,
+      "end": 381.14
+    },
+    {
+      "word": "crews",
+      "start": 381.14,
+      "end": 381.5
+    },
+    {
+      "word": "raised",
+      "start": 381.5,
+      "end": 381.92
+    },
+    {
+      "word": "the",
+      "start": 381.92,
+      "end": 382.28
+    },
+    {
+      "word": "Eastland,",
+      "start": 382.28,
+      "end": 382.72
+    },
+    {
+      "word": "sold",
+      "start": 383.24,
+      "end": 383.52
+    },
+    {
+      "word": "her",
+      "start": 383.52,
+      "end": 383.76
+    },
+    {
+      "word": "to",
+      "start": 383.76,
+      "end": 383.9
+    },
+    {
+      "word": "the",
+      "start": 383.9,
+      "end": 384.02
+    },
+    {
+      "word": "United",
+      "start": 384.02,
+      "end": 384.28
+    },
+    {
+      "word": "States",
+      "start": 384.28,
+      "end": 384.62
+    },
+    {
+      "word": "Navy,",
+      "start": 384.62,
+      "end": 384.96
+    },
+    {
+      "word": "and",
+      "start": 385.54,
+      "end": 385.72
+    },
+    {
+      "word": "refitted",
+      "start": 385.72,
+      "end": 386.28
+    },
+    {
+      "word": "her",
+      "start": 386.28,
+      "end": 386.5
+    },
+    {
+      "word": "into",
+      "start": 386.5,
+      "end": 386.74
+    },
+    {
+      "word": "a",
+      "start": 386.74,
+      "end": 386.88
+    },
+    {
+      "word": "gunboat",
+      "start": 386.88,
+      "end": 387.44
+    },
+    {
+      "word": "renamed",
+      "start": 387.44,
+      "end": 388.12
+    },
+    {
+      "word": "the",
+      "start": 388.12,
+      "end": 388.62
+    },
+    {
+      "word": "USS",
+      "start": 388.62,
+      "end": 389.12
+    },
+    {
+      "word": "Wilmet,",
+      "start": 389.12,
+      "end": 389.94
+    },
+    {
+      "word": "which",
+      "start": 390.26,
+      "end": 390.64
+    },
+    {
+      "word": "trained",
+      "start": 390.64,
+      "end": 390.98
+    },
+    {
+      "word": "American",
+      "start": 390.98,
+      "end": 391.5
+    },
+    {
+      "word": "sailors",
+      "start": 391.5,
+      "end": 391.86
+    },
+    {
+      "word": "on",
+      "start": 391.86,
+      "end": 392.22
+    },
+    {
+      "word": "Lake",
+      "start": 392.22,
+      "end": 392.4
+    },
+    {
+      "word": "Michigan",
+      "start": 392.4,
+      "end": 392.88
+    },
+    {
+      "word": "through",
+      "start": 392.88,
+      "end": 393.2
+    },
+    {
+      "word": "both",
+      "start": 393.2,
+      "end": 393.48
+    },
+    {
+      "word": "world",
+      "start": 393.48,
+      "end": 393.76
+    },
+    {
+      "word": "wars",
+      "start": 393.76,
+      "end": 394.3
+    },
+    {
+      "word": "until",
+      "start": 394.3,
+      "end": 394.96
+    },
+    {
+      "word": "she",
+      "start": 394.96,
+      "end": 395.26
+    },
+    {
+      "word": "was",
+      "start": 395.26,
+      "end": 395.38
+    },
+    {
+      "word": "scrapped",
+      "start": 395.38,
+      "end": 395.66
+    },
+    {
+      "word": "in",
+      "start": 395.66,
+      "end": 396.06
+    },
+    {
+      "word": "1946.",
+      "start": 396.06,
+      "end": 396.62
+    },
+    {
+      "word": "How",
+      "start": 400.0,
+      "end": 400.66
+    },
+    {
+      "word": "could",
+      "start": 400.66,
+      "end": 400.86
+    },
+    {
+      "word": "a",
+      "start": 400.86,
+      "end": 400.94
+    },
+    {
+      "word": "tragedy",
+      "start": 400.94,
+      "end": 401.32
+    },
+    {
+      "word": "that",
+      "start": 401.32,
+      "end": 401.64
+    },
+    {
+      "word": "killed",
+      "start": 401.64,
+      "end": 401.84
+    },
+    {
+      "word": "844",
+      "start": 401.84,
+      "end": 402.82
+    },
+    {
+      "word": "Americans",
+      "start": 402.82,
+      "end": 403.5
+    },
+    {
+      "word": "in",
+      "start": 403.5,
+      "end": 403.82
+    },
+    {
+      "word": "the",
+      "start": 403.82,
+      "end": 403.9
+    },
+    {
+      "word": "heart",
+      "start": 403.9,
+      "end": 404.14
+    },
+    {
+      "word": "of",
+      "start": 404.14,
+      "end": 404.24
+    },
+    {
+      "word": "Chicago",
+      "start": 404.24,
+      "end": 404.54
+    },
+    {
+      "word": "fade",
+      "start": 405.13,
+      "end": 405.46
+    },
+    {
+      "word": "almost",
+      "start": 405.46,
+      "end": 405.96
+    },
+    {
+      "word": "completely",
+      "start": 405.96,
+      "end": 406.54
+    },
+    {
+      "word": "out",
+      "start": 406.54,
+      "end": 406.92
+    },
+    {
+      "word": "of",
+      "start": 406.92,
+      "end": 407.0
+    },
+    {
+      "word": "national",
+      "start": 407.0,
+      "end": 407.22
+    },
+    {
+      "word": "memory?",
+      "start": 407.22,
+      "end": 407.84
+    },
+    {
+      "word": "Historians",
+      "start": 408.76,
+      "end": 409.28
+    },
+    {
+      "word": "point",
+      "start": 409.28,
+      "end": 409.58
+    },
+    {
+      "word": "to",
+      "start": 409.58,
+      "end": 409.84
+    },
+    {
+      "word": "three",
+      "start": 409.84,
+      "end": 410.2
+    },
+    {
+      "word": "stark",
+      "start": 410.2,
+      "end": 410.56
+    },
+    {
+      "word": "reasons.",
+      "start": 410.56,
+      "end": 411.04
+    },
+    {
+      "word": "First,",
+      "start": 412.24,
+      "end": 412.54
+    },
+    {
+      "word": "World",
+      "start": 413.26,
+      "end": 413.34
+    },
+    {
+      "word": "War",
+      "start": 413.34,
+      "end": 413.64
+    },
+    {
+      "word": "I",
+      "start": 413.64,
+      "end": 414.08
+    },
+    {
+      "word": "was",
+      "start": 414.08,
+      "end": 414.22
+    },
+    {
+      "word": "raging",
+      "start": 414.22,
+      "end": 414.6
+    },
+    {
+      "word": "in",
+      "start": 414.6,
+      "end": 414.9
+    },
+    {
+      "word": "Europe.",
+      "start": 414.9,
+      "end": 415.14
+    },
+    {
+      "word": "The",
+      "start": 415.94,
+      "end": 415.98
+    },
+    {
+      "word": "Lusitania",
+      "start": 415.98,
+      "end": 416.52
+    },
+    {
+      "word": "had",
+      "start": 416.52,
+      "end": 416.84
+    },
+    {
+      "word": "been",
+      "start": 416.84,
+      "end": 416.98
+    },
+    {
+      "word": "torpedoed",
+      "start": 416.98,
+      "end": 417.68
+    },
+    {
+      "word": "just",
+      "start": 417.68,
+      "end": 417.84
+    },
+    {
+      "word": "10",
+      "start": 417.84,
+      "end": 418.18
+    },
+    {
+      "word": "weeks",
+      "start": 418.18,
+      "end": 418.42
+    },
+    {
+      "word": "earlier,",
+      "start": 418.42,
+      "end": 418.84
+    },
+    {
+      "word": "and",
+      "start": 419.6,
+      "end": 419.64
+    },
+    {
+      "word": "wartime",
+      "start": 419.64,
+      "end": 419.9
+    },
+    {
+      "word": "headlines",
+      "start": 419.9,
+      "end": 420.58
+    },
+    {
+      "word": "quickly",
+      "start": 420.58,
+      "end": 420.98
+    },
+    {
+      "word": "pushed",
+      "start": 420.98,
+      "end": 421.46
+    },
+    {
+      "word": "a",
+      "start": 421.46,
+      "end": 421.64
+    },
+    {
+      "word": "domestic",
+      "start": 421.64,
+      "end": 421.9
+    },
+    {
+      "word": "river",
+      "start": 421.9,
+      "end": 422.32
+    },
+    {
+      "word": "disaster",
+      "start": 422.32,
+      "end": 422.76
+    },
+    {
+      "word": "off",
+      "start": 422.76,
+      "end": 423.34
+    },
+    {
+      "word": "the",
+      "start": 423.34,
+      "end": 423.54
+    },
+    {
+      "word": "front",
+      "start": 423.54,
+      "end": 423.76
+    },
+    {
+      "word": "pages.",
+      "start": 423.76,
+      "end": 424.02
+    },
+    {
+      "word": "Second,",
+      "start": 424.82,
+      "end": 425.4
+    },
+    {
+      "word": "unlike",
+      "start": 425.98,
+      "end": 426.52
+    },
+    {
+      "word": "the",
+      "start": 426.52,
+      "end": 426.7
+    },
+    {
+      "word": "Titanic,",
+      "start": 426.7,
+      "end": 426.96
+    },
+    {
+      "word": "the",
+      "start": 427.74,
+      "end": 427.84
+    },
+    {
+      "word": "Eastland",
+      "start": 427.84,
+      "end": 428.3
+    },
+    {
+      "word": "carried",
+      "start": 428.3,
+      "end": 428.58
+    },
+    {
+      "word": "no",
+      "start": 428.58,
+      "end": 429.04
+    },
+    {
+      "word": "millionaires",
+      "start": 429.04,
+      "end": 429.48
+    },
+    {
+      "word": "or",
+      "start": 429.48,
+      "end": 429.92
+    },
+    {
+      "word": "famous",
+      "start": 429.92,
+      "end": 430.24
+    },
+    {
+      "word": "celebrities.",
+      "start": 430.24,
+      "end": 430.6
+    },
+    {
+      "word": "Her",
+      "start": 431.66,
+      "end": 431.78
+    },
+    {
+      "word": "victims",
+      "start": 431.78,
+      "end": 432.1
+    },
+    {
+      "word": "were",
+      "start": 432.1,
+      "end": 432.48
+    },
+    {
+      "word": "young,",
+      "start": 432.48,
+      "end": 432.76
+    },
+    {
+      "word": "immigrant",
+      "start": 432.82,
+      "end": 433.28
+    },
+    {
+      "word": "factory",
+      "start": 433.28,
+      "end": 433.68
+    },
+    {
+      "word": "workers,",
+      "start": 433.68,
+      "end": 434.14
+    },
+    {
+      "word": "whose",
+      "start": 434.78,
+      "end": 434.9
+    },
+    {
+      "word": "grieving",
+      "start": 434.9,
+      "end": 435.16
+    },
+    {
+      "word": "families",
+      "start": 435.16,
+      "end": 435.84
+    },
+    {
+      "word": "rarely",
+      "start": 435.84,
+      "end": 436.22
+    },
+    {
+      "word": "controlled",
+      "start": 436.22,
+      "end": 436.88
+    },
+    {
+      "word": "newspapers",
+      "start": 436.88,
+      "end": 437.24
+    },
+    {
+      "word": "or",
+      "start": 437.24,
+      "end": 437.9
+    },
+    {
+      "word": "history",
+      "start": 437.9,
+      "end": 438.12
+    },
+    {
+      "word": "books.",
+      "start": 438.12,
+      "end": 438.54
+    },
+    {
+      "word": "And",
+      "start": 439.82,
+      "end": 439.9
+    },
+    {
+      "word": "third,",
+      "start": 439.9,
+      "end": 440.16
+    },
+    {
+      "word": "a",
+      "start": 440.8,
+      "end": 440.88
+    },
+    {
+      "word": "reeling",
+      "start": 440.88,
+      "end": 441.12
+    },
+    {
+      "word": "Chicago",
+      "start": 441.12,
+      "end": 441.48
+    },
+    {
+      "word": "quickly",
+      "start": 441.48,
+      "end": 442.18
+    },
+    {
+      "word": "moved",
+      "start": 442.18,
+      "end": 442.64
+    },
+    {
+      "word": "to",
+      "start": 442.64,
+      "end": 442.86
+    },
+    {
+      "word": "bury",
+      "start": 442.86,
+      "end": 443.12
+    },
+    {
+      "word": "the",
+      "start": 443.12,
+      "end": 443.4
+    },
+    {
+      "word": "painful",
+      "start": 443.4,
+      "end": 443.74
+    },
+    {
+      "word": "memory",
+      "start": 443.74,
+      "end": 444.18
+    },
+    {
+      "word": "of",
+      "start": 444.18,
+      "end": 444.4
+    },
+    {
+      "word": "its",
+      "start": 444.4,
+      "end": 444.54
+    },
+    {
+      "word": "own",
+      "start": 444.54,
+      "end": 444.78
+    },
+    {
+      "word": "riverfront",
+      "start": 444.78,
+      "end": 445.42
+    },
+    {
+      "word": "catastrophe.",
+      "start": 445.42,
+      "end": 445.9
+    },
+    {
+      "word": "Yet",
+      "start": 447.22,
+      "end": 447.52
+    },
+    {
+      "word": "the",
+      "start": 447.52,
+      "end": 447.66
+    },
+    {
+      "word": "Eastland",
+      "start": 447.66,
+      "end": 448.1
+    },
+    {
+      "word": "forced",
+      "start": 448.1,
+      "end": 448.46
+    },
+    {
+      "word": "lasting",
+      "start": 448.46,
+      "end": 449.2
+    },
+    {
+      "word": "change.",
+      "start": 449.2,
+      "end": 449.66
+    },
+    {
+      "word": "Naval",
+      "start": 450.58,
+      "end": 450.84
+    },
+    {
+      "word": "architects",
+      "start": 450.84,
+      "end": 451.24
+    },
+    {
+      "word": "tightened",
+      "start": 451.24,
+      "end": 451.8
+    },
+    {
+      "word": "stability",
+      "start": 451.8,
+      "end": 452.24
+    },
+    {
+      "word": "testing",
+      "start": 452.24,
+      "end": 452.8
+    },
+    {
+      "word": "requirements",
+      "start": 452.8,
+      "end": 453.3
+    },
+    {
+      "word": "for",
+      "start": 453.3,
+      "end": 453.68
+    },
+    {
+      "word": "passenger",
+      "start": 453.68,
+      "end": 454.08
+    },
+    {
+      "word": "vessels",
+      "start": 454.08,
+      "end": 454.44
+    },
+    {
+      "word": "nationwide,",
+      "start": 454.44,
+      "end": 454.82
+    },
+    {
+      "word": "so",
+      "start": 456.04,
+      "end": 456.12
+    },
+    {
+      "word": "safety",
+      "start": 456.12,
+      "end": 456.52
+    },
+    {
+      "word": "gear",
+      "start": 456.52,
+      "end": 456.86
+    },
+    {
+      "word": "could",
+      "start": 456.86,
+      "end": 457.06
+    },
+    {
+      "word": "never",
+      "start": 457.06,
+      "end": 457.4
+    },
+    {
+      "word": "again",
+      "start": 457.4,
+      "end": 457.78
+    },
+    {
+      "word": "tip",
+      "start": 457.78,
+      "end": 458.2
+    },
+    {
+      "word": "a",
+      "start": 458.2,
+      "end": 458.36
+    },
+    {
+      "word": "ship",
+      "start": 458.36,
+      "end": 458.6
+    },
+    {
+      "word": "upside",
+      "start": 458.6,
+      "end": 458.88
+    },
+    {
+      "word": "down.",
+      "start": 458.88,
+      "end": 459.66
+    },
+    {
+      "word": "Today,",
+      "start": 460.4,
+      "end": 460.86
+    },
+    {
+      "word": "millions",
+      "start": 461.34,
+      "end": 461.84
+    },
+    {
+      "word": "of",
+      "start": 461.84,
+      "end": 462.06
+    },
+    {
+      "word": "tourists",
+      "start": 462.06,
+      "end": 462.56
+    },
+    {
+      "word": "stroll",
+      "start": 462.56,
+      "end": 463.04
+    },
+    {
+      "word": "past",
+      "start": 463.04,
+      "end": 463.48
+    },
+    {
+      "word": "the",
+      "start": 463.48,
+      "end": 463.72
+    },
+    {
+      "word": "exact",
+      "start": 463.72,
+      "end": 463.88
+    },
+    {
+      "word": "stretch",
+      "start": 463.88,
+      "end": 464.66
+    },
+    {
+      "word": "of",
+      "start": 464.66,
+      "end": 464.82
+    },
+    {
+      "word": "the",
+      "start": 464.82,
+      "end": 464.9
+    },
+    {
+      "word": "Chicago",
+      "start": 464.9,
+      "end": 465.18
+    },
+    {
+      "word": "Riverwalk",
+      "start": 465.18,
+      "end": 465.92
+    },
+    {
+      "word": "between",
+      "start": 465.92,
+      "end": 466.38
+    },
+    {
+      "word": "Clark",
+      "start": 466.38,
+      "end": 466.72
+    },
+    {
+      "word": "and",
+      "start": 466.72,
+      "end": 467.12
+    },
+    {
+      "word": "Lucile",
+      "start": 467.12,
+      "end": 467.6
+    },
+    {
+      "word": "streets,",
+      "start": 467.6,
+      "end": 467.92
+    },
+    {
+      "word": "often",
+      "start": 468.76,
+      "end": 469.12
+    },
+    {
+      "word": "snapping",
+      "start": 469.12,
+      "end": 469.46
+    },
+    {
+      "word": "skyline",
+      "start": 469.46,
+      "end": 470.0
+    },
+    {
+      "word": "photos",
+      "start": 470.0,
+      "end": 470.58
+    },
+    {
+      "word": "just",
+      "start": 470.58,
+      "end": 471.02
+    },
+    {
+      "word": "feet",
+      "start": 471.02,
+      "end": 471.44
+    },
+    {
+      "word": "from",
+      "start": 471.44,
+      "end": 471.74
+    },
+    {
+      "word": "where",
+      "start": 471.74,
+      "end": 471.96
+    },
+    {
+      "word": "844",
+      "start": 471.96,
+      "end": 472.86
+    },
+    {
+      "word": "lives",
+      "start": 472.86,
+      "end": 473.46
+    },
+    {
+      "word": "ended",
+      "start": 473.46,
+      "end": 474.1
+    },
+    {
+      "word": "in",
+      "start": 474.1,
+      "end": 474.32
+    },
+    {
+      "word": "20",
+      "start": 474.32,
+      "end": 474.6
+    },
+    {
+      "word": "feet",
+      "start": 474.6,
+      "end": 474.96
+    },
+    {
+      "word": "of",
+      "start": 474.96,
+      "end": 475.1
+    },
+    {
+      "word": "water.",
+      "start": 475.1,
+      "end": 475.44
+    },
+    {
+      "word": "Only",
+      "start": 476.08,
+      "end": 476.52
+    },
+    {
+      "word": "a",
+      "start": 476.52,
+      "end": 476.64
+    },
+    {
+      "word": "modest",
+      "start": 476.64,
+      "end": 477.02
+    },
+    {
+      "word": "bronze",
+      "start": 477.02,
+      "end": 477.36
+    },
+    {
+      "word": "marker",
+      "start": 477.36,
+      "end": 477.92
+    },
+    {
+      "word": "along",
+      "start": 477.92,
+      "end": 478.26
+    },
+    {
+      "word": "Wacker",
+      "start": 478.26,
+      "end": 478.68
+    },
+    {
+      "word": "Drive",
+      "start": 478.68,
+      "end": 479.24
+    },
+    {
+      "word": "commemorates",
+      "start": 479.24,
+      "end": 479.92
+    },
+    {
+      "word": "the",
+      "start": 479.92,
+      "end": 480.04
+    },
+    {
+      "word": "morning",
+      "start": 480.04,
+      "end": 480.3
+    },
+    {
+      "word": "the",
+      "start": 480.3,
+      "end": 480.52
+    },
+    {
+      "word": "river",
+      "start": 480.52,
+      "end": 480.72
+    },
+    {
+      "word": "went",
+      "start": 480.72,
+      "end": 481.02
+    },
+    {
+      "word": "silent.",
+      "start": 481.02,
+      "end": 481.4
+    },
+    {
+      "word": "While",
+      "start": 482.24,
+      "end": 482.38
+    },
+    {
+      "word": "hundreds",
+      "start": 482.38,
+      "end": 482.78
+    },
+    {
+      "word": "of",
+      "start": 482.78,
+      "end": 482.98
+    },
+    {
+      "word": "victims",
+      "start": 482.98,
+      "end": 483.36
+    },
+    {
+      "word": "rest",
+      "start": 483.36,
+      "end": 483.62
+    },
+    {
+      "word": "together",
+      "start": 483.62,
+      "end": 484.1
+    },
+    {
+      "word": "at",
+      "start": 484.1,
+      "end": 484.52
+    },
+    {
+      "word": "Bohemian",
+      "start": 484.52,
+      "end": 485.06
+    },
+    {
+      "word": "National",
+      "start": 485.06,
+      "end": 485.32
+    },
+    {
+      "word": "Cemetery",
+      "start": 485.32,
+      "end": 485.98
+    },
+    {
+      "word": "on",
+      "start": 485.98,
+      "end": 486.5
+    },
+    {
+      "word": "Chicago's",
+      "start": 486.5,
+      "end": 487.14
+    },
+    {
+      "word": "northwest",
+      "start": 487.14,
+      "end": 487.38
+    },
+    {
+      "word": "side,",
+      "start": 487.38,
+      "end": 488.14
+    },
+    {
+      "word": "had",
+      "start": 488.9,
+      "end": 489.06
+    },
+    {
+      "word": "you",
+      "start": 489.06,
+      "end": 489.22
+    },
+    {
+      "word": "ever",
+      "start": 489.22,
+      "end": 489.4
+    },
+    {
+      "word": "heard",
+      "start": 489.4,
+      "end": 489.7
+    },
+    {
+      "word": "of",
+      "start": 489.7,
+      "end": 489.82
+    },
+    {
+      "word": "the",
+      "start": 489.82,
+      "end": 489.9
+    },
+    {
+      "word": "1915",
+      "start": 489.9,
+      "end": 490.98
+    },
+    {
+      "word": "SS",
+      "start": 490.98,
+      "end": 491.42
+    },
+    {
+      "word": "Eastland",
+      "start": 491.42,
+      "end": 492.14
+    },
+    {
+      "word": "disaster",
+      "start": 492.14,
+      "end": 492.46
+    },
+    {
+      "word": "before",
+      "start": 492.46,
+      "end": 493.04
+    },
+    {
+      "word": "today?",
+      "start": 493.04,
+      "end": 493.42
+    },
+    {
+      "word": "Or",
+      "start": 494.14,
+      "end": 494.26
+    },
+    {
+      "word": "have",
+      "start": 494.26,
+      "end": 494.38
+    },
+    {
+      "word": "you",
+      "start": 494.38,
+      "end": 494.48
+    },
+    {
+      "word": "walked",
+      "start": 494.48,
+      "end": 494.74
+    },
+    {
+      "word": "past",
+      "start": 494.74,
+      "end": 495.14
+    },
+    {
+      "word": "that",
+      "start": 495.14,
+      "end": 495.38
+    },
+    {
+      "word": "stretch",
+      "start": 495.38,
+      "end": 495.72
+    },
+    {
+      "word": "of",
+      "start": 495.72,
+      "end": 495.94
+    },
+    {
+      "word": "the",
+      "start": 495.94,
+      "end": 496.04
+    },
+    {
+      "word": "Chicago",
+      "start": 496.04,
+      "end": 496.32
+    },
+    {
+      "word": "River?",
+      "start": 496.32,
+      "end": 496.74
+    },
+    {
+      "word": "Tell",
+      "start": 497.76,
+      "end": 498.04
+    },
+    {
+      "word": "us",
+      "start": 498.04,
+      "end": 498.22
+    },
+    {
+      "word": "where",
+      "start": 498.22,
+      "end": 498.4
+    },
+    {
+      "word": "you",
+      "start": 498.4,
+      "end": 498.56
+    },
+    {
+      "word": "are",
+      "start": 498.56,
+      "end": 498.66
+    },
+    {
+      "word": "watching",
+      "start": 498.66,
+      "end": 498.96
+    },
+    {
+      "word": "from",
+      "start": 498.96,
+      "end": 499.28
+    },
+    {
+      "word": "down",
+      "start": 499.28,
+      "end": 499.54
+    },
+    {
+      "word": "in",
+      "start": 499.54,
+      "end": 499.74
+    },
+    {
+      "word": "the",
+      "start": 499.74,
+      "end": 499.82
+    },
+    {
+      "word": "comments",
+      "start": 499.82,
+      "end": 500.12
+    },
+    {
+      "word": "and",
+      "start": 500.62,
+      "end": 500.94
+    },
+    {
+      "word": "subscribe",
+      "start": 500.94,
+      "end": 501.32
+    },
+    {
+      "word": "to",
+      "start": 501.32,
+      "end": 501.68
+    },
+    {
+      "word": "Heartland",
+      "start": 501.68,
+      "end": 502.14
+    },
+    {
+      "word": "Mapped",
+      "start": 502.14,
+      "end": 502.56
+    },
+    {
+      "word": "for",
+      "start": 502.56,
+      "end": 502.88
+    },
+    {
+      "word": "more",
+      "start": 502.88,
+      "end": 503.12
+    },
+    {
+      "word": "forgotten",
+      "start": 503.12,
+      "end": 503.46
+    },
+    {
+      "word": "stories",
+      "start": 503.46,
+      "end": 504.04
+    },
+    {
+      "word": "from",
+      "start": 504.04,
+      "end": 504.44
+    },
+    {
+      "word": "the",
+      "start": 504.44,
+      "end": 504.56
+    },
+    {
+      "word": "American",
+      "start": 504.56,
+      "end": 504.94
+    },
+    {
+      "word": "Heartland.",
+      "start": 504.94,
+      "end": 505.56
+    }
+  ]
+}

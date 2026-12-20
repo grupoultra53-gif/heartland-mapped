@@ -1,39 +1,44 @@
-# Heartland Mapped — Estratégia v3 & Calendário Oficial (a partir de 17/12/2026)
+# Heartland Mapped — Estratégia v4 & Grade Fixa Oficial (a partir de 20/12/2026)
 
 - **Público-alvo validado (Analytics Nov–Dez 2026):** `70,6% EUA` + `4,2% Canadá` + `1,9% UK` (`76,7%` Tier-1 em inglês), `96,4%` masculino, `74,1%` acima de 35 anos (`35,5%` com 55+ anos).
-- **Voz Oficial:** **Ethan (`@Fish Official`)** — Fish Audio Model ID `536d3a5e000945adb7038665781a4aca` + alinhamento palavra-por-palavra (`align_audio.py`).
-- **Estratégia v3 (validada pelos dados reais de 18/11 a 16/12/2026):**
-  1. **Shorts v3 (`38–50 s`, 8 cenas, SEM `"Wait... let's rewind"`):** sair direto do gancho visual no mapa (`0–3 s`) para a explicação imediata (`3–40 s`) e fechar no painel animado de 1 palavra + loop (`40–46 s`). Meta: elevar retenção média de `43%` para **`80–95%+`**.
-  2. **Temas v3 guiados pela aba Pesquisa do YouTube Studio:** anomalias visuais de mapa, fronteiras e água nos EUA (`Why...` / `How...` + estado/região no título).
-  3. **Longos `16:9` orientados à Pesquisa (`33%` do tráfego externo!) + Espelho Nativo no Facebook:** termo de alta busca nas 3 primeiras palavras do título no YouTube, `17/17 PASS`, 2 mid-rolls manuais (`>= 4:00`), e **100% dos Longos publicados também como vídeo nativo no Facebook** (aproveitando o alcance viral da página no FB).
-  4. **Cadência Sustentável (a partir de Qui 17/12/2026):**
-     - **Shorts + Reels:** **dia sim, dia não** (**Qui, Sáb, Seg, Qua** — 3 a 4/semana) · **YouTube `14h00 RR`** / **Facebook `07h00 RR`**
-     - **Vídeo Longo YouTube:** **1x/semana às Sextas (`12h00 RR` — pico máximo do gráfico)**
-     - **Vídeo Longo Nativo Facebook:** **1x/semana aos Sábados (`12h00 RR`)** (e quinta `17/12` excepcionalmente para o Longo #02 de Peshtigo!)
+- **Voz Oficial:** **Ethan (`@Fish Official`)** — Fish Audio Model ID `536d3a5e000945adb7038665781a4aca` + alinhamento palavra-por-palavra (`align_audio.py` / `faster-whisper`).
+- **Fórmula Editorial Vencedora (dados reais de 20/12/2026):**
+  - **Desastres históricos + comparação chocante + esquecimento/injustiça** nos 3 primeiros segundos multiplicam o alcance em **20x–80x**:
+    - *Peshtigo Longo:* **19.000 views** · *Fitzgerald Longo:* **7.500 views em 1 dia** · *Peshtigo Short:* **17.000 views**
+    - *Fronteiras curiosas sozinhas:* `240–900 views`
+- **Grade Fixa Permanente (YouTube + Facebook SIMULTÂNEOS — TUDO às `09:00` horário de Roraima):**
+  - **Vídeos Longos (`16:9` nativo nos dois canais, 8–11 min, `17/17 PASS`, `.srt` EN, 2 miniaturas A/B, playlist `Heartland Disasters`, tela final):** **Terça e Sexta** (`2/semana`)
+  - **Shorts / Reels (`9:16` v3, ~45–52s, 8 cenas, gancho em 3s, CTA de 1 palavra, `7/7 PASS`):** **Segunda, Quarta, Quinta, Sábado e Domingo** (`5/semana`)
+  - **Meta operacional:** manter sempre **pelo menos 3 dias de folga** na fila de produção.
 
 ---
 
-## Cronograma Oficial de Publicação — Bloco Ativo (17/12/2026 em diante)
+## Cronograma Consolidado (17/12/2026 a 01/01/2027)
 
-| Data | Dia | YouTube Shorts (`14h RR`) & FB Reels (`07h RR`) | Vídeo Longo `16:9` (`12h RR`) | Status |
-| :--- | :---: | :--- | :--- | :--- |
-| **17/12** | **Qui** | **Short #14** (`v2 · 68s`): *Why Does Michigan Own Land Glued to Wisconsin?* (`UP`) | **FB Nativo — Longo #02:** *Chicago & Peshtigo, 1871* (`8:18` — **7.261 views, +14 seg.!**) | **Publicado (YT `NQUnDKnsn1Y` + FB)** |
-| **18/12** | **Sex** | *(folga de Short — foco no Longo!)* | **YT Longo #03:** *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`, `17/17 PASS`) | **Publicado (YT `OAJTLhXhajY`)** |
-| **19/12** | **Sáb** | **Short #15** (`v3 · 48s`): *Why the Middle of the US Empties Out Past This Line (100th Meridian)* (`LINE`) | **FB Nativo — Longo #03:** *The Edmund Fitzgerald & 1913 Storm* (`8:14`) | **Pronto em `POSTAR/01` (`7/7 PASS`) + Drive** |
-| **21/12** | **Seg** | **Short #16** (`v3 · 52s`): *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* (`TREES`) | — | **Pronto em `POSTAR/02` (`7/7 PASS`) + Drive** |
-| **23/12** | **Qua** | **Short #17** (`v3 · 51s`): *How the Oklahoma Panhandle Became America's No Man's Land* (`STRIP`) | — | **Pronto em `POSTAR/03` (`7/7 PASS`) + Drive** |
-| **25/12** | **Sex** | — | **YT Longo #04:** *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* (`8:39`) | **Pronto em `POSTAR/04` + Drive LF04** |
-| **26/12** | **Sáb** | **Short #18** (`v3 · 50s`): *Why the Great Lakes States Banned Selling Water to the Desert* (`WATER`) | **FB Nativo — Longo #04:** *The 1811 New Madrid Earthquakes* (`8:39`) | **Pronto em `POSTAR/05` e `06` + Drive** |
-| **28/12** | **Seg** | **Short #19** (`v3 · 51s`): *Why Indiana Fought Daylight Saving Time for 35 Years* (`TIME`) | — | **Pronto em `POSTAR/07` (`7/7 PASS`) + Drive** |
-| **30/12** | **Qua** | **Short #20** (`v3 · 50s`): *Why North & South Dakota Were Split Into Two States (1889)* (`SPLIT`) | — | **Pronto em `POSTAR/08` (`7/7 PASS`) + Drive** |
-| **01/01** | **Sex** | — | **YT Longo #05:** *How Chicago Lifted an Entire City & Reversed a River* | Próximo Longo |
+| Data | Dia | Horário (RR) | Formato | Episódio / Título | Status | Drive |
+| :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| **17/12** | Qui | 14h / 12h | Short #14 + Longo #02 FB | *Upper Peninsula (`UP`)* + *Peshtigo 1871 (19k views!)* | Publicado (YT `NQUnDKnsn1Y` + FB) | [Ep14](https://drive.google.com/file/d/1iU2zLMvc8MQ8kza50DogTjbZatPEA0DZ/view) · [LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
+| **18/12** | Sex | 12h | Longo #03 | *The Edmund Fitzgerald & 1913 Storm* (**7,5k em 1 dia!**) | Publicado (YT `OAJTLhXhajY` + FB) | [LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
+| **20/12** | Dom | 09h | Short #15 | *Why the Middle of the US Empties Out Past This Line (100th Meridian)* (`LINE`) | Programado (YT + FB) | [Ep15](https://drive.google.com/file/d/1_4WbuMDhCn-ZLQ1cJ6BcOSRTejB4MSjz/view) |
+| **21/12** | Seg | 09h | Short #16 | *America's Secret 1,000-Mile Wall of Trees* (`TREES`) | Programado (YT + FB) | [Ep16](https://drive.google.com/file/d/1a0FYy-Ilijrrz9JfK2fvnfSWaxOGSPfV/view) |
+| **22/12** | **Ter** | **09h** | **Longo #05 (8:30)** | ***The 1915 SS Eastland Disaster: More Passengers Died Than on the Titanic*** | **PRONTO `POSTAR/01` (`17/17 PASS`) — URGENTE!** | [LF05](https://drive.google.com/drive/folders/1bxkVHQY4OMST_tZzf0ZdiBKAMeJseaHA) |
+| **23/12** | Qua | 09h | Short #17 | *How the Oklahoma Panhandle Became America's No Man's Land* (`STRIP`) | Programado (YT + FB) | [Ep17](https://drive.google.com/file/d/1gehAXbx7rkE-yTSyJW67-LO1R4OzOHiF/view) |
+| **24/12** | **Qui** | **09h** | **Short #21 (51.8s)** | ***The 1903 Chicago Fire Twice as Deadly as the Great Chicago Fire*** (`DOORS`) | **PRONTO `POSTAR/02` (`7/7 PASS`)** | [Ep21](https://drive.google.com/file/d/1tB8crnCzhk9fLqYpAXH4eAhJgJ152rQo/view) |
+| **25/12** | Sex | 09h | Longo #04 (8:39) | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* | Programado (YT + FB) | [LF04](https://drive.google.com/drive/folders/1-1rdWw3RHdGqIswmREzstDg1Gix2JfA7) |
+| **26/12** | Sáb | 09h | Short #18 | *Why the Great Lakes States Banned Selling Water to the Desert* (`WATER`) | Programado (YT + FB) | [Ep18](https://drive.google.com/file/d/1BGhXwjp5JhlYaumvK8LCPmveV22Sv2RW/view) |
+| **27/12** | **Dom** | **09h** | **Short #22 (52.0s)** | ***The 1925 Tornado That Killed 695 People — With the Word "Tornado" Banned*** (`WARNING`) | **PRONTO `POSTAR/03` (`7/7 PASS`)** | [Ep22](https://drive.google.com/file/d/1cQ3KXP8BUfWJNKbkbiiDIPNNDh7pQz1f/view) |
+| **28/12** | Seg | 09h | Short #19 | *Why Indiana Fought Daylight Saving Time for 35 Years* (`TIME`) | Programado (YT + FB) | [Ep19](https://drive.google.com/file/d/1lQVIB-WZTVAclSKqiD72cK879JeaGqf_/view) |
+| **29/12** | **Ter** | **09h** | **Longo #06 (8:08)** | ***How Chicago Lifted an Entire City & Reversed a River*** | **PRONTO `POSTAR/04` (`17/17 PASS`)** | [LF06](https://drive.google.com/drive/folders/1jYot0Wicv8RQVkJHRHhkA845RsR163TH) |
+| **30/12** | Qua | 09h | Short #20 | *Why North & South Dakota Were Split Into Two States (1889)* (`SPLIT`) | Programado (YT + FB) | [Ep20](https://drive.google.com/file/d/1lz-nvG1zSB7RUf2Qy9Vv10Fo1EJnIbrJ/view) |
+| **31/12** | **Qui** | **09h** | **Short #23 (51.4s)** | ***The 1940 Midwest Blizzard That Turned a 60°F Morning Into 154 Deaths*** (`STORM`) | **PRONTO `POSTAR/05` (`7/7 PASS`)** | [Ep23](https://drive.google.com/file/d/10_urkbt4Og12IIxcdAIzDPkGyVHOv3HA/view) |
+| **01/01** | **Sex** | **09h** | **Longo #07 (8:04)** | ***The 1925 Tri-State Tornado: 695 Dead and the Banned Warning*** | **PRONTO `POSTAR/06` (`17/17 PASS`)** | [LF07](https://drive.google.com/drive/folders/1ysb1Z25YFxAVN2R-n_rWK0EK5sl8hmu9) |
 
 ---
 
-## Histórico Publicado — Temporada 1 (Shorts #01–#13 & Longos #01–#02)
+## Histórico Publicado — Temporada 1 (Shorts #01–#13 & Longos #01–#03)
 
 ### Shorts Publicados (23/11 a 05/12/2026)
-| Ep. | Data | Status | Receita / Voz | Tema | Destaques Reais (28d) |
+| Ep. | Data | Status | Receita / Voz | Tema | Destaques Reais |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | **01** | 23/11 | Publicado | v1 · Edge-TTS | *The Toledo War (1835)* | **1.232 YT** (#2) · 287 FB |
 | **02** | 24/11 | Publicado | v1 · Edge-TTS | *The Day Chicago Reversed a River (1900)* | **1.266 YT** (#1, 16,35h!) · 250 FB |
@@ -41,40 +46,30 @@
 | **04** | 26/11 | Publicado | v2 · Edge-TTS | *The Honey War (1839)* | 66 YT · 276 FB |
 | **05** | 27/11 | Publicado | v2 · Ethan | *Carter Lake — The Iowa Town Trapped Inside Nebraska (1877)* | 66 YT · 233 FB |
 | **06** | 28/11 | Publicado | v2 · Ethan | *The Kentucky Bend — Isolated by the 1812 Earthquake* | **1.203 YT** (+3 subs!) · 318 FB |
-| **07** | 29/11 | Publicado | v2 · Ethan | *The Missouri Bootheel — One Stubborn Landowner (1821)* | 77 YT · **880 FB** (+2,7x, +2 seg.) |
+| **07** | 29/11 | Publicado | v2 · Ethan | *The Missouri Bootheel — One Stubborn Landowner (1821)* | 77 YT · **885 FB** (+2,7x, +2 seg.) |
 | **08** | 30/11 | Publicado | v2 · Ethan | *The Day Chicago Raised the Entire City 10 Feet (1856)* | 53 YT · 293 FB |
-| **09** | 01/12 | Publicado | v2 · Ethan | *The Great Peshtigo Fire (1871 — 5x Deadlier Than Chicago)* | 38 YT (6,67% CTR) · **16.893 FB (+59x, +40 seg.!!)** |
+| **09** | 01/12 | Publicado | v2 · Ethan | *The Great Peshtigo Fire (1871 — 5x Deadlier Than Chicago)* | 38 YT (6,67% CTR) · **17.000+ FB (+59x, +40 seg.!!)** |
 | **10** | 02/12 | Publicado | v2 · Ethan | *The Night the Mississippi River Flowed Backwards (1811–1812)* | 76 YT · 257 FB |
 | **11** | 03/12 | Publicado | v2 · Ethan | *The Edmund Fitzgerald & Lake Superior's Deadliest Storm (1975)* | 147 YT (+1 sub) · 240 FB |
-| **12** | 04/12 | Publicado | v2 · Ethan | *How the Mackinac Bridge Ended 20-Mile Ferry Lines (1957)* | 117 YT · **904 FB** (+2,6x, +2 seg.) |
+| **12** | 04/12 | Publicado | v2 · Ethan | *How the Mackinac Bridge Ended 20-Mile Ferry Lines (1957)* | 117 YT · **922 FB** (+2,6x, +2 seg.) |
 | **13** | 05/12 | Publicado | v2 · Ethan | *Black Sunday: The Day Daylight Vanished on the Plains (1935)* | 195 YT (68% ret.) · 256 FB |
-| **14** | **17/12** | **Publicado** | v2 · Ethan | *Why Michigan's Upper Peninsula Doesn't Belong to Wisconsin* | YT `NQUnDKnsn1Y` · CTA `UP` · [Drive](https://drive.google.com/file/d/1iU2zLMvc8MQ8kza50DogTjbZatPEA0DZ/view?usp=drivesdk) |
-| **15** | **19/12** | **Pronto `POSTAR/01`** | **v3 · Ethan (48s)** | *Why the Middle of the US Empties Out Past This Line (100th Meridian)* | `7/7 PASS` · CTA `LINE` · [Drive](https://drive.google.com/file/d/1_4WbuMDhCn-ZLQ1cJ6BcOSRTejB4MSjz/view) |
-| **16** | **21/12** | **Pronto `POSTAR/02`** | **v3 · Ethan (52s)** | *America's Secret 1,000-Mile Wall of Trees (Great Plains Shelterbelt)* | `7/7 PASS` · CTA `TREES` · [Drive](https://drive.google.com/file/d/1a0FYy-Ilijrrz9JfK2fvnfSWaxOGSPfV/view) |
-| **17** | **23/12** | **Pronto `POSTAR/03`** | **v3 · Ethan (51s)** | *How the Oklahoma Panhandle Became America's No Man's Land* | `7/7 PASS` · CTA `STRIP` · [Drive](https://drive.google.com/file/d/1gehAXbx7rkE-yTSyJW67-LO1R4OzOHiF/view) |
-| **18** | **26/12** | **Pronto `POSTAR/06`** | **v3 · Ethan (50s)** | *Why the Great Lakes States Banned Selling Water to the Desert* | `7/7 PASS` · CTA `WATER` · [Drive](https://drive.google.com/file/d/1BGhXwjp5JhlYaumvK8LCPmveV22Sv2RW/view) |
-| **19** | **28/12** | **Pronto `POSTAR/07`** | **v3 · Ethan (51s)** | *Why Indiana Fought Daylight Saving Time for 35 Years* | `7/7 PASS` · CTA `TIME` · [Drive](https://drive.google.com/file/d/1lQVIB-WZTVAclSKqiD72cK879JeaGqf_/view) |
-| **20** | **30/12** | **Pronto `POSTAR/08`** | **v3 · Ethan (50s)** | *Why North & South Dakota Were Split Into Two States (1889)* | `7/7 PASS` · CTA `SPLIT` · [Drive](https://drive.google.com/file/d/1lz-nvG1zSB7RUf2Qy9Vv10Fo1EJnIbrJ/view) |
 
 ### Webdocs Longos (`16:9`, 8–11 min · Auditoria 17/17 PASS)
-| Longo | Data YT | Data FB | Status | Título | Shorts Conectados | Pasta / Drive |
-| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | 27/11 | *Pendente* | Publicado YT (`17/17`) | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03–07, 14, 17, 19, 20 | [Drive LF01](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
-| **02** | 01/12 | **17/12** | Publicado YT + **FB Viral (7.261 views, +14 seg.!)** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09 | [Drive LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
-| **03** | **18/12** | **19/12** | **Publicado YT (`OAJTLhXhajY`) + FB (`17/17`)** | *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`) | Eps. 11, 12, 18 | [Drive LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
-| **04** | **25/12** | **26/12** | **Pronto YT + FB em `POSTAR/04` e `05` (`17/17`)** | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* (`8:39`) | Eps. 10, 13, 15, 16 | [Drive LF04](https://drive.google.com/drive/folders/1-1rdWw3RHdGqIswmREzstDg1Gix2JfA7) |
-| **05** | **01/01** | **02/01** | Próximo | *How Chicago Lifted an Entire City & Reversed a River* | Eps. 02, 08 | Próximo |
+| Longo | Data | Status | Título | Shorts Conectados | Drive |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **01** | 27/11 | Publicado YT (`17/17`) | *5 Midwest Border Fights That Almost Started Real Wars* (`10:45`) | Eps. 03–07, 14, 17, 19, 20 | [Drive LF01](https://drive.google.com/drive/folders/13Hgr07YHP_AKUEg-rt0MqMRdhl2x_MbW) |
+| **02** | 01/12 + 17/12 | **VIRAL FB (19.000 views!)** | *The Night Two Fires Burned the Midwest: Chicago and Peshtigo, 1871* (`8:18`) | Eps. 08, 09, 21 | [Drive LF02](https://drive.google.com/drive/folders/1X9etIyYAWopr14Y2_qQj0RCR2VW6DkF8) |
+| **03** | 18/12 | **VIRAL (7.500 views em 1 dia!)** | *The Edmund Fitzgerald & 1913 Storm: Why the Great Lakes Swallow Ships* (`8:14`) | Eps. 11, 12, 18, 23 | [Drive LF03](https://drive.google.com/drive/folders/1-xa4RaQONS9EzyvmWOqjyJnf6TcPopnJ) |
+| **04** | 25/12 | Programado YT + FB (`17/17`) | *The 1811 New Madrid Earthquakes: When the Mississippi Ran Backwards* (`8:39`) | Eps. 10, 15, 16 | [Drive LF04](https://drive.google.com/drive/folders/1-1rdWw3RHdGqIswmREzstDg1Gix2JfA7) |
+| **05** | **22/12** | **PRONTO `POSTAR/01` (`17/17`)** | ***The 1915 SS Eastland Disaster: More Passengers Died Than on the Titanic*** (`8:30`) | Ep. 21 | [Drive LF05](https://drive.google.com/drive/folders/1bxkVHQY4OMST_tZzf0ZdiBKAMeJseaHA) |
+| **06** | **29/12** | **PRONTO `POSTAR/04` (`17/17`)** | ***How Chicago Lifted an Entire City & Reversed a River*** (`8:08`) | Eps. 02, 08 | [Drive LF06](https://drive.google.com/drive/folders/1jYot0Wicv8RQVkJHRHhkA845RsR163TH) |
+| **07** | **01/01** | **PRONTO `POSTAR/06` (`17/17`)** | ***The 1925 Tri-State Tornado: 695 Dead and the Banned Warning*** (`8:04`) | Ep. 22 | [Drive LF07](https://drive.google.com/drive/folders/1ysb1Z25YFxAVN2R-n_rWK0EK5sl8hmu9) |
 
 ---
 
-## Fila Extra de Shorts v3 (Arco 3–4 — Banco de Ideias)
-- **Ep. 21:** *The Wild 1904 St. Louis World's Fair (Ice Cream Cones & Craziest Marathon)* (Missouri)
-- **Ep. 22:** *The Town That Packed Up and Moved Across the River (Valmeyer, IL, 1993)* (Illinois)
-- **Ep. 23:** *Why Ohio Has the Only Non-Rectangular State Flag in America* (Ohio)
-- **Ep. 24:** *The Self-Crowned "King" of Beaver Island (1850)* (Michigan)
-- **Ep. 25:** *The Heroic Hinckley Fire Rescue Train (1894)* (Minnesota)
-- **Ep. 26:** *How Tiny Lansing Beat Detroit to Become Michigan's Capital (1847)* (Michigan)
-- **Ep. 27:** *Route 66: How Illinois & Missouri Built America's Main Street* (Illinois / Missouri)
-- **Ep. 28:** *The Underwater Ghost Towns Lost Beneath the Great Lakes* (Great Lakes)
-- **Ep. 29:** *How the Erie Canal Turned Tiny Frontier Towns Into Midwest Giants* (Ohio / Great Lakes)
-- **Ep. 30:** *The 5 Weirdest State Borders in the American Midwest (Season 1 Finale)* (Midwest Geral)
+## Próxima Fila Editorial (Janeiro 2027 — Fórmula Vencedora de Desastres & Injustiça)
+- **Longo #08 (Ter 05/01):** *The 1940 Armistice Day Blizzard: 60°F Morning to 154 Dead Across the Midwest*
+- **Longo #09 (Sex 08/01):** *Black Sunday (1935) & The Dust Bowl: When Daylight Vanished Across the Plains*
+- **Longo #10 (Ter 12/01):** *The 1903 Iroquois Theatre Fire: "Absolutely Fireproof" — 602 Dead in 15 Minutes*
+- **Longo #11 (Sex 15/01):** *The 1894 Great Hinckley Firestorm & The Train That Saved 300 Lives (Minnesota)*
+- **Shorts #24–#30 (Seg/Qua/Qui/Sáb/Dom):** Hinckley Rescue Train (1894), Great Dayton Flood (1913), Flint-Beecher F5 Tornado (1953), Cherry Mine Disaster (1909), 1974 Super Outbreak, Valmeyer Town That Moved (1993), Ohio's Non-Rectangular Flag.

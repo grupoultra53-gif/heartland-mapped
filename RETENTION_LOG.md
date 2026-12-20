@@ -31,6 +31,16 @@ Use este registro 48 horas após publicar cada vídeo (YouTube Studio → Shorts
 | **Ep. 18 — Great Lakes Water Ban** | **v3 + Ethan** | **49.87s** | **25.27 / 10s** | **60.3% (30.1s)** | **1/1 vis, 2.04x** | **4.8 dB** | **Sim (`WATER`)** | **ALL PASS (7/7)** |
 | **Ep. 19 — Indiana DST Rebellion** | **v3 + Ethan** | **51.18s** | **24.62 / 10s** | **61.0% (31.2s)** | **1/1 vis, 2.08x** | **5.2 dB** | **Sim (`TIME`)** | **ALL PASS (7/7)** |
 | **Ep. 20 — Dakotas Split (1889)** | **v3 + Ethan** | **49.92s** | **19.43 / 10s** | **60.7% (30.3s)** | **1/1 vis, 2.08x** | **3.6 dB** | **Sim (`SPLIT`)** | **ALL PASS (7/7)** |
+| **Ep. 21 — Iroquois Theatre Fire (1903)** | **v3 + Ethan** | **51.78s** | **26.65 / 10s** | **61.5% (31.8s)** | **1/1 vis, 2.08x** | **4.8 dB** | **Sim (`DOORS`)** | **ALL PASS (7/7)** |
+| **Ep. 22 — Tri-State Tornado (1925)** | **v3 + Ethan** | **51.97s** | **22.32 / 10s** | **61.4% (31.9s)** | **1/1 vis, 2.04x** | **4.4 dB** | **Sim (`WARNING`)** | **ALL PASS (7/7)** |
+| **Ep. 23 — Armistice Day Blizzard (1940)** | **v3 + Ethan** | **51.44s** | **22.16 / 10s** | **61.3% (31.5s)** | **1/1 vis, 2.08x** | **5.8 dB** | **Sim (`STORM`)** | **ALL PASS (7/7)** |
+
+### Auditoria Pré-Publicação — Webdocs Longos (`16:9`, 17 Pontos)
+| Longo | Duração | Mix Visual (Arch / Map / Max Gap) | Ritmo Visual | Loudness / TP | Música vs Voz | Legendas `.srt` | Status |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Longo 05 — SS Eastland (1915)** | **8:30 (510.33s)** | **68.6% / 26.4% / 86.7s** | **5.08s (97 cortes)** | **-14.50 LUFS / -1.46 dBTP** | **19.7 dB** | **125 cues (0 viol.)** | **ALL PASS (17/17)** |
+| **Longo 06 — Chicago Lifted & Reversed** | **8:08 (488.25s)** | **64.2% / 29.2% / 73.1s** | **4.99s (93 cortes)** | **-14.42 LUFS / -1.81 dBTP** | **19.5 dB** | **118 cues (0 viol.)** | **ALL PASS (17/17)** |
+| **Longo 07 — Tri-State Tornado (1925)** | **8:04 (484.58s)** | **67.3% / 27.0% / 67.0s** | **5.03s (92 cortes)** | **-14.49 LUFS / -1.68 dBTP** | **19.6 dB** | **121 cues (0 viol.)** | **ALL PASS (17/17)** |
 
 ## Tabela de Acompanhamento Real (18/11/2026 a 16/12/2026 — YouTube Studio + Meta Business Suite)
 
@@ -65,12 +75,20 @@ Use este registro 48 horas após publicar cada vídeo (YouTube Studio → Shorts
 | **Longo 01 — 5 Border Fights** | 16:9 Webdoc | 10:46 | YouTube | 2 | 35 impr (0%) | **5m22s (50%)** | — | — | 0 | Ótima retenção de quem clicou, mas sem busca/alcance em canal novo |
 | **Longo 02 — Chicago & Peshtigo** | 16:9 Webdoc | 8:19 | YouTube | 4 | 8 impr (0%) | 2m26s (29%) | — | — | 0 | Subir agora como Vídeo Nativo no Facebook para os 40 seguidores de Peshtigo! |
 | **Ep. 14 — Upper Peninsula** | v2 + Ethan | 69s | YT + FB | *Publicado 17/12* | — | — | — | — | — | YT `NQUnDKnsn1Y` (Relacionado -> Longo #01) |
-| **Longo 02 — Peshtigo (FB Nativo)** | 16:9 Webdoc | 8:19 | Facebook | **7.261** | **99,5% não-seg.** | **29s** | — | — | **+14 seg.** | **VALIDADO (19/12)!** Espelho nativo 16:9 no FB gera alcance orgânico maciço |
-| **Longo 03 — Edmund Fitzgerald** | 16:9 Webdoc | 8:14 | YT + FB | *Publicado 18–19/12* | — | — | — | — | — | YT `OAJTLhXhajY` · Legendas EN + Tela Final + Shorts #11/#12 conectados |
-| **Ep. 15–20 (Pacote Dezembro v3)** | v3 + Ethan | 48–52s | YT + FB | *Prontos em `POSTAR/`* | — | — | — | — | — | 6 Shorts v3 (8 cenas, SEM rewind) · Todos 7/7 PASS · 19/12 a 30/12 |
-| **Longo 04 — New Madrid 1811** | 16:9 Webdoc | 8:39 | YT + FB | *Pronto 25–26/12* | — | — | — | — | — | Fórmula Peshtigo ("10X maior que San Francisco 1906 e ninguém lembra!") |
+| **Longo 02 — Peshtigo (FB Nativo)** | 16:9 Webdoc | 8:19 | Facebook | **19.000+** | **99,5% não-seg.** | **29s** | — | — | **+14+ seg.** | **EXPLOSIVO (20/12)!** Saltou de 7.261 para **19 mil views** — espelho nativo 16:9 validado |
+| **Longo 03 — Edmund Fitzgerald** | 16:9 Webdoc | 8:14 | YT + FB | **7.500 (1 dia!)** | **Viral Dia 1** | — | — | — | — | **EXPLOSIVO (20/12)!** 7,5 mil views em apenas 24h! YT `OAJTLhXhajY` |
+| **Ep. 15–20 (Programados)** | v3 + Ethan | 48–52s | YT + FB | *Programados 20–30/12* | — | — | — | — | — | 6 Shorts v3 (8 cenas, SEM rewind) · Todos 7/7 PASS |
+| **Longo 04 — New Madrid 1811** | 16:9 Webdoc | 8:39 | YT + FB | *Programado 25/12* | — | — | — | — | — | Fórmula Peshtigo ("10X maior que San Francisco 1906 e ninguém lembra!") |
+| **Longo 05 — SS Eastland (1915)** | 16:9 Webdoc | 8:30 | YT + FB | *Pronto `POSTAR/01` (22/12)* | — | — | — | — | — | **URGENTE Ter 22/12 09h RR** · Mais passageiros que o Titanic, 20 pés do cais, 0 presos |
+| **Ep. 21–23 (Desastres v3)** | v3 + Ethan | 51–52s | YT + FB | *Prontos `POSTAR/02,03,05`* | — | — | — | — | — | Iroquois 1903 (`DOORS`), Tri-State Tornado 1925 (`WARNING`), Armistice Blizzard 1940 (`STORM`) |
+| **Longo 06 — Chicago Lifted & Reversed** | 16:9 Webdoc | 8:08 | YT + FB | *Pronto `POSTAR/04` (29/12)* | — | — | — | — | — | **Ter 29/12 09h RR** · Cólera 1854 (5% mortos) -> 6.000 macacos + reversão 1900 |
+| **Longo 07 — Tri-State Tornado (1925)** | 16:9 Webdoc | 8:04 | YT + FB | *Pronto `POSTAR/06` (01/01)* | — | — | — | — | — | **Sex 01/01 09h RR** · 695 mortos, 219 milhas, palavra "tornado" banida até 1950 |
 
-### Insights Reais — Facebook (19/12/2026)
-- **Página:** `64 seguidores`, `26.734 visualizações` em 28 dias, **`99,51%` de não-seguidores** (algoritmo entrega fortemente para estranhos!).
-- **Top performers:** Peshtigo Short (`16.916 views`, `77` compartilhamentos, `+40` seguidores), Peshtigo Longo Nativo (`7.261 views`, `+14` seguidores, `29s` média), Mackinac (`922`), Bootheel (`885`), demais fronteiras (`240–400`).
-- **Fórmula vencedora aplicada ao Longo #04 e futuros temas:** desastre histórico + comparação chocante + sensação de injustiça/esquecimento logo nos primeiros 3 segundos (*"10X larger than 1906 San Francisco and almost nobody remembers"*).
+### Insights Reais — Grade Nova & Fórmula Vencedora (20/12/2026)
+- **Fórmula Vencedora Comprovada (20x–80x mais views que fronteiras curiosas):**
+  - **Peshtigo Longo:** **19.000 views** · **Fitzgerald Longo:** **7.500 views em 1 dia** · **Peshtigo Short:** **17.000 views**
+  - **Fronteiras curiosas isoladas:** `240–900 views`
+  - **Diretriz Editorial Fixa:** priorizar **desastre histórico + comparação chocante + esquecimento/injustiça** logo nos 3 primeiros segundos.
+- **Grade Fixa Permanente (YT + FB simultâneos, TUDO às `09:00` horário de Roraima):**
+  - **Longos (`16:9` nativo nos dois canais):** **Terça e Sexta** (2/semana)
+  - **Shorts (`9:16` v3, ~45–52s):** **Segunda, Quarta, Quinta, Sábado e Domingo** (5/semana)

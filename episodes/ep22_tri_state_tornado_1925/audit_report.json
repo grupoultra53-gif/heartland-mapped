@@ -1,0 +1,14 @@
+{
+  "episode": "ep22_tri_state_tornado_1925",
+  "video_file": "heartland_mapped_ep22_tri_state_tornado_1925.mp4",
+  "duration_sec": 51.97,
+  "visual_jumps_per_10s": 22.32,
+  "planned_shots_per_10s": 4.43,
+  "closeup_pct": 61.4,
+  "frame0_zoom": 2.04,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.41,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

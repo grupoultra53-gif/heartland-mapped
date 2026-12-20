@@ -1,0 +1,136 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf07_tri_state_tornado_1925)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_murphysboro_1925_43] (ARCHIVE) — archive/arc_01_murphysboro_1925_43.jpg (2600x2094)
+  Descricao : Devastation in Murphysboro, Illinois Following the March 18, 1925 Tri-State Tornado
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Murphysboro,_Illinois_1925_tornado_damage_43.png
+
+[arc_02_murphysboro_nara] (ARCHIVE) — archive/arc_02_murphysboro_nara.jpg (2600x2017)
+  Descricao : Aftermath Across Murphysboro, Illinois — 234 Lives Lost in Three Minutes (National Archives)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Illinois_-_Murphysboro_-_NARA_-_23939877.jpg
+
+[arc_03_desoto_nara] (ARCHIVE) — archive/arc_03_desoto_nara.jpg (2600x1953)
+  Descricao : Ruins in De Soto, Illinois After the March 18, 1925 Tornado (National Archives)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Illinois_-_Desoto_-_NARA_-_23939847_(cropped).jpg
+
+[arc_04_gorham_1925_damage] (ARCHIVE) — archive/arc_04_gorham_1925_damage.jpg (2600x1793)
+  Descricao : Total Destruction of Gorham, Illinois — 100% of Buildings Leveled on March 18, 1925
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Gorham,_Illinois_1925_tornado_damage_1.png
+
+[arc_05_weather_map_1925] (ARCHIVE) — archive/arc_05_weather_map_1925.jpg (2360x1539)
+  Descricao : Official U.S. Weather Bureau Synoptic Map — March 18, 1925 (Public Domain)
+  Autor     : NOAA Library
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Tri-State_tornado_outbreak_weather_map,_March_18,_1925.jpg
+
+[arc_06_biehle_remains] (ARCHIVE) — archive/arc_06_biehle_remains.jpg (1920x1201)
+  Descricao : Shattered Farmstead West of Biehle, Missouri Along the 1925 Tornado Path
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Remains_of_Joseph_Blechle_Home_West_of_Biehle.png
+
+[arc_07_griffin_1925_damage] (ARCHIVE) — archive/arc_07_griffin_1925_damage.jpg (1578x1002)
+  Descricao : Wreckage in Griffin, Indiana After the Storm Crossed the Wabash River (1925)
+  Autor     : Intellectual property of Edeans~commonswiki
+  Licenca   : CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+  URL       : https://commons.wikimedia.org/wiki/File:1925tornado-p2o-b.jpg
+
+[arc_08_annapolis_business] (ARCHIVE) — archive/arc_08_annapolis_business.jpg (1452x821)
+  Descricao : Annapolis, Missouri Business Street Hit Early Along the 219-Mile Track (1925)
+  Autor     : Newspaper from Annapolis Missouri.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Annapolis_Business_street.png
+
+[arc_09_tornado_over_kansas] (ARCHIVE) — archive/arc_09_tornado_over_kansas.jpg (2600x1975)
+  Descricao : Tornado Over Kansas (1929) by John Steuart Curry — Mid-America's Fear of Prairie Storms
+  Autor     : John Steuart Curry
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Tornado_Over_Kansas_(Curry,_1929).jpg
+
+[arc_10_anderson_bulletin_1925] (ARCHIVE) — archive/arc_10_anderson_bulletin_1925.jpg (774x1024)
+  Descricao : Anderson Daily Bulletin Front Page Reporting the Tri-State Tornado Disaster (March 1925)
+  Autor     : Anderson Daily Bulletin
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Anderson_Daily_Bulletin_Front_page_-_1925_tornado_coverage.png
+
+[arc_11_annapolis_damage_4] (ARCHIVE) — archive/arc_11_annapolis_damage_4.jpg (960x533)
+  Descricao : Residential Wreckage in Annapolis, Missouri Following the March 18, 1925 Storm
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Annapolis,_Missouri_1925_tornado_damage_4.jpg
+
+[arc_12_noaa_supercell_1] (ARCHIVE) — archive/arc_12_noaa_supercell_1.jpg (2600x1733)
+  Descricao : Towering Heartland Supercell Storm System (NOAA National Severe Storms Laboratory)
+  Autor     : Credit: NOAA National Severe Storms Laboratory.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Nssl0388_-_Flickr_-_NOAA_Photo_Library.jpg
+
+[arc_13_noaa_wedge_funnel] (ARCHIVE) — archive/arc_13_noaa_wedge_funnel.jpg (2600x1755)
+  Descricao : Dark Rain-Wrapped Wedge Tornado Advancing Across Open Prairie (NOAA Photo Library)
+  Autor     : OAR/ERL/Wave Propagation Laboratory.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Nssl0090_-_Flickr_-_NOAA_Photo_Library.jpg
+
+[arc_14_joplin_2011_damage] (ARCHIVE) — archive/arc_14_joplin_2011_damage.jpg (2000x1500)
+  Descricao : 2011 Joplin, Missouri EF5 Tornado Damage (158 Dead — Less Than One-Fourth of 1925)
+  Autor     : Bob Webster from Pryor, usa
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Joplin_2011_tornado_damage.jpg
+
+[arc_15_joplin_2011_map] (ARCHIVE) — archive/arc_15_joplin_2011_map.jpg (2600x1682)
+  Descricao : NOAA Damage Path Comparison of the May 22, 2011 Joplin EF5 Tornado
+  Autor     : U.S. Army Corps of Engineers (Kansas City)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Joplin-tornado-map.jpg
+
+[arc_16_wsr57_console] (ARCHIVE) — archive/arc_16_wsr57_console.jpg (2600x1462)
+  Descricao : Mid-Century Weather Radar Console That Helped End Decades of Forecasting Blindness
+  Autor     : Eric Friedebach
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:WSR-57_Weather_Radar_Console_-_51167475916.jpg
+
+[today_01_norman_doppler_noaa] (TODAY) — today/today_01_norman_doppler_noaa.jpg (1820x1196)
+  Descricao : Modern NOAA Doppler Weather Radar Dome Protecting Heartland Communities
+  Autor     : OAR/ERL/National Severe Storms Laboratory (NSSL).
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Norman_Doppler_Radar_-_NOAA.jpg
+
+[today_02_nexrad_coverage_map] (TODAY) — today/today_02_nexrad_coverage_map.jpg (2600x1302)
+  Descricao : Nationwide NEXRAD Doppler Weather Radar Network Built After the 1950 Ban Ended
+  Autor     : NASA
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:NEXRAD_map.jpg
+
+[today_03_murphysboro_courthouse] (TODAY) — today/today_03_murphysboro_courthouse.jpg (2600x1462)
+  Descricao : Modern Murphysboro, Illinois — Rebuilt From the Ashes of March 18, 1925
+  Autor     : Nyttend
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Jackson_County_Courthouse_in_Murphysboro_from_west.jpg
+
+[today_04_gorham_post_office] (TODAY) — today/today_04_gorham_post_office.jpg (2600x1733)
+  Descricao : Quiet Streets of Gorham, Illinois Today — 100% Destroyed in 1925
+  Autor     : Paul Sableman
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Gorham,_Il_Post_Office_(34580029103).jpg
+
+[today_05_griffin_indiana] (TODAY) — today/today_05_griffin_indiana.jpg (2600x1733)
+  Descricao : Griffin, Indiana Today — Rebuilt From Bare Mud After the Tri-State Tornado
+  Autor     : Chris Flook
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Griffin,_Indiana.jpg
+
+[today_06_west_frankfort_hall] (TODAY) — today/today_06_west_frankfort_hall.jpg (1950x2600)
+  Descricao : West Frankfort, Illinois Today — Historic Coal Town Along the 1925 Track
+  Autor     : Nyttend
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:West_Frankfort_City_Hall.jpg

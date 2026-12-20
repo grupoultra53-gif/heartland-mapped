@@ -1,0 +1,9 @@
+MUSIC & AUDIO CREDITS — Longform #07: The 1925 Tri-State Tornado (Heartland Mapped)
+
+All music tracks are royalty-free / copyright-safe licensed assets from local workspace `assets/music/`:
+1. Curiosity / Meteorological History Bed: `mood_steady_akesa_a.wav` (Akesa — Documentary Underscore A, Royalty-Free / Local Library)
+2. Warm / Historical Background Bed: `mood_warm_akesa_b.wav` (Akesa — Documentary Underscore B, Royalty-Free / Local Library)
+3. Tension / Tornado Track & Destruction Bed: `mood_tension_drone.mp3` (Atmospheric Tension Drone, Royalty-Free / Local Library)
+4. Nostalgia / Memorial & Modern Radar Bed: `mood_nostalgia_garden_wisdom.mp3` (Garden of Wisdom — Reflective Instrumental, Royalty-Free / Local Library)
+
+Narration Voice: Fish Audio S2.1 Pro — Ethan (@Fish Official), 1.00x natural speed, mastered to -14.0 LUFS / -2.4 dBTP (pre-AAC headroom).

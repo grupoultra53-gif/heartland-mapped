@@ -1,0 +1,137 @@
+{
+  "episode": "lf05_chicago_lifted_reversed",
+  "items": [
+    {
+      "id": "arc_01_chicago_1820",
+      "category": "archive",
+      "commons_file": "File:COLBERT(1871) p008 CHICAGO IN 1820.jpg",
+      "caption": "Early Marshland Settlement of Chicago Along the Lakefront (1820 Engraving)"
+    },
+    {
+      "id": "arc_02_chicago_1833",
+      "category": "archive",
+      "commons_file": "File:COLBERT(1871) p037 CHICAGO IN 1833.jpg",
+      "caption": "Flat, Waterlogged Chicago Prairie Settlement in 1833 (Historic Engraving)"
+    },
+    {
+      "id": "arc_03_dearborn_lake_1853",
+      "category": "archive",
+      "commons_file": "File:Chicago In 1853, Dearborn And Lake Streets, Showing Old Tremont House (NBY 415212).jpg",
+      "caption": "Dearborn and Lake Streets in Muddy 1853 Chicago Showing the Old Tremont House"
+    },
+    {
+      "id": "arc_04_briggs_house_lift",
+      "category": "archive",
+      "commons_file": "File:Briggs house.jpg",
+      "caption": "The Four-Story Brick Briggs House — Raised Without Cracking a Single Window (1857)"
+    },
+    {
+      "id": "arc_05_robbins_building_lift",
+      "category": "archive",
+      "commons_file": "File:Robbins-byggnaden.jpg",
+      "caption": "Raising the Massive Stone Robbins Building on Synchronized Jackscrews in Chicago"
+    },
+    {
+      "id": "arc_06_lake_street_raising",
+      "category": "archive",
+      "commons_file": "File:Street Raising on Lake Street.jpg",
+      "caption": "Raising an Entire Half-Block on Lake Street With 6,000 Jackscrews and 600 Men (1860)"
+    },
+    {
+      "id": "arc_07_tremont_house_iv",
+      "category": "archive",
+      "commons_file": "File:Tremont House IV.JPG",
+      "caption": "The Luxurious Tremont House Hotel — Lifted Six Feet While Guests Dined Inside (1861)"
+    },
+    {
+      "id": "arc_08_pullman_palace_1892",
+      "category": "archive",
+      "commons_file": "File:Pullman's Palace Car Comp 1892.JPG",
+      "caption": "George Pullman's Later Industrial Empire — Years After Helping Lift Downtown Chicago"
+    },
+    {
+      "id": "arc_09_tremont_1871_fire",
+      "category": "archive",
+      "commons_file": "File:Chicago Fire of 1871, Tremont House (NBY 1547).jpg",
+      "caption": "Aftermath of the 1871 Great Chicago Fire — Raised Streets and Sewer Vaults Survived"
+    },
+    {
+      "id": "arc_10_chicago_river_carbutt",
+      "category": "archive",
+      "commons_file": "File:Mouth of Chicago River from Rush Street bridge, by Carbutt, John, 1832-1905.jpg",
+      "caption": "Crowded 19th-Century Mouth of the Chicago River Flowing Into Lake Michigan"
+    },
+    {
+      "id": "arc_11_chicago_river_1893",
+      "category": "archive",
+      "commons_file": "File:Chicago River 1893.png",
+      "caption": "The Heavily Polluted Chicago River Before the 1900 Reversal (1893)"
+    },
+    {
+      "id": "arc_12_canal_lock2_1895",
+      "category": "archive",
+      "commons_file": "File:Photograph with caption \"Lock 2, Forming N. Wall, June 19, (18)95). - NARA - 282349.jpg",
+      "caption": "Massive Masonry Wall Construction Along the Chicago Canal System (June 1895, NARA)"
+    },
+    {
+      "id": "arc_13_canal_lock2_fill_1895",
+      "category": "archive",
+      "commons_file": "File:Photograph with caption \"Lock 2, Filling back of Walls, Looking East, Aug. (18)95.\" - NARA - 282354.jpg",
+      "caption": "Excavation and Backfill Engineering Work Along the Canal Corridor (August 1895, NARA)"
+    },
+    {
+      "id": "arc_14_canal_lock5_1895",
+      "category": "archive",
+      "commons_file": "File:Photograph with caption \"Lock 5, Oct. 30 (18)95.\" - NARA - 282356.jpg",
+      "caption": "Completed Canal Lock Works Engineering (October 1895, National Archives)"
+    },
+    {
+      "id": "arc_15_lockport_controlling_works",
+      "category": "archive",
+      "commons_file": "File:Chicago drainage canal & controlling works, Lockport, Illinois.jpg",
+      "caption": "Chicago Drainage Canal and Controlling Works at Lockport, Illinois (c. 1900)"
+    },
+    {
+      "id": "arc_16_jumping_silver_carp",
+      "category": "archive",
+      "commons_file": "File:Jumping silver carp.jpg",
+      "caption": "Invasive Silver Carp — Kept Out of Lake Michigan by Underwater Electric Barriers (USGS)"
+    },
+    {
+      "id": "today_01_riverwalk_wide",
+      "category": "today",
+      "commons_file": "File:Chicago Riverwalk (51556708640).jpg",
+      "caption": "The Modern Chicago Riverwalk Along the Reversed Chicago River Today"
+    },
+    {
+      "id": "today_02_riverwalk_night",
+      "category": "today",
+      "commons_file": "File:Along the Chicago Riverwalk (16173233441).jpg",
+      "caption": "Downtown Chicago Skyline Reflecting on the Reversed River at Night"
+    },
+    {
+      "id": "today_03_sanitary_canal_today",
+      "category": "today",
+      "commons_file": "File:Chicago Sanitary and Ship Canal,2010-01-23.jpg",
+      "caption": "The 28-Mile Chicago Sanitary and Ship Canal Carrying Reversed Water Southwest Today"
+    },
+    {
+      "id": "today_04_canal_willow_springs",
+      "category": "today",
+      "commons_file": "File:Sanitary and Ship Canal at Willow Springs 1.jpg",
+      "caption": "The Rock-Cut Channel of the Sanitary and Ship Canal at Willow Springs, Illinois"
+    },
+    {
+      "id": "today_05_mccook_reservoir",
+      "category": "today",
+      "commons_file": "File:Aerial view of McCook Reservoir Phase II construction, September 2023.JPG",
+      "caption": "Chicago's Massive McCook Flood Reservoir (Deep Tunnel TARP System, 2023)"
+    },
+    {
+      "id": "today_06_industrial_canal_aerial",
+      "category": "today",
+      "commons_file": "File:Industrial Canal Aerial.jpg",
+      "caption": "Aerial View of the Chicago Canal Corridor Linking the Great Lakes to the Mississippi"
+    }
+  ]
+}

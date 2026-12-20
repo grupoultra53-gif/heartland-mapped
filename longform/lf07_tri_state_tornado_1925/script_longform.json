@@ -1,0 +1,118 @@
+{
+  "id": "lf07_tri_state_tornado_1925",
+  "title": "The 1925 Tri-State Tornado: 695 Dead and the Banned Warning",
+  "scheduled_date": "2027-01-01",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.00,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 540,
+  "pronunciation_notes": {
+    "Murphysboro": "MUR-feez-bur-oh",
+    "De Soto": "dih SOH-toh",
+    "Gorham": "GOR-um",
+    "Annapolis": "uh-NAP-uh-lis",
+    "Biehle": "BEE-lee"
+  },
+  "research_sources": [
+    {
+      "topic": "1925 Tri-State Tornado Official Track, Speed, and Casualty Count (695 Dead, 219 Miles)",
+      "label": "NOAA / National Weather Service (NWS Paducah, KY) — 1925 Tri-State Tornado",
+      "url": "https://www.weather.gov/pah/1925Tornado_ss"
+    },
+    {
+      "topic": "U.S. Weather Bureau Prohibition on the Word 'Tornado' in Public Forecasts (1887–1950)",
+      "label": "NOAA Storm Prediction Center (SPC) — History of Tornado Forecasting",
+      "url": "https://www.spc.noaa.gov/"
+    },
+    {
+      "topic": "Historical Community Impact — Murphysboro, Gorham, West Frankfort, and Griffin",
+      "label": "Illinois State Geological Survey & Encyclopedia Britannica — Tri-State Tornado of 1925",
+      "url": "https://www.britannica.com/event/Tri-State-Tornado-of-1925"
+    },
+    {
+      "topic": "Modern Meteorological Reanalysis (2013 Johns et al.)",
+      "label": "Electronic Journal of Severe Storms Meteorology (EJSSM) — 1925 Tri-State Tornado Reanalysis",
+      "url": "https://www.ejssm.org/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "On the afternoon of March 18, 1925, a single tornado carved a 219-mile scar across Missouri, Illinois, and Indiana—killing 695 Americans in three and a half hours, more than double any other tornado in the past century. Yet the most chilling part of the deadliest twister in United States history was not its F5 winds or its mile-wide path. It was silence. On the morning the monster formed, the U.S. Weather Bureau's official forecast promised only 'rains and strong shifting winds'—because for nearly forty years, federal forecasters had officially banned the word 'tornado' from public weather reports.",
+      "fish_text": "On the afternoon of March 18, 1925, a single tornado carved a 219-mile scar across Missouri, Illinois, and Indiana, killing 695 Americans in three and a half hours, more than double any other tornado in the past century. Yet the most chilling part of the deadliest twister in United States history was not its F5 winds or its mile-wide path. It was silence. On the morning the monster formed, the U.S. Weather Bureau's official forecast promised only 'rains and strong shifting winds,' because for nearly forty years, federal forecasters had officially banned the word 'tornado' from public weather reports."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.70,
+      "mood": "curiosity",
+      "display_text": "Racing across the Heartland at speeds up to seventy-three miles per hour—and disguised inside a boiling black fog that looked nothing like a classic funnel cloud—the 1925 Tri-State Tornado caught entire farming and coal-mining towns completely blind. Over the next nine minutes, we trace why America's own weather agency refused to speak the word 'tornado,' follow the monster mile by mile across three states as entire towns vanished in seconds, and uncover how this catastrophe finally shattered the silence and gave birth to modern tornado warnings.",
+      "fish_text": "Racing across the Heartland at speeds up to seventy-three miles per hour, and disguised inside a boiling black fog that looked nothing like a classic funnel cloud, the 1925 Tri-State Tornado caught entire farming and coal-mining towns completely blind. Over the next nine minutes, we trace why America's own weather agency refused to speak the word 'tornado,' follow the monster mile by mile across three states as entire towns vanished in seconds, and uncover how this catastrophe finally shattered the silence and gave birth to modern tornado warnings."
+    },
+    {
+      "id": "03_cap1_banned_word",
+      "chapter": "Chapter 1: Why the Word 'Tornado' Was Banned",
+      "chapter_card": {
+        "number": "1",
+        "year": "1887 - 1925",
+        "title": "THE BANNED WORD",
+        "subtitle": "Why Forecasters Were Forbidden to Warn the Public"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "To understand why 695 Midwesterners never heard a siren or received a single warning in 1925, you have to step back to the 1880s. Early Army Signal Corps meteorologist John Park Finley had actually pioneered experimental tornado predictions with surprising accuracy—yet his superiors in Washington feared a different disaster: mass panic. Because nineteenth-century science could not pinpoint which exact town a funnel would hit, Weather Bureau leaders believed warning an entire state would cause hysteria, stop commerce, and do more harm than the storm itself. Starting in 1887, the agency prohibited forecasters from printing the word 'tornado' in official public forecasts. No radar existed. No spotter networks watched the horizon. Even telephone lines were sparse across rural southern Illinois and Missouri. So on the warm, muggy morning of March 18, 1925, as an unusually intense spring low-pressure system collided with humid Gulf air across the Ozarks, forecasters saw violent storm ingredients gathering—yet issued nothing more alarming than 'rains and strong shifting winds.' Across three states, children walked to school, miners rode cages down into coal shafts, and shopkeepers opened their doors beneath an oddly eerie sky.",
+      "fish_text": "To understand why 695 Midwesterners never heard a siren or received a single warning in 1925, you have to step back to the 1880s. Early Army Signal Corps meteorologist John Park Finley had actually pioneered experimental tornado predictions with surprising accuracy, yet his superiors in Washington feared a different disaster: mass panic. Because nineteenth-century science could not pinpoint which exact town a funnel would hit, Weather Bureau leaders believed warning an entire state would cause hysteria, stop commerce, and do more harm than the storm itself. Starting in 1887, the agency prohibited forecasters from printing the word 'tornado' in official public forecasts. No radar existed. No spotter networks watched the horizon. Even telephone lines were sparse across rural southern Illinois and Missouri. So on the warm, muggy morning of March 18, 1925, as an unusually intense spring low-pressure system collided with humid Gulf air across the Ozarks, forecasters saw violent storm ingredients gathering, yet issued nothing more alarming than 'rains and strong shifting winds.' Across three states, children walked to school, miners rode cages down into coal shafts, and shopkeepers opened their doors beneath an oddly eerie sky."
+    },
+    {
+      "id": "04_cap2_three_states_erased",
+      "chapter": "Chapter 2: 219 Miles of Destruction (1:01 PM – 4:30 PM)",
+      "chapter_card": {
+        "number": "2",
+        "year": "MARCH 18, 1925",
+        "title": "219 MILES OF FURY",
+        "subtitle": "Missouri, Illinois & Indiana in 3.5 Hours"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "At 1:01 PM, just northwest of Ellington, Missouri, the funnel touched the Ozark hills and began sprinting northeast at sixty-two miles per hour. It tore through the mining town of Annapolis, flattened rural farms around Biehle, and crossed the Mississippi River into southern Illinois at nearly seventy-three miles per hour—faster than an express passenger train. Witnesses later described something terrifyingly unfamiliar: wrapped in heavy rain and shredded debris, the tornado looked like a mile-wide boiling wall of dark smoke hugging the earth, giving families mere seconds to react. At 2:26 PM, the monster hit Gorham, Illinois, obliterating every single building in town and killing or injuring over half its residents. Minutes later, at 2:34 PM, it slammed directly into Murphysboro, Illinois. In under three minutes, more than a hundred city blocks turned to matchwood, ruptured gas lines sparked raging fires across the wreckage, and 234 people lost their lives—still the highest tornado death toll for any single city in American history. Roaring onward, the storm crushed the schoolhouse at De Soto, tore through the coal town of West Frankfort where trapped miners felt the air pressure drop hundreds of feet underground, crossed the Wabash River into Indiana, wiped the town of Griffin completely off the map, and battered Princeton before finally lifting around 4:30 PM.",
+      "fish_text": "At 1:01 PM, just northwest of Ellington, Missouri, the funnel touched the Ozark hills and began sprinting northeast at sixty-two miles per hour. It tore through the mining town of uh-NAP-uh-lis, flattened rural farms around BEE-lee, and crossed the Mississippi River into southern Illinois at nearly seventy-three miles per hour, faster than an express passenger train. Witnesses later described something terrifyingly unfamiliar: wrapped in heavy rain and shredded debris, the tornado looked like a mile-wide boiling wall of dark smoke hugging the earth, giving families mere seconds to react. At 2:26 PM, the monster hit GOR-um, Illinois, obliterating every single building in town and killing or injuring over half its residents. Minutes later, at 2:34 PM, it slammed directly into MUR-feez-bur-oh, Illinois. In under three minutes, more than a hundred city blocks turned to matchwood, ruptured gas lines sparked raging fires across the wreckage, and 234 people lost their lives, still the highest tornado death toll for any single city in American history. Roaring onward, the storm crushed the schoolhouse at dih SOH-toh, tore through the coal town of West Frankfort where trapped miners felt the air pressure drop hundreds of feet underground, crossed the Wabash River into Indiana, wiped the town of Griffin completely off the map, and battered Princeton before finally lifting around 4:30 PM."
+    },
+    {
+      "id": "05_cap3_unbroken_records",
+      "chapter": "Chapter 3: The Records That Still Stand Today",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE SCIENCE",
+        "title": "RECORDS NEVER BROKEN",
+        "subtitle": "Why Nothing Since 1925 Matches Its Toll"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "When rescue trains finally fought through downed telegraph poles and muddy roads, the final count staggered the nation: 695 dead, more than 2,000 injured, and 15,000 homes erased across three states. Even today, over a century later, no single tornado in American history has come close. For comparison, the devastating 2011 Joplin, Missouri EF5 tornado killed 158 people—less than one-fourth of the Tri-State toll. Modern meteorologists who reanalyzed 1925 weather maps discovered why this single supercell stayed locked on the ground for 219 miles without weakening. An exceptionally sharp warm front acted like a railway track across southern Illinois and Indiana, feeding continuous warm, moist inflow straight into the parent storm at highway speed. At peak intensity, engineers estimate winds exceeded 260 miles per hour—easily F5 strength—turning ordinary pine boards into spears driven clean through solid oak trees. Yet even more deadly than wind speed was timing and blindness: the storm struck at midday when schools and factories were full, offered zero visual silhouette of a classic funnel, and arrived under a federal policy that still treated the word 'tornado' as too dangerous to print.",
+      "fish_text": "When rescue trains finally fought through downed telegraph poles and muddy roads, the final count staggered the nation: 695 dead, more than 2,000 injured, and 15,000 homes erased across three states. Even today, over a century later, no single tornado in American history has come close. For comparison, the devastating 2011 Joplin, Missouri EF5 tornado killed 158 people, less than one-fourth of the Tri-State toll. Modern meteorologists who reanalyzed 1925 weather maps discovered why this single supercell stayed locked on the ground for 219 miles without weakening. An exceptionally sharp warm front acted like a railway track across southern Illinois and Indiana, feeding continuous warm, moist inflow straight into the parent storm at highway speed. At peak intensity, engineers estimate winds exceeded 260 miles per hour, easily F5 strength, turning ordinary pine boards into spears driven clean through solid oak trees. Yet even more deadly than wind speed was timing and blindness: the storm struck at midday when schools and factories were full, offered zero visual silhouette of a classic funnel, and arrived under a federal policy that still treated the word 'tornado' as too dangerous to print."
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 4: How It Built Modern Warnings & What's Left Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHAT CHANGED FOREVER",
+        "subtitle": "From Banned Forecasts to Doppler Radar"
+      },
+      "pause_after_sec": 0.50,
+      "mood": "nostalgia",
+      "display_text": "The shock of March 18, 1925 began dismantling decades of meteorological silence. Local volunteer spotter networks quickly formed across the Midwest, newspapers demanded real severe-weather alerts, and by 1948—when Air Force meteorologists in Oklahoma issued the first successful tornado forecast—the old taboo finally crumbled. In 1950, the U.S. Weather Bureau officially lifted its ban on using the word 'tornado' in public forecasts, paving the way for the nationwide Storm Prediction Center, Doppler radar, outdoor sirens, and instant phone alerts that save thousands of Heartland lives every spring. Today, drive along the quiet rural highways of southern Illinois and southwestern Indiana and the scars of 1925 still speak. In Murphysboro, a dignified memorial honors the 234 neighbors lost in three minutes; in De Soto, a stone marker remembers the thirty-three schoolchildren killed inside their brick schoolhouse; and in tiny Griffin, Indiana—rebuilt from bare mud after vanishing completely—families still pass down stories of the black wall of fog that roared out of Illinois without a word of warning. Did you ever learn about the 1925 Tri-State Tornado or the federal ban on the word 'tornado'? Tell us which state you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland.",
+      "fish_text": "The shock of March 18, 1925 began dismantling decades of meteorological silence. Local volunteer spotter networks quickly formed across the Midwest, newspapers demanded real severe-weather alerts, and by 1948, when Air Force meteorologists in Oklahoma issued the first successful tornado forecast, the old taboo finally crumbled. In 1950, the U.S. Weather Bureau officially lifted its ban on using the word 'tornado' in public forecasts, paving the way for the nationwide Storm Prediction Center, Doppler radar, outdoor sirens, and instant phone alerts that save thousands of Heartland lives every spring. Today, drive along the quiet rural highways of southern Illinois and southwestern Indiana and the scars of 1925 still speak. In MUR-feez-bur-oh, a dignified memorial honors the 234 neighbors lost in three minutes; in dih SOH-toh, a stone marker remembers the thirty-three schoolchildren killed inside their brick schoolhouse; and in tiny Griffin, Indiana, rebuilt from bare mud after vanishing completely, families still pass down stories of the black wall of fog that roared out of Illinois without a word of warning. Did you ever learn about the 1925 Tri-State Tornado or the federal ban on the word 'tornado'? Tell us which state you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland."
+    }
+  ]
+}

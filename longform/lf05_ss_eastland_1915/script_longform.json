@@ -1,0 +1,117 @@
+{
+  "id": "lf05_ss_eastland_1915",
+  "title": "The 1915 SS Eastland Disaster: More Passengers Died Than on the Titanic",
+  "scheduled_date": "2026-12-22",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.00,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 540,
+  "pronunciation_notes": {
+    "LaSalle": "luh-SAL",
+    "La Follette": "luh FAH-let",
+    "Wilmette": "wil-MET",
+    "Hawthorne": "HAW-thorn"
+  },
+  "research_sources": [
+    {
+      "topic": "SS Eastland Disaster Overview & Exact Casualty Toll (844 Dead)",
+      "label": "Eastland Disaster Historical Society & Encyclopedia of Chicago",
+      "url": "https://www.eastlanddisaster.org/"
+    },
+    {
+      "topic": "La Follette Seamen's Act of 1915 & Maritime Safety After Titanic",
+      "label": "U.S. Coast Guard Historian's Office — SS Eastland",
+      "url": "https://www.history.uscg.mil/"
+    },
+    {
+      "topic": "Federal Investigation & Trial (U.S. v. George T. Arnold et al.)",
+      "label": "National Archives (NARA) — The Eastland Disaster Records",
+      "url": "https://www.archives.gov/"
+    },
+    {
+      "topic": "Conversion and Naval Service of USS Wilmette (IX-29)",
+      "label": "Naval History and Heritage Command (NHHC) — USS Wilmette",
+      "url": "https://www.history.navy.mil/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Everyone knows the Titanic. Almost nobody remembers that three years later, an American passenger ship killed more passengers than the Titanic—while still tied to a downtown dock in twenty feet of muddy water. At 7:28 in the morning on July 24, 1915, the excursion steamer SS Eastland was packed with 2,572 factory workers and children boarding for a summer company picnic on the Chicago River. Without ever leaving the wharf, the five-deck vessel slowly rolled onto its side—drowning 844 people, wiping out twenty-two entire families, and leaving behind the deadliest shipwreck in Great Lakes history.",
+      "fish_text": "Everyone knows the Titanic. Almost nobody remembers that three years later, an American passenger ship killed more passengers than the Titanic, while still tied to a downtown dock in twenty feet of muddy water. At 7:28 in the morning on July 24, 1915, the excursion steamer SS Eastland was packed with 2,572 factory workers and children boarding for a summer company picnic on the Chicago River. Without ever leaving the wharf, the five-deck vessel slowly rolled onto its side, drowning 844 people, wiping out twenty-two entire families, and leaving behind the deadliest shipwreck in Great Lakes history."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.70,
+      "mood": "curiosity",
+      "display_text": "Here is the cruelest twist in American maritime history: the disaster was triggered in part by safety laws written to prevent another Titanic. Over the next nine minutes, we uncover why a sleek Great Lakes steamer was already a floating trap long before 1915, how extra lifeboats bolted onto her upper decks made her fatally top-heavy, what unfolded during fifteen horrifying minutes between Clark and LaSalle Streets in downtown Chicago, and why not a single person ever went to prison—even as the ship itself returned to sail the Great Lakes under a new name.",
+      "fish_text": "Here is the cruelest twist in American maritime history: the disaster was triggered in part by safety laws written to prevent another Titanic. Over the next nine minutes, we uncover why a sleek Great Lakes steamer was already a floating trap long before 1915, how extra lifeboats bolted onto her upper decks made her fatally top-heavy, what unfolded during fifteen horrifying minutes between Clark and luh-SAL Streets in downtown Chicago, and why not a single person ever went to prison, even as the ship itself returned to sail the Great Lakes under a new name."
+    },
+    {
+      "id": "03_cap1_floating_trap",
+      "chapter": "Chapter 1: A Top-Heavy Speedboat (1903–1915)",
+      "chapter_card": {
+        "number": "1",
+        "year": "1903 - 1915",
+        "title": "A TOP-HEAVY TRAP",
+        "subtitle": "Built for Speed, Haunted by Stability Flaws"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "Launched in Port Huron, Michigan in 1903, the 265-foot SS Eastland was marketed as the 'Speed Queen of the Great Lakes.' Designed with an unusually narrow, shallow hull to slice rapidly through Lake Michigan waves and slip easily into crowded river harbors, she looked glamorous on postcards—yet maritime engineers noticed a terrifying flaw almost immediately. Her center of gravity sat dangerously high. Whenever crowds shifted to one railing, the Eastland tilted sharply like a top-heavy canoe. As early as 1904 and again in 1906, the steamer listed so violently during routine trips that terrified passengers scrambled for life jackets and water poured across her lower deck. Owners repeatedly patched the problem with temporary ballast tanks, heavy cement flooring, and trimmed upper cabins—yet never rebuilt the flawed hull. Then came the sinking of the RMS Titanic in April 1912. Outraged by the shortage of lifeboats in the North Atlantic, Congress passed the La Follette Seamen's Act of 1915, ordering passenger vessels to carry far more heavy wooden lifeboats and rafts on their upper decks. Naval inspectors warned that piling tons of extra iron and timber onto the top of an unstable hull could prove fatal. On the Eastland, those warnings went ignored—and federal regulators actually raised her legal capacity to 2,500 passengers just weeks before her final morning.",
+      "fish_text": "Launched in Port Huron, Michigan in 1903, the 265-foot SS Eastland was marketed as the 'Speed Queen of the Great Lakes.' Designed with an unusually narrow, shallow hull to slice rapidly through Lake Michigan waves and slip easily into crowded river harbors, she looked glamorous on postcards, yet maritime engineers noticed a terrifying flaw almost immediately. Her center of gravity sat dangerously high. Whenever crowds shifted to one railing, the Eastland tilted sharply like a top-heavy canoe. As early as 1904 and again in 1906, the steamer listed so violently during routine trips that terrified passengers scrambled for life jackets and water poured across her lower deck. Owners repeatedly patched the problem with temporary ballast tanks, heavy cement flooring, and trimmed upper cabins, yet never rebuilt the flawed hull. Then came the sinking of the RMS Titanic in April 1912. Outraged by the shortage of lifeboats in the North Atlantic, Congress passed the luh FAH-let Seamen's Act of 1915, ordering passenger vessels to carry far more heavy wooden lifeboats and rafts on their upper decks. Naval inspectors warned that piling tons of extra iron and timber onto the top of an unstable hull could prove fatal. On the Eastland, those warnings went ignored, and federal regulators actually raised her legal capacity to 2,500 passengers just weeks before her final morning."
+    },
+    {
+      "id": "04_cap2_fifteen_minutes",
+      "chapter": "Chapter 2: Fifteen Minutes on the Chicago River (July 24, 1915)",
+      "chapter_card": {
+        "number": "2",
+        "year": "JULY 24, 1915",
+        "title": "7:28 AM AT THE DOCK",
+        "subtitle": "2,572 Aboard · 20 Feet From Downtown Chicago"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Saturday morning, July 24, 1915, was supposed to be the happiest day of the year for immigrant families employed at Western Electric's giant Hawthorne Works factory in Cicero, Illinois. Five chartered steamers waited along the south bank of the Chicago River to carry seven thousand picnickers across Lake Michigan to Michigan City, Indiana. The Eastland boarded first at the Clark Street wharf. By 7:10 AM, more than 2,500 men, women, and young children—mostly Czech, Polish, and German working-class families—crowded shoulder-to-shoulder onto her rain-damp upper decks while a brass band played ragtime music. Almost immediately, the ship began rocking lazily away from the dock. Below decks, Chief Engineer Joseph Erickson frantically pumped ballast water in and out to straighten the keel. Around 7:23 AM, the Eastland lurched twenty-five degrees toward the open river. Pianos, iceboxes, and dishes slid crashing down the cabins as murky river water flooded through open lower portholes. Five minutes later, at 7:28 AM, the mooring lines snapped like pistol shots and the Eastland rolled completely onto her port side—coming to rest on the muddy riverbed just twenty feet from dry land. Hundreds were flung into the narrow river; hundreds more were trapped underwater inside dark steel decks while frantic bystanders threw ladders, crates, and wooden planks from the Clark Street bridge just yards away.",
+      "fish_text": "Saturday morning, July 24, 1915, was supposed to be the happiest day of the year for immigrant families employed at Western Electric's giant HAW-thorn Works factory in Cicero, Illinois. Five chartered steamers waited along the south bank of the Chicago River to carry seven thousand picnickers across Lake Michigan to Michigan City, Indiana. The Eastland boarded first at the Clark Street wharf. By 7:10 AM, more than 2,500 men, women, and young children, mostly Czech, Polish, and German working-class families, crowded shoulder-to-shoulder onto her rain-damp upper decks while a brass band played ragtime music. Almost immediately, the ship began rocking lazily away from the dock. Below decks, Chief Engineer Joseph Erickson frantically pumped ballast water in and out to straighten the keel. Around 7:23 AM, the Eastland lurched twenty-five degrees toward the open river. Pianos, iceboxes, and dishes slid crashing down the cabins as murky river water flooded through open lower portholes. Five minutes later, at 7:28 AM, the mooring lines snapped like pistol shots and the Eastland rolled completely onto her port side, coming to rest on the muddy riverbed just twenty feet from dry land. Hundreds were flung into the narrow river; hundreds more were trapped underwater inside dark steel decks while frantic bystanders threw ladders, crates, and wooden planks from the Clark Street bridge just yards away."
+    },
+    {
+      "id": "05_cap3_aftermath_injustice",
+      "chapter": "Chapter 3: Zero Convictions & The Forgotten Victims",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE AFTERMATH",
+        "title": "ZERO CONVICTIONS",
+        "subtitle": "844 Dead, Clarence Darrow & A Ship Reborn"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Downtown Chicago transformed into a nightmare in broad daylight. Welder crews raced onto the upturned steel hull with acetylene torches, cutting jagged rescue holes while tugboats pulled survivors from the river. Across the street, the Second Regiment Armory became a makeshift morgue stretching row after row with 844 bodies—more passengers lost than on the Titanic, including twenty-two entire families erased without a single survivor. Seventy percent of the dead were under twenty-five years old. Outraged Chicagoans demanded swift justice. Federal prosecutors indicted Captain Harry Pedersen, Chief Engineer Joseph Erickson, and four company executives for criminal negligence. Yet over two decades of legal battles—with famed attorney Clarence Darrow defending key figures—the charges collapsed one by one. In 1935, twenty years after the disaster, a federal appeals court finally cleared the ship's owners, ruling the catastrophe had been triggered by an operational mistake in ballast handling rather than corporate fraud. Not a single executive, inspector, or officer ever spent one day in prison, and victim families never received court-ordered damages from the shipping company. Even more startling: just weeks after the disaster, salvage crews raised the Eastland, sold her to the United States Navy, and refitted her into a gunboat renamed the USS Wilmette—which trained American sailors on Lake Michigan through both World Wars until she was scrapped in 1946.",
+      "fish_text": "Downtown Chicago transformed into a nightmare in broad daylight. Welder crews raced onto the upturned steel hull with acetylene torches, cutting jagged rescue holes while tugboats pulled survivors from the river. Across the street, the Second Regiment Armory became a makeshift morgue stretching row after row with 844 bodies, more passengers lost than on the Titanic, including twenty-two entire families erased without a single survivor. Seventy percent of the dead were under twenty-five years old. Outraged Chicagoans demanded swift justice. Federal prosecutors indicted Captain Harry Pedersen, Chief Engineer Joseph Erickson, and four company executives for criminal negligence. Yet over two decades of legal battles, with famed attorney Clarence Darrow defending key figures, the charges collapsed one by one. In 1935, twenty years after the disaster, a federal appeals court finally cleared the ship's owners, ruling the catastrophe had been triggered by an operational mistake in ballast handling rather than corporate fraud. Not a single executive, inspector, or officer ever spent one day in prison, and victim families never received court-ordered damages from the shipping company. Even more startling: just weeks after the disaster, salvage crews raised the Eastland, sold her to the United States Navy, and refitted her into a gunboat renamed the USS wil-MET, which trained American sailors on Lake Michigan through both World Wars until she was scrapped in 1946."
+    },
+    {
+      "id": "06_cap4_why_forgotten_today",
+      "chapter": "Chapter 4: Why America Forgot & What's Left Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHY AMERICA FORGOT",
+        "subtitle": "A Quiet Plaque Along Chicago's Riverwalk"
+      },
+      "pause_after_sec": 0.50,
+      "mood": "nostalgia",
+      "display_text": "How could a tragedy that killed 844 Americans in the heart of Chicago fade almost completely out of national memory? Historians point to three stark reasons. First, World War One was raging in Europe—the Lusitania had been torpedoed just ten weeks earlier, and wartime headlines quickly pushed a domestic river disaster off the front pages. Second, unlike the Titanic, the Eastland carried no millionaires or famous celebrities—her victims were young immigrant factory workers whose grieving families rarely controlled newspapers or history books. And third, a reeling Chicago quickly moved to bury the painful memory of its own riverfront catastrophe. Yet the Eastland forced lasting change: naval architects tightened stability testing requirements for passenger vessels nationwide so safety gear could never again tip a ship upside down. Today, millions of tourists stroll past the exact stretch of the Chicago Riverwalk between Clark and LaSalle Streets—often snapping skyline photos just feet from where 844 lives ended in twenty feet of water. Only a modest bronze marker along Wacker Drive commemorates the morning the river went silent, while hundreds of victims rest together at Bohemian National Cemetery on Chicago's northwest side. Had you ever heard of the 1915 SS Eastland disaster before today—or have you walked past that stretch of the Chicago River? Tell us where you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland.",
+      "fish_text": "How could a tragedy that killed 844 Americans in the heart of Chicago fade almost completely out of national memory? Historians point to three stark reasons. First, World War One was raging in Europe, the Lusitania had been torpedoed just ten weeks earlier, and wartime headlines quickly pushed a domestic river disaster off the front pages. Second, unlike the Titanic, the Eastland carried no millionaires or famous celebrities, her victims were young immigrant factory workers whose grieving families rarely controlled newspapers or history books. And third, a reeling Chicago quickly moved to bury the painful memory of its own riverfront catastrophe. Yet the Eastland forced lasting change: naval architects tightened stability testing requirements for passenger vessels nationwide so safety gear could never again tip a ship upside down. Today, millions of tourists stroll past the exact stretch of the Chicago Riverwalk between Clark and luh-SAL Streets, often snapping skyline photos just feet from where 844 lives ended in twenty feet of water. Only a modest bronze marker along Wacker Drive commemorates the morning the river went silent, while hundreds of victims rest together at Bohemian National Cemetery on Chicago's northwest side. Had you ever heard of the 1915 SS Eastland disaster before today, or have you walked past that stretch of the Chicago River? Tell us where you are watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland."
+    }
+  ]
+}

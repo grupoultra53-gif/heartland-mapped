@@ -1,0 +1,1630 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 51.444,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "November 11, 1940 started like a sunny 60-degree morning across the Midwest\u2014by nightfall, 154 people were freezing to death.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.76,
+      "end_sec": 7.4,
+      "words": [
+        {
+          "text": "November",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "11",
+          "start": 0.22,
+          "end": 0.48
+        },
+        {
+          "text": "1940",
+          "start": 0.68,
+          "end": 0.9
+        },
+        {
+          "text": "started",
+          "start": 0.9,
+          "end": 1.42
+        },
+        {
+          "text": "like",
+          "start": 1.42,
+          "end": 1.62
+        },
+        {
+          "text": "a",
+          "start": 1.62,
+          "end": 1.7
+        },
+        {
+          "text": "sunny",
+          "start": 1.7,
+          "end": 1.88
+        },
+        {
+          "text": "60-degree",
+          "start": 1.88,
+          "end": 2.5
+        },
+        {
+          "text": "morning",
+          "start": 2.5,
+          "end": 2.78
+        },
+        {
+          "text": "across",
+          "start": 2.78,
+          "end": 2.98
+        },
+        {
+          "text": "the",
+          "start": 2.98,
+          "end": 3.16
+        },
+        {
+          "text": "Midwest",
+          "start": 3.16,
+          "end": 3.34
+        },
+        {
+          "text": "by",
+          "start": 4.06,
+          "end": 4.16
+        },
+        {
+          "text": "nightfall",
+          "start": 4.16,
+          "end": 4.52
+        },
+        {
+          "text": "154",
+          "start": 4.82,
+          "end": 5.1
+        },
+        {
+          "text": "people",
+          "start": 5.1,
+          "end": 6.02
+        },
+        {
+          "text": "were",
+          "start": 6.02,
+          "end": 6.16
+        },
+        {
+          "text": "freezing",
+          "start": 6.16,
+          "end": 6.4
+        },
+        {
+          "text": "to",
+          "start": 6.4,
+          "end": 6.62
+        },
+        {
+          "text": "death",
+          "start": 6.62,
+          "end": 6.76
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Because the Armistice Day holiday felt like spring, hundreds of duck hunters headed onto Mississippi River islands wearing light jackets.",
+      "start_sec": 7.4,
+      "speech_end_sec": 12.48,
+      "end_sec": 12.82,
+      "words": [
+        {
+          "text": "Because",
+          "start": 7.46,
+          "end": 7.64
+        },
+        {
+          "text": "the",
+          "start": 7.64,
+          "end": 7.76
+        },
+        {
+          "text": "Armistice",
+          "start": 7.76,
+          "end": 8.08
+        },
+        {
+          "text": "Day",
+          "start": 8.08,
+          "end": 8.24
+        },
+        {
+          "text": "holiday",
+          "start": 8.24,
+          "end": 8.42
+        },
+        {
+          "text": "felt",
+          "start": 8.42,
+          "end": 8.72
+        },
+        {
+          "text": "like",
+          "start": 8.72,
+          "end": 8.88
+        },
+        {
+          "text": "spring",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "text": "hundreds",
+          "start": 9.6,
+          "end": 9.82
+        },
+        {
+          "text": "of",
+          "start": 9.82,
+          "end": 10.02
+        },
+        {
+          "text": "duck",
+          "start": 10.02,
+          "end": 10.18
+        },
+        {
+          "text": "hunters",
+          "start": 10.18,
+          "end": 10.34
+        },
+        {
+          "text": "headed",
+          "start": 10.34,
+          "end": 10.66
+        },
+        {
+          "text": "onto",
+          "start": 10.66,
+          "end": 10.84
+        },
+        {
+          "text": "Mississippi",
+          "start": 10.84,
+          "end": 11.12
+        },
+        {
+          "text": "River",
+          "start": 11.12,
+          "end": 11.44
+        },
+        {
+          "text": "islands",
+          "start": 11.44,
+          "end": 11.66
+        },
+        {
+          "text": "wearing",
+          "start": 11.66,
+          "end": 11.94
+        },
+        {
+          "text": "light",
+          "start": 11.94,
+          "end": 12.14
+        },
+        {
+          "text": "jackets",
+          "start": 12.14,
+          "end": 12.48
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Unaware a monstrous \"panhandle hook\" blizzard was charging north, the Weather Bureau never sounded a severe winter alarm.",
+      "start_sec": 12.82,
+      "speech_end_sec": 18.14,
+      "end_sec": 18.8,
+      "words": [
+        {
+          "text": "Unaware",
+          "start": 12.88,
+          "end": 13.14
+        },
+        {
+          "text": "a",
+          "start": 13.14,
+          "end": 13.4
+        },
+        {
+          "text": "monstrous",
+          "start": 13.4,
+          "end": 13.74
+        },
+        {
+          "text": "panhandle",
+          "start": 13.74,
+          "end": 14.3
+        },
+        {
+          "text": "hook",
+          "start": 14.3,
+          "end": 14.62
+        },
+        {
+          "text": "blizzard",
+          "start": 14.62,
+          "end": 14.84
+        },
+        {
+          "text": "was",
+          "start": 14.84,
+          "end": 15.0
+        },
+        {
+          "text": "charging",
+          "start": 15.0,
+          "end": 15.24
+        },
+        {
+          "text": "north",
+          "start": 15.24,
+          "end": 15.54
+        },
+        {
+          "text": "the",
+          "start": 16.18,
+          "end": 16.21
+        },
+        {
+          "text": "Weather",
+          "start": 16.2,
+          "end": 16.32
+        },
+        {
+          "text": "Bureau",
+          "start": 16.32,
+          "end": 16.56
+        },
+        {
+          "text": "never",
+          "start": 16.56,
+          "end": 16.84
+        },
+        {
+          "text": "sounded",
+          "start": 16.84,
+          "end": 17.2
+        },
+        {
+          "text": "a",
+          "start": 17.2,
+          "end": 17.34
+        },
+        {
+          "text": "severe",
+          "start": 17.34,
+          "end": 17.58
+        },
+        {
+          "text": "winter",
+          "start": 17.58,
+          "end": 17.82
+        },
+        {
+          "text": "alarm",
+          "start": 17.82,
+          "end": 18.14
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Within hours, temperatures plunged fifty degrees into single digits as 80-mile-per-hour gales buried Minnesota, Wisconsin, and Iowa in whiteout snow.",
+      "start_sec": 18.8,
+      "speech_end_sec": 26.4,
+      "end_sec": 26.4,
+      "words": [
+        {
+          "text": "Within",
+          "start": 18.86,
+          "end": 18.96
+        },
+        {
+          "text": "hours",
+          "start": 18.96,
+          "end": 19.28
+        },
+        {
+          "text": "temperatures",
+          "start": 19.6,
+          "end": 19.94
+        },
+        {
+          "text": "plunged",
+          "start": 19.94,
+          "end": 20.24
+        },
+        {
+          "text": "fifty",
+          "start": 20.24,
+          "end": 20.64
+        },
+        {
+          "text": "degrees",
+          "start": 20.64,
+          "end": 20.94
+        },
+        {
+          "text": "into",
+          "start": 20.94,
+          "end": 21.24
+        },
+        {
+          "text": "single",
+          "start": 21.24,
+          "end": 21.52
+        },
+        {
+          "text": "digits",
+          "start": 21.52,
+          "end": 21.78
+        },
+        {
+          "text": "as",
+          "start": 22.12,
+          "end": 22.3
+        },
+        {
+          "text": "80-mile-per-hour",
+          "start": 22.3,
+          "end": 23.12
+        },
+        {
+          "text": "gales",
+          "start": 23.12,
+          "end": 23.42
+        },
+        {
+          "text": "buried",
+          "start": 23.42,
+          "end": 23.62
+        },
+        {
+          "text": "Minnesota",
+          "start": 23.62,
+          "end": 24.06
+        },
+        {
+          "text": "Wisconsin",
+          "start": 24.54,
+          "end": 24.64
+        },
+        {
+          "text": "and",
+          "start": 25.16,
+          "end": 25.19
+        },
+        {
+          "text": "Iowa",
+          "start": 25.18,
+          "end": 25.46
+        },
+        {
+          "text": "in",
+          "start": 25.46,
+          "end": 25.74
+        },
+        {
+          "text": "whiteout",
+          "start": 25.74,
+          "end": 26.12
+        },
+        {
+          "text": "snow",
+          "start": 26.12,
+          "end": 26.4
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Waves swamped boats on the Mississippi, trapping hunters on icy sandbars\u2014where survivors burned their wooden duck decoys just to stay alive.",
+      "start_sec": 26.4,
+      "speech_end_sec": 33.42,
+      "end_sec": 33.96,
+      "words": [
+        {
+          "text": "Waves",
+          "start": 26.4,
+          "end": 26.96
+        },
+        {
+          "text": "swamped",
+          "start": 26.96,
+          "end": 27.48
+        },
+        {
+          "text": "boats",
+          "start": 27.48,
+          "end": 27.66
+        },
+        {
+          "text": "on",
+          "start": 27.66,
+          "end": 27.84
+        },
+        {
+          "text": "the",
+          "start": 27.84,
+          "end": 27.92
+        },
+        {
+          "text": "Mississippi",
+          "start": 27.92,
+          "end": 28.22
+        },
+        {
+          "text": "trapping",
+          "start": 28.62,
+          "end": 28.92
+        },
+        {
+          "text": "hunters",
+          "start": 28.92,
+          "end": 29.12
+        },
+        {
+          "text": "on",
+          "start": 29.12,
+          "end": 29.4
+        },
+        {
+          "text": "icy",
+          "start": 29.4,
+          "end": 29.56
+        },
+        {
+          "text": "sandbars",
+          "start": 29.56,
+          "end": 30.12
+        },
+        {
+          "text": "where",
+          "start": 30.5,
+          "end": 30.64
+        },
+        {
+          "text": "survivors",
+          "start": 30.64,
+          "end": 30.92
+        },
+        {
+          "text": "burned",
+          "start": 30.92,
+          "end": 31.3
+        },
+        {
+          "text": "their",
+          "start": 31.3,
+          "end": 31.56
+        },
+        {
+          "text": "wooden",
+          "start": 31.56,
+          "end": 31.72
+        },
+        {
+          "text": "duck",
+          "start": 31.72,
+          "end": 32.0
+        },
+        {
+          "text": "decoys",
+          "start": 32.0,
+          "end": 32.38
+        },
+        {
+          "text": "just",
+          "start": 32.38,
+          "end": 32.68
+        },
+        {
+          "text": "to",
+          "start": 32.68,
+          "end": 32.84
+        },
+        {
+          "text": "stay",
+          "start": 32.84,
+          "end": 33.0
+        },
+        {
+          "text": "alive",
+          "start": 33.0,
+          "end": 33.42
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Out on Lake Michigan, the same hurricane-force storm sank three huge freighters, claiming nearly sixty Great Lakes sailors in one night.",
+      "start_sec": 33.96,
+      "speech_end_sec": 40.4,
+      "end_sec": 40.72,
+      "words": [
+        {
+          "text": "Out",
+          "start": 34.02,
+          "end": 34.18
+        },
+        {
+          "text": "on",
+          "start": 34.18,
+          "end": 34.3
+        },
+        {
+          "text": "Lake",
+          "start": 34.3,
+          "end": 34.4
+        },
+        {
+          "text": "Michigan",
+          "start": 34.4,
+          "end": 34.7
+        },
+        {
+          "text": "the",
+          "start": 35.06,
+          "end": 35.2
+        },
+        {
+          "text": "same",
+          "start": 35.2,
+          "end": 35.4
+        },
+        {
+          "text": "hurricane-force",
+          "start": 35.4,
+          "end": 36.04
+        },
+        {
+          "text": "storm",
+          "start": 36.04,
+          "end": 36.3
+        },
+        {
+          "text": "sank",
+          "start": 36.3,
+          "end": 36.64
+        },
+        {
+          "text": "three",
+          "start": 36.64,
+          "end": 36.98
+        },
+        {
+          "text": "huge",
+          "start": 36.98,
+          "end": 37.32
+        },
+        {
+          "text": "freighters",
+          "start": 37.32,
+          "end": 37.76
+        },
+        {
+          "text": "claiming",
+          "start": 38.08,
+          "end": 38.34
+        },
+        {
+          "text": "nearly",
+          "start": 38.34,
+          "end": 38.56
+        },
+        {
+          "text": "sixty",
+          "start": 38.56,
+          "end": 38.96
+        },
+        {
+          "text": "Great",
+          "start": 38.96,
+          "end": 39.26
+        },
+        {
+          "text": "Lakes",
+          "start": 39.26,
+          "end": 39.44
+        },
+        {
+          "text": "sailors",
+          "start": 39.44,
+          "end": 39.7
+        },
+        {
+          "text": "in",
+          "start": 39.7,
+          "end": 39.98
+        },
+        {
+          "text": "one",
+          "start": 39.98,
+          "end": 40.14
+        },
+        {
+          "text": "night",
+          "start": 40.14,
+          "end": 40.4
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "The 1940 Armistice Day Blizzard shocked America\u2014forcing the Weather Bureau to finally launch 24-hour Midwest storm forecasting.",
+      "start_sec": 40.72,
+      "speech_end_sec": 46.58,
+      "end_sec": 47.4,
+      "words": [
+        {
+          "text": "The",
+          "start": 40.78,
+          "end": 40.86
+        },
+        {
+          "text": "1940",
+          "start": 40.86,
+          "end": 41.14
+        },
+        {
+          "text": "Armistice",
+          "start": 41.14,
+          "end": 41.84
+        },
+        {
+          "text": "Day",
+          "start": 41.84,
+          "end": 41.98
+        },
+        {
+          "text": "Blizzard",
+          "start": 41.98,
+          "end": 42.28
+        },
+        {
+          "text": "shocked",
+          "start": 42.28,
+          "end": 42.54
+        },
+        {
+          "text": "America",
+          "start": 42.54,
+          "end": 42.86
+        },
+        {
+          "text": "forcing",
+          "start": 43.32,
+          "end": 43.58
+        },
+        {
+          "text": "the",
+          "start": 43.58,
+          "end": 43.8
+        },
+        {
+          "text": "Weather",
+          "start": 43.8,
+          "end": 43.94
+        },
+        {
+          "text": "Bureau",
+          "start": 43.94,
+          "end": 44.1
+        },
+        {
+          "text": "to",
+          "start": 44.1,
+          "end": 44.34
+        },
+        {
+          "text": "finally",
+          "start": 44.34,
+          "end": 44.58
+        },
+        {
+          "text": "launch",
+          "start": 44.58,
+          "end": 44.9
+        },
+        {
+          "text": "24-hour",
+          "start": 44.9,
+          "end": 45.64
+        },
+        {
+          "text": "Midwest",
+          "start": 45.64,
+          "end": 45.86
+        },
+        {
+          "text": "storm",
+          "start": 45.86,
+          "end": 46.3
+        },
+        {
+          "text": "forecasting",
+          "start": 46.3,
+          "end": 46.58
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment STORM if you know someone who remembers Midwest winters like this\u2014and now you know...",
+      "start_sec": 47.4,
+      "speech_end_sec": 51.24,
+      "end_sec": 51.444,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.46,
+          "end": 47.64
+        },
+        {
+          "text": "STORM",
+          "start": 47.64,
+          "end": 47.92
+        },
+        {
+          "text": "if",
+          "start": 47.92,
+          "end": 48.3
+        },
+        {
+          "text": "you",
+          "start": 48.3,
+          "end": 48.4
+        },
+        {
+          "text": "know",
+          "start": 48.4,
+          "end": 48.52
+        },
+        {
+          "text": "someone",
+          "start": 48.52,
+          "end": 48.76
+        },
+        {
+          "text": "who",
+          "start": 48.76,
+          "end": 48.88
+        },
+        {
+          "text": "remembers",
+          "start": 48.88,
+          "end": 49.1
+        },
+        {
+          "text": "Midwest",
+          "start": 49.1,
+          "end": 49.42
+        },
+        {
+          "text": "winters",
+          "start": 49.42,
+          "end": 49.72
+        },
+        {
+          "text": "like",
+          "start": 49.72,
+          "end": 50.02
+        },
+        {
+          "text": "this",
+          "start": 50.02,
+          "end": 50.18
+        },
+        {
+          "text": "and",
+          "start": 50.58,
+          "end": 50.78
+        },
+        {
+          "text": "now",
+          "start": 50.78,
+          "end": 50.94
+        },
+        {
+          "text": "you",
+          "start": 50.94,
+          "end": 51.08
+        },
+        {
+          "text": "know",
+          "start": 51.08,
+          "end": 51.24
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "November",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "text": "11",
+      "start": 0.22,
+      "end": 0.48
+    },
+    {
+      "text": "1940",
+      "start": 0.68,
+      "end": 0.9
+    },
+    {
+      "text": "started",
+      "start": 0.9,
+      "end": 1.42
+    },
+    {
+      "text": "like",
+      "start": 1.42,
+      "end": 1.62
+    },
+    {
+      "text": "a",
+      "start": 1.62,
+      "end": 1.7
+    },
+    {
+      "text": "sunny",
+      "start": 1.7,
+      "end": 1.88
+    },
+    {
+      "text": "60-degree",
+      "start": 1.88,
+      "end": 2.5
+    },
+    {
+      "text": "morning",
+      "start": 2.5,
+      "end": 2.78
+    },
+    {
+      "text": "across",
+      "start": 2.78,
+      "end": 2.98
+    },
+    {
+      "text": "the",
+      "start": 2.98,
+      "end": 3.16
+    },
+    {
+      "text": "Midwest",
+      "start": 3.16,
+      "end": 3.34
+    },
+    {
+      "text": "by",
+      "start": 4.06,
+      "end": 4.16
+    },
+    {
+      "text": "nightfall",
+      "start": 4.16,
+      "end": 4.52
+    },
+    {
+      "text": "154",
+      "start": 4.82,
+      "end": 5.1
+    },
+    {
+      "text": "people",
+      "start": 5.1,
+      "end": 6.02
+    },
+    {
+      "text": "were",
+      "start": 6.02,
+      "end": 6.16
+    },
+    {
+      "text": "freezing",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "text": "to",
+      "start": 6.4,
+      "end": 6.62
+    },
+    {
+      "text": "death",
+      "start": 6.62,
+      "end": 6.76
+    },
+    {
+      "text": "Because",
+      "start": 7.46,
+      "end": 7.64
+    },
+    {
+      "text": "the",
+      "start": 7.64,
+      "end": 7.76
+    },
+    {
+      "text": "Armistice",
+      "start": 7.76,
+      "end": 8.08
+    },
+    {
+      "text": "Day",
+      "start": 8.08,
+      "end": 8.24
+    },
+    {
+      "text": "holiday",
+      "start": 8.24,
+      "end": 8.42
+    },
+    {
+      "text": "felt",
+      "start": 8.42,
+      "end": 8.72
+    },
+    {
+      "text": "like",
+      "start": 8.72,
+      "end": 8.88
+    },
+    {
+      "text": "spring",
+      "start": 8.88,
+      "end": 9.12
+    },
+    {
+      "text": "hundreds",
+      "start": 9.6,
+      "end": 9.82
+    },
+    {
+      "text": "of",
+      "start": 9.82,
+      "end": 10.02
+    },
+    {
+      "text": "duck",
+      "start": 10.02,
+      "end": 10.18
+    },
+    {
+      "text": "hunters",
+      "start": 10.18,
+      "end": 10.34
+    },
+    {
+      "text": "headed",
+      "start": 10.34,
+      "end": 10.66
+    },
+    {
+      "text": "onto",
+      "start": 10.66,
+      "end": 10.84
+    },
+    {
+      "text": "Mississippi",
+      "start": 10.84,
+      "end": 11.12
+    },
+    {
+      "text": "River",
+      "start": 11.12,
+      "end": 11.44
+    },
+    {
+      "text": "islands",
+      "start": 11.44,
+      "end": 11.66
+    },
+    {
+      "text": "wearing",
+      "start": 11.66,
+      "end": 11.94
+    },
+    {
+      "text": "light",
+      "start": 11.94,
+      "end": 12.14
+    },
+    {
+      "text": "jackets",
+      "start": 12.14,
+      "end": 12.48
+    },
+    {
+      "text": "Unaware",
+      "start": 12.88,
+      "end": 13.14
+    },
+    {
+      "text": "a",
+      "start": 13.14,
+      "end": 13.4
+    },
+    {
+      "text": "monstrous",
+      "start": 13.4,
+      "end": 13.74
+    },
+    {
+      "text": "panhandle",
+      "start": 13.74,
+      "end": 14.3
+    },
+    {
+      "text": "hook",
+      "start": 14.3,
+      "end": 14.62
+    },
+    {
+      "text": "blizzard",
+      "start": 14.62,
+      "end": 14.84
+    },
+    {
+      "text": "was",
+      "start": 14.84,
+      "end": 15.0
+    },
+    {
+      "text": "charging",
+      "start": 15.0,
+      "end": 15.24
+    },
+    {
+      "text": "north",
+      "start": 15.24,
+      "end": 15.54
+    },
+    {
+      "text": "the",
+      "start": 16.18,
+      "end": 16.21
+    },
+    {
+      "text": "Weather",
+      "start": 16.2,
+      "end": 16.32
+    },
+    {
+      "text": "Bureau",
+      "start": 16.32,
+      "end": 16.56
+    },
+    {
+      "text": "never",
+      "start": 16.56,
+      "end": 16.84
+    },
+    {
+      "text": "sounded",
+      "start": 16.84,
+      "end": 17.2
+    },
+    {
+      "text": "a",
+      "start": 17.2,
+      "end": 17.34
+    },
+    {
+      "text": "severe",
+      "start": 17.34,
+      "end": 17.58
+    },
+    {
+      "text": "winter",
+      "start": 17.58,
+      "end": 17.82
+    },
+    {
+      "text": "alarm",
+      "start": 17.82,
+      "end": 18.14
+    },
+    {
+      "text": "Within",
+      "start": 18.86,
+      "end": 18.96
+    },
+    {
+      "text": "hours",
+      "start": 18.96,
+      "end": 19.28
+    },
+    {
+      "text": "temperatures",
+      "start": 19.6,
+      "end": 19.94
+    },
+    {
+      "text": "plunged",
+      "start": 19.94,
+      "end": 20.24
+    },
+    {
+      "text": "fifty",
+      "start": 20.24,
+      "end": 20.64
+    },
+    {
+      "text": "degrees",
+      "start": 20.64,
+      "end": 20.94
+    },
+    {
+      "text": "into",
+      "start": 20.94,
+      "end": 21.24
+    },
+    {
+      "text": "single",
+      "start": 21.24,
+      "end": 21.52
+    },
+    {
+      "text": "digits",
+      "start": 21.52,
+      "end": 21.78
+    },
+    {
+      "text": "as",
+      "start": 22.12,
+      "end": 22.3
+    },
+    {
+      "text": "80-mile-per-hour",
+      "start": 22.3,
+      "end": 23.12
+    },
+    {
+      "text": "gales",
+      "start": 23.12,
+      "end": 23.42
+    },
+    {
+      "text": "buried",
+      "start": 23.42,
+      "end": 23.62
+    },
+    {
+      "text": "Minnesota",
+      "start": 23.62,
+      "end": 24.06
+    },
+    {
+      "text": "Wisconsin",
+      "start": 24.54,
+      "end": 24.64
+    },
+    {
+      "text": "and",
+      "start": 25.16,
+      "end": 25.19
+    },
+    {
+      "text": "Iowa",
+      "start": 25.18,
+      "end": 25.46
+    },
+    {
+      "text": "in",
+      "start": 25.46,
+      "end": 25.74
+    },
+    {
+      "text": "whiteout",
+      "start": 25.74,
+      "end": 26.12
+    },
+    {
+      "text": "snow",
+      "start": 26.12,
+      "end": 26.4
+    },
+    {
+      "text": "Waves",
+      "start": 26.4,
+      "end": 26.96
+    },
+    {
+      "text": "swamped",
+      "start": 26.96,
+      "end": 27.48
+    },
+    {
+      "text": "boats",
+      "start": 27.48,
+      "end": 27.66
+    },
+    {
+      "text": "on",
+      "start": 27.66,
+      "end": 27.84
+    },
+    {
+      "text": "the",
+      "start": 27.84,
+      "end": 27.92
+    },
+    {
+      "text": "Mississippi",
+      "start": 27.92,
+      "end": 28.22
+    },
+    {
+      "text": "trapping",
+      "start": 28.62,
+      "end": 28.92
+    },
+    {
+      "text": "hunters",
+      "start": 28.92,
+      "end": 29.12
+    },
+    {
+      "text": "on",
+      "start": 29.12,
+      "end": 29.4
+    },
+    {
+      "text": "icy",
+      "start": 29.4,
+      "end": 29.56
+    },
+    {
+      "text": "sandbars",
+      "start": 29.56,
+      "end": 30.12
+    },
+    {
+      "text": "where",
+      "start": 30.5,
+      "end": 30.64
+    },
+    {
+      "text": "survivors",
+      "start": 30.64,
+      "end": 30.92
+    },
+    {
+      "text": "burned",
+      "start": 30.92,
+      "end": 31.3
+    },
+    {
+      "text": "their",
+      "start": 31.3,
+      "end": 31.56
+    },
+    {
+      "text": "wooden",
+      "start": 31.56,
+      "end": 31.72
+    },
+    {
+      "text": "duck",
+      "start": 31.72,
+      "end": 32.0
+    },
+    {
+      "text": "decoys",
+      "start": 32.0,
+      "end": 32.38
+    },
+    {
+      "text": "just",
+      "start": 32.38,
+      "end": 32.68
+    },
+    {
+      "text": "to",
+      "start": 32.68,
+      "end": 32.84
+    },
+    {
+      "text": "stay",
+      "start": 32.84,
+      "end": 33.0
+    },
+    {
+      "text": "alive",
+      "start": 33.0,
+      "end": 33.42
+    },
+    {
+      "text": "Out",
+      "start": 34.02,
+      "end": 34.18
+    },
+    {
+      "text": "on",
+      "start": 34.18,
+      "end": 34.3
+    },
+    {
+      "text": "Lake",
+      "start": 34.3,
+      "end": 34.4
+    },
+    {
+      "text": "Michigan",
+      "start": 34.4,
+      "end": 34.7
+    },
+    {
+      "text": "the",
+      "start": 35.06,
+      "end": 35.2
+    },
+    {
+      "text": "same",
+      "start": 35.2,
+      "end": 35.4
+    },
+    {
+      "text": "hurricane-force",
+      "start": 35.4,
+      "end": 36.04
+    },
+    {
+      "text": "storm",
+      "start": 36.04,
+      "end": 36.3
+    },
+    {
+      "text": "sank",
+      "start": 36.3,
+      "end": 36.64
+    },
+    {
+      "text": "three",
+      "start": 36.64,
+      "end": 36.98
+    },
+    {
+      "text": "huge",
+      "start": 36.98,
+      "end": 37.32
+    },
+    {
+      "text": "freighters",
+      "start": 37.32,
+      "end": 37.76
+    },
+    {
+      "text": "claiming",
+      "start": 38.08,
+      "end": 38.34
+    },
+    {
+      "text": "nearly",
+      "start": 38.34,
+      "end": 38.56
+    },
+    {
+      "text": "sixty",
+      "start": 38.56,
+      "end": 38.96
+    },
+    {
+      "text": "Great",
+      "start": 38.96,
+      "end": 39.26
+    },
+    {
+      "text": "Lakes",
+      "start": 39.26,
+      "end": 39.44
+    },
+    {
+      "text": "sailors",
+      "start": 39.44,
+      "end": 39.7
+    },
+    {
+      "text": "in",
+      "start": 39.7,
+      "end": 39.98
+    },
+    {
+      "text": "one",
+      "start": 39.98,
+      "end": 40.14
+    },
+    {
+      "text": "night",
+      "start": 40.14,
+      "end": 40.4
+    },
+    {
+      "text": "The",
+      "start": 40.78,
+      "end": 40.86
+    },
+    {
+      "text": "1940",
+      "start": 40.86,
+      "end": 41.14
+    },
+    {
+      "text": "Armistice",
+      "start": 41.14,
+      "end": 41.84
+    },
+    {
+      "text": "Day",
+      "start": 41.84,
+      "end": 41.98
+    },
+    {
+      "text": "Blizzard",
+      "start": 41.98,
+      "end": 42.28
+    },
+    {
+      "text": "shocked",
+      "start": 42.28,
+      "end": 42.54
+    },
+    {
+      "text": "America",
+      "start": 42.54,
+      "end": 42.86
+    },
+    {
+      "text": "forcing",
+      "start": 43.32,
+      "end": 43.58
+    },
+    {
+      "text": "the",
+      "start": 43.58,
+      "end": 43.8
+    },
+    {
+      "text": "Weather",
+      "start": 43.8,
+      "end": 43.94
+    },
+    {
+      "text": "Bureau",
+      "start": 43.94,
+      "end": 44.1
+    },
+    {
+      "text": "to",
+      "start": 44.1,
+      "end": 44.34
+    },
+    {
+      "text": "finally",
+      "start": 44.34,
+      "end": 44.58
+    },
+    {
+      "text": "launch",
+      "start": 44.58,
+      "end": 44.9
+    },
+    {
+      "text": "24-hour",
+      "start": 44.9,
+      "end": 45.64
+    },
+    {
+      "text": "Midwest",
+      "start": 45.64,
+      "end": 45.86
+    },
+    {
+      "text": "storm",
+      "start": 45.86,
+      "end": 46.3
+    },
+    {
+      "text": "forecasting",
+      "start": 46.3,
+      "end": 46.58
+    },
+    {
+      "text": "Comment",
+      "start": 47.46,
+      "end": 47.64
+    },
+    {
+      "text": "STORM",
+      "start": 47.64,
+      "end": 47.92
+    },
+    {
+      "text": "if",
+      "start": 47.92,
+      "end": 48.3
+    },
+    {
+      "text": "you",
+      "start": 48.3,
+      "end": 48.4
+    },
+    {
+      "text": "know",
+      "start": 48.4,
+      "end": 48.52
+    },
+    {
+      "text": "someone",
+      "start": 48.52,
+      "end": 48.76
+    },
+    {
+      "text": "who",
+      "start": 48.76,
+      "end": 48.88
+    },
+    {
+      "text": "remembers",
+      "start": 48.88,
+      "end": 49.1
+    },
+    {
+      "text": "Midwest",
+      "start": 49.1,
+      "end": 49.42
+    },
+    {
+      "text": "winters",
+      "start": 49.42,
+      "end": 49.72
+    },
+    {
+      "text": "like",
+      "start": 49.72,
+      "end": 50.02
+    },
+    {
+      "text": "this",
+      "start": 50.02,
+      "end": 50.18
+    },
+    {
+      "text": "and",
+      "start": 50.58,
+      "end": 50.78
+    },
+    {
+      "text": "now",
+      "start": 50.78,
+      "end": 50.94
+    },
+    {
+      "text": "you",
+      "start": 50.94,
+      "end": 51.08
+    },
+    {
+      "text": "know",
+      "start": 51.08,
+      "end": 51.24
+    }
+  ]
+}

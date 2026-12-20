@@ -1,0 +1,1442 @@
+{
+  "episode": "lf07_tri_state_tornado_1925",
+  "title": "The 1925 Tri-State Tornado: 695 Dead and the Banned Warning",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: 695 Dead and the Banned Word (March 18, 1925)"
+    },
+    {
+      "start": 84.53,
+      "title": "1. Why the Word 'Tornado' Was Banned (1887–1925)"
+    },
+    {
+      "start": 177.76,
+      "title": "2. 219 Miles of Destruction (1:01 PM – 4:30 PM)"
+    },
+    {
+      "start": 278.98,
+      "title": "3. The Records That Still Stand Today"
+    },
+    {
+      "start": 378.7,
+      "title": "4. How It Built Modern Warnings & What's Left Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 46.24,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 84.68,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 177.91,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 226.11,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 279.13,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 296.33,
+      "type": "bell",
+      "gain": 0.46
+    },
+    {
+      "t": 378.85,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      40.59,
+      42.09
+    ],
+    [
+      273.23,
+      274.73
+    ],
+    [
+      372.95,
+      374.45
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_track_map",
+      "type": "map",
+      "duration": 16.039,
+      "image": "maps/map_01_tristate_track_1925.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.17,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "695 DEAD",
+          "label": "219 MILES · 3 STATES · ZERO WARNING",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_murphysboro",
+      "type": "archive",
+      "duration": 13.663,
+      "image": "archive/arc_01_murphysboro_1925_43.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.55,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.11,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Deadliest Tornado in U.S. History",
+          "subtitle": "More than double any other twister in the past century",
+          "start": 0.6,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_weather_map",
+      "type": "archive",
+      "duration": 16.038,
+      "image": "archive/arc_05_weather_map_1925.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.35,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.69,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Rains and strong shifting winds.\""
+          ],
+          "attribution": "Official U.S. Weather Bureau Forecast — March 18, 1925",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 15.54
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_wedge_funnel",
+      "type": "archive",
+      "duration": 19.789,
+      "image": "archive/arc_13_noaa_wedge_funnel.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.048
+        },
+        {
+          "t": 4.95,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.08
+        },
+        {
+          "t": 9.89,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.048
+        },
+        {
+          "t": 14.84,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.08
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "73 MPH",
+          "label": "DISGUISED AS A BOILING WALL OF BLACK FOG",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 19.29
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_black_fog_map",
+      "type": "map",
+      "duration": 18.998,
+      "image": "maps/map_04_wall_of_black_fog.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.75,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.5,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.25,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "Why the Federal Government Banned the Word 'Tornado' Until 1950",
+          "start": 0.6,
+          "end": 18.5
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "1887 - 1925",
+        "title": "THE BANNED WORD",
+        "subtitle": "Why Forecasters Were Forbidden to Warn the Public"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_curry_painting",
+      "type": "archive",
+      "duration": 17.89,
+      "image": "archive/arc_09_tornado_over_kansas.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.96,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.93,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "John Park Finley's 1880s Warning Tests",
+          "subtitle": "Washington feared statewide forecasts would trigger panic & halt trade",
+          "start": 0.6,
+          "end": 17.39
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_bulletin_1925",
+      "type": "archive",
+      "duration": 17.89,
+      "image": "archive/arc_10_anderson_bulletin_1925.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.96,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.24,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.93,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1887 Federal Prohibition",
+          "subtitle": "Forecasters were forbidden to print 'tornado' in public reports",
+          "start": 0.6,
+          "end": 17.39
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_synoptic_map",
+      "type": "map",
+      "duration": 19.321,
+      "image": "maps/map_02_synoptic_warm_front.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.83,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.66,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.49,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Morning of March 18, 1925",
+          "subtitle": "Intense spring low-pressure system collided with humid Gulf air",
+          "start": 0.6,
+          "end": 18.82
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_noaa_supercell",
+      "type": "archive",
+      "duration": 17.89,
+      "image": "archive/arc_12_noaa_supercell_1.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.96,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.93,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "No Radar · No Sirens · No Spotters",
+          "subtitle": "Rural southern Missouri and Illinois stood completely blind",
+          "start": 0.6,
+          "end": 17.39
+        }
+      ]
+    },
+    {
+      "id": "s11_ch1_annapolis_street",
+      "type": "archive",
+      "duration": 17.888,
+      "image": "archive/arc_08_annapolis_business.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.96,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.93,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Midday Across Three States",
+          "subtitle": "Schools in session, coal miners underground, shops open",
+          "start": 0.6,
+          "end": 17.39
+        }
+      ]
+    },
+    {
+      "id": "s12_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "MARCH 18, 1925",
+        "title": "219 MILES OF FURY",
+        "subtitle": "Missouri, Illinois & Indiana in 3.5 Hours"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s13_ch2_missouri_pair",
+      "type": "composite_pair",
+      "duration": 16.479,
+      "image": "archive/arc_11_annapolis_damage_4.jpg",
+      "image_b": "archive/arc_06_biehle_remains.jpg",
+      "label_a": "Annapolis, Missouri (1:15 PM)",
+      "label_b": "Biehle Farmstead Wreckage",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.49,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.99,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1:01 PM · Ellington to the Mississippi River",
+          "subtitle": "Sprinting northeast at 62 to 73 mph — faster than an express train",
+          "start": 0.6,
+          "end": 15.98
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_four_towns_map",
+      "type": "map",
+      "duration": 17.747,
+      "image": "maps/map_05_four_towns_ninety_minutes.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.92,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.83,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Four Heartland Towns in Ninety Minutes",
+          "subtitle": "Gorham (2:26 PM) · Murphysboro (2:34 PM) · De Soto · Griffin",
+          "start": 0.6,
+          "end": 17.25
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_gorham_leveled",
+      "type": "archive",
+      "duration": 15.845,
+      "image": "archive/arc_04_gorham_1925_damage.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.28,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.56,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2:26 PM · Gorham, Illinois",
+          "subtitle": "100% of buildings obliterated — over half the town killed or injured",
+          "start": 0.6,
+          "end": 15.35
+        }
+      ]
+    },
+    {
+      "id": "s16_ch2_murphysboro_nara",
+      "type": "archive",
+      "duration": 17.747,
+      "image": "archive/arc_02_murphysboro_nara.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.92,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.83,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2:34 PM · Murphysboro: 234 Dead in 3 Minutes",
+          "subtitle": "Still the deadliest tornado toll for any single U.S. city",
+          "start": 0.6,
+          "end": 17.25
+        }
+      ]
+    },
+    {
+      "id": "s17_ch2_desoto_nara",
+      "type": "archive",
+      "duration": 15.212,
+      "image": "archive/arc_03_desoto_nara.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.07,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.14,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "De Soto Schoolhouse & West Frankfort Mines",
+          "subtitle": "Trapped coal miners felt air pressure drop hundreds of feet below",
+          "start": 0.6,
+          "end": 14.71
+        }
+      ]
+    },
+    {
+      "id": "s18_ch2_griffin_indiana",
+      "type": "archive",
+      "duration": 15.845,
+      "image": "archive/arc_07_griffin_1925_damage.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.28,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.56,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Crossed the Wabash Into Indiana (4:30 PM)",
+          "subtitle": "Wiped Griffin off the map and battered Princeton before lifting",
+          "start": 0.6,
+          "end": 15.35
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Intellectual property of Ede (CC BY-SA 3.0)",
+          "start": 0.4,
+          "end": 15.55
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE SCIENCE",
+        "title": "RECORDS NEVER BROKEN",
+        "subtitle": "Why Nothing Since 1925 Matches Its Toll"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s20_ch3_deadliest_map",
+      "type": "map",
+      "duration": 20.7,
+      "image": "maps/map_03_deadliest_comparison.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.17,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.35,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.52,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "695 Dead · 2,000+ Injured · 15,000 Homes Gone",
+          "subtitle": "Unmatched in more than a century of American weather records",
+          "start": 0.6,
+          "end": 20.2
+        }
+      ]
+    },
+    {
+      "id": "s21_ch3_scale_compare",
+      "type": "graphic",
+      "duration": 16.867,
+      "graphic_type": "scale_compare",
+      "headline": "DEADLIEST U.S. TORNADOES COMPARED",
+      "left": {
+        "title": "2011 JOPLIN, MO (EF5)",
+        "value": "158",
+        "subtitle": "22-mile path · 20-min warning"
+      },
+      "right": {
+        "title": "1925 TRI-STATE (F5)",
+        "value": "695",
+        "subtitle": "219-mile path · Zero warning"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.62,
+          "zoom": 1.02
+        },
+        {
+          "t": 11.24,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s22_ch3_joplin_pair",
+      "type": "composite_pair",
+      "duration": 20.7,
+      "image": "archive/arc_14_joplin_2011_damage.jpg",
+      "image_b": "archive/arc_15_joplin_2011_map.jpg",
+      "label_a": "Joplin, MO (May 22, 2011)",
+      "label_b": "2011 EF5 Path Comparison",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.17,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.35,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.52,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Less Than One-Fourth of the 1925 Toll",
+          "subtitle": "Why a single supercell stayed locked on the ground for 219 miles",
+          "start": 0.6,
+          "end": 20.2
+        }
+      ]
+    },
+    {
+      "id": "s23_ch3_track_callback",
+      "type": "map",
+      "duration": 19.167,
+      "image": "maps/map_01_tristate_track_1925.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.79,
+          "zoom": 1.18,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.58,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.38,
+          "zoom": 1.18,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.56,
+          "cy": 0.52,
+          "radius": 0.13,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Sharp Warm Front Like a Railway Track",
+          "subtitle": "Estimated F5 winds over 260 mph drove pine boards through solid oak",
+          "start": 0.6,
+          "end": 18.67
+        }
+      ]
+    },
+    {
+      "id": "s24_ch3_supercell_callback",
+      "type": "archive",
+      "duration": 19.932,
+      "image": "archive/arc_12_noaa_supercell_1.jpg",
+      "intentional_callback": true,
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.98,
+          "zoom": 1.18,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.97,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.95,
+          "zoom": 1.18,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Midday Timing + Federal Silence",
+          "subtitle": "Full schools & factories met a mile-wide storm with zero public alert",
+          "start": 0.6,
+          "end": 19.43
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHAT CHANGED FOREVER",
+        "subtitle": "From Banned Forecasts to Doppler Radar"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s26_ch4_wsr57_radar",
+      "type": "archive",
+      "duration": 14.279,
+      "image": "archive/arc_16_wsr57_console.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.76,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.52,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1948 Forecast & 1950 Ban Lifted",
+          "subtitle": "After 63 years of silence, 'tornado' finally entered public alerts",
+          "start": 0.6,
+          "end": 13.78
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Eric Friedebach (CC BY 2.0)",
+          "start": 0.4,
+          "end": 13.98
+        }
+      ]
+    },
+    {
+      "id": "s27_ch4_doppler_pair",
+      "type": "composite_pair",
+      "duration": 14.829,
+      "image": "today/today_01_norman_doppler_noaa.jpg",
+      "image_b": "today/today_02_nexrad_coverage_map.jpg",
+      "label_a": "NOAA Doppler Radar Dome",
+      "label_b": "Nationwide NEXRAD Network",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.94,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.89,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Doppler Radar, Sirens & Instant Alerts",
+          "subtitle": "Saving thousands of Heartland lives every spring",
+          "start": 0.6,
+          "end": 14.33
+        }
+      ]
+    },
+    {
+      "id": "s28_ch4_memorials_map",
+      "type": "map",
+      "duration": 13.73,
+      "image": "maps/map_06_memorials_and_radar_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.58,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.15,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Along the 219-Mile Track Today",
+          "subtitle": "Murphysboro Memorial · De Soto Stone Marker · Rebuilt Griffin",
+          "start": 0.6,
+          "end": 13.23
+        }
+      ]
+    },
+    {
+      "id": "s29_ch4_murphysboro_today",
+      "type": "today",
+      "duration": 13.181,
+      "image": "today/today_03_murphysboro_courthouse.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.39,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.79,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Murphysboro, Illinois",
+          "subtitle": "Honoring the 234 neighbors lost in three minutes on March 18, 1925",
+          "start": 0.6,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "id": "s30_ch4_gorham_frankfort_pair",
+      "type": "composite_pair",
+      "duration": 14.279,
+      "image": "today/today_04_gorham_post_office.jpg",
+      "image_b": "today/today_06_west_frankfort_hall.jpg",
+      "label_a": "Gorham, Illinois Today",
+      "label_b": "West Frankfort, Illinois Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.76,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.52,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Quiet Rural Towns That Rebuilt",
+          "subtitle": "From leveled brick schoolhouses to living Heartland memorials",
+          "start": 0.6,
+          "end": 13.78
+        }
+      ]
+    },
+    {
+      "id": "s31_ch4_griffin_today",
+      "type": "today",
+      "duration": 13.731,
+      "image": "today/today_05_griffin_indiana.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.58,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.15,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Griffin, Indiana",
+          "subtitle": "Rebuilt from bare mud after vanishing beneath the black wall of fog",
+          "start": 0.6,
+          "end": 13.23
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Chris Flook (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 13.43
+        }
+      ]
+    },
+    {
+      "id": "s32_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Did you know the word 'tornado' was banned in 1925? Tell us your state below!",
+      "left_label": "WATCH NEXT: SS EASTLAND (1915)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 51.965,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.24,
+          "pan_y": 0.06,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.24,
+          "end_pan_y": 0.06,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.9,
+          "zoom": 2.04,
+          "pan_x": -0.04,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.635,
+            0.46,
+            0.92,
+            0.695
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "storm_gale",
+          "gain": 0.52
+        },
+        {
+          "rel": 2.45,
+          "type": "cork_pop",
+          "gain": 0.6
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 7.34,
+      "narration": "In 1925, one monster tornado killed 695 Americans across three states\u2014and the government had literally BANNED the word \"tornado.\""
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.02,
+          "pan_x": 0.0,
+          "pan_y": -0.28,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.28,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.6,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.2,
+          "zoom": 2.06,
+          "pan_x": 0.06,
+          "pan_y": -0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.06,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.65,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 7.34,
+      "end_sec": 15.08,
+      "narration": "On March 18, 1925, a mile-wide funnel touched down in Missouri and raced across Illinois and Indiana for 219 unbroken miles."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.14,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.08,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.85,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.7,
+          "zoom": 2.08,
+          "pan_x": 0.16,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.16,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.9,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 15.08,
+      "end_sec": 20.62,
+      "narration": "Moving at seventy-three miles per hour inside a boiling black fog, it looked nothing like a classic funnel cloud."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": 0.0,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.25,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.45,
+          "zoom": 2.1,
+          "pan_x": 0.06,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.06,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.3,
+          "type": "map_crack",
+          "gain": 0.58
+        }
+      ],
+      "start_sec": 20.62,
+      "end_sec": 27.3,
+      "narration": "Even worse, the U.S. Weather Bureau had banned forecasters from printing \"tornado\" since 1887\u2014fearing the word would cause panic."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.18,
+          "pan_y": -0.02,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.14,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.95,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.9,
+          "zoom": 2.06,
+          "pan_x": 0.08,
+          "pan_y": -0.14,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.08,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.0,
+          "type": "storm_gale",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 27.3,
+      "end_sec": 33.18,
+      "narration": "So the official forecast only mentioned rain and shifting winds, catching entire towns completely blind at midday."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.12,
+          "pan_y": 0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.7,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.4,
+          "zoom": 2.08,
+          "pan_x": 0.14,
+          "pan_y": -0.12,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.14,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.75,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 33.18,
+      "end_sec": 41.24,
+      "narration": "Gorham, Illinois was flattened 100 percent; Murphysboro lost 234 neighbors in three minutes; Griffin, Indiana was wiped off the map."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.24,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.24,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.25,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.5,
+          "zoom": 2.08,
+          "pan_x": 0.0,
+          "pan_y": -0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.3,
+          "type": "celesta_chime",
+          "gain": 0.6
+        }
+      ],
+      "start_sec": 41.24,
+      "end_sec": 47.96,
+      "narration": "No tornado in U.S. history has ever come close\u2014and the tragedy finally broke the silence, creating modern tornado warnings."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.4,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.06,
+            0.405,
+            0.2,
+            0.545
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.76,
+            0.42,
+            0.935,
+            0.54
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "WARNING",
+        "comments": [
+          {
+            "handle": "@SouthernIllinois",
+            "text": "WARNING! My family survived Murphysboro!",
+            "likes": "3.8K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@WeatherHistory",
+            "text": "WARNING \u2014 banning the word was insane!",
+            "likes": "2.6K \u2665",
+            "color": [
+              24,
+              108,
+              168
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 47.96,
+      "end_sec": 51.965,
+      "narration": "Comment WARNING if you never learned about America's deadliest tornado\u2014and now you know..."
+    }
+  ]
+}

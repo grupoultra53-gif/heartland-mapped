@@ -1,0 +1,1376 @@
+{
+  "episode": "lf05_chicago_lifted_reversed",
+  "title": "How Chicago Lifted an Entire City & Reversed a River",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: 1854 Cholera & Two Impossible Stunts"
+    },
+    {
+      "start": 91.19,
+      "title": "1. A City Built on Mud & Ellis Chesbrough's Plan (1850s)"
+    },
+    {
+      "start": 174.2,
+      "title": "2. Jacking Up Downtown: 6,000 Jackscrews & Open Hotels (1857–1861)"
+    },
+    {
+      "start": 270.21,
+      "title": "3. Reversing the Chicago River & Missouri v. Illinois (1900)"
+    },
+    {
+      "start": 371.88,
+      "title": "4. Deep Tunnel, Electric Carp Barriers & Sunken Doors Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "bell",
+      "gain": 0.42
+    },
+    {
+      "t": 50.93,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 91.34,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 174.35,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 214.55,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 270.36,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 326.56,
+      "type": "bell",
+      "gain": 0.48
+    },
+    {
+      "t": 372.03,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      45.28,
+      46.78
+    ],
+    [
+      366.13,
+      367.63
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_swamp_map",
+      "type": "map",
+      "duration": 17.685,
+      "image": "maps/map_01_chicago_swamp_1855.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.99,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.84,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "5% DEAD",
+          "label": "1854 CHOLERA OUTBREAK · CHICAGO SWAMP",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_lake_street",
+      "type": "archive",
+      "duration": 16.375,
+      "image": "archive/arc_06_lake_street_raising.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.46,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.92,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Whole Downtown Blocks Jacked Up 10 Feet",
+          "subtitle": "Hotels, stone storefronts, and shoppers stayed open throughout the lift",
+          "start": 0.6,
+          "end": 15.88
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_canal_locks",
+      "type": "archive",
+      "duration": 16.374,
+      "image": "archive/arc_12_canal_lock2_1895.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.92,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"A 28-mile trench that forced\"",
+            "\"an entire river to flow backwards.\""
+          ],
+          "attribution": "Chicago Sanitary and Ship Canal — Opened January 2, 1900",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 15.87
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_early_chicago",
+      "type": "archive",
+      "duration": 19.965,
+      "image": "archive/arc_01_chicago_1820.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.99,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.98,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.97,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "6,000 JACKS",
+          "label": "600 MEN TURNING IN UNISON BY WHISTLE",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 19.46
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_reversal_map",
+      "type": "map",
+      "duration": 20.796,
+      "image": "maps/map_03_river_reversal_1900.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How Victorian Engineers Reshaped Chicago and the Great Lakes Forever",
+          "start": 0.6,
+          "end": 20.3
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "1850s",
+        "title": "A CITY BUILT ON MUD",
+        "subtitle": "Swamp Streets, Cholera & Ellis Chesbrough's Plan"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_chicago_1833",
+      "type": "archive",
+      "duration": 19.388,
+      "image": "archive/arc_02_chicago_1833.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.54,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Knee-Deep Rivers of Black Mud",
+          "subtitle": "Residents nailed joke signs reading 'No Bottom Here' by intersections",
+          "start": 0.6,
+          "end": 18.89
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_dearborn_1853",
+      "type": "archive",
+      "duration": 19.388,
+      "image": "archive/arc_03_dearborn_lake_1853.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.24,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.54,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.24,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1854: 5% of Chicago Lost to Cholera",
+          "subtitle": "Flat marsh barely sat above Lake Michigan — zero slope for sewers",
+          "start": 0.6,
+          "end": 18.89
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_jackscrew_diagram",
+      "type": "map",
+      "duration": 22.49,
+      "image": "maps/map_02_jackscrew_lift_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.62,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.24,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.87,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Ellis Chesbrough's Radical Verdict (1855)",
+          "subtitle": "Lay brick sewers on top of streets, bury them, and lift the entire city",
+          "start": 0.6,
+          "end": 21.99
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_river_carbutt",
+      "type": "archive",
+      "duration": 19.388,
+      "image": "archive/arc_10_chicago_river_carbutt.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.54,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Rebuilding Elevation Across Downtown",
+          "subtitle": "Streets rose 4 to 14 feet above the original muddy prairie floor",
+          "start": 0.6,
+          "end": 18.89
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "1857 - 1861",
+        "title": "JACKING UP DOWNTOWN",
+        "subtitle": "6,000 Jackscrews, Half-Blocks & Open Hotels"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s12_ch2_briggs_house",
+      "type": "archive",
+      "duration": 24.353,
+      "image": "archive/arc_04_briggs_house_lift.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.87,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.74,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.61,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.48,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1857 · The Four-Story Briggs House Hotel",
+          "subtitle": "Contractor James Brown lifted it without cracking a single pane of glass",
+          "start": 0.6,
+          "end": 23.85
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_robbins_pullman_pair",
+      "type": "composite_pair",
+      "duration": 25.29,
+      "image": "archive/arc_05_robbins_building_lift.jpg",
+      "image_b": "archive/arc_08_pullman_palace_1892.jpg",
+      "label_a": "Robbins Iron Building Lift",
+      "label_b": "George Pullman's Later Empire",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.06,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.12,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.17,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.23,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1860 · George Pullman & Lake Street",
+          "subtitle": "Before his famous railcars, Pullman helped raise whole stone blocks",
+          "start": 0.6,
+          "end": 24.79
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_jackscrew_callback",
+      "type": "map",
+      "duration": 22.48,
+      "image": "maps/map_02_jackscrew_lift_cutaway.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.06,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.62,
+          "zoom": 1.2,
+          "pan_x": -0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.24,
+          "zoom": 1.06,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.86,
+          "zoom": 1.2,
+          "pan_x": -0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "One Quarter-Turn on Every Whistle",
+          "subtitle": "Shoppers and hotel dinner guests barely felt the floor rising",
+          "start": 0.6,
+          "end": 21.98
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_scale_graphic",
+      "type": "graphic",
+      "duration": 21.542,
+      "graphic_type": "scale_compare",
+      "headline": "TWO FAMOUS CHICAGO LIFTS (1860–1861)",
+      "left": {
+        "title": "LAKE STREET HALF-BLOCK",
+        "value": "6,000",
+        "subtitle": "Iron jackscrews · 600 men · 4 ft 8 in"
+      },
+      "right": {
+        "title": "TREMONT HOUSE HOTEL",
+        "value": "5,000",
+        "subtitle": "Iron jackscrews · 500 men · 6 ft"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 7.18,
+          "zoom": 1.02
+        },
+        {
+          "t": 14.36,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "JAN 2, 1900",
+        "title": "REVERSING THE RIVER",
+        "subtitle": "28 Miles of Rock & a Dawn Race Against St. Louis"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s17_ch3_polluted_river_1893",
+      "type": "archive",
+      "duration": 23.141,
+      "image": "archive/arc_11_chicago_river_1893.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.79,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.57,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.36,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Lethal Drinking-Water Boomerang",
+          "subtitle": "New sewers dumped straight into Lake Michigan — fueling typhoid",
+          "start": 0.6,
+          "end": 22.64
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_canal_excavation_pair",
+      "type": "composite_pair",
+      "duration": 26.034,
+      "image": "archive/arc_13_canal_lock2_fill_1895.jpg",
+      "image_b": "archive/arc_14_canal_lock5_1895.jpg",
+      "label_a": "Canal Excavation (Aug 1895)",
+      "label_b": "Masonry Lock 5 (Oct 1895)",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.21,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.41,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.62,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.83,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1892 to 1900 · Blasting 28 Miles of Rock",
+          "subtitle": "Cutting across the continental divide to the Des Plaines & Mississippi",
+          "start": 0.6,
+          "end": 25.53
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_supreme_court_map",
+      "type": "map",
+      "duration": 26.034,
+      "image": "maps/map_04_missouri_v_illinois.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.21,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.41,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.62,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.83,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Dawn Race Against St. Louis (Jan 2, 1900)",
+          "subtitle": "Chicago dynamited the Kedzie dam before Missouri filed its injunction",
+          "start": 0.6,
+          "end": 25.53
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_lockport_works",
+      "type": "archive",
+      "duration": 24.104,
+      "image": "archive/arc_15_lockport_controlling_works.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.82,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.24,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.64,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.24,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.28,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Missouri v. Illinois (1906)",
+          "subtitle": "The U.S. Supreme Court allowed the reversed flow to stand",
+          "start": 0.6,
+          "end": 23.6
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "THE LEGACY TODAY",
+        "subtitle": "Sunken Sidewalks, Electric Barriers & Clean Waters"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s22_ch4_1871_fire_tremont",
+      "type": "archive",
+      "duration": 12.497,
+      "image": "archive/arc_09_tremont_1871_fire.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.25,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Even the 1871 Fire Couldn't Undo the Lift",
+          "subtitle": "Raised brick streets and underground sewer vaults survived intact",
+          "start": 0.6,
+          "end": 12.0
+        }
+      ]
+    },
+    {
+      "id": "s23_ch4_mccook_canal_pair",
+      "type": "composite_pair",
+      "duration": 14.127,
+      "image": "today/today_05_mccook_reservoir.jpg",
+      "image_b": "today/today_03_sanitary_canal_today.jpg",
+      "label_a": "McCook Reservoir (Deep Tunnel)",
+      "label_b": "Sanitary & Ship Canal Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.71,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.42,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Deep Tunnel & Monument of the Millennium",
+          "subtitle": "100+ miles of underground caverns keep storm runoff out of the lake",
+          "start": 0.6,
+          "end": 13.63
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_riverwalk_then_now",
+      "type": "then_now",
+      "duration": 14.67,
+      "image": "today/today_01_riverwalk_wide.jpg",
+      "image_b": "today/today_02_riverwalk_night.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 7.04,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.89,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.78,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · The Gleaming Chicago Riverwalk",
+          "subtitle": "From open industrial trench to a landmark strolled by millions",
+          "start": 0.6,
+          "end": 14.17
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_electric_barrier_map",
+      "type": "map",
+      "duration": 13.583,
+      "image": "maps/map_05_electric_barrier_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.53,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.06,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "An Unintended Ecological Doorway",
+          "subtitle": "Underwater electric barriers near Romeoville block invasive carp",
+          "start": 0.6,
+          "end": 13.08
+        }
+      ]
+    },
+    {
+      "id": "s26_ch4_silver_carp_canal",
+      "type": "composite_pair",
+      "duration": 13.583,
+      "image": "archive/arc_16_jumping_silver_carp.jpg",
+      "image_b": "today/today_04_canal_willow_springs.jpg",
+      "label_a": "Invasive Silver Carp (USGS)",
+      "label_b": "Willow Springs Rock-Cut Canal",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.53,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.06,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Defending Lake Michigan Every Hour",
+          "subtitle": "U.S. Army Corps of Engineers guards the link between two watersheds",
+          "start": 0.6,
+          "end": 13.08
+        }
+      ]
+    },
+    {
+      "id": "s27_ch4_sunken_doors_map",
+      "type": "map",
+      "duration": 13.583,
+      "image": "maps/map_06_engineering_scars_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.53,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.06,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Sunken Front Doors Still Visible Today",
+          "subtitle": "Quiet clues of the decade Chicago picked itself up off the mud",
+          "start": 0.6,
+          "end": 13.08
+        }
+      ]
+    },
+    {
+      "id": "s28_ch4_canal_aerial_today",
+      "type": "today",
+      "duration": 12.496,
+      "image": "today/today_06_industrial_canal_aerial.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.25,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Two Watersheds Permanently Linked",
+          "subtitle": "Which feat amazes you more — lifting downtown or reversing the river?",
+          "start": 0.6,
+          "end": 12.0
+        },
+        {
+          "type": "credit",
+          "text": "Photo: formulanone (CC BY-SA 2.0)",
+          "start": 0.4,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "id": "s29_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Which amazes you more: jacking up downtown Chicago or reversing its river? Comment below!",
+      "left_label": "WATCH NEXT: SS EASTLAND (1915)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

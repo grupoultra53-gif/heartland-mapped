@@ -1,0 +1,136 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf05_chicago_lifted_reversed)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_chicago_1820] (ARCHIVE) — archive/arc_01_chicago_1820.jpg (2075x1385)
+  Descricao : Early Marshland Settlement of Chicago Along the Lakefront (1820 Engraving)
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:COLBERT(1871)_p008_CHICAGO_IN_1820.jpg
+
+[arc_02_chicago_1833] (ARCHIVE) — archive/arc_02_chicago_1833.jpg (2065x1329)
+  Descricao : Flat, Waterlogged Chicago Prairie Settlement in 1833 (Historic Engraving)
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:COLBERT(1871)_p037_CHICAGO_IN_1833.jpg
+
+[arc_03_dearborn_lake_1853] (ARCHIVE) — archive/arc_03_dearborn_lake_1853.jpg (825x527)
+  Descricao : Dearborn and Lake Streets in Muddy 1853 Chicago Showing the Old Tremont House
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_In_1853,_Dearborn_And_Lake_Streets,_Showing_Old_Tremont_House_(NBY_415212).jpg
+
+[arc_04_briggs_house_lift] (ARCHIVE) — archive/arc_04_briggs_house_lift.jpg (2072x1150)
+  Descricao : The Four-Story Brick Briggs House — Raised Without Cracking a Single Window (1857)
+  Autor     : unknown.. Jonathanriley at English Wikipedia . Later version(s) were uploaded by Emijrp at English Wikipedia .
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Briggs_house.jpg
+
+[arc_05_robbins_building_lift] (ARCHIVE) — archive/arc_05_robbins_building_lift.jpg (2005x1573)
+  Descricao : Raising the Massive Stone Robbins Building on Synchronized Jackscrews in Chicago
+  Autor     : Alschuler Ero.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Robbins-byggnaden.jpg
+
+[arc_06_lake_street_raising] (ARCHIVE) — archive/arc_06_lake_street_raising.jpg (2500x1352)
+  Descricao : Raising an Entire Half-Block on Lake Street With 6,000 Jackscrews and 600 Men (1860)
+  Autor     : Edward Mendel
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Street_Raising_on_Lake_Street.jpg
+
+[arc_07_tremont_house_iv] (ARCHIVE) — archive/arc_07_tremont_house_iv.jpg (2134x1402)
+  Descricao : The Luxurious Tremont House Hotel — Lifted Six Feet While Guests Dined Inside (1861)
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Tremont_House_IV.JPG
+
+[arc_08_pullman_palace_1892] (ARCHIVE) — archive/arc_08_pullman_palace_1892.jpg (2600x1712)
+  Descricao : George Pullman's Later Industrial Empire — Years After Helping Lift Downtown Chicago
+  Autor     : Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Pullman%27s_Palace_Car_Comp_1892.JPG
+
+[arc_09_tremont_1871_fire] (ARCHIVE) — archive/arc_09_tremont_1871_fire.jpg (2460x2600)
+  Descricao : Aftermath of the 1871 Great Chicago Fire — Raised Streets and Sewer Vaults Survived
+  Autor     : Clark, C. R. (Charles R.)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Tremont_House_(NBY_1547).jpg
+
+[arc_10_chicago_river_carbutt] (ARCHIVE) — archive/arc_10_chicago_river_carbutt.jpg (2600x1270)
+  Descricao : Crowded 19th-Century Mouth of the Chicago River Flowing Into Lake Michigan
+  Autor     : Carbutt, John, 1832-1905 -- Photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Mouth_of_Chicago_River_from_Rush_Street_bridge,_by_Carbutt,_John,_1832-1905.jpg
+
+[arc_11_chicago_river_1893] (ARCHIVE) — archive/arc_11_chicago_river_1893.jpg (1518x2255)
+  Descricao : The Heavily Polluted Chicago River Before the 1900 Reversal (1893)
+  Autor     : Rand McNally and Co.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_River_1893.png
+
+[arc_12_canal_lock2_1895] (ARCHIVE) — archive/arc_12_canal_lock2_1895.jpg (2600x2144)
+  Descricao : Massive Masonry Wall Construction Along the Chicago Canal System (June 1895, NARA)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_2,_Forming_N._Wall,_June_19,_(18)95)._-_NARA_-_282349.jpg
+
+[arc_13_canal_lock2_fill_1895] (ARCHIVE) — archive/arc_13_canal_lock2_fill_1895.jpg (2600x2093)
+  Descricao : Excavation and Backfill Engineering Work Along the Canal Corridor (August 1895, NARA)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_2,_Filling_back_of_Walls,_Looking_East,_Aug._(18)95.%22_-_NARA_-_282354.jpg
+
+[arc_14_canal_lock5_1895] (ARCHIVE) — archive/arc_14_canal_lock5_1895.jpg (2600x2091)
+  Descricao : Completed Canal Lock Works Engineering (October 1895, National Archives)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Photograph_with_caption_%22Lock_5,_Oct._30_(18)95.%22_-_NARA_-_282356.jpg
+
+[arc_15_lockport_controlling_works] (ARCHIVE) — archive/arc_15_lockport_controlling_works.jpg (1024x808)
+  Descricao : Chicago Drainage Canal and Controlling Works at Lockport, Illinois (c. 1900)
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_drainage_canal_%26_controlling_works,_Lockport,_Illinois.jpg
+
+[arc_16_jumping_silver_carp] (ARCHIVE) — archive/arc_16_jumping_silver_carp.jpg (1578x1138)
+  Descricao : Invasive Silver Carp — Kept Out of Lake Michigan by Underwater Electric Barriers (USGS)
+  Autor     : Columbia Environmental Research Center
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Jumping_silver_carp.jpg
+
+[today_01_riverwalk_wide] (TODAY) — today/today_01_riverwalk_wide.jpg (2600x1625)
+  Descricao : The Modern Chicago Riverwalk Along the Reversed Chicago River Today
+  Autor     : ajay_suresh
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg
+
+[today_02_riverwalk_night] (TODAY) — today/today_02_riverwalk_night.jpg (2600x1721)
+  Descricao : Downtown Chicago Skyline Reflecting on the Reversed River at Night
+  Autor     : MK Feeney
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Along_the_Chicago_Riverwalk_(16173233441).jpg
+
+[today_03_sanitary_canal_today] (TODAY) — today/today_03_sanitary_canal_today.jpg (2600x1720)
+  Descricao : The 28-Mile Chicago Sanitary and Ship Canal Carrying Reversed Water Southwest Today
+  Autor     : Muleskinner
+  Licenca   : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Sanitary_and_Ship_Canal,2010-01-23.jpg
+
+[today_04_canal_willow_springs] (TODAY) — today/today_04_canal_willow_springs.jpg (2600x1218)
+  Descricao : The Rock-Cut Channel of the Sanitary and Ship Canal at Willow Springs, Illinois
+  Autor     : MrHarman
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Sanitary_and_Ship_Canal_at_Willow_Springs_1.jpg
+
+[today_05_mccook_reservoir] (TODAY) — today/today_05_mccook_reservoir.jpg (2600x1734)
+  Descricao : Chicago's Massive McCook Flood Reservoir (Deep Tunnel TARP System, 2023)
+  Autor     : Pi.1415926535
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Aerial_view_of_McCook_Reservoir_Phase_II_construction,_September_2023.JPG
+
+[today_06_industrial_canal_aerial] (TODAY) — today/today_06_industrial_canal_aerial.jpg (2600x1733)
+  Descricao : Aerial View of the Chicago Canal Corridor Linking the Great Lakes to the Mississippi
+  Autor     : formulanone
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Industrial_Canal_Aerial.jpg

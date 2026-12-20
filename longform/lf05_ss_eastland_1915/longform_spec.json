@@ -1,0 +1,1488 @@
+{
+  "episode": "lf05_ss_eastland_1915",
+  "title": "The 1915 SS Eastland Disaster: More Passengers Died Than on the Titanic",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: 844 Dead 20 Feet From Shore (July 24, 1915)"
+    },
+    {
+      "start": 86.53,
+      "title": "1. A Top-Heavy Trap & Post-Titanic Lifeboats (1903–1915)"
+    },
+    {
+      "start": 187.45,
+      "title": "2. July 24, 1915: Fifteen Minutes on the Chicago River"
+    },
+    {
+      "start": 292.55,
+      "title": "3. Zero Convictions, Clarence Darrow & The USS Wilmette"
+    },
+    {
+      "start": 398.19,
+      "title": "4. Why America Forgot & What's Left Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.6,
+      "type": "bell",
+      "gain": 0.44
+    },
+    {
+      "t": 47.46,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 86.68,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 187.6,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 251.8,
+      "type": "whoosh",
+      "gain": 0.48
+    },
+    {
+      "t": 292.7,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 310.9,
+      "type": "bell",
+      "gain": 0.5
+    },
+    {
+      "t": 398.34,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      41.81,
+      43.31
+    ],
+    [
+      286.6,
+      288.2
+    ],
+    [
+      392.24,
+      393.84
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_river_map",
+      "type": "map",
+      "duration": 16.466,
+      "image": "maps/map_01_chicago_river_1915.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.38,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "844 DEAD",
+          "label": "20 FEET FROM THE CHICAGO DOCK · JULY 24, 1915",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_titanic",
+      "type": "archive",
+      "duration": 14.027,
+      "image": "archive/arc_12_titanic_1912.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.68,
+          "zoom": 1.16,
+          "pan_x": -0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": -0.02,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.35,
+          "zoom": 1.02,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": -0.012,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "More Passengers Died Than on the Titanic",
+          "subtitle": "841 passengers lost on the Eastland vs. 832 on the Titanic",
+          "start": 0.6,
+          "end": 13.53
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_fire_tug",
+      "type": "archive",
+      "duration": 16.466,
+      "image": "archive/arc_03_eastland_fire_tug.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.49,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.98,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"22 entire families wiped out\"",
+            "\"without ever leaving the wharf.\""
+          ],
+          "attribution": "SS Eastland — Chicago River, July 24, 1915",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 15.97
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_satterfield",
+      "type": "archive",
+      "duration": 20.188,
+      "image": "archive/arc_02_eastland_satterfield_capsize.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.05,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.09,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.14,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "2,572 ABOARD",
+          "label": "DEADLIEST SHIPWRECK ON THE GREAT LAKES",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 19.69
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_excursion_map",
+      "type": "map",
+      "duration": 19.38,
+      "image": "maps/map_03_excursion_route_1915.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.84,
+          "zoom": 1.16,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.53,
+          "zoom": 1.16,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How Post-Titanic Lifeboat Laws Helped Tip a Chicago Steamer",
+          "start": 0.6,
+          "end": 18.88
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "1903 - 1915",
+        "title": "A TOP-HEAVY TRAP",
+        "subtitle": "Built for Speed, Haunted by Stability Flaws"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_eastland_1911",
+      "type": "archive",
+      "duration": 18.06,
+      "image": "archive/arc_01_eastland_1911_upright.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.02,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 12.04,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "SS Eastland — Launched 1903",
+          "subtitle": "265-foot 'Speed Queen' built with an unusually narrow, shallow hull",
+          "start": 0.6,
+          "end": 17.56
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_profile_bridge_pair",
+      "type": "composite_pair",
+      "duration": 20.317,
+      "image": "archive/arc_10_eastland_nara_upright.jpg",
+      "image_b": "archive/arc_18_eastland_state_bridge_1908.jpg",
+      "label_a": "Tall, Narrow 5-Deck Hull",
+      "label_b": "Chicago River Postcard, 1908",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.08,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.16,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.24,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Repeated Near-Capsizes (1904 & 1906)",
+          "subtitle": "Whenever passengers shifted rails, she tilted like a top-heavy canoe",
+          "start": 0.6,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_stability_diagram",
+      "type": "map",
+      "duration": 20.317,
+      "image": "maps/map_02_stability_cross_section.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.08,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.16,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.24,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Fatally Top-Heavy by Design",
+          "subtitle": "Extra deck weight raised the Eastland's center of gravity dangerously high",
+          "start": 0.6,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_titanic_senate_pair",
+      "type": "composite_pair",
+      "duration": 20.317,
+      "image": "archive/arc_13_titanic_nyt_1912.jpg",
+      "image_b": "archive/arc_19_titanic_senate_inquiry.jpg",
+      "label_a": "April 1912: RMS Titanic",
+      "label_b": "U.S. Senate Safety Inquiry",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.08,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.16,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.24,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "La Follette Seamen's Act of 1915",
+          "subtitle": "Mandated heavy wooden lifeboats & rafts on top decks after Titanic",
+          "start": 0.6,
+          "end": 19.82
+        }
+      ]
+    },
+    {
+      "id": "s11_ch1_tribune_1913_letter",
+      "type": "archive",
+      "duration": 19.564,
+      "image": "archive/arc_11_tribune_1913_warning.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.89,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.78,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.67,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Warnings Ignored Before July 1915",
+          "subtitle": "Inspectors actually raised legal capacity to 2,500 passengers",
+          "start": 0.6,
+          "end": 19.06
+        }
+      ]
+    },
+    {
+      "id": "s12_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "JULY 24, 1915",
+        "title": "7:28 AM AT THE DOCK",
+        "subtitle": "2,572 Aboard · 20 Feet From Downtown Chicago"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s13_ch2_hawthorne_works",
+      "type": "archive",
+      "duration": 20.086,
+      "image": "archive/arc_14_hawthorne_works_1925.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.02,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.04,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.06,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Western Electric Hawthorne Works",
+          "subtitle": "7,000 immigrant factory workers & children bound for Michigan City",
+          "start": 0.6,
+          "end": 19.59
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_river_map_callback",
+      "type": "map",
+      "duration": 17.768,
+      "image": "maps/map_01_chicago_river_1915.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.036
+        },
+        {
+          "t": 5.92,
+          "zoom": 1.2,
+          "pan_x": 0.02,
+          "pan_y": 0.03,
+          "end_zoom": 1.36,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.06
+        },
+        {
+          "t": 11.85,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.04,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.036
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.54,
+          "cy": 0.6,
+          "radius": 0.12,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.8
+        },
+        {
+          "type": "stat",
+          "big": "7:10 AM",
+          "label": "2,500+ CROWDED ONTO RAIN-DAMP UPPER DECKS",
+          "pos": "top_left",
+          "start": 0.6,
+          "end": 17.27
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_fifteen_min_timeline",
+      "type": "map",
+      "duration": 22.403,
+      "image": "maps/map_04_fifteen_minutes_timeline.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.6,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.2,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.8,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "7:23 AM (25° List) to 7:28 AM (Capsized)",
+          "subtitle": "Water flooded open portholes before mooring ropes snapped like shots",
+          "start": 0.6,
+          "end": 21.9
+        }
+      ]
+    },
+    {
+      "id": "s16_ch2_tribune_amazing",
+      "type": "archive",
+      "duration": 20.858,
+      "image": "archive/arc_05_tribune_amazing_photo.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.21,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.43,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.64,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Rolled Completely Onto Her Port Side",
+          "subtitle": "Resting on the muddy riverbed just 20 feet from downtown dry land",
+          "start": 0.6,
+          "end": 20.36
+        }
+      ]
+    },
+    {
+      "id": "s17_ch2_rescue_decks",
+      "type": "archive",
+      "duration": 21.632,
+      "image": "archive/arc_04_eastland_rescue_decks.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.41,
+          "zoom": 1.16,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.82,
+          "zoom": 1.02,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.22,
+          "zoom": 1.16,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.29,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Rescue From the Clark Street Bridge",
+          "subtitle": "Bystanders threw ladders & crates while hundreds were trapped inside",
+          "start": 0.6,
+          "end": 21.13
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE AFTERMATH",
+        "title": "ZERO CONVICTIONS",
+        "subtitle": "844 Dead, Clarence Darrow & A Ship Reborn"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s19_ch3_helen_repa",
+      "type": "archive",
+      "duration": 15.945,
+      "image": "archive/arc_15_helen_repa_nurse.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.32,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.63,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Acetylene Torches & Makeshift Morgue",
+          "subtitle": "844 bodies filled the Second Regiment Armory across the street",
+          "start": 0.6,
+          "end": 15.45
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_titanic_compare_map",
+      "type": "map",
+      "duration": 18.718,
+      "image": "maps/map_05_titanic_vs_eastland.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.68,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.36,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.04,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "70% of the Victims Were Under Age 25",
+          "subtitle": "844 total lives lost · 22 entire immigrant families erased in minutes",
+          "start": 0.6,
+          "end": 18.22
+        }
+      ]
+    },
+    {
+      "id": "s21_ch3_mourners",
+      "type": "archive",
+      "duration": 16.638,
+      "image": "archive/arc_06_tribune_mourners.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.55,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.09,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "20 Years of Court Battles (1915–1935)",
+          "subtitle": "Federal prosecutors indicted the captain, engineer & 4 executives",
+          "start": 0.6,
+          "end": 16.14
+        }
+      ]
+    },
+    {
+      "id": "s22_ch3_darrow_pair",
+      "type": "composite_pair",
+      "duration": 19.411,
+      "image": "archive/arc_16_clarence_darrow.jpg",
+      "image_b": "archive/arc_03_eastland_fire_tug.jpg",
+      "label_a": "Attorney Clarence Darrow",
+      "label_b": "Zero Convictions (1935)",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.71,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.56,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Not One Person Ever Went to Prison",
+          "subtitle": "Federal appeals court cleared the owners; families received zero damages",
+          "start": 0.6,
+          "end": 18.91
+        }
+      ]
+    },
+    {
+      "id": "s23_ch3_scale_compare_graphic",
+      "type": "graphic",
+      "duration": 15.252,
+      "graphic_type": "scale_compare",
+      "headline": "PASSENGERS LOST: TITANIC VS. EASTLAND",
+      "left": {
+        "title": "RMS TITANIC (1912)",
+        "value": "832",
+        "subtitle": "Mid-Atlantic · 12,500 ft deep"
+      },
+      "right": {
+        "title": "SS EASTLAND (1915)",
+        "value": "841",
+        "subtitle": "Chicago dock · 20 ft from shore"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.08,
+          "zoom": 1.02
+        },
+        {
+          "t": 10.17,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s24_ch3_uss_wilmette_callback",
+      "type": "archive",
+      "duration": 17.331,
+      "image": "archive/arc_01_eastland_1911_upright.jpg",
+      "intentional_callback": true,
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.78,
+          "zoom": 1.18,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.55,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Raised & Renamed USS Wilmette",
+          "subtitle": "Trained U.S. Navy sailors on Lake Michigan through both World Wars",
+          "start": 0.6,
+          "end": 16.83
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "TODAY",
+        "title": "WHY AMERICA FORGOT",
+        "subtitle": "A Quiet Plaque Along Chicago's Riverwalk"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s26_ch4_lusitania_nyt",
+      "type": "archive",
+      "duration": 15.731,
+      "image": "archive/arc_17_lusitania_nyt_1915.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.24,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.49,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Overshadowed by World War I",
+          "subtitle": "Lusitania headlines & working-class victims pushed Eastland from memory",
+          "start": 0.6,
+          "end": 15.23
+        }
+      ]
+    },
+    {
+      "id": "s27_ch4_heritage_map",
+      "type": "map",
+      "duration": 14.566,
+      "image": "maps/map_06_remembering_eastland_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.86,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.71,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Remembering the SS Eastland Today",
+          "subtitle": "Clark & LaSalle Riverwalk · Bohemian National Cemetery · Hawthorne",
+          "start": 0.6,
+          "end": 14.07
+        }
+      ]
+    },
+    {
+      "id": "s28_ch4_river_bridge_today",
+      "type": "today",
+      "duration": 14.566,
+      "image": "today/today_06_chicago_river_bridge.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.86,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.71,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Lasting Maritime Stability Laws",
+          "subtitle": "Naval architects tightened stability testing for U.S. passenger vessels",
+          "start": 0.6,
+          "end": 14.07
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Ndshankar (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 14.27
+        }
+      ]
+    },
+    {
+      "id": "s29_ch4_clark_bridge_today",
+      "type": "today",
+      "duration": 13.983,
+      "image": "today/today_03_clark_street_bridge.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.66,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.32,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Clark Street Bridge, Chicago",
+          "subtitle": "Millions stroll past the exact stretch where 844 lives ended",
+          "start": 0.6,
+          "end": 13.48
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Giorgio Galeotti (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 13.68
+        }
+      ]
+    },
+    {
+      "id": "s30_ch4_plaque_hawthorne_pair",
+      "type": "composite_pair",
+      "duration": 15.731,
+      "image": "today/today_02_eastland_plaque_clean.jpg",
+      "image_b": "today/today_05_hawthorne_tower.jpg",
+      "label_a": "Wacker Drive Bronze Marker",
+      "label_b": "Hawthorne Works Tower Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.24,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.49,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "A Quiet Marker Along Wacker Drive",
+          "subtitle": "Honoring the Western Electric families lost on July 24, 1915",
+          "start": 0.6,
+          "end": 15.23
+        }
+      ]
+    },
+    {
+      "id": "s31_ch4_riverwalk_then_now",
+      "type": "then_now",
+      "duration": 15.732,
+      "image": "today/today_07_clark_bridge_river_theater.jpg",
+      "image_b": "today/today_01_chicago_riverwalk.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 7.55,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.24,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.49,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · The Chicago Riverwalk",
+          "subtitle": "Never forget the 844 lives lost in 20 feet of water",
+          "start": 0.6,
+          "end": 15.23
+        }
+      ]
+    },
+    {
+      "id": "s32_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Had you ever heard of the 1915 SS Eastland before today? Tell us your state below!",
+      "left_label": "WATCH NEXT: EDMUND FITZGERALD (1975)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}
