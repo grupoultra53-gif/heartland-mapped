@@ -1,0 +1,1610 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.406,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1918, a forgotten Minnesota firestorm erased thirty-eight towns and killed 453 people in a single terrifying night.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.64,
+      "end_sec": 7.06,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1918",
+          "start": 0.08,
+          "end": 0.58
+        },
+        {
+          "text": "a",
+          "start": 1.08,
+          "end": 1.2
+        },
+        {
+          "text": "forgotten",
+          "start": 1.2,
+          "end": 1.42
+        },
+        {
+          "text": "Minnesota",
+          "start": 1.42,
+          "end": 1.78
+        },
+        {
+          "text": "firestorm",
+          "start": 1.78,
+          "end": 2.48
+        },
+        {
+          "text": "erased",
+          "start": 2.48,
+          "end": 2.68
+        },
+        {
+          "text": "thirty-eight",
+          "start": 2.68,
+          "end": 3.22
+        },
+        {
+          "text": "towns",
+          "start": 3.22,
+          "end": 3.58
+        },
+        {
+          "text": "and",
+          "start": 3.58,
+          "end": 4.02
+        },
+        {
+          "text": "killed",
+          "start": 4.02,
+          "end": 4.22
+        },
+        {
+          "text": "453",
+          "start": 4.22,
+          "end": 5.2
+        },
+        {
+          "text": "people",
+          "start": 5.2,
+          "end": 5.5
+        },
+        {
+          "text": "in",
+          "start": 5.5,
+          "end": 5.62
+        },
+        {
+          "text": "a",
+          "start": 5.62,
+          "end": 5.66
+        },
+        {
+          "text": "single",
+          "start": 5.66,
+          "end": 5.9
+        },
+        {
+          "text": "terrifying",
+          "start": 5.9,
+          "end": 6.1
+        },
+        {
+          "text": "night",
+          "start": 6.1,
+          "end": 6.64
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On October 12, months of drought and piles of dry logging brush turned northeastern Minnesota into a giant powder keg.",
+      "start_sec": 7.06,
+      "speech_end_sec": 12.72,
+      "end_sec": 13.06,
+      "words": [
+        {
+          "text": "On",
+          "start": 7.12,
+          "end": 7.2
+        },
+        {
+          "text": "October",
+          "start": 7.2,
+          "end": 7.4
+        },
+        {
+          "text": "12",
+          "start": 7.4,
+          "end": 7.82
+        },
+        {
+          "text": "months",
+          "start": 8.16,
+          "end": 8.36
+        },
+        {
+          "text": "of",
+          "start": 8.36,
+          "end": 8.56
+        },
+        {
+          "text": "drought",
+          "start": 8.56,
+          "end": 8.72
+        },
+        {
+          "text": "and",
+          "start": 8.72,
+          "end": 8.96
+        },
+        {
+          "text": "piles",
+          "start": 8.96,
+          "end": 9.16
+        },
+        {
+          "text": "of",
+          "start": 9.16,
+          "end": 9.38
+        },
+        {
+          "text": "dry",
+          "start": 9.38,
+          "end": 9.52
+        },
+        {
+          "text": "logging",
+          "start": 9.52,
+          "end": 9.78
+        },
+        {
+          "text": "brush",
+          "start": 9.78,
+          "end": 10.06
+        },
+        {
+          "text": "turned",
+          "start": 10.06,
+          "end": 10.56
+        },
+        {
+          "text": "northeastern",
+          "start": 10.56,
+          "end": 10.9
+        },
+        {
+          "text": "Minnesota",
+          "start": 10.9,
+          "end": 11.34
+        },
+        {
+          "text": "into",
+          "start": 11.34,
+          "end": 11.7
+        },
+        {
+          "text": "a",
+          "start": 11.7,
+          "end": 11.8
+        },
+        {
+          "text": "giant",
+          "start": 11.8,
+          "end": 12.04
+        },
+        {
+          "text": "powder",
+          "start": 12.04,
+          "end": 12.32
+        },
+        {
+          "text": "keg",
+          "start": 12.32,
+          "end": 12.72
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Sparks from passing locomotives lit smoldering peat fires\u2014until a sudden cold front slammed in with 76-mile-per-hour winds.",
+      "start_sec": 13.06,
+      "speech_end_sec": 19.08,
+      "end_sec": 19.68,
+      "words": [
+        {
+          "text": "Sparks",
+          "start": 13.12,
+          "end": 13.26
+        },
+        {
+          "text": "from",
+          "start": 13.26,
+          "end": 13.6
+        },
+        {
+          "text": "passing",
+          "start": 13.6,
+          "end": 13.78
+        },
+        {
+          "text": "locomotives",
+          "start": 13.78,
+          "end": 14.42
+        },
+        {
+          "text": "lit",
+          "start": 14.42,
+          "end": 14.7
+        },
+        {
+          "text": "smoldering",
+          "start": 14.7,
+          "end": 15.16
+        },
+        {
+          "text": "peat",
+          "start": 15.16,
+          "end": 15.42
+        },
+        {
+          "text": "fires",
+          "start": 15.42,
+          "end": 15.62
+        },
+        {
+          "text": "until",
+          "start": 16.1,
+          "end": 16.32
+        },
+        {
+          "text": "a",
+          "start": 16.32,
+          "end": 16.44
+        },
+        {
+          "text": "sudden",
+          "start": 16.44,
+          "end": 16.64
+        },
+        {
+          "text": "cold",
+          "start": 16.64,
+          "end": 16.86
+        },
+        {
+          "text": "front",
+          "start": 16.86,
+          "end": 17.1
+        },
+        {
+          "text": "slammed",
+          "start": 17.1,
+          "end": 17.36
+        },
+        {
+          "text": "in",
+          "start": 17.36,
+          "end": 17.64
+        },
+        {
+          "text": "with",
+          "start": 17.64,
+          "end": 17.74
+        },
+        {
+          "text": "76-mile-per-hour",
+          "start": 17.74,
+          "end": 18.86
+        },
+        {
+          "text": "winds",
+          "start": 18.86,
+          "end": 19.08
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Walls of flame raced across 1,500 square miles, obliterating Moose Lake and burning the thriving lumber city of Cloquet completely flat.",
+      "start_sec": 19.68,
+      "speech_end_sec": 26.02,
+      "end_sec": 26.02,
+      "words": [
+        {
+          "text": "Walls",
+          "start": 19.74,
+          "end": 19.82
+        },
+        {
+          "text": "of",
+          "start": 19.82,
+          "end": 20.06
+        },
+        {
+          "text": "flame",
+          "start": 20.06,
+          "end": 20.26
+        },
+        {
+          "text": "raced",
+          "start": 20.26,
+          "end": 20.52
+        },
+        {
+          "text": "across",
+          "start": 20.52,
+          "end": 20.82
+        },
+        {
+          "text": "1,500",
+          "start": 20.82,
+          "end": 21.28
+        },
+        {
+          "text": "square",
+          "start": 21.28,
+          "end": 21.72
+        },
+        {
+          "text": "miles",
+          "start": 21.72,
+          "end": 22.06
+        },
+        {
+          "text": "obliterating",
+          "start": 22.46,
+          "end": 22.98
+        },
+        {
+          "text": "Moose",
+          "start": 22.98,
+          "end": 23.14
+        },
+        {
+          "text": "Lake",
+          "start": 23.14,
+          "end": 23.38
+        },
+        {
+          "text": "and",
+          "start": 23.38,
+          "end": 23.78
+        },
+        {
+          "text": "burning",
+          "start": 23.78,
+          "end": 23.92
+        },
+        {
+          "text": "the",
+          "start": 23.92,
+          "end": 24.14
+        },
+        {
+          "text": "thriving",
+          "start": 24.14,
+          "end": 24.34
+        },
+        {
+          "text": "lumber",
+          "start": 24.34,
+          "end": 24.62
+        },
+        {
+          "text": "city",
+          "start": 24.62,
+          "end": 24.9
+        },
+        {
+          "text": "of",
+          "start": 24.9,
+          "end": 25.06
+        },
+        {
+          "text": "Cloquet",
+          "start": 25.06,
+          "end": 25.34
+        },
+        {
+          "text": "completely",
+          "start": 25.34,
+          "end": 25.76
+        },
+        {
+          "text": "flat",
+          "start": 25.76,
+          "end": 26.02
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Thousands fled onto emergency boxcar trains, while terrified motorists got trapped at a sharp Highway 73 bend later called Dead Man's Curve.",
+      "start_sec": 26.02,
+      "speech_end_sec": 33.14,
+      "end_sec": 33.76,
+      "words": [
+        {
+          "text": "Thousands",
+          "start": 26.02,
+          "end": 26.92
+        },
+        {
+          "text": "fled",
+          "start": 26.92,
+          "end": 27.22
+        },
+        {
+          "text": "onto",
+          "start": 27.22,
+          "end": 27.44
+        },
+        {
+          "text": "emergency",
+          "start": 27.44,
+          "end": 27.82
+        },
+        {
+          "text": "boxcar",
+          "start": 27.82,
+          "end": 28.34
+        },
+        {
+          "text": "trains",
+          "start": 28.34,
+          "end": 28.66
+        },
+        {
+          "text": "while",
+          "start": 29.04,
+          "end": 29.12
+        },
+        {
+          "text": "terrified",
+          "start": 29.12,
+          "end": 29.38
+        },
+        {
+          "text": "motorists",
+          "start": 29.38,
+          "end": 29.84
+        },
+        {
+          "text": "got",
+          "start": 29.84,
+          "end": 30.14
+        },
+        {
+          "text": "trapped",
+          "start": 30.14,
+          "end": 30.36
+        },
+        {
+          "text": "at",
+          "start": 30.36,
+          "end": 30.56
+        },
+        {
+          "text": "a",
+          "start": 30.56,
+          "end": 30.62
+        },
+        {
+          "text": "sharp",
+          "start": 30.62,
+          "end": 30.78
+        },
+        {
+          "text": "Highway",
+          "start": 30.78,
+          "end": 31.04
+        },
+        {
+          "text": "73",
+          "start": 31.04,
+          "end": 31.38
+        },
+        {
+          "text": "bend",
+          "start": 31.38,
+          "end": 31.76
+        },
+        {
+          "text": "later",
+          "start": 31.76,
+          "end": 32.02
+        },
+        {
+          "text": "called",
+          "start": 32.34,
+          "end": 32.5
+        },
+        {
+          "text": "Dead",
+          "start": 32.5,
+          "end": 32.7
+        },
+        {
+          "text": "Man's",
+          "start": 32.7,
+          "end": 32.98
+        },
+        {
+          "text": "Curve",
+          "start": 32.98,
+          "end": 33.14
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "By dusk, glowing embers rained into the outer neighborhoods of Duluth as firefighters made a desperate stand against the inferno.",
+      "start_sec": 33.76,
+      "speech_end_sec": 39.12,
+      "end_sec": 39.82,
+      "words": [
+        {
+          "text": "By",
+          "start": 33.82,
+          "end": 33.96
+        },
+        {
+          "text": "dusk",
+          "start": 33.96,
+          "end": 34.2
+        },
+        {
+          "text": "glowing",
+          "start": 34.5,
+          "end": 34.72
+        },
+        {
+          "text": "embers",
+          "start": 34.72,
+          "end": 35.08
+        },
+        {
+          "text": "rained",
+          "start": 35.08,
+          "end": 35.38
+        },
+        {
+          "text": "into",
+          "start": 35.38,
+          "end": 35.56
+        },
+        {
+          "text": "the",
+          "start": 35.56,
+          "end": 35.66
+        },
+        {
+          "text": "outer",
+          "start": 35.66,
+          "end": 35.8
+        },
+        {
+          "text": "neighborhoods",
+          "start": 35.8,
+          "end": 36.18
+        },
+        {
+          "text": "of",
+          "start": 36.18,
+          "end": 36.38
+        },
+        {
+          "text": "Duluth",
+          "start": 36.38,
+          "end": 36.64
+        },
+        {
+          "text": "as",
+          "start": 36.94,
+          "end": 37.04
+        },
+        {
+          "text": "firefighters",
+          "start": 37.04,
+          "end": 37.28
+        },
+        {
+          "text": "made",
+          "start": 37.28,
+          "end": 37.72
+        },
+        {
+          "text": "a",
+          "start": 37.72,
+          "end": 37.8
+        },
+        {
+          "text": "desperate",
+          "start": 37.8,
+          "end": 38.02
+        },
+        {
+          "text": "stand",
+          "start": 38.02,
+          "end": 38.4
+        },
+        {
+          "text": "against",
+          "start": 38.4,
+          "end": 38.68
+        },
+        {
+          "text": "the",
+          "start": 38.68,
+          "end": 38.86
+        },
+        {
+          "text": "inferno",
+          "start": 38.86,
+          "end": 39.12
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Around nine that night, the hurricane-force winds abruptly died down at Lake Superior's shore\u2014saving downtown Duluth from total ruin.",
+      "start_sec": 39.82,
+      "speech_end_sec": 45.84,
+      "end_sec": 46.48,
+      "words": [
+        {
+          "text": "Around",
+          "start": 39.88,
+          "end": 39.91
+        },
+        {
+          "text": "nine",
+          "start": 39.88,
+          "end": 40.14
+        },
+        {
+          "text": "that",
+          "start": 40.14,
+          "end": 40.34
+        },
+        {
+          "text": "night",
+          "start": 40.34,
+          "end": 40.62
+        },
+        {
+          "text": "the",
+          "start": 40.94,
+          "end": 41.04
+        },
+        {
+          "text": "hurricane-force",
+          "start": 41.04,
+          "end": 41.58
+        },
+        {
+          "text": "winds",
+          "start": 41.58,
+          "end": 41.82
+        },
+        {
+          "text": "abruptly",
+          "start": 41.82,
+          "end": 42.24
+        },
+        {
+          "text": "died",
+          "start": 42.24,
+          "end": 42.52
+        },
+        {
+          "text": "down",
+          "start": 42.52,
+          "end": 42.82
+        },
+        {
+          "text": "at",
+          "start": 42.82,
+          "end": 42.96
+        },
+        {
+          "text": "Lake",
+          "start": 42.96,
+          "end": 43.1
+        },
+        {
+          "text": "Superior's",
+          "start": 43.1,
+          "end": 43.62
+        },
+        {
+          "text": "shore",
+          "start": 43.62,
+          "end": 43.76
+        },
+        {
+          "text": "saving",
+          "start": 44.3,
+          "end": 44.5
+        },
+        {
+          "text": "downtown",
+          "start": 44.5,
+          "end": 44.74
+        },
+        {
+          "text": "Duluth",
+          "start": 44.74,
+          "end": 45.24
+        },
+        {
+          "text": "from",
+          "start": 45.24,
+          "end": 45.42
+        },
+        {
+          "text": "total",
+          "start": 45.42,
+          "end": 45.6
+        },
+        {
+          "text": "ruin",
+          "start": 45.6,
+          "end": 45.84
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment FIRE if you never learned about Minnesota's deadliest disaster\u2014and now you know...",
+      "start_sec": 46.48,
+      "speech_end_sec": 50.38,
+      "end_sec": 50.406,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.54,
+          "end": 46.64
+        },
+        {
+          "text": "FIRE",
+          "start": 46.64,
+          "end": 46.98
+        },
+        {
+          "text": "if",
+          "start": 46.98,
+          "end": 47.26
+        },
+        {
+          "text": "you",
+          "start": 47.26,
+          "end": 47.32
+        },
+        {
+          "text": "never",
+          "start": 47.32,
+          "end": 47.44
+        },
+        {
+          "text": "learned",
+          "start": 47.44,
+          "end": 47.68
+        },
+        {
+          "text": "about",
+          "start": 47.68,
+          "end": 47.86
+        },
+        {
+          "text": "Minnesota's",
+          "start": 47.86,
+          "end": 48.38
+        },
+        {
+          "text": "deadliest",
+          "start": 48.38,
+          "end": 48.56
+        },
+        {
+          "text": "disaster",
+          "start": 48.56,
+          "end": 49.06
+        },
+        {
+          "text": "and",
+          "start": 49.6,
+          "end": 49.74
+        },
+        {
+          "text": "now",
+          "start": 49.74,
+          "end": 49.88
+        },
+        {
+          "text": "you",
+          "start": 49.88,
+          "end": 50.0
+        },
+        {
+          "text": "know",
+          "start": 50.0,
+          "end": 50.38
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1918",
+      "start": 0.08,
+      "end": 0.58
+    },
+    {
+      "text": "a",
+      "start": 1.08,
+      "end": 1.2
+    },
+    {
+      "text": "forgotten",
+      "start": 1.2,
+      "end": 1.42
+    },
+    {
+      "text": "Minnesota",
+      "start": 1.42,
+      "end": 1.78
+    },
+    {
+      "text": "firestorm",
+      "start": 1.78,
+      "end": 2.48
+    },
+    {
+      "text": "erased",
+      "start": 2.48,
+      "end": 2.68
+    },
+    {
+      "text": "thirty-eight",
+      "start": 2.68,
+      "end": 3.22
+    },
+    {
+      "text": "towns",
+      "start": 3.22,
+      "end": 3.58
+    },
+    {
+      "text": "and",
+      "start": 3.58,
+      "end": 4.02
+    },
+    {
+      "text": "killed",
+      "start": 4.02,
+      "end": 4.22
+    },
+    {
+      "text": "453",
+      "start": 4.22,
+      "end": 5.2
+    },
+    {
+      "text": "people",
+      "start": 5.2,
+      "end": 5.5
+    },
+    {
+      "text": "in",
+      "start": 5.5,
+      "end": 5.62
+    },
+    {
+      "text": "a",
+      "start": 5.62,
+      "end": 5.66
+    },
+    {
+      "text": "single",
+      "start": 5.66,
+      "end": 5.9
+    },
+    {
+      "text": "terrifying",
+      "start": 5.9,
+      "end": 6.1
+    },
+    {
+      "text": "night",
+      "start": 6.1,
+      "end": 6.64
+    },
+    {
+      "text": "On",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "text": "October",
+      "start": 7.2,
+      "end": 7.4
+    },
+    {
+      "text": "12",
+      "start": 7.4,
+      "end": 7.82
+    },
+    {
+      "text": "months",
+      "start": 8.16,
+      "end": 8.36
+    },
+    {
+      "text": "of",
+      "start": 8.36,
+      "end": 8.56
+    },
+    {
+      "text": "drought",
+      "start": 8.56,
+      "end": 8.72
+    },
+    {
+      "text": "and",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "text": "piles",
+      "start": 8.96,
+      "end": 9.16
+    },
+    {
+      "text": "of",
+      "start": 9.16,
+      "end": 9.38
+    },
+    {
+      "text": "dry",
+      "start": 9.38,
+      "end": 9.52
+    },
+    {
+      "text": "logging",
+      "start": 9.52,
+      "end": 9.78
+    },
+    {
+      "text": "brush",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "text": "turned",
+      "start": 10.06,
+      "end": 10.56
+    },
+    {
+      "text": "northeastern",
+      "start": 10.56,
+      "end": 10.9
+    },
+    {
+      "text": "Minnesota",
+      "start": 10.9,
+      "end": 11.34
+    },
+    {
+      "text": "into",
+      "start": 11.34,
+      "end": 11.7
+    },
+    {
+      "text": "a",
+      "start": 11.7,
+      "end": 11.8
+    },
+    {
+      "text": "giant",
+      "start": 11.8,
+      "end": 12.04
+    },
+    {
+      "text": "powder",
+      "start": 12.04,
+      "end": 12.32
+    },
+    {
+      "text": "keg",
+      "start": 12.32,
+      "end": 12.72
+    },
+    {
+      "text": "Sparks",
+      "start": 13.12,
+      "end": 13.26
+    },
+    {
+      "text": "from",
+      "start": 13.26,
+      "end": 13.6
+    },
+    {
+      "text": "passing",
+      "start": 13.6,
+      "end": 13.78
+    },
+    {
+      "text": "locomotives",
+      "start": 13.78,
+      "end": 14.42
+    },
+    {
+      "text": "lit",
+      "start": 14.42,
+      "end": 14.7
+    },
+    {
+      "text": "smoldering",
+      "start": 14.7,
+      "end": 15.16
+    },
+    {
+      "text": "peat",
+      "start": 15.16,
+      "end": 15.42
+    },
+    {
+      "text": "fires",
+      "start": 15.42,
+      "end": 15.62
+    },
+    {
+      "text": "until",
+      "start": 16.1,
+      "end": 16.32
+    },
+    {
+      "text": "a",
+      "start": 16.32,
+      "end": 16.44
+    },
+    {
+      "text": "sudden",
+      "start": 16.44,
+      "end": 16.64
+    },
+    {
+      "text": "cold",
+      "start": 16.64,
+      "end": 16.86
+    },
+    {
+      "text": "front",
+      "start": 16.86,
+      "end": 17.1
+    },
+    {
+      "text": "slammed",
+      "start": 17.1,
+      "end": 17.36
+    },
+    {
+      "text": "in",
+      "start": 17.36,
+      "end": 17.64
+    },
+    {
+      "text": "with",
+      "start": 17.64,
+      "end": 17.74
+    },
+    {
+      "text": "76-mile-per-hour",
+      "start": 17.74,
+      "end": 18.86
+    },
+    {
+      "text": "winds",
+      "start": 18.86,
+      "end": 19.08
+    },
+    {
+      "text": "Walls",
+      "start": 19.74,
+      "end": 19.82
+    },
+    {
+      "text": "of",
+      "start": 19.82,
+      "end": 20.06
+    },
+    {
+      "text": "flame",
+      "start": 20.06,
+      "end": 20.26
+    },
+    {
+      "text": "raced",
+      "start": 20.26,
+      "end": 20.52
+    },
+    {
+      "text": "across",
+      "start": 20.52,
+      "end": 20.82
+    },
+    {
+      "text": "1,500",
+      "start": 20.82,
+      "end": 21.28
+    },
+    {
+      "text": "square",
+      "start": 21.28,
+      "end": 21.72
+    },
+    {
+      "text": "miles",
+      "start": 21.72,
+      "end": 22.06
+    },
+    {
+      "text": "obliterating",
+      "start": 22.46,
+      "end": 22.98
+    },
+    {
+      "text": "Moose",
+      "start": 22.98,
+      "end": 23.14
+    },
+    {
+      "text": "Lake",
+      "start": 23.14,
+      "end": 23.38
+    },
+    {
+      "text": "and",
+      "start": 23.38,
+      "end": 23.78
+    },
+    {
+      "text": "burning",
+      "start": 23.78,
+      "end": 23.92
+    },
+    {
+      "text": "the",
+      "start": 23.92,
+      "end": 24.14
+    },
+    {
+      "text": "thriving",
+      "start": 24.14,
+      "end": 24.34
+    },
+    {
+      "text": "lumber",
+      "start": 24.34,
+      "end": 24.62
+    },
+    {
+      "text": "city",
+      "start": 24.62,
+      "end": 24.9
+    },
+    {
+      "text": "of",
+      "start": 24.9,
+      "end": 25.06
+    },
+    {
+      "text": "Cloquet",
+      "start": 25.06,
+      "end": 25.34
+    },
+    {
+      "text": "completely",
+      "start": 25.34,
+      "end": 25.76
+    },
+    {
+      "text": "flat",
+      "start": 25.76,
+      "end": 26.02
+    },
+    {
+      "text": "Thousands",
+      "start": 26.02,
+      "end": 26.92
+    },
+    {
+      "text": "fled",
+      "start": 26.92,
+      "end": 27.22
+    },
+    {
+      "text": "onto",
+      "start": 27.22,
+      "end": 27.44
+    },
+    {
+      "text": "emergency",
+      "start": 27.44,
+      "end": 27.82
+    },
+    {
+      "text": "boxcar",
+      "start": 27.82,
+      "end": 28.34
+    },
+    {
+      "text": "trains",
+      "start": 28.34,
+      "end": 28.66
+    },
+    {
+      "text": "while",
+      "start": 29.04,
+      "end": 29.12
+    },
+    {
+      "text": "terrified",
+      "start": 29.12,
+      "end": 29.38
+    },
+    {
+      "text": "motorists",
+      "start": 29.38,
+      "end": 29.84
+    },
+    {
+      "text": "got",
+      "start": 29.84,
+      "end": 30.14
+    },
+    {
+      "text": "trapped",
+      "start": 30.14,
+      "end": 30.36
+    },
+    {
+      "text": "at",
+      "start": 30.36,
+      "end": 30.56
+    },
+    {
+      "text": "a",
+      "start": 30.56,
+      "end": 30.62
+    },
+    {
+      "text": "sharp",
+      "start": 30.62,
+      "end": 30.78
+    },
+    {
+      "text": "Highway",
+      "start": 30.78,
+      "end": 31.04
+    },
+    {
+      "text": "73",
+      "start": 31.04,
+      "end": 31.38
+    },
+    {
+      "text": "bend",
+      "start": 31.38,
+      "end": 31.76
+    },
+    {
+      "text": "later",
+      "start": 31.76,
+      "end": 32.02
+    },
+    {
+      "text": "called",
+      "start": 32.34,
+      "end": 32.5
+    },
+    {
+      "text": "Dead",
+      "start": 32.5,
+      "end": 32.7
+    },
+    {
+      "text": "Man's",
+      "start": 32.7,
+      "end": 32.98
+    },
+    {
+      "text": "Curve",
+      "start": 32.98,
+      "end": 33.14
+    },
+    {
+      "text": "By",
+      "start": 33.82,
+      "end": 33.96
+    },
+    {
+      "text": "dusk",
+      "start": 33.96,
+      "end": 34.2
+    },
+    {
+      "text": "glowing",
+      "start": 34.5,
+      "end": 34.72
+    },
+    {
+      "text": "embers",
+      "start": 34.72,
+      "end": 35.08
+    },
+    {
+      "text": "rained",
+      "start": 35.08,
+      "end": 35.38
+    },
+    {
+      "text": "into",
+      "start": 35.38,
+      "end": 35.56
+    },
+    {
+      "text": "the",
+      "start": 35.56,
+      "end": 35.66
+    },
+    {
+      "text": "outer",
+      "start": 35.66,
+      "end": 35.8
+    },
+    {
+      "text": "neighborhoods",
+      "start": 35.8,
+      "end": 36.18
+    },
+    {
+      "text": "of",
+      "start": 36.18,
+      "end": 36.38
+    },
+    {
+      "text": "Duluth",
+      "start": 36.38,
+      "end": 36.64
+    },
+    {
+      "text": "as",
+      "start": 36.94,
+      "end": 37.04
+    },
+    {
+      "text": "firefighters",
+      "start": 37.04,
+      "end": 37.28
+    },
+    {
+      "text": "made",
+      "start": 37.28,
+      "end": 37.72
+    },
+    {
+      "text": "a",
+      "start": 37.72,
+      "end": 37.8
+    },
+    {
+      "text": "desperate",
+      "start": 37.8,
+      "end": 38.02
+    },
+    {
+      "text": "stand",
+      "start": 38.02,
+      "end": 38.4
+    },
+    {
+      "text": "against",
+      "start": 38.4,
+      "end": 38.68
+    },
+    {
+      "text": "the",
+      "start": 38.68,
+      "end": 38.86
+    },
+    {
+      "text": "inferno",
+      "start": 38.86,
+      "end": 39.12
+    },
+    {
+      "text": "Around",
+      "start": 39.88,
+      "end": 39.91
+    },
+    {
+      "text": "nine",
+      "start": 39.88,
+      "end": 40.14
+    },
+    {
+      "text": "that",
+      "start": 40.14,
+      "end": 40.34
+    },
+    {
+      "text": "night",
+      "start": 40.34,
+      "end": 40.62
+    },
+    {
+      "text": "the",
+      "start": 40.94,
+      "end": 41.04
+    },
+    {
+      "text": "hurricane-force",
+      "start": 41.04,
+      "end": 41.58
+    },
+    {
+      "text": "winds",
+      "start": 41.58,
+      "end": 41.82
+    },
+    {
+      "text": "abruptly",
+      "start": 41.82,
+      "end": 42.24
+    },
+    {
+      "text": "died",
+      "start": 42.24,
+      "end": 42.52
+    },
+    {
+      "text": "down",
+      "start": 42.52,
+      "end": 42.82
+    },
+    {
+      "text": "at",
+      "start": 42.82,
+      "end": 42.96
+    },
+    {
+      "text": "Lake",
+      "start": 42.96,
+      "end": 43.1
+    },
+    {
+      "text": "Superior's",
+      "start": 43.1,
+      "end": 43.62
+    },
+    {
+      "text": "shore",
+      "start": 43.62,
+      "end": 43.76
+    },
+    {
+      "text": "saving",
+      "start": 44.3,
+      "end": 44.5
+    },
+    {
+      "text": "downtown",
+      "start": 44.5,
+      "end": 44.74
+    },
+    {
+      "text": "Duluth",
+      "start": 44.74,
+      "end": 45.24
+    },
+    {
+      "text": "from",
+      "start": 45.24,
+      "end": 45.42
+    },
+    {
+      "text": "total",
+      "start": 45.42,
+      "end": 45.6
+    },
+    {
+      "text": "ruin",
+      "start": 45.6,
+      "end": 45.84
+    },
+    {
+      "text": "Comment",
+      "start": 46.54,
+      "end": 46.64
+    },
+    {
+      "text": "FIRE",
+      "start": 46.64,
+      "end": 46.98
+    },
+    {
+      "text": "if",
+      "start": 46.98,
+      "end": 47.26
+    },
+    {
+      "text": "you",
+      "start": 47.26,
+      "end": 47.32
+    },
+    {
+      "text": "never",
+      "start": 47.32,
+      "end": 47.44
+    },
+    {
+      "text": "learned",
+      "start": 47.44,
+      "end": 47.68
+    },
+    {
+      "text": "about",
+      "start": 47.68,
+      "end": 47.86
+    },
+    {
+      "text": "Minnesota's",
+      "start": 47.86,
+      "end": 48.38
+    },
+    {
+      "text": "deadliest",
+      "start": 48.38,
+      "end": 48.56
+    },
+    {
+      "text": "disaster",
+      "start": 48.56,
+      "end": 49.06
+    },
+    {
+      "text": "and",
+      "start": 49.6,
+      "end": 49.74
+    },
+    {
+      "text": "now",
+      "start": 49.74,
+      "end": 49.88
+    },
+    {
+      "text": "you",
+      "start": 49.88,
+      "end": 50.0
+    },
+    {
+      "text": "know",
+      "start": 50.0,
+      "end": 50.38
+    }
+  ]
+}

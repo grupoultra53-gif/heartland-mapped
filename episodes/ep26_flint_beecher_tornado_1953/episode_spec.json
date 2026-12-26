@@ -1,0 +1,153 @@
+{
+  "slug": "flint_beecher_tornado",
+  "output_mp4": "heartland_mapped_ep26_flint_beecher_tornado_1953.mp4",
+  "bed_bpm": 100.0,
+  "bed_seed": 2626,
+  "highlight_words": [
+    "58", "YEARS", "DEADLIEST", "FLINT", "MICHIGAN", "1953", "F5", "BEECHER",
+    "TORNADO", "SIRENS", "260", "FOUNDATIONS", "116", "844", "WORCESTER",
+    "94", "CONGRESS", "RADAR", "WARNING", "SIREN"
+  ],
+  "qa_points": {
+    "scene_01_wide": {"scene": "scene_01", "rel": 2.20},
+    "scene_02_beecher": {"scene": "scene_02", "rel": 2.40},
+    "scene_04_foundations": {"scene": "scene_04", "rel": 2.40},
+    "scene_06_worcester": {"scene": "scene_06", "rel": 2.40},
+    "scene_07_radar": {"scene": "scene_07", "rel": 2.40}
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.08, "pan_x": -0.03, "pan_y": -0.01, "tilt_deg": 0.0, "end_zoom": 2.22, "end_pan_x": -0.03, "end_pan_y": -0.01, "end_tilt_deg": 0.4},
+        {"t": 2.05, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.10, "zoom": 2.04, "pan_x": 0.14, "pan_y": 0.02, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": 0.14, "end_pan_y": 0.02, "end_tilt_deg": 0.3}
+      ],
+      "sprites": [
+        {"bbox": [0.365, 0.410, 0.570, 0.565], "motion": "shudder", "pop_delay": 0.0}
+      ],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.02, "type": "cork_pop", "gain": 0.62},
+        {"rel": 2.10, "type": "camera_whoosh", "gain": 0.48}
+      ]
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.04, "pan_x": 0.00, "pan_y": -0.14, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": 0.00, "end_pan_y": -0.14, "end_tilt_deg": 0.3},
+        {"t": 2.40, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.80, "zoom": 2.06, "pan_x": 0.06, "pan_y": 0.02, "tilt_deg": 0.3, "end_zoom": 2.18, "end_pan_x": 0.06, "end_pan_y": 0.02, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "storm_gale", "gain": 0.50},
+        {"rel": 2.45, "type": "camera_whoosh", "gain": 0.46}
+      ]
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.04, "pan_x": -0.12, "pan_y": -0.06, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": -0.06, "end_pan_y": -0.06, "end_tilt_deg": 0.3},
+        {"t": 2.25, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.50, "zoom": 2.06, "pan_x": 0.10, "pan_y": -0.06, "tilt_deg": 0.3, "end_zoom": 2.18, "end_pan_x": 0.10, "end_pan_y": -0.06, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "parchment_brush", "gain": 0.58},
+        {"rel": 2.30, "type": "camera_whoosh", "gain": 0.46}
+      ]
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.06, "pan_x": -0.10, "pan_y": -0.08, "tilt_deg": -0.3, "end_zoom": 2.18, "end_pan_x": 0.04, "end_pan_y": -0.08, "end_tilt_deg": 0.3},
+        {"t": 2.30, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.60, "zoom": 2.08, "pan_x": 0.12, "pan_y": 0.02, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.12, "end_pan_y": 0.02, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "map_crack", "gain": 0.60},
+        {"rel": 2.35, "type": "camera_whoosh", "gain": 0.46}
+      ]
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.04, "pan_x": -0.10, "pan_y": -0.06, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": -0.04, "end_pan_y": -0.06, "end_tilt_deg": 0.3},
+        {"t": 2.35, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.70, "zoom": 2.08, "pan_x": 0.12, "pan_y": 0.02, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.12, "end_pan_y": 0.02, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "jaw_drop", "gain": 0.56},
+        {"rel": 2.40, "type": "camera_whoosh", "gain": 0.46}
+      ]
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.04, "pan_x": -0.18, "pan_y": -0.06, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": -0.14, "end_pan_y": -0.06, "end_tilt_deg": 0.3},
+        {"t": 2.30, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.15, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.60, "zoom": 2.08, "pan_x": 0.18, "pan_y": -0.06, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.18, "end_pan_y": -0.06, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 2.35, "type": "map_crack", "gain": 0.54}
+      ]
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 2.04, "pan_x": 0.00, "pan_y": -0.16, "tilt_deg": -0.3, "end_zoom": 2.16, "end_pan_x": 0.00, "end_pan_y": -0.16, "end_tilt_deg": 0.3},
+        {"t": 2.40, "zoom": 1.06, "pan_x": 0.00, "pan_y": 0.00, "tilt_deg": 0.0, "end_zoom": 1.16, "end_pan_x": 0.00, "end_pan_y": 0.00, "end_tilt_deg": 0.3},
+        {"t": 4.80, "zoom": 2.08, "pan_x": 0.04, "pan_y": 0.02, "tilt_deg": 0.3, "end_zoom": 2.20, "end_pan_x": 0.04, "end_pan_y": 0.02, "end_tilt_deg": -0.3}
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 2.45, "type": "celesta_chime", "gain": 0.62}
+      ]
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {"t": 0.00, "zoom": 1.01, "pan_x": 0.0, "pan_y": 0.0, "tilt_deg": 0.0, "end_zoom": 1.06, "end_pan_x": 0.0, "end_pan_y": -0.02, "end_tilt_deg": 0.2},
+        {"t": 1.35, "zoom": 1.08, "pan_x": 0.0, "pan_y": -0.03, "tilt_deg": -0.2, "end_zoom": 1.13, "end_pan_x": 0.0, "end_pan_y": -0.04, "end_tilt_deg": 0.2}
+      ],
+      "sprites": [
+        {"bbox": [0.095, 0.315, 0.235, 0.495], "motion": "football_hop_l", "pop_delay": 0.0},
+        {"bbox": [0.755, 0.260, 0.920, 0.425], "motion": "football_hop_r", "pop_delay": 0.0}
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "SIREN",
+        "comments": [
+          {"handle": "@FlintMichigan", "text": "SIREN! My grandparents remember June 8!", "likes": "4.3K ♥", "color": [186, 62, 24]},
+          {"handle": "@StormHistory", "text": "SIREN — 58 years as the deadliest F5!", "likes": "2.9K ♥", "color": [24, 128, 66]}
+        ]
+      },
+      "loop_return_sec": 0.30,
+      "foley": [
+        {"rel": 0.04, "type": "camera_whoosh", "gain": 0.46},
+        {"rel": 0.18, "type": "stadium_swell", "gain": 0.44}
+      ]
+    }
+  ]
+}

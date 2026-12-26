@@ -1,0 +1,112 @@
+{
+  "id": "lf14_schoolhouse_blizzard_1888",
+  "title": "The 1888 Schoolhouse Blizzard: From a Mild Winter Morning to 235+ Dead on the Plains",
+  "scheduled_date": "2027-01-26",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.952,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "January 12, 1888 Schoolhouse / Children's Blizzard Meteorological Overview & Casualty Count",
+      "label": "NOAA / National Weather Service & Nebraska State Historical Society (History Nebraska)",
+      "url": "https://history.nebraska.gov/"
+    },
+    {
+      "topic": "Minnie Freeman (Ord, Nebraska) Heroic Rope Rescue of 13 Students",
+      "label": "U.S. Census Bureau Historical Archive & Nebraska State Historical Society",
+      "url": "https://www.census.gov/"
+    },
+    {
+      "topic": "1888 U.S. Army Signal Service Forecasting & Transition to the Civilian U.S. Weather Bureau (1890)",
+      "label": "NOAA Central Library — History of the National Weather Service",
+      "url": "https://www.weather.gov/"
+    },
+    {
+      "topic": "1880s Prairie Sod Schoolhouses & Homesteading Archive Photography",
+      "label": "Library of Congress Prints and Photographs Division (Solomon Butcher Collection, PD)",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "On the morning of Thursday, January 12, 1888, pioneer parents across Dakota Territory, Nebraska, Minnesota, and Iowa stepped onto their porches, felt a gentle warm thaw melting winter snow, and sent thousands of children off to tiny one-room prairie schoolhouses without heavy coats. By mid-afternoon, an Arctic wall of screaming white snow had dropped temperatures forty degrees in minutes, turning the open plains into a zero-visibility maze. Before morning broke, more than 235 people were frozen in the drifts—so many of them boys and girls walking home from class that history remembers it forever as the Children's Blizzard.",
+      "fish_text": "On the morning of Thursday, January 12, 1888, pioneer parents across Dakota Territory, Nebraska, Minnesota, and Iowa stepped onto their porches, felt a gentle warm thaw melting winter snow, and sent thousands of children off to tiny one-room prairie schoolhouses without heavy coats. By mid-afternoon, an Arctic wall of screaming white snow had dropped temperatures forty degrees in minutes, turning the open plains into a zero-visibility maze. Before morning broke, more than 235 people were frozen in the drifts, so many of them boys and girls walking home from class that history remembers it forever as the Children's Blizzard."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "Even more heartbreaking, just two months later an East Coast snowstorm—the Great Blizzard of March 1888 in New York—stole every history textbook headline, leaving this deadlier Heartland tragedy half-forgotten outside the Plains. Years later, aging prairie survivors wrote down thousands of eyewitness letters so America would never forget what happened that afternoon. Over the next eight minutes, we trace why homesteaders walked straight into a meteorological ambush with zero advance warning from the Army Signal Service, step inside the freezing sod schoolhouses where teenage teachers faced life-or-death choices, relive 19-year-old Minnie Freeman's legendary rope rescue of thirteen children near Ord, Nebraska, and see how 1888 reshaped American weather forecasting.",
+      "fish_text": "Even more heartbreaking, just two months later an East Coast snowstorm, the Great Blizzard of March 1888 in New York, stole every history textbook headline, leaving this deadlier Heartland tragedy half-forgotten outside the Plains. Years later, aging prairie survivors wrote down thousands of eyewitness letters so America would never forget what happened that afternoon. Over the next eight minutes, we trace why homesteaders walked straight into a meteorological ambush with zero advance warning from the Army Signal Service, step inside the freezing sod schoolhouses where teenage teachers faced life-or-death choices, relive 19-year-old Minnie Freeman's legendary rope rescue of thirteen children near Ord, Nebraska, and see how 1888 reshaped American weather forecasting."
+    },
+    {
+      "id": "03_cap1_the_false_thaw",
+      "chapter": "Chapter 1: A Deceptive Thaw & a Blind Signal Service",
+      "chapter_card": {
+        "number": "1",
+        "year": "JAN 12, 1888 · MORNING",
+        "title": "THE FALSE THAW",
+        "subtitle": "Melting Snow, Light Coats & Zero Weather Warning"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "In January 1888, hundreds of thousands of newly arrived homesteaders—German, Scandinavian, Czech, and American farm families—lived scattered miles apart across the treeless Great Plains of Nebraska, Dakota Territory, western Minnesota, and Iowa. After weeks of bitter subzero cold, Thursday morning dawned miraculously mild. Warm moist air surging north ahead of an intensifying Alberta Clipper lifted temperatures near freezing and even into the thirties across Nebraska. Relieved families opened barn doors to water cattle, farmers hauled grain into town, and children skipped two or three miles across open prairie trails to uninsulated wooden and sod-brick schoolhouses wearing light sweaters, shawls, and thin leather shoes. Why didn't anyone warn them? In 1888, national weather forecasting was still run by the U.S. Army Signal Service—understaffed, relying on sparse telegraph stations, and centered hundreds of miles away in St. Paul and Washington. Forecasters issued a vague regional cold-wave note too late to reach rural counties where telegraph wires rarely reached farmhouses anyway. Nobody on the open plains had any clue that an immense, razor-sharp wall of subzero Arctic air packed with hurricane-force winds was roaring southeast out of Canada at forty miles per hour—timed with cruel precision to strike right around school dismissal. Even seasoned homesteaders who glanced up at the hazy southern horizon assumed it was nothing more than an ordinary afternoon snow squall—until the eerie silence suddenly turned into an approaching freight-train roar.",
+      "fish_text": "In January 1888, hundreds of thousands of newly arrived homesteaders, German, Scandinavian, Czech, and American farm families, lived scattered miles apart across the treeless Great Plains of Nebraska, Dakota Territory, western Minnesota, and Iowa. After weeks of bitter subzero cold, Thursday morning dawned miraculously mild. Warm moist air surging north ahead of an intensifying Alberta Clipper lifted temperatures near freezing and even into the thirties across Nebraska. Relieved families opened barn doors to water cattle, farmers hauled grain into town, and children skipped two or three miles across open prairie trails to uninsulated wooden and sod-brick schoolhouses wearing light sweaters, shawls, and thin leather shoes. Why didn't anyone warn them? In 1888, national weather forecasting was still run by the U.S. Army Signal Service, understaffed, relying on sparse telegraph stations, and centered hundreds of miles away in St. Paul and Washington. Forecasters issued a vague regional cold-wave note too late to reach rural counties where telegraph wires rarely reached farmhouses anyway. Nobody on the open plains had any clue that an immense, razor-sharp wall of subzero Arctic air packed with hurricane-force winds was roaring southeast out of Canada at forty miles per hour, timed with cruel precision to strike right around school dismissal. Even seasoned homesteaders who glanced up at the hazy southern horizon assumed it was nothing more than an ordinary afternoon snow squall, until the eerie silence suddenly turned into an approaching freight-train roar."
+    },
+    {
+      "id": "04_cap2_the_white_wall",
+      "chapter": "Chapter 2: The White Wall Hits at Dismissal Time",
+      "chapter_card": {
+        "number": "2",
+        "year": "11:00 AM - 4:00 PM",
+        "title": "THE WHITE WALL",
+        "subtitle": "40-Degree Plunge & Three Feet of Visibility"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Survivors described the arrival of the storm not as falling snow, but as a solid, roaring white cliff racing across the flat horizon. Striking Dakota Territory around late morning and slamming central Nebraska by mid-afternoon, the front plunged temperatures thirty to forty degrees in minutes—and eventually down to twenty and thirty below zero by nightfall. Instead of soft flakes, sixty-mile-per-hour gales blasted razor-fine powdered ice dust that instantly sealed eyelashes shut and made breathing feel like inhaling broken glass. Visibility vanished to less than three feet. Inside hundreds of tiny one-room schoolhouses, young teenage teachers—many barely sixteen to nineteen years old themselves—faced an agonizing dilemma. Should they keep their pupils inside a flimsy wooden room rapidly running out of coal and corncobs, or send them racing home before night fell? Tragically, many teachers dismissed classes just as the sky blackened—or right before the wall hit. Once children stepped off the school porch, familiar farm landmarks disappeared completely. Boys and girls wandered in lethal circles across the treeless grass, collapsing just yards from barn walls and warm kitchen windows they could neither hear nor see through the screaming wind. Fathers who tied clotheslines to their waists and stepped blindly out to search found themselves turned completely around within twenty paces of their own front doors. By morning, more than 235 people across the Plains—up to a hundred in Nebraska alone—had frozen to death.",
+      "fish_text": "Survivors described the arrival of the storm not as falling snow, but as a solid, roaring white cliff racing across the flat horizon. Striking Dakota Territory around late morning and slamming central Nebraska by mid-afternoon, the front plunged temperatures thirty to forty degrees in minutes, and eventually down to twenty and thirty below zero by nightfall. Instead of soft flakes, sixty-mile-per-hour gales blasted razor-fine powdered ice dust that instantly sealed eyelashes shut and made breathing feel like inhaling broken glass. Visibility vanished to less than three feet. Inside hundreds of tiny one-room schoolhouses, young teenage teachers, many barely sixteen to nineteen years old themselves, faced an agonizing dilemma. Should they keep their pupils inside a flimsy wooden room rapidly running out of coal and corncobs, or send them racing home before night fell? Tragically, many teachers dismissed classes just as the sky blackened, or right before the wall hit. Once children stepped off the school porch, familiar farm landmarks disappeared completely. Boys and girls wandered in lethal circles across the treeless grass, collapsing just yards from barn walls and warm kitchen windows they could neither hear nor see through the screaming wind. Fathers who tied clotheslines to their waists and stepped blindly out to search found themselves turned completely around within twenty paces of their own front doors. By morning, more than 235 people across the Plains, up to a hundred in Nebraska alone, had frozen to death."
+    },
+    {
+      "id": "05_cap3_minnie_freeman_heroism",
+      "chapter": "Chapter 3: Minnie Freeman & the Courage of Prairie Teachers",
+      "chapter_card": {
+        "number": "3",
+        "year": "ORD, NEBRASKA",
+        "title": "THIRTEEN WERE SAVED",
+        "subtitle": "Minnie Freeman's Legendary Twine Rescue Through the Gale"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "warm",
+      "display_text": "Yet out of that freezing darkness rose stories of quiet prairie courage that stunned the nation. Near Ord in Valley County, Nebraska, nineteen-year-old schoolteacher Minnie Freeman was teaching thirteen students inside a humble sod-brick schoolhouse when the monster front struck. Fierce gusts tore the wooden door right off its hinges and began ripping roof timbers straight overhead, dumping freezing snow across the desks. Staying inside meant certain freezing or collapse; stepping outside blindly meant losing children in the whiteout. Refusing to panic, Freeman calmly grabbed lengths of strong twine, tied all thirteen pupils securely together in a single human chain, lifted the smallest child into her own arms, and marched out into the howling storm toward a farmhouse half a mile away. Fighting blinding ice dust step by step while keeping every youngster moving and talking, she miraculously guided the entire group straight onto the farmstead's front steps—without losing a single child. Across Dakota Territory and Nebraska, other young teachers burned wooden desks to keep stoves glowing through the night or huddled children under coats until fathers followed compasses and fence wires to rescue them at dawn. In Plainview, Nebraska, nineteen-year-old Lois Royce lost both feet to frostbite trying to lead three small pupils just eighty yards through the whiteout, while eighteen-year-old Etta Shattuck huddled in a haystack until rescuers found her. Newspapers nationwide celebrated Minnie Freeman as 'Nebraska's Fearless Maid,' inspiring poems and a popular song titled 'Thirteen Were Saved.'",
+      "fish_text": "Yet out of that freezing darkness rose stories of quiet prairie courage that stunned the nation. Near Ord in Valley County, Nebraska, nineteen-year-old schoolteacher Minnie Freeman was teaching thirteen students inside a humble sod-brick schoolhouse when the monster front struck. Fierce gusts tore the wooden door right off its hinges and began ripping roof timbers straight overhead, dumping freezing snow across the desks. Staying inside meant certain freezing or collapse; stepping outside blindly meant losing children in the whiteout. Refusing to panic, Freeman calmly grabbed lengths of strong twine, tied all thirteen pupils securely together in a single human chain, lifted the smallest child into her own arms, and marched out into the howling storm toward a farmhouse half a mile away. Fighting blinding ice dust step by step while keeping every youngster moving and talking, she miraculously guided the entire group straight onto the farmstead's front steps, without losing a single child. Across Dakota Territory and Nebraska, other young teachers burned wooden desks to keep stoves glowing through the night or huddled children under coats until fathers followed compasses and fence wires to rescue them at dawn. In Plainview, Nebraska, nineteen-year-old Lois Royce lost both feet to frostbite trying to lead three small pupils just eighty yards through the whiteout, while eighteen-year-old Etta Shattuck huddled in a haystack until rescuers found her. Newspapers nationwide celebrated Minnie Freeman as Nebraska's Fearless Maid, inspiring poems and a popular song titled Thirteen Were Saved."
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 4: From Signal Service Failure to the U.S. Weather Bureau",
+      "chapter_card": {
+        "number": "4",
+        "year": "1888 - TODAY",
+        "title": "REMEMBERING 1888",
+        "subtitle": "Civilian Weather Forecasting & Prairie Schoolhouses Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "The twin shocks of January's Schoolhouse Blizzard on the Plains and March's Great Blizzard on the East Coast exposed once and for all that America's military Signal Service could no longer keep up with forecasting fast-moving continental storms. Within two years, Congress passed the Organic Act of 1890, transferring national weather operations out of the Army and creating the civilian U.S. Weather Bureau—the direct ancestor of today's National Weather Service—dedicated to protecting farms, towns, and rural schools across the Heartland. Across Nebraska and the Dakotas, county school boards also rewrote winter rules forever: stockpiling emergency coal inside every rural schoolhouse, stringing physical guide ropes between farmhouses and barns, and instructing teachers never to dismiss children into an approaching whiteout. For the rest of their lives, survivors across the Plains still measured winter weather against that single dark afternoon in January 1888, passing down stories of rope chains and lantern-lit searches to their grandchildren. Today, drive down quiet gravel section roads in central Nebraska or eastern South Dakota, and you can still spot weathered historic markers near Ord and restored one-room prairie schoolhouses standing sentinel beside wide winter wheat fields. Every modern blizzard warning and winter snow-day school closure carries a quiet echo of January 12, 1888. Did your family have homesteading ancestors on the Great Plains during the 1880s—or had you ever heard Minnie Freeman's story? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland.",
+      "fish_text": "The twin shocks of January's Schoolhouse Blizzard on the Plains and March's Great Blizzard on the East Coast exposed once and for all that America's military Signal Service could no longer keep up with forecasting fast-moving continental storms. Within two years, Congress passed the Organic Act of 1890, transferring national weather operations out of the Army and creating the civilian U.S. Weather Bureau, the direct ancestor of today's National Weather Service, dedicated to protecting farms, towns, and rural schools across the Heartland. Across Nebraska and the Dakotas, county school boards also rewrote winter rules forever: stockpiling emergency coal inside every rural schoolhouse, stringing physical guide ropes between farmhouses and barns, and instructing teachers never to dismiss children into an approaching whiteout. For the rest of their lives, survivors across the Plains still measured winter weather against that single dark afternoon in January 1888, passing down stories of rope chains and lantern-lit searches to their grandchildren. Today, drive down quiet gravel section roads in central Nebraska or eastern South Dakota, and you can still spot weathered historic markers near Ord and restored one-room prairie schoolhouses standing sentinel beside wide winter wheat fields. Every modern blizzard warning and winter snow-day school closure carries a quiet echo of January 12, 1888. Did your family have homesteading ancestors on the Great Plains during the 1880s, or had you ever heard Minnie Freeman's story? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland."
+    }
+  ]
+}

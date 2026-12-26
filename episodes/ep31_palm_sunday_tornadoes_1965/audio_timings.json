@@ -1,0 +1,1700 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.338,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "On Palm Sunday 1965, twin monster tornadoes photographed side by side in Indiana changed America's storm warnings forever.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.04,
+      "end_sec": 6.68,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "text": "Palm",
+          "start": 0.1,
+          "end": 0.26
+        },
+        {
+          "text": "Sunday",
+          "start": 0.26,
+          "end": 0.52
+        },
+        {
+          "text": "1965",
+          "start": 0.52,
+          "end": 1.22
+        },
+        {
+          "text": "twin",
+          "start": 1.78,
+          "end": 1.98
+        },
+        {
+          "text": "monster",
+          "start": 1.98,
+          "end": 2.26
+        },
+        {
+          "text": "tornadoes",
+          "start": 2.26,
+          "end": 2.74
+        },
+        {
+          "text": "photographed",
+          "start": 2.74,
+          "end": 3.08
+        },
+        {
+          "text": "side",
+          "start": 3.08,
+          "end": 3.46
+        },
+        {
+          "text": "by",
+          "start": 3.46,
+          "end": 3.64
+        },
+        {
+          "text": "side",
+          "start": 3.64,
+          "end": 3.94
+        },
+        {
+          "text": "in",
+          "start": 3.94,
+          "end": 4.02
+        },
+        {
+          "text": "Indiana",
+          "start": 4.02,
+          "end": 4.24
+        },
+        {
+          "text": "changed",
+          "start": 4.24,
+          "end": 4.86
+        },
+        {
+          "text": "America's",
+          "start": 4.86,
+          "end": 5.34
+        },
+        {
+          "text": "storm",
+          "start": 5.34,
+          "end": 5.5
+        },
+        {
+          "text": "warnings",
+          "start": 5.5,
+          "end": 5.78
+        },
+        {
+          "text": "forever",
+          "start": 5.78,
+          "end": 6.04
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On April 11, nearly fifty violent twisters tore across six Midwestern states\u2014killing over 266 people in just sixteen hours.",
+      "start_sec": 6.68,
+      "speech_end_sec": 12.88,
+      "end_sec": 13.4,
+      "words": [
+        {
+          "text": "On",
+          "start": 6.74,
+          "end": 6.8
+        },
+        {
+          "text": "April",
+          "start": 6.8,
+          "end": 7.0
+        },
+        {
+          "text": "11",
+          "start": 7.0,
+          "end": 7.62
+        },
+        {
+          "text": "nearly",
+          "start": 7.62,
+          "end": 7.78
+        },
+        {
+          "text": "fifty",
+          "start": 7.78,
+          "end": 8.04
+        },
+        {
+          "text": "violent",
+          "start": 8.04,
+          "end": 8.4
+        },
+        {
+          "text": "twisters",
+          "start": 8.4,
+          "end": 8.78
+        },
+        {
+          "text": "tore",
+          "start": 8.78,
+          "end": 9.02
+        },
+        {
+          "text": "across",
+          "start": 9.02,
+          "end": 9.3
+        },
+        {
+          "text": "six",
+          "start": 9.3,
+          "end": 9.54
+        },
+        {
+          "text": "Midwestern",
+          "start": 9.54,
+          "end": 9.96
+        },
+        {
+          "text": "states",
+          "start": 9.96,
+          "end": 10.2
+        },
+        {
+          "text": "killing",
+          "start": 10.48,
+          "end": 10.7
+        },
+        {
+          "text": "over",
+          "start": 10.7,
+          "end": 10.9
+        },
+        {
+          "text": "266",
+          "start": 10.9,
+          "end": 11.3
+        },
+        {
+          "text": "people",
+          "start": 11.3,
+          "end": 11.98
+        },
+        {
+          "text": "in",
+          "start": 11.98,
+          "end": 12.12
+        },
+        {
+          "text": "just",
+          "start": 12.12,
+          "end": 12.24
+        },
+        {
+          "text": "sixteen",
+          "start": 12.24,
+          "end": 12.56
+        },
+        {
+          "text": "hours",
+          "start": 12.56,
+          "end": 12.88
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Indiana took the worst blow, losing 137 lives as fast-moving F4 storms roared across farms and towns at seventy miles per hour.",
+      "start_sec": 13.4,
+      "speech_end_sec": 19.96,
+      "end_sec": 20.48,
+      "words": [
+        {
+          "text": "Indiana",
+          "start": 13.46,
+          "end": 13.58
+        },
+        {
+          "text": "took",
+          "start": 13.58,
+          "end": 13.86
+        },
+        {
+          "text": "the",
+          "start": 13.86,
+          "end": 13.98
+        },
+        {
+          "text": "worst",
+          "start": 13.98,
+          "end": 14.14
+        },
+        {
+          "text": "blow",
+          "start": 14.14,
+          "end": 14.38
+        },
+        {
+          "text": "losing",
+          "start": 14.66,
+          "end": 14.9
+        },
+        {
+          "text": "137",
+          "start": 14.9,
+          "end": 15.28
+        },
+        {
+          "text": "lives",
+          "start": 15.28,
+          "end": 16.02
+        },
+        {
+          "text": "as",
+          "start": 16.02,
+          "end": 16.22
+        },
+        {
+          "text": "fast-moving",
+          "start": 16.22,
+          "end": 16.72
+        },
+        {
+          "text": "F4",
+          "start": 16.72,
+          "end": 17.14
+        },
+        {
+          "text": "storms",
+          "start": 17.14,
+          "end": 17.3
+        },
+        {
+          "text": "roared",
+          "start": 17.3,
+          "end": 17.68
+        },
+        {
+          "text": "across",
+          "start": 17.68,
+          "end": 17.96
+        },
+        {
+          "text": "farms",
+          "start": 17.96,
+          "end": 18.26
+        },
+        {
+          "text": "and",
+          "start": 18.26,
+          "end": 18.46
+        },
+        {
+          "text": "towns",
+          "start": 18.46,
+          "end": 18.68
+        },
+        {
+          "text": "at",
+          "start": 18.68,
+          "end": 19.06
+        },
+        {
+          "text": "seventy",
+          "start": 19.06,
+          "end": 19.3
+        },
+        {
+          "text": "miles",
+          "start": 19.3,
+          "end": 19.54
+        },
+        {
+          "text": "per",
+          "start": 19.54,
+          "end": 19.74
+        },
+        {
+          "text": "hour",
+          "start": 19.74,
+          "end": 19.96
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Near Dunlap, newspaper photographer Paul Huffman snapped the chilling, world-famous shot of two massive funnels spinning right next to each other.",
+      "start_sec": 20.48,
+      "speech_end_sec": 25.88,
+      "end_sec": 26.16,
+      "words": [
+        {
+          "text": "Near",
+          "start": 20.54,
+          "end": 20.57
+        },
+        {
+          "text": "Dunlap",
+          "start": 20.54,
+          "end": 20.92
+        },
+        {
+          "text": "newspaper",
+          "start": 21.1,
+          "end": 21.24
+        },
+        {
+          "text": "photographer",
+          "start": 21.24,
+          "end": 21.78
+        },
+        {
+          "text": "Paul",
+          "start": 21.78,
+          "end": 22.06
+        },
+        {
+          "text": "Huffman",
+          "start": 22.06,
+          "end": 22.4
+        },
+        {
+          "text": "snapped",
+          "start": 22.4,
+          "end": 22.64
+        },
+        {
+          "text": "the",
+          "start": 22.64,
+          "end": 22.88
+        },
+        {
+          "text": "chilling",
+          "start": 22.88,
+          "end": 23.04
+        },
+        {
+          "text": "world-famous",
+          "start": 23.04,
+          "end": 23.68
+        },
+        {
+          "text": "shot",
+          "start": 23.68,
+          "end": 23.92
+        },
+        {
+          "text": "of",
+          "start": 23.92,
+          "end": 24.06
+        },
+        {
+          "text": "two",
+          "start": 24.06,
+          "end": 24.24
+        },
+        {
+          "text": "massive",
+          "start": 24.24,
+          "end": 24.44
+        },
+        {
+          "text": "funnels",
+          "start": 24.44,
+          "end": 24.88
+        },
+        {
+          "text": "spinning",
+          "start": 24.88,
+          "end": 25.1
+        },
+        {
+          "text": "right",
+          "start": 25.1,
+          "end": 25.34
+        },
+        {
+          "text": "next",
+          "start": 25.34,
+          "end": 25.52
+        },
+        {
+          "text": "to",
+          "start": 25.52,
+          "end": 25.64
+        },
+        {
+          "text": "each",
+          "start": 25.64,
+          "end": 25.72
+        },
+        {
+          "text": "other",
+          "start": 25.72,
+          "end": 25.88
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Minutes later, the storm flattened the Midway Trailer Court, killing dozens of families who never knew a tornado was moments away.",
+      "start_sec": 26.16,
+      "speech_end_sec": 31.3,
+      "end_sec": 31.76,
+      "words": [
+        {
+          "text": "Minutes",
+          "start": 26.22,
+          "end": 26.44
+        },
+        {
+          "text": "later",
+          "start": 26.44,
+          "end": 26.78
+        },
+        {
+          "text": "the",
+          "start": 26.96,
+          "end": 27.1
+        },
+        {
+          "text": "storm",
+          "start": 27.1,
+          "end": 27.26
+        },
+        {
+          "text": "flattened",
+          "start": 27.26,
+          "end": 27.64
+        },
+        {
+          "text": "the",
+          "start": 27.64,
+          "end": 27.82
+        },
+        {
+          "text": "Midway",
+          "start": 27.82,
+          "end": 28.06
+        },
+        {
+          "text": "Trailer",
+          "start": 28.06,
+          "end": 28.26
+        },
+        {
+          "text": "Court",
+          "start": 28.26,
+          "end": 28.54
+        },
+        {
+          "text": "killing",
+          "start": 28.82,
+          "end": 28.98
+        },
+        {
+          "text": "dozens",
+          "start": 28.98,
+          "end": 29.18
+        },
+        {
+          "text": "of",
+          "start": 29.18,
+          "end": 29.42
+        },
+        {
+          "text": "families",
+          "start": 29.42,
+          "end": 29.68
+        },
+        {
+          "text": "who",
+          "start": 29.68,
+          "end": 29.9
+        },
+        {
+          "text": "never",
+          "start": 29.9,
+          "end": 30.08
+        },
+        {
+          "text": "knew",
+          "start": 30.08,
+          "end": 30.24
+        },
+        {
+          "text": "a",
+          "start": 30.24,
+          "end": 30.34
+        },
+        {
+          "text": "tornado",
+          "start": 30.34,
+          "end": 30.5
+        },
+        {
+          "text": "was",
+          "start": 30.5,
+          "end": 30.84
+        },
+        {
+          "text": "moments",
+          "start": 30.84,
+          "end": 31.0
+        },
+        {
+          "text": "away",
+          "start": 31.0,
+          "end": 31.3
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Afterward, federal investigators uncovered a deadly flaw: the Weather Bureau issued tornado forecasts, and listeners confused them with routine weather reports.",
+      "start_sec": 31.76,
+      "speech_end_sec": 38.26,
+      "end_sec": 38.66,
+      "words": [
+        {
+          "text": "Afterward",
+          "start": 31.82,
+          "end": 32.2
+        },
+        {
+          "text": "federal",
+          "start": 32.4,
+          "end": 32.58
+        },
+        {
+          "text": "investigators",
+          "start": 32.58,
+          "end": 33.18
+        },
+        {
+          "text": "uncovered",
+          "start": 33.18,
+          "end": 33.34
+        },
+        {
+          "text": "a",
+          "start": 33.34,
+          "end": 33.37
+        },
+        {
+          "text": "deadly",
+          "start": 33.34,
+          "end": 33.84
+        },
+        {
+          "text": "flaw",
+          "start": 33.84,
+          "end": 34.1
+        },
+        {
+          "text": "the",
+          "start": 34.62,
+          "end": 34.65
+        },
+        {
+          "text": "Weather",
+          "start": 34.64,
+          "end": 34.76
+        },
+        {
+          "text": "Bureau",
+          "start": 34.76,
+          "end": 35.0
+        },
+        {
+          "text": "issued",
+          "start": 35.0,
+          "end": 35.32
+        },
+        {
+          "text": "tornado",
+          "start": 35.32,
+          "end": 35.62
+        },
+        {
+          "text": "forecasts",
+          "start": 35.62,
+          "end": 35.94
+        },
+        {
+          "text": "and",
+          "start": 36.48,
+          "end": 36.58
+        },
+        {
+          "text": "listeners",
+          "start": 36.58,
+          "end": 36.8
+        },
+        {
+          "text": "confused",
+          "start": 36.8,
+          "end": 37.14
+        },
+        {
+          "text": "them",
+          "start": 37.14,
+          "end": 37.38
+        },
+        {
+          "text": "with",
+          "start": 37.38,
+          "end": 37.5
+        },
+        {
+          "text": "routine",
+          "start": 37.5,
+          "end": 37.62
+        },
+        {
+          "text": "weather",
+          "start": 37.62,
+          "end": 37.98
+        },
+        {
+          "text": "reports",
+          "start": 37.98,
+          "end": 38.26
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "To stop the fatal confusion, meteorologists scrapped the old wording and invented a crisp two-tier alert still used nationwide: Tornado Watch versus Tornado Warning.",
+      "start_sec": 38.66,
+      "speech_end_sec": 46.24,
+      "end_sec": 46.82,
+      "words": [
+        {
+          "text": "To",
+          "start": 38.72,
+          "end": 38.8
+        },
+        {
+          "text": "stop",
+          "start": 38.8,
+          "end": 39.02
+        },
+        {
+          "text": "the",
+          "start": 39.02,
+          "end": 39.16
+        },
+        {
+          "text": "fatal",
+          "start": 39.16,
+          "end": 39.36
+        },
+        {
+          "text": "confusion",
+          "start": 39.36,
+          "end": 39.72
+        },
+        {
+          "text": "meteorologists",
+          "start": 40.14,
+          "end": 40.62
+        },
+        {
+          "text": "scrapped",
+          "start": 40.62,
+          "end": 40.98
+        },
+        {
+          "text": "the",
+          "start": 40.98,
+          "end": 41.2
+        },
+        {
+          "text": "old",
+          "start": 41.2,
+          "end": 41.3
+        },
+        {
+          "text": "wording",
+          "start": 41.3,
+          "end": 41.52
+        },
+        {
+          "text": "and",
+          "start": 41.9,
+          "end": 41.96
+        },
+        {
+          "text": "invented",
+          "start": 41.96,
+          "end": 42.18
+        },
+        {
+          "text": "a",
+          "start": 42.18,
+          "end": 42.38
+        },
+        {
+          "text": "crisp",
+          "start": 42.38,
+          "end": 42.56
+        },
+        {
+          "text": "two-tier",
+          "start": 42.56,
+          "end": 43.02
+        },
+        {
+          "text": "alert",
+          "start": 43.02,
+          "end": 43.22
+        },
+        {
+          "text": "still",
+          "start": 43.22,
+          "end": 43.48
+        },
+        {
+          "text": "used",
+          "start": 43.48,
+          "end": 43.76
+        },
+        {
+          "text": "nationwide",
+          "start": 43.76,
+          "end": 44.08
+        },
+        {
+          "text": "Tornado",
+          "start": 44.88,
+          "end": 44.91
+        },
+        {
+          "text": "Watch",
+          "start": 44.88,
+          "end": 45.18
+        },
+        {
+          "text": "versus",
+          "start": 45.18,
+          "end": 45.5
+        },
+        {
+          "text": "Tornado",
+          "start": 45.64,
+          "end": 45.96
+        },
+        {
+          "text": "Warning",
+          "start": 45.96,
+          "end": 46.24
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment WATCH if you never knew where Tornado Watch came from\u2014and now you know...",
+      "start_sec": 46.82,
+      "speech_end_sec": 50.3,
+      "end_sec": 50.338,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.88,
+          "end": 47.04
+        },
+        {
+          "text": "WATCH",
+          "start": 47.04,
+          "end": 47.6
+        },
+        {
+          "text": "if",
+          "start": 47.6,
+          "end": 47.84
+        },
+        {
+          "text": "you",
+          "start": 47.84,
+          "end": 47.92
+        },
+        {
+          "text": "never",
+          "start": 47.92,
+          "end": 48.04
+        },
+        {
+          "text": "knew",
+          "start": 48.04,
+          "end": 48.24
+        },
+        {
+          "text": "where",
+          "start": 48.24,
+          "end": 48.38
+        },
+        {
+          "text": "Tornado",
+          "start": 48.38,
+          "end": 48.54
+        },
+        {
+          "text": "Watch",
+          "start": 48.54,
+          "end": 48.88
+        },
+        {
+          "text": "came",
+          "start": 48.88,
+          "end": 49.06
+        },
+        {
+          "text": "from",
+          "start": 49.06,
+          "end": 49.3
+        },
+        {
+          "text": "and",
+          "start": 49.56,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "text": "you",
+          "start": 49.82,
+          "end": 49.96
+        },
+        {
+          "text": "know",
+          "start": 49.96,
+          "end": 50.3
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.1
+    },
+    {
+      "text": "Palm",
+      "start": 0.1,
+      "end": 0.26
+    },
+    {
+      "text": "Sunday",
+      "start": 0.26,
+      "end": 0.52
+    },
+    {
+      "text": "1965",
+      "start": 0.52,
+      "end": 1.22
+    },
+    {
+      "text": "twin",
+      "start": 1.78,
+      "end": 1.98
+    },
+    {
+      "text": "monster",
+      "start": 1.98,
+      "end": 2.26
+    },
+    {
+      "text": "tornadoes",
+      "start": 2.26,
+      "end": 2.74
+    },
+    {
+      "text": "photographed",
+      "start": 2.74,
+      "end": 3.08
+    },
+    {
+      "text": "side",
+      "start": 3.08,
+      "end": 3.46
+    },
+    {
+      "text": "by",
+      "start": 3.46,
+      "end": 3.64
+    },
+    {
+      "text": "side",
+      "start": 3.64,
+      "end": 3.94
+    },
+    {
+      "text": "in",
+      "start": 3.94,
+      "end": 4.02
+    },
+    {
+      "text": "Indiana",
+      "start": 4.02,
+      "end": 4.24
+    },
+    {
+      "text": "changed",
+      "start": 4.24,
+      "end": 4.86
+    },
+    {
+      "text": "America's",
+      "start": 4.86,
+      "end": 5.34
+    },
+    {
+      "text": "storm",
+      "start": 5.34,
+      "end": 5.5
+    },
+    {
+      "text": "warnings",
+      "start": 5.5,
+      "end": 5.78
+    },
+    {
+      "text": "forever",
+      "start": 5.78,
+      "end": 6.04
+    },
+    {
+      "text": "On",
+      "start": 6.74,
+      "end": 6.8
+    },
+    {
+      "text": "April",
+      "start": 6.8,
+      "end": 7.0
+    },
+    {
+      "text": "11",
+      "start": 7.0,
+      "end": 7.62
+    },
+    {
+      "text": "nearly",
+      "start": 7.62,
+      "end": 7.78
+    },
+    {
+      "text": "fifty",
+      "start": 7.78,
+      "end": 8.04
+    },
+    {
+      "text": "violent",
+      "start": 8.04,
+      "end": 8.4
+    },
+    {
+      "text": "twisters",
+      "start": 8.4,
+      "end": 8.78
+    },
+    {
+      "text": "tore",
+      "start": 8.78,
+      "end": 9.02
+    },
+    {
+      "text": "across",
+      "start": 9.02,
+      "end": 9.3
+    },
+    {
+      "text": "six",
+      "start": 9.3,
+      "end": 9.54
+    },
+    {
+      "text": "Midwestern",
+      "start": 9.54,
+      "end": 9.96
+    },
+    {
+      "text": "states",
+      "start": 9.96,
+      "end": 10.2
+    },
+    {
+      "text": "killing",
+      "start": 10.48,
+      "end": 10.7
+    },
+    {
+      "text": "over",
+      "start": 10.7,
+      "end": 10.9
+    },
+    {
+      "text": "266",
+      "start": 10.9,
+      "end": 11.3
+    },
+    {
+      "text": "people",
+      "start": 11.3,
+      "end": 11.98
+    },
+    {
+      "text": "in",
+      "start": 11.98,
+      "end": 12.12
+    },
+    {
+      "text": "just",
+      "start": 12.12,
+      "end": 12.24
+    },
+    {
+      "text": "sixteen",
+      "start": 12.24,
+      "end": 12.56
+    },
+    {
+      "text": "hours",
+      "start": 12.56,
+      "end": 12.88
+    },
+    {
+      "text": "Indiana",
+      "start": 13.46,
+      "end": 13.58
+    },
+    {
+      "text": "took",
+      "start": 13.58,
+      "end": 13.86
+    },
+    {
+      "text": "the",
+      "start": 13.86,
+      "end": 13.98
+    },
+    {
+      "text": "worst",
+      "start": 13.98,
+      "end": 14.14
+    },
+    {
+      "text": "blow",
+      "start": 14.14,
+      "end": 14.38
+    },
+    {
+      "text": "losing",
+      "start": 14.66,
+      "end": 14.9
+    },
+    {
+      "text": "137",
+      "start": 14.9,
+      "end": 15.28
+    },
+    {
+      "text": "lives",
+      "start": 15.28,
+      "end": 16.02
+    },
+    {
+      "text": "as",
+      "start": 16.02,
+      "end": 16.22
+    },
+    {
+      "text": "fast-moving",
+      "start": 16.22,
+      "end": 16.72
+    },
+    {
+      "text": "F4",
+      "start": 16.72,
+      "end": 17.14
+    },
+    {
+      "text": "storms",
+      "start": 17.14,
+      "end": 17.3
+    },
+    {
+      "text": "roared",
+      "start": 17.3,
+      "end": 17.68
+    },
+    {
+      "text": "across",
+      "start": 17.68,
+      "end": 17.96
+    },
+    {
+      "text": "farms",
+      "start": 17.96,
+      "end": 18.26
+    },
+    {
+      "text": "and",
+      "start": 18.26,
+      "end": 18.46
+    },
+    {
+      "text": "towns",
+      "start": 18.46,
+      "end": 18.68
+    },
+    {
+      "text": "at",
+      "start": 18.68,
+      "end": 19.06
+    },
+    {
+      "text": "seventy",
+      "start": 19.06,
+      "end": 19.3
+    },
+    {
+      "text": "miles",
+      "start": 19.3,
+      "end": 19.54
+    },
+    {
+      "text": "per",
+      "start": 19.54,
+      "end": 19.74
+    },
+    {
+      "text": "hour",
+      "start": 19.74,
+      "end": 19.96
+    },
+    {
+      "text": "Near",
+      "start": 20.54,
+      "end": 20.57
+    },
+    {
+      "text": "Dunlap",
+      "start": 20.54,
+      "end": 20.92
+    },
+    {
+      "text": "newspaper",
+      "start": 21.1,
+      "end": 21.24
+    },
+    {
+      "text": "photographer",
+      "start": 21.24,
+      "end": 21.78
+    },
+    {
+      "text": "Paul",
+      "start": 21.78,
+      "end": 22.06
+    },
+    {
+      "text": "Huffman",
+      "start": 22.06,
+      "end": 22.4
+    },
+    {
+      "text": "snapped",
+      "start": 22.4,
+      "end": 22.64
+    },
+    {
+      "text": "the",
+      "start": 22.64,
+      "end": 22.88
+    },
+    {
+      "text": "chilling",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "text": "world-famous",
+      "start": 23.04,
+      "end": 23.68
+    },
+    {
+      "text": "shot",
+      "start": 23.68,
+      "end": 23.92
+    },
+    {
+      "text": "of",
+      "start": 23.92,
+      "end": 24.06
+    },
+    {
+      "text": "two",
+      "start": 24.06,
+      "end": 24.24
+    },
+    {
+      "text": "massive",
+      "start": 24.24,
+      "end": 24.44
+    },
+    {
+      "text": "funnels",
+      "start": 24.44,
+      "end": 24.88
+    },
+    {
+      "text": "spinning",
+      "start": 24.88,
+      "end": 25.1
+    },
+    {
+      "text": "right",
+      "start": 25.1,
+      "end": 25.34
+    },
+    {
+      "text": "next",
+      "start": 25.34,
+      "end": 25.52
+    },
+    {
+      "text": "to",
+      "start": 25.52,
+      "end": 25.64
+    },
+    {
+      "text": "each",
+      "start": 25.64,
+      "end": 25.72
+    },
+    {
+      "text": "other",
+      "start": 25.72,
+      "end": 25.88
+    },
+    {
+      "text": "Minutes",
+      "start": 26.22,
+      "end": 26.44
+    },
+    {
+      "text": "later",
+      "start": 26.44,
+      "end": 26.78
+    },
+    {
+      "text": "the",
+      "start": 26.96,
+      "end": 27.1
+    },
+    {
+      "text": "storm",
+      "start": 27.1,
+      "end": 27.26
+    },
+    {
+      "text": "flattened",
+      "start": 27.26,
+      "end": 27.64
+    },
+    {
+      "text": "the",
+      "start": 27.64,
+      "end": 27.82
+    },
+    {
+      "text": "Midway",
+      "start": 27.82,
+      "end": 28.06
+    },
+    {
+      "text": "Trailer",
+      "start": 28.06,
+      "end": 28.26
+    },
+    {
+      "text": "Court",
+      "start": 28.26,
+      "end": 28.54
+    },
+    {
+      "text": "killing",
+      "start": 28.82,
+      "end": 28.98
+    },
+    {
+      "text": "dozens",
+      "start": 28.98,
+      "end": 29.18
+    },
+    {
+      "text": "of",
+      "start": 29.18,
+      "end": 29.42
+    },
+    {
+      "text": "families",
+      "start": 29.42,
+      "end": 29.68
+    },
+    {
+      "text": "who",
+      "start": 29.68,
+      "end": 29.9
+    },
+    {
+      "text": "never",
+      "start": 29.9,
+      "end": 30.08
+    },
+    {
+      "text": "knew",
+      "start": 30.08,
+      "end": 30.24
+    },
+    {
+      "text": "a",
+      "start": 30.24,
+      "end": 30.34
+    },
+    {
+      "text": "tornado",
+      "start": 30.34,
+      "end": 30.5
+    },
+    {
+      "text": "was",
+      "start": 30.5,
+      "end": 30.84
+    },
+    {
+      "text": "moments",
+      "start": 30.84,
+      "end": 31.0
+    },
+    {
+      "text": "away",
+      "start": 31.0,
+      "end": 31.3
+    },
+    {
+      "text": "Afterward",
+      "start": 31.82,
+      "end": 32.2
+    },
+    {
+      "text": "federal",
+      "start": 32.4,
+      "end": 32.58
+    },
+    {
+      "text": "investigators",
+      "start": 32.58,
+      "end": 33.18
+    },
+    {
+      "text": "uncovered",
+      "start": 33.18,
+      "end": 33.34
+    },
+    {
+      "text": "a",
+      "start": 33.34,
+      "end": 33.37
+    },
+    {
+      "text": "deadly",
+      "start": 33.34,
+      "end": 33.84
+    },
+    {
+      "text": "flaw",
+      "start": 33.84,
+      "end": 34.1
+    },
+    {
+      "text": "the",
+      "start": 34.62,
+      "end": 34.65
+    },
+    {
+      "text": "Weather",
+      "start": 34.64,
+      "end": 34.76
+    },
+    {
+      "text": "Bureau",
+      "start": 34.76,
+      "end": 35.0
+    },
+    {
+      "text": "issued",
+      "start": 35.0,
+      "end": 35.32
+    },
+    {
+      "text": "tornado",
+      "start": 35.32,
+      "end": 35.62
+    },
+    {
+      "text": "forecasts",
+      "start": 35.62,
+      "end": 35.94
+    },
+    {
+      "text": "and",
+      "start": 36.48,
+      "end": 36.58
+    },
+    {
+      "text": "listeners",
+      "start": 36.58,
+      "end": 36.8
+    },
+    {
+      "text": "confused",
+      "start": 36.8,
+      "end": 37.14
+    },
+    {
+      "text": "them",
+      "start": 37.14,
+      "end": 37.38
+    },
+    {
+      "text": "with",
+      "start": 37.38,
+      "end": 37.5
+    },
+    {
+      "text": "routine",
+      "start": 37.5,
+      "end": 37.62
+    },
+    {
+      "text": "weather",
+      "start": 37.62,
+      "end": 37.98
+    },
+    {
+      "text": "reports",
+      "start": 37.98,
+      "end": 38.26
+    },
+    {
+      "text": "To",
+      "start": 38.72,
+      "end": 38.8
+    },
+    {
+      "text": "stop",
+      "start": 38.8,
+      "end": 39.02
+    },
+    {
+      "text": "the",
+      "start": 39.02,
+      "end": 39.16
+    },
+    {
+      "text": "fatal",
+      "start": 39.16,
+      "end": 39.36
+    },
+    {
+      "text": "confusion",
+      "start": 39.36,
+      "end": 39.72
+    },
+    {
+      "text": "meteorologists",
+      "start": 40.14,
+      "end": 40.62
+    },
+    {
+      "text": "scrapped",
+      "start": 40.62,
+      "end": 40.98
+    },
+    {
+      "text": "the",
+      "start": 40.98,
+      "end": 41.2
+    },
+    {
+      "text": "old",
+      "start": 41.2,
+      "end": 41.3
+    },
+    {
+      "text": "wording",
+      "start": 41.3,
+      "end": 41.52
+    },
+    {
+      "text": "and",
+      "start": 41.9,
+      "end": 41.96
+    },
+    {
+      "text": "invented",
+      "start": 41.96,
+      "end": 42.18
+    },
+    {
+      "text": "a",
+      "start": 42.18,
+      "end": 42.38
+    },
+    {
+      "text": "crisp",
+      "start": 42.38,
+      "end": 42.56
+    },
+    {
+      "text": "two-tier",
+      "start": 42.56,
+      "end": 43.02
+    },
+    {
+      "text": "alert",
+      "start": 43.02,
+      "end": 43.22
+    },
+    {
+      "text": "still",
+      "start": 43.22,
+      "end": 43.48
+    },
+    {
+      "text": "used",
+      "start": 43.48,
+      "end": 43.76
+    },
+    {
+      "text": "nationwide",
+      "start": 43.76,
+      "end": 44.08
+    },
+    {
+      "text": "Tornado",
+      "start": 44.88,
+      "end": 44.91
+    },
+    {
+      "text": "Watch",
+      "start": 44.88,
+      "end": 45.18
+    },
+    {
+      "text": "versus",
+      "start": 45.18,
+      "end": 45.5
+    },
+    {
+      "text": "Tornado",
+      "start": 45.64,
+      "end": 45.96
+    },
+    {
+      "text": "Warning",
+      "start": 45.96,
+      "end": 46.24
+    },
+    {
+      "text": "Comment",
+      "start": 46.88,
+      "end": 47.04
+    },
+    {
+      "text": "WATCH",
+      "start": 47.04,
+      "end": 47.6
+    },
+    {
+      "text": "if",
+      "start": 47.6,
+      "end": 47.84
+    },
+    {
+      "text": "you",
+      "start": 47.84,
+      "end": 47.92
+    },
+    {
+      "text": "never",
+      "start": 47.92,
+      "end": 48.04
+    },
+    {
+      "text": "knew",
+      "start": 48.04,
+      "end": 48.24
+    },
+    {
+      "text": "where",
+      "start": 48.24,
+      "end": 48.38
+    },
+    {
+      "text": "Tornado",
+      "start": 48.38,
+      "end": 48.54
+    },
+    {
+      "text": "Watch",
+      "start": 48.54,
+      "end": 48.88
+    },
+    {
+      "text": "came",
+      "start": 48.88,
+      "end": 49.06
+    },
+    {
+      "text": "from",
+      "start": 49.06,
+      "end": 49.3
+    },
+    {
+      "text": "and",
+      "start": 49.56,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.82
+    },
+    {
+      "text": "you",
+      "start": 49.82,
+      "end": 49.96
+    },
+    {
+      "text": "know",
+      "start": 49.96,
+      "end": 50.3
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "lf15_1974_super_outbreak",
+  "title": "The 1974 Super Outbreak: 148 Tornadoes in 24 Hours & the Scientist Who Changed Radar Forever",
+  "scheduled_date": "2027-01-29",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.0,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "April 3-4, 1974 Super Outbreak (148 Tornadoes, 30 F4/F5, 315+ Dead Across 13 States)",
+      "label": "NOAA / National Weather Service (NWS Wilmington OH & Louisville KY) — 1974 Super Outbreak",
+      "url": "https://www.weather.gov/iln/19740403"
+    },
+    {
+      "topic": "Xenia, Ohio F5 Tornado (32 Fatalities, Half the Town Destroyed) & Brandenburg KY / Monticello IN",
+      "label": "National Weather Service Wilmington OH & Ohio History Connection",
+      "url": "https://www.weather.gov/iln/1974_xenia"
+    },
+    {
+      "topic": "Dr. Tetsuya 'Ted' Fujita Aerial Survey, Multi-Vortex Discovery & Fujita Scale Validation",
+      "label": "University of Chicago / NOAA National Severe Storms Laboratory (NSSL)",
+      "url": "https://www.nssl.noaa.gov/"
+    },
+    {
+      "topic": "Evolution from 1957 WSR-57 Radar to Nationwide NEXRAD WSR-88D Doppler Radar Network",
+      "label": "NOAA National Weather Service Radar Operations Center",
+      "url": "https://www.roc.noaa.gov/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Between noon on April 3, 1974 and sunrise the next morning, the skies over the American Heartland went completely mad. One hundred and forty-eight tornadoes tore across thirteen states in less than twenty-four hours—including thirty monster F4 and F5 twisters, more violent tornadoes in a single day than the United States normally sees across several years combined. Half of Xenia, Ohio vanished in minutes, more than 315 people died, and six thousand were injured—yet out of that unforgettable nightmare, one brilliant University of Chicago scientist climbed into a tiny Cessna airplane and changed modern weather radar forever.",
+      "fish_text": "Between noon on April 3, 1974 and sunrise the next morning, the skies over the American Heartland went completely mad. One hundred and forty-eight tornadoes tore across thirteen states in less than twenty-four hours, including thirty monster F4 and F5 twisters, more violent tornadoes in a single day than the United States normally sees across several years combined. Half of Xenia, Ohio vanished in minutes, more than 315 people died, and six thousand were injured, yet out of that unforgettable nightmare, one brilliant University of Chicago scientist climbed into a tiny Cessna airplane and changed modern weather radar forever."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "Anyone alive across Ohio, Indiana, Kentucky, Michigan, Illinois, or Tennessee on April 3, 1974 still remembers the eerie greenish sky and the nonstop scream of county sirens. From small Indiana farming towns to busy Kentucky river crossings and Ohio college campuses, families huddled in dark storm cellars while monster funnels marched relentlessly northeast hour after hour. Even more startling, in 1974 meteorologists were still watching grainy black-and-green 1950s radar screens that could not even measure wind rotation inside a thunderstorm. Over the next eight minutes, we trace the explosive atmospheric collision that triggered 148 twisters in 24 hours, relive the terrifying minutes when F5 monsters struck Xenia, Ohio and Brandenburg, Kentucky, follow Dr. Ted Fujita's groundbreaking aerial survey, and reveal how 1974 built today's nationwide NEXRAD Doppler network.",
+      "fish_text": "Anyone alive across Ohio, Indiana, Kentucky, Michigan, Illinois, or Tennessee on April 3, 1974 still remembers the eerie greenish sky and the nonstop scream of county sirens. From small Indiana farming towns to busy Kentucky river crossings and Ohio college campuses, families huddled in dark storm cellars while monster funnels marched relentlessly northeast hour after hour. Even more startling, in 1974 meteorologists were still watching grainy black-and-green 1950s radar screens that could not even measure wind rotation inside a thunderstorm. Over the next eight minutes, we trace the explosive atmospheric collision that triggered 148 twisters in 24 hours, relive the terrifying minutes when F5 monsters struck Xenia, Ohio and Brandenburg, Kentucky, follow Dr. Ted Fujita's groundbreaking aerial survey, and reveal how 1974 built today's nationwide NEXRAD Doppler network."
+    },
+    {
+      "id": "03_cap1_loaded_gun_atmosphere",
+      "chapter": "Chapter 1: April 3, 1974 — The 'Loaded Gun' Over the Heartland",
+      "chapter_card": {
+        "number": "1",
+        "year": "APRIL 3, 1974 · NOON",
+        "title": "THE LOADED GUN",
+        "subtitle": "Three Colliding Air Masses Trigger 148 Tornadoes"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "On Wednesday morning, April 3, 1974, meteorologists at the National Severe Storms Forecast Center in Kansas City stared at weather maps that looked almost unreal. A deep, violent low-pressure cyclone spinning out of the central Plains was dragging three incompatible air masses onto a direct collision course across the Ohio Valley. Warm, muggy spring air surged north straight off the Gulf of Mexico; razor-dry desert air blasted northeast off the Mexican plateau; and overhead, an astonishing 140-mile-per-hour jet stream roared across the Midwest, twisting rising thunderstorms into giant rotating supercells. Forecasters issued rare, urgent tornado watches stretching from Illinois and Indiana across Michigan, Ohio, Kentucky, Tennessee, and Alabama. Yet local weather offices in 1974 had a massive blind spot. Their aging WSR-57 radar dishes—designed back in the late 1950s—could only detect rain and hail reflectivity as fuzzy glowing blobs on dim monochrome screens. They could NOT see Doppler wind velocity or spot a funnel spinning inside rain curtains. Broadcasters and county sheriffs still had to rely largely on volunteer storm spotters calling rotary telephones from highway shoulders to confirm a tornado was actually on the ground. Worse still, dozens of rural Midwest counties had no outdoor tornado sirens at all, and television stations frequently lost electrical power minutes before the deadliest funnels arrived, leaving families relying on battery-powered AM radios and their own eyes staring west.",
+      "fish_text": "On Wednesday morning, April 3, 1974, meteorologists at the National Severe Storms Forecast Center in Kansas City stared at weather maps that looked almost unreal. A deep, violent low-pressure cyclone spinning out of the central Plains was dragging three incompatible air masses onto a direct collision course across the Ohio Valley. Warm, muggy spring air surged north straight off the Gulf of Mexico; razor-dry desert air blasted northeast off the Mexican plateau; and overhead, an astonishing 140-mile-per-hour jet stream roared across the Midwest, twisting rising thunderstorms into giant rotating supercells. Forecasters issued rare, urgent tornado watches stretching from Illinois and Indiana across Michigan, Ohio, Kentucky, Tennessee, and Alabama. Yet local weather offices in 1974 had a massive blind spot. Their aging WSR-57 radar dishes, designed back in the late 1950s, could only detect rain and hail reflectivity as fuzzy glowing blobs on dim monochrome screens. They could NOT see Doppler wind velocity or spot a funnel spinning inside rain curtains. Broadcasters and county sheriffs still had to rely largely on volunteer storm spotters calling rotary telephones from highway shoulders to confirm a tornado was actually on the ground. Worse still, dozens of rural Midwest counties had no outdoor tornado sirens at all, and television stations frequently lost electrical power minutes before the deadliest funnels arrived, leaving families relying on battery-powered AM radios and their own eyes staring west."
+    },
+    {
+      "id": "04_cap2_xenia_brandenburg_monticello",
+      "chapter": "Chapter 2: Xenia, Monticello & Brandenburg — The Monster F5s",
+      "chapter_card": {
+        "number": "2",
+        "year": "4:00 PM - 6:00 PM",
+        "title": "XENIA & THE OHIO VALLEY",
+        "subtitle": "Six F5 Tornadoes Tear Through Heartland Towns"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "By mid-afternoon, three huge squall lines erupted simultaneously—and at one unbelievable point, fifteen separate tornadoes were carving across America at the exact same minute. At 4:40 PM, a half-mile-wide F5 monster dropped southwest of Xenia, Ohio—a quiet town of twenty-five thousand near Dayton. With zero working outdoor sirens in town, high school students rehearsing a play inside Xenia High School looked out the windows just in time to sprint into interior hallways seconds before school buses were hurled straight onto the stage. Grinding across downtown for eight agonizing minutes, the mile-wide swirl of multiple spinning vortices flattened over 1,400 buildings, tossed freight railcars like toys, erased half the city, and killed thirty-two people. Nearby Wilberforce and Central State University were also slammed hard before the funnel finally lifted east of town. At virtually the same hour along the Ohio River, a terrifying F5 funnel exploded out of Indiana and slammed directly into Brandenburg, Kentucky, killing thirty-one residents in minutes. Up in Monticello, Indiana, a monster F4 tornado carved an astonishing 121-mile track—one of the longest continuous paths of the outbreak—while another F5 roared straight through Sayler Park on the edge of Cincinnati and still more struck Guin and Tanner in Alabama, where two violent F5 tornadoes hit the exact same community thirty minutes apart. Even Louisville, Kentucky suffered a direct F4 hit through Cherokee Park and the state fairgrounds while overwhelmed hospital crews worked by emergency generator light.",
+      "fish_text": "By mid-afternoon, three huge squall lines erupted simultaneously, and at one unbelievable point, fifteen separate tornadoes were carving across America at the exact same minute. At 4:40 PM, a half-mile-wide F5 monster dropped southwest of Xenia, Ohio, a quiet town of twenty-five thousand near Dayton. With zero working outdoor sirens in town, high school students rehearsing a play inside Xenia High School looked out the windows just in time to sprint into interior hallways seconds before school buses were hurled straight onto the stage. Grinding across downtown for eight agonizing minutes, the mile-wide swirl of multiple spinning vortices flattened over 1,400 buildings, tossed freight railcars like toys, erased half the city, and killed thirty-two people. Nearby Wilberforce and Central State University were also slammed hard before the funnel finally lifted east of town. At virtually the same hour along the Ohio River, a terrifying F5 funnel exploded out of Indiana and slammed directly into Brandenburg, Kentucky, killing thirty-one residents in minutes. Up in Monticello, Indiana, a monster F4 tornado carved an astonishing 121-mile track, one of the longest continuous paths of the outbreak, while another F5 roared straight through Sayler Park on the edge of Cincinnati and still more struck Guin and Tanner in Alabama, where two violent F5 tornadoes hit the exact same community thirty minutes apart. Even Louisville, Kentucky suffered a direct F4 hit through Cherokee Park and the state fairgrounds while overwhelmed hospital crews worked by emergency generator light."
+    },
+    {
+      "id": "05_cap3_dr_ted_fujita_survey",
+      "chapter": "Chapter 3: Dr. Ted Fujita's Aerial Survey Changes Meteorology",
+      "chapter_card": {
+        "number": "3",
+        "year": "APRIL 1974",
+        "title": "DR. TED FUJITA",
+        "subtitle": "Mapping 2,600 Miles of Scars & Discovering Multi-Vortex Twisters"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "When sunrise finally broke on April 4, 1974, the toll was staggering: 148 confirmed tornadoes across thirteen states and Ontario, more than 2,600 combined miles of ground damage paths, over 315 lives lost, and nearly 6,000 injured. Before debris crews had even cleared Xenia's streets, a tireless University of Chicago meteorologist named Dr. Tetsuya 'Ted' Fujita—who had introduced his now-famous F0-to-F5 Fujita tornado intensity scale just three years earlier—chartered small Cessna airplanes and spent months flying thousands of miles above the scars. Studying Xenia homeowner films and mysterious looping cycloid marks etched into muddy Ohio and Indiana cornfields, Fujita solved a riddle that had baffled weather science for decades: why one house could be swept completely down to its bare slab while the neighbor's house fifty feet away barely lost shingles. The largest violent tornadoes, Fujita proved, were not single spinning tubes—they were terrifying 'multi-vortex' monsters containing smaller, deadlier suction vortices orbiting inside the main funnel at speeds past 260 miles per hour. Even more astonishing, Fujita carefully photographed a rare 8-millimeter home movie shot in Xenia by sixteen-year-old Bruce Boyd, measuring debris speeds frame by frame to document the rotating mini-funnels in unprecedented detail. Fujita's meticulous 1974 Super Outbreak atlas became the Rosetta Stone of modern severe-storm science—and proved once and for all that grainy 1950s radar was completely obsolete.",
+      "fish_text": "When sunrise finally broke on April 4, 1974, the toll was staggering: 148 confirmed tornadoes across thirteen states and Ontario, more than 2,600 combined miles of ground damage paths, over 315 lives lost, and nearly 6,000 injured. Before debris crews had even cleared Xenia's streets, a tireless University of Chicago meteorologist named Dr. Tetsuya Ted Fujita, who had introduced his now-famous F0-to-F5 Fujita tornado intensity scale just three years earlier, chartered small Cessna airplanes and spent months flying thousands of miles above the scars. Studying Xenia homeowner films and mysterious looping cycloid marks etched into muddy Ohio and Indiana cornfields, Fujita solved a riddle that had baffled weather science for decades: why one house could be swept completely down to its bare slab while the neighbor's house fifty feet away barely lost shingles. The largest violent tornadoes, Fujita proved, were not single spinning tubes, they were terrifying multi-vortex monsters containing smaller, deadlier suction vortices orbiting inside the main funnel at speeds past 260 miles per hour. Even more astonishing, Fujita carefully photographed a rare 8-millimeter home movie shot in Xenia by sixteen-year-old Bruce Boyd, measuring debris speeds frame by frame to document the rotating mini-funnels in unprecedented detail. Fujita's meticulous 1974 Super Outbreak atlas became the Rosetta Stone of modern severe-storm science, and proved once and for all that grainy 1950s radar was completely obsolete."
+    },
+    {
+      "id": "06_cap4_nexrad_and_today",
+      "chapter": "Chapter 4: From 1974 to NEXRAD Doppler Radar Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "1974 - TODAY",
+        "title": "THE DOPPLER REVOLUTION",
+        "subtitle": "NEXRAD Radar Domes, NOAA Weather Radio & Xenia Rebuilt"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "Out of the rubble of April 3, 1974 came the modern severe-weather shield Americans rely on every spring. Congress expanded NOAA Weather Radio transmitters across rural Heartland counties, towns like Xenia installed comprehensive outdoor warning sirens, and meteorologists accelerated research at the National Severe Storms Laboratory in Norman, Oklahoma into revolutionary Doppler radar capable of reading wind speed and spin directly inside storm clouds. That push culminated in the nationwide NEXRAD WSR-88D Doppler radar network—the gleaming white golf-ball domes standing guard across the Midwest today—extending average tornado warning lead times from barely a few frantic minutes in 1974 to thirteen to fifteen life-saving minutes before a funnel ever touches town. Paired with modern Storm Prediction Center convective outlooks and wireless emergency alerts buzzing straight to smartphones, the lessons paid for in blood across thirteen states in 1974 now protect millions of American families every spring. Today, walk down Xenia's rebuilt Main Street past the solemn 1974 Tornado Memorial beside City Hall, or drive through Brandenburg and Monticello, and communities rebuilt stronger still pause every April 3 to honor the 315 neighbors lost—and the millions saved since by the science born from that dark Wednesday. Do you—or anyone in your family—remember where you were on April 3, 1974? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable chapters of Heartland history.",
+      "fish_text": "Out of the rubble of April 3, 1974 came the modern severe-weather shield Americans rely on every spring. Congress expanded NOAA Weather Radio transmitters across rural Heartland counties, towns like Xenia installed comprehensive outdoor warning sirens, and meteorologists accelerated research at the National Severe Storms Laboratory in Norman, Oklahoma into revolutionary Doppler radar capable of reading wind speed and spin directly inside storm clouds. That push culminated in the nationwide NEXRAD WSR-88D Doppler radar network, the gleaming white golf-ball domes standing guard across the Midwest today, extending average tornado warning lead times from barely a few frantic minutes in 1974 to thirteen to fifteen life-saving minutes before a funnel ever touches town. Paired with modern Storm Prediction Center convective outlooks and wireless emergency alerts buzzing straight to smartphones, the lessons paid for in blood across thirteen states in 1974 now protect millions of American families every spring. Today, walk down Xenia's rebuilt Main Street past the solemn 1974 Tornado Memorial beside City Hall, or drive through Brandenburg and Monticello, and communities rebuilt stronger still pause every April 3 to honor the 315 neighbors lost, and the millions saved since by the science born from that dark Wednesday. Do you, or anyone in your family, remember where you were on April 3, 1974? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable chapters of Heartland history."
+    }
+  ]
+}

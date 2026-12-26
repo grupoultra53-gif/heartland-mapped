@@ -1,0 +1,1342 @@
+{
+  "episode": "lf11_hinckley_cloquet_fires_mn",
+  "title": "Minnesota's Forgotten Firestorms: Hinckley 1894 & Cloquet 1918 (870+ Dead)",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: Minnesota's Twin Forgotten Firestorms (870+ Dead)"
+    },
+    {
+      "start": 77.56,
+      "title": "1. Sept 1, 1894: The Great Hinckley Firestorm"
+    },
+    {
+      "start": 179.03,
+      "title": "2. The Two Rescue Trains That Outran Hell"
+    },
+    {
+      "start": 272.36,
+      "title": "3. Oct 12, 1918: Cloquet, Moose Lake & Duluth on the Brink"
+    },
+    {
+      "start": 388.17,
+      "title": "4. How 870 Lives Changed the Northwoods Forever"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 36.05,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 77.71,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 179.18,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 211.38,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 272.51,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 308.71,
+      "type": "bell",
+      "gain": 0.46
+    },
+    {
+      "t": 388.32,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      30.4,
+      31.9
+    ],
+    [
+      266.61,
+      268.11
+    ],
+    [
+      382.42,
+      383.92
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_twin_map",
+      "type": "map",
+      "duration": 12.628,
+      "image": "maps/map_01_mn_twin_firestorms_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 7.46,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "870+ DEAD",
+          "label": "MINNESOTA'S TWIN FIRESTORMS · 1894 & 1918",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_logging_slash",
+      "type": "archive",
+      "duration": 11.692,
+      "image": "archive/arc_07_logging_slash_nara.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.85,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Over 40 Towns Erased in Two Afternoons",
+          "subtitle": "Separated by 24 years — caused by the exact same logging shortcut",
+          "start": 0.6,
+          "end": 11.19
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_cloquet_map_1918",
+      "type": "archive",
+      "duration": 11.225,
+      "image": "archive/arc_09_cloquet_fire_map_1918.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.61,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Railroad tracks melted\"",
+            "\"into twisted ribbons.\""
+          ],
+          "attribution": "Eastern Minnesota Pine Country — 1894 & 1918",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 10.73
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_logging_train",
+      "type": "archive",
+      "duration": 21.007,
+      "image": "archive/arc_06_logging_train_walker.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.25,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.5,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.76,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "600 SAVED",
+          "label": "TWO HEROIC TRAINS OUTRAN 2,000°F FLAMES",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 20.51
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_slash_cutaway",
+      "type": "map",
+      "duration": 21.006,
+      "image": "maps/map_02_logging_slash_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.25,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.5,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.75,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "Hinckley 1894, Cloquet 1918 & How the Northwoods Was Reborn",
+          "start": 0.6,
+          "end": 20.51
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "SEPT 1, 1894",
+        "title": "THE HINCKLEY FIRESTORM",
+        "subtitle": "Six Minnesota Towns Vaporized in Four Hours"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_logging_pair",
+      "type": "composite_pair",
+      "duration": 25.517,
+      "image": "archive/arc_04_banner_logging_mn.jpg",
+      "image_b": "archive/arc_05_loading_logs_rail.jpg",
+      "label_a": "Giant White Pine Harvest",
+      "label_b": "Minnesota Logging Railroad",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.1,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.21,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.31,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.41,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Pine County, Minnesota · A Ticking Time Bomb",
+          "subtitle": "Clear-cutting left mountains of dry resin-soaked 'slash' piled chest-high",
+          "start": 0.6,
+          "end": 25.02
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_hinckley_map_callback",
+      "type": "map",
+      "duration": 25.517,
+      "image": "maps/map_01_mn_twin_firestorms_map.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.1,
+          "zoom": 1.18,
+          "pan_x": 0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.02,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.21,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.012,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.31,
+          "zoom": 1.18,
+          "pan_x": 0.01,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.02,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.41,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.012,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.44,
+          "cy": 0.64,
+          "radius": 0.12,
+          "color": "red",
+          "start": 0.8,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "September 1, 1894 · 2,000°F Fire Cyclone",
+          "subtitle": "Two brush fires merged south of Hinckley, erasing 6 towns in 4 hours",
+          "start": 0.6,
+          "end": 25.02
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_hinckley_monument_pair",
+      "type": "composite_pair",
+      "duration": 25.517,
+      "image": "archive/arc_01_hinckley_monument.jpg",
+      "image_b": "archive/arc_02_hinckley_memorial_1920s.jpg",
+      "label_a": "Great Hinckley Fire Monument",
+      "label_b": "1920s Memorial Trench",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.1,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.21,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.31,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.41,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "At Least 418 Dead by Sunset",
+          "subtitle": "Hinckley, Sandstone, Mission Creek & Brook Park vanished into white ash",
+          "start": 0.6,
+          "end": 25.02
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_duluth_bluffs_1898",
+      "type": "archive",
+      "duration": 22.572,
+      "image": "archive/arc_12_duluth_bluffs_1898.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.64,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.29,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.93,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Three Straight Months Without Measurable Rain",
+          "subtitle": "Rail depot smoke hung so thick residents barely noticed until it exploded",
+          "start": 0.6,
+          "end": 22.07
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "THE RAIL ESCAPE",
+        "title": "TWO TRAINS THROUGH FIRE",
+        "subtitle": "Engineer James Root & the Burning Kettle River Trestle"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s12_ch2_two_trains_map",
+      "type": "map",
+      "duration": 34.264,
+      "image": "maps/map_03_hinckley_two_trains_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.89,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.79,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.68,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.58,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.47,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 29.37,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Engineer James Root Reversed 6 Miles Through Flames",
+          "subtitle": "Shattered cab glass scorched his hands as he guided ~200 to Skunk Lake",
+          "start": 0.6,
+          "end": 33.76
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_scale_graphic",
+      "type": "graphic",
+      "duration": 27.175,
+      "graphic_type": "scale_compare",
+      "headline": "MINNESOTA'S TWIN FORGOTTEN FIRESTORMS",
+      "left": {
+        "title": "HINCKLEY (SEPT 1, 1894)",
+        "value": "418+",
+        "subtitle": "6 towns lost · ~600 saved by 2 trains"
+      },
+      "right": {
+        "title": "CLOQUET (OCT 12, 1918)",
+        "value": "453",
+        "subtitle": "38 towns lost · 1,500 sq miles burned"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.44,
+          "zoom": 1.015
+        },
+        {
+          "t": 10.87,
+          "zoom": 1.03
+        },
+        {
+          "t": 16.3,
+          "zoom": 1.0
+        },
+        {
+          "t": 21.74,
+          "zoom": 1.015
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_hinckley_exhibits",
+      "type": "today",
+      "duration": 29.539,
+      "image": "today/today_02_hinckley_exhibits.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.92,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.85,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.77,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.69,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.62,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Train #2: Crossing the Blazing Kettle River Trestle",
+          "subtitle": "William Best & Edward Powers saved nearly 500 seconds before collapse",
+          "start": 0.6,
+          "end": 29.04
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Myotus (CC BY 4.0)",
+          "start": 0.4,
+          "end": 29.24
+        }
+      ]
+    },
+    {
+      "id": "s15_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "OCT 12, 1918",
+        "title": "CLOQUET & MOOSE LAKE",
+        "subtitle": "453 Dead, 38 Towns Erased & Duluth on the Brink"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s16_ch3_1918_logging",
+      "type": "archive",
+      "duration": 21.045,
+      "image": "archive/arc_08_decking_logs_1918.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.26,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.52,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.78,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "24 Years Later · Dry Peat & Fresh Slash Again",
+          "subtitle": "WWI & the 1918 Spanish flu eclipsed Minnesota's deadliest disaster",
+          "start": 0.6,
+          "end": 20.55
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Superior National Forest (CC BY 2.0)",
+          "start": 0.4,
+          "end": 20.75
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_cloquet_front_map",
+      "type": "map",
+      "duration": 24.705,
+      "image": "maps/map_04_cloquet_1918_front_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.94,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.88,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.82,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.76,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "76 MPH Gales Drove Flames Across 1,500 Sq Miles",
+          "subtitle": "Cloquet burned flat; 200+ died around Moose Lake & Dead Man's Curve",
+          "start": 0.6,
+          "end": 24.2
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_ruins_marker_pair",
+      "type": "composite_pair",
+      "duration": 22.875,
+      "image": "archive/arc_10_cloquet_damaged_dpla.jpg",
+      "image_b": "archive/arc_11_fires_autumn_marker.jpg",
+      "label_a": "Burned Minnesota Ruins (1918)",
+      "label_b": "Fires of Autumn 1918 Marker",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.72,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.44,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.16,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Boxcars Saved Cloquet · Highway 73 Trapped 25",
+          "subtitle": "Families waded neck-deep into freezing Moose Head Lake to survive",
+          "start": 0.6,
+          "end": 22.38
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_duluth_wind_map",
+      "type": "map",
+      "duration": 23.79,
+      "image": "maps/map_05_duluth_9pm_wind_shift.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.76,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.52,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.27,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.03,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "9:00 PM · Lake Superior Spared Downtown Duluth",
+          "subtitle": "Hurricane-force winds abruptly dropped at the bluff edge; 453 died",
+          "start": 0.6,
+          "end": 23.29
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_duluth_aerial_1920",
+      "type": "archive",
+      "duration": 21.045,
+      "image": "archive/arc_13_duluth_aerial_1920.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.26,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.52,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.78,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Duluth Became a Sanctuary for Thousands of Refugees",
+          "subtitle": "Emergency boxcar trains poured evacuees across the bridge from Superior",
+          "start": 0.6,
+          "end": 20.54
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "1918 - TODAY",
+        "title": "REBORN FROM THE ASHES",
+        "subtitle": "Modern Forestry & Visiting the Fire Trails Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s22_ch4_lookout_pair",
+      "type": "composite_pair",
+      "duration": 19.12,
+      "image": "archive/arc_14_mn_lookout_nara.jpg",
+      "image_b": "archive/arc_15_skibo_tower_1966.jpg",
+      "label_a": "MN Forest Service Lookout Tower",
+      "label_b": "Skibo Fire Tower (Northwoods)",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.78,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.56,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.34,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Spark Arresters · Slash Laws · Lookout Towers",
+          "subtitle": "52,000 left homeless forced America to pioneer modern northern forestry",
+          "start": 0.6,
+          "end": 18.62
+        }
+      ]
+    },
+    {
+      "id": "s23_ch4_legacy_map",
+      "type": "map",
+      "duration": 19.885,
+      "image": "maps/map_06_mn_forestry_legacy_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.97,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.94,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.91,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The I-35 Corridor & Willard Munger Trail Today",
+          "subtitle": "Following James Root's exact 1894 railroad grade through regrown pine",
+          "start": 0.6,
+          "end": 19.39
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_museum_trail_pair",
+      "type": "composite_pair",
+      "duration": 19.885,
+      "image": "today/today_01_hinckley_museum.jpg",
+      "image_b": "today/today_04_munger_trail_2.jpg",
+      "label_a": "Hinckley Fire Museum (Old Depot)",
+      "label_b": "Willard Munger State Trail",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.97,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.94,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.91,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Hinckley Fire Museum & Pine County Trails",
+          "subtitle": "Peaceful green woods hide two of America's deadliest firestorms",
+          "start": 0.6,
+          "end": 19.39
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_duluth_cloquet_then_now",
+      "type": "then_now",
+      "duration": 19.121,
+      "image": "today/today_05_duluth_today.jpg",
+      "image_b": "today/today_06_cloquet_today.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 9.18,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.78,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.56,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.34,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Duluth Harbor & Rebuilt Cloquet",
+          "subtitle": "Communities reborn from the ashes of 1894 and 1918",
+          "start": 0.6,
+          "end": 18.62
+        }
+      ]
+    },
+    {
+      "id": "s26_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Does your family have roots in northern Minnesota? Tell us below!",
+      "left_label": "WATCH NEXT: CHICAGO & PESHTIGO (1871)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

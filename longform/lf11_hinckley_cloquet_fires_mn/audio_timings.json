@@ -1,0 +1,5928 @@
+{
+  "duration": 488.03,
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 0.45,
+      "speech_end": 34.895,
+      "block_end": 35.545,
+      "mood": "tension"
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 35.545,
+      "speech_end": 76.858,
+      "block_end": 77.558,
+      "mood": "curiosity"
+    },
+    {
+      "id": "03_cap1_hinckley_1894",
+      "chapter": "Chapter 1: September 1, 1894 — The Great Hinckley Inferno",
+      "chapter_card": {
+        "number": "1",
+        "year": "SEPT 1, 1894",
+        "title": "THE HINCKLEY FIRESTORM",
+        "subtitle": "Six Minnesota Towns Vaporized in Four Hours"
+      },
+      "chapter_card_start": 77.558,
+      "chapter_card_end": 79.908,
+      "speech_start": 79.908,
+      "speech_end": 178.281,
+      "block_end": 179.031,
+      "mood": "curiosity"
+    },
+    {
+      "id": "04_cap2_two_heroic_trains",
+      "chapter": "Chapter 2: The Two Rescue Trains That Outran Hell",
+      "chapter_card": {
+        "number": "2",
+        "year": "THE RAIL ESCAPE",
+        "title": "TWO TRAINS THROUGH FIRE",
+        "subtitle": "Engineer James Root & the Burning Kettle River Trestle"
+      },
+      "chapter_card_start": 179.031,
+      "chapter_card_end": 181.381,
+      "speech_start": 181.381,
+      "speech_end": 271.609,
+      "block_end": 272.359,
+      "mood": "tension"
+    },
+    {
+      "id": "05_cap3_cloquet_1918",
+      "chapter": "Chapter 3: October 12, 1918 — The Monster Returns Even Bigger",
+      "chapter_card": {
+        "number": "3",
+        "year": "OCT 12, 1918",
+        "title": "CLOQUET & MOOSE LAKE",
+        "subtitle": "453 Dead, 38 Towns Erased & Duluth on the Brink"
+      },
+      "chapter_card_start": 272.359,
+      "chapter_card_end": 274.709,
+      "speech_start": 274.709,
+      "speech_end": 387.419,
+      "block_end": 388.169,
+      "mood": "tension"
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 4: How 870 Lives Changed the Northwoods Forever",
+      "chapter_card": {
+        "number": "4",
+        "year": "1918 - TODAY",
+        "title": "REBORN FROM THE ASHES",
+        "subtitle": "Modern Forestry & Visiting the Fire Trails Today"
+      },
+      "chapter_card_start": 388.169,
+      "chapter_card_end": 390.519,
+      "speech_start": 390.519,
+      "speech_end": 483.53,
+      "block_end": 484.03,
+      "mood": "nostalgia"
+    }
+  ],
+  "words": [
+    {
+      "word": "Most",
+      "start": 0.0,
+      "end": 0.64
+    },
+    {
+      "word": "Americans",
+      "start": 0.64,
+      "end": 1.04
+    },
+    {
+      "word": "think",
+      "start": 1.04,
+      "end": 1.44
+    },
+    {
+      "word": "catastrophic",
+      "start": 1.44,
+      "end": 1.86
+    },
+    {
+      "word": "wildfires",
+      "start": 1.86,
+      "end": 2.52
+    },
+    {
+      "word": "belong",
+      "start": 2.52,
+      "end": 3.3
+    },
+    {
+      "word": "to",
+      "start": 3.3,
+      "end": 3.5
+    },
+    {
+      "word": "California",
+      "start": 3.5,
+      "end": 4.06
+    },
+    {
+      "word": "or",
+      "start": 4.06,
+      "end": 4.42
+    },
+    {
+      "word": "the",
+      "start": 4.42,
+      "end": 4.52
+    },
+    {
+      "word": "Rocky",
+      "start": 4.52,
+      "end": 4.7
+    },
+    {
+      "word": "Mountains.",
+      "start": 4.7,
+      "end": 5.12
+    },
+    {
+      "word": "Yet",
+      "start": 5.88,
+      "end": 6.14
+    },
+    {
+      "word": "twice",
+      "start": 6.14,
+      "end": 6.4
+    },
+    {
+      "word": "in",
+      "start": 6.4,
+      "end": 6.7
+    },
+    {
+      "word": "just",
+      "start": 6.7,
+      "end": 6.88
+    },
+    {
+      "word": "24",
+      "start": 6.88,
+      "end": 7.2
+    },
+    {
+      "word": "years,",
+      "start": 7.2,
+      "end": 7.84
+    },
+    {
+      "word": "the",
+      "start": 8.32,
+      "end": 8.42
+    },
+    {
+      "word": "quiet",
+      "start": 8.42,
+      "end": 8.74
+    },
+    {
+      "word": "pinewoods",
+      "start": 8.74,
+      "end": 9.28
+    },
+    {
+      "word": "of",
+      "start": 9.28,
+      "end": 9.46
+    },
+    {
+      "word": "northeastern",
+      "start": 9.46,
+      "end": 9.72
+    },
+    {
+      "word": "Minnesota",
+      "start": 9.72,
+      "end": 10.56
+    },
+    {
+      "word": "exploded",
+      "start": 10.56,
+      "end": 11.02
+    },
+    {
+      "word": "into",
+      "start": 11.02,
+      "end": 11.52
+    },
+    {
+      "word": "twin",
+      "start": 11.52,
+      "end": 11.78
+    },
+    {
+      "word": "firestorms",
+      "start": 11.78,
+      "end": 12.46
+    },
+    {
+      "word": "so",
+      "start": 12.46,
+      "end": 13.08
+    },
+    {
+      "word": "violent",
+      "start": 13.08,
+      "end": 13.5
+    },
+    {
+      "word": "they",
+      "start": 13.5,
+      "end": 13.96
+    },
+    {
+      "word": "melted",
+      "start": 13.96,
+      "end": 14.18
+    },
+    {
+      "word": "railroad",
+      "start": 14.18,
+      "end": 14.58
+    },
+    {
+      "word": "tracks",
+      "start": 14.58,
+      "end": 15.06
+    },
+    {
+      "word": "into",
+      "start": 15.06,
+      "end": 15.3
+    },
+    {
+      "word": "twisted",
+      "start": 15.3,
+      "end": 15.66
+    },
+    {
+      "word": "ribbons,",
+      "start": 15.66,
+      "end": 16.3
+    },
+    {
+      "word": "erased",
+      "start": 16.6,
+      "end": 16.9
+    },
+    {
+      "word": "more",
+      "start": 16.9,
+      "end": 17.28
+    },
+    {
+      "word": "than",
+      "start": 17.28,
+      "end": 17.44
+    },
+    {
+      "word": "40",
+      "start": 17.44,
+      "end": 17.76
+    },
+    {
+      "word": "towns",
+      "start": 17.76,
+      "end": 18.14
+    },
+    {
+      "word": "off",
+      "start": 18.14,
+      "end": 18.38
+    },
+    {
+      "word": "the",
+      "start": 18.38,
+      "end": 18.54
+    },
+    {
+      "word": "map",
+      "start": 18.54,
+      "end": 18.76
+    },
+    {
+      "word": "and",
+      "start": 18.76,
+      "end": 19.24
+    },
+    {
+      "word": "killed",
+      "start": 19.24,
+      "end": 19.5
+    },
+    {
+      "word": "over",
+      "start": 19.5,
+      "end": 19.86
+    },
+    {
+      "word": "870",
+      "start": 19.86,
+      "end": 20.36
+    },
+    {
+      "word": "people",
+      "start": 20.36,
+      "end": 21.14
+    },
+    {
+      "word": "in",
+      "start": 21.14,
+      "end": 21.32
+    },
+    {
+      "word": "two",
+      "start": 21.32,
+      "end": 21.48
+    },
+    {
+      "word": "single",
+      "start": 21.48,
+      "end": 21.86
+    },
+    {
+      "word": "afternoons,",
+      "start": 21.86,
+      "end": 22.68
+    },
+    {
+      "word": "even",
+      "start": 22.88,
+      "end": 23.3
+    },
+    {
+      "word": "more",
+      "start": 23.3,
+      "end": 23.54
+    },
+    {
+      "word": "haunting.",
+      "start": 23.54,
+      "end": 23.84
+    },
+    {
+      "word": "The",
+      "start": 24.42,
+      "end": 24.74
+    },
+    {
+      "word": "exact",
+      "start": 24.74,
+      "end": 24.96
+    },
+    {
+      "word": "same",
+      "start": 24.96,
+      "end": 25.5
+    },
+    {
+      "word": "reckless",
+      "start": 25.5,
+      "end": 25.78
+    },
+    {
+      "word": "logging",
+      "start": 25.78,
+      "end": 26.24
+    },
+    {
+      "word": "practices",
+      "start": 26.24,
+      "end": 26.78
+    },
+    {
+      "word": "caused",
+      "start": 26.78,
+      "end": 27.22
+    },
+    {
+      "word": "both",
+      "start": 27.22,
+      "end": 27.58
+    },
+    {
+      "word": "disasters,",
+      "start": 27.58,
+      "end": 28.02
+    },
+    {
+      "word": "separated",
+      "start": 28.18,
+      "end": 29.14
+    },
+    {
+      "word": "by",
+      "start": 29.14,
+      "end": 29.44
+    },
+    {
+      "word": "nearly",
+      "start": 29.44,
+      "end": 29.7
+    },
+    {
+      "word": "a",
+      "start": 29.7,
+      "end": 29.94
+    },
+    {
+      "word": "quarter",
+      "start": 29.94,
+      "end": 30.16
+    },
+    {
+      "word": "century,",
+      "start": 30.16,
+      "end": 30.56
+    },
+    {
+      "word": "and",
+      "start": 31.16,
+      "end": 31.44
+    },
+    {
+      "word": "almost",
+      "start": 31.44,
+      "end": 31.74
+    },
+    {
+      "word": "nobody",
+      "start": 31.74,
+      "end": 32.08
+    },
+    {
+      "word": "outside",
+      "start": 32.08,
+      "end": 32.48
+    },
+    {
+      "word": "Minnesota",
+      "start": 32.48,
+      "end": 33.04
+    },
+    {
+      "word": "has",
+      "start": 33.04,
+      "end": 33.48
+    },
+    {
+      "word": "ever",
+      "start": 33.48,
+      "end": 33.74
+    },
+    {
+      "word": "heard",
+      "start": 33.74,
+      "end": 33.96
+    },
+    {
+      "word": "of",
+      "start": 33.96,
+      "end": 34.1
+    },
+    {
+      "word": "either",
+      "start": 34.1,
+      "end": 34.34
+    },
+    {
+      "word": "one.",
+      "start": 34.34,
+      "end": 34.6
+    },
+    {
+      "word": "First",
+      "start": 35.4,
+      "end": 35.78
+    },
+    {
+      "word": "came",
+      "start": 35.78,
+      "end": 36.02
+    },
+    {
+      "word": "the",
+      "start": 36.02,
+      "end": 36.2
+    },
+    {
+      "word": "great",
+      "start": 36.2,
+      "end": 36.44
+    },
+    {
+      "word": "hankly",
+      "start": 36.44,
+      "end": 36.88
+    },
+    {
+      "word": "fire",
+      "start": 36.88,
+      "end": 37.12
+    },
+    {
+      "word": "of",
+      "start": 37.12,
+      "end": 37.4
+    },
+    {
+      "word": "September",
+      "start": 37.4,
+      "end": 37.58
+    },
+    {
+      "word": "1,",
+      "start": 37.58,
+      "end": 38.1
+    },
+    {
+      "word": "1894,",
+      "start": 38.32,
+      "end": 39.08
+    },
+    {
+      "word": "wiping",
+      "start": 39.66,
+      "end": 39.96
+    },
+    {
+      "word": "out",
+      "start": 39.96,
+      "end": 40.22
+    },
+    {
+      "word": "six",
+      "start": 40.22,
+      "end": 40.52
+    },
+    {
+      "word": "Pine",
+      "start": 40.52,
+      "end": 40.84
+    },
+    {
+      "word": "County",
+      "start": 40.84,
+      "end": 41.22
+    },
+    {
+      "word": "towns",
+      "start": 41.22,
+      "end": 41.54
+    },
+    {
+      "word": "in",
+      "start": 41.54,
+      "end": 41.8
+    },
+    {
+      "word": "four",
+      "start": 41.8,
+      "end": 42.04
+    },
+    {
+      "word": "hours,",
+      "start": 42.04,
+      "end": 42.46
+    },
+    {
+      "word": "while",
+      "start": 42.96,
+      "end": 43.18
+    },
+    {
+      "word": "two",
+      "start": 43.18,
+      "end": 43.42
+    },
+    {
+      "word": "heroic",
+      "start": 43.42,
+      "end": 43.88
+    },
+    {
+      "word": "railroad",
+      "start": 43.88,
+      "end": 44.18
+    },
+    {
+      "word": "crews",
+      "start": 44.18,
+      "end": 44.62
+    },
+    {
+      "word": "raced",
+      "start": 44.62,
+      "end": 44.94
+    },
+    {
+      "word": "backwards",
+      "start": 44.94,
+      "end": 45.46
+    },
+    {
+      "word": "and",
+      "start": 45.46,
+      "end": 45.74
+    },
+    {
+      "word": "across",
+      "start": 45.74,
+      "end": 46.02
+    },
+    {
+      "word": "blazing",
+      "start": 46.02,
+      "end": 46.5
+    },
+    {
+      "word": "wooden",
+      "start": 46.5,
+      "end": 46.84
+    },
+    {
+      "word": "trestles",
+      "start": 46.84,
+      "end": 47.48
+    },
+    {
+      "word": "to",
+      "start": 47.48,
+      "end": 47.84
+    },
+    {
+      "word": "save",
+      "start": 47.84,
+      "end": 48.06
+    },
+    {
+      "word": "nearly",
+      "start": 48.06,
+      "end": 48.34
+    },
+    {
+      "word": "600",
+      "start": 48.34,
+      "end": 48.78
+    },
+    {
+      "word": "refugees.",
+      "start": 48.78,
+      "end": 49.32
+    },
+    {
+      "word": "Then,",
+      "start": 50.26,
+      "end": 50.58
+    },
+    {
+      "word": "barely",
+      "start": 50.92,
+      "end": 51.24
+    },
+    {
+      "word": "a",
+      "start": 51.24,
+      "end": 51.4
+    },
+    {
+      "word": "generation",
+      "start": 51.4,
+      "end": 51.74
+    },
+    {
+      "word": "later",
+      "start": 51.74,
+      "end": 52.22
+    },
+    {
+      "word": "on",
+      "start": 52.22,
+      "end": 52.5
+    },
+    {
+      "word": "October",
+      "start": 52.5,
+      "end": 52.72
+    },
+    {
+      "word": "12,",
+      "start": 52.72,
+      "end": 53.2
+    },
+    {
+      "word": "1918,",
+      "start": 53.38,
+      "end": 53.78
+    },
+    {
+      "word": "an",
+      "start": 54.68,
+      "end": 54.76
+    },
+    {
+      "word": "even",
+      "start": 54.76,
+      "end": 54.98
+    },
+    {
+      "word": "larger",
+      "start": 54.98,
+      "end": 55.3
+    },
+    {
+      "word": "monster,",
+      "start": 55.3,
+      "end": 55.78
+    },
+    {
+      "word": "the",
+      "start": 56.4,
+      "end": 56.42
+    },
+    {
+      "word": "Cloquet",
+      "start": 56.42,
+      "end": 56.88
+    },
+    {
+      "word": "and",
+      "start": 56.88,
+      "end": 57.06
+    },
+    {
+      "word": "Moose",
+      "start": 57.06,
+      "end": 57.24
+    },
+    {
+      "word": "Lake",
+      "start": 57.24,
+      "end": 57.52
+    },
+    {
+      "word": "Fire,",
+      "start": 57.52,
+      "end": 57.82
+    },
+    {
+      "word": "consumed",
+      "start": 58.3,
+      "end": 58.48
+    },
+    {
+      "word": "1500",
+      "start": 58.48,
+      "end": 59.24
+    },
+    {
+      "word": "square",
+      "start": 59.24,
+      "end": 59.74
+    },
+    {
+      "word": "miles",
+      "start": 59.74,
+      "end": 60.12
+    },
+    {
+      "word": "and",
+      "start": 60.12,
+      "end": 60.7
+    },
+    {
+      "word": "marched",
+      "start": 60.7,
+      "end": 60.88
+    },
+    {
+      "word": "straight",
+      "start": 60.88,
+      "end": 61.4
+    },
+    {
+      "word": "to",
+      "start": 61.4,
+      "end": 61.62
+    },
+    {
+      "word": "the",
+      "start": 61.62,
+      "end": 61.72
+    },
+    {
+      "word": "doorstep",
+      "start": 61.72,
+      "end": 62.04
+    },
+    {
+      "word": "of",
+      "start": 62.04,
+      "end": 62.36
+    },
+    {
+      "word": "Duluth.",
+      "start": 62.36,
+      "end": 62.68
+    },
+    {
+      "word": "Over",
+      "start": 63.22,
+      "end": 63.46
+    },
+    {
+      "word": "the",
+      "start": 63.46,
+      "end": 63.62
+    },
+    {
+      "word": "next",
+      "start": 63.62,
+      "end": 63.82
+    },
+    {
+      "word": "eight",
+      "start": 63.82,
+      "end": 64.08
+    },
+    {
+      "word": "minutes,",
+      "start": 64.08,
+      "end": 64.36
+    },
+    {
+      "word": "we",
+      "start": 64.78,
+      "end": 64.94
+    },
+    {
+      "word": "map",
+      "start": 64.94,
+      "end": 65.14
+    },
+    {
+      "word": "Minnesota's",
+      "start": 65.14,
+      "end": 65.86
+    },
+    {
+      "word": "twin",
+      "start": 65.86,
+      "end": 66.08
+    },
+    {
+      "word": "forgotten",
+      "start": 66.08,
+      "end": 66.48
+    },
+    {
+      "word": "infernos,",
+      "start": 66.48,
+      "end": 67.16
+    },
+    {
+      "word": "trace",
+      "start": 67.64,
+      "end": 67.9
+    },
+    {
+      "word": "the",
+      "start": 67.9,
+      "end": 68.18
+    },
+    {
+      "word": "incredible",
+      "start": 68.18,
+      "end": 68.54
+    },
+    {
+      "word": "real",
+      "start": 68.54,
+      "end": 68.88
+    },
+    {
+      "word": "-life",
+      "start": 68.88,
+      "end": 69.22
+    },
+    {
+      "word": "train",
+      "start": 69.22,
+      "end": 69.5
+    },
+    {
+      "word": "escapes",
+      "start": 69.5,
+      "end": 69.78
+    },
+    {
+      "word": "that",
+      "start": 69.78,
+      "end": 70.2
+    },
+    {
+      "word": "defied",
+      "start": 70.2,
+      "end": 70.36
+    },
+    {
+      "word": "flames",
+      "start": 70.36,
+      "end": 71.0
+    },
+    {
+      "word": "hotter",
+      "start": 71.0,
+      "end": 71.24
+    },
+    {
+      "word": "than",
+      "start": 71.24,
+      "end": 71.5
+    },
+    {
+      "word": "a",
+      "start": 71.5,
+      "end": 71.58
+    },
+    {
+      "word": "blast",
+      "start": 71.58,
+      "end": 71.76
+    },
+    {
+      "word": "furnace,",
+      "start": 71.76,
+      "end": 72.1
+    },
+    {
+      "word": "and",
+      "start": 72.78,
+      "end": 72.84
+    },
+    {
+      "word": "explore",
+      "start": 72.84,
+      "end": 73.18
+    },
+    {
+      "word": "how",
+      "start": 73.18,
+      "end": 73.5
+    },
+    {
+      "word": "870",
+      "start": 73.5,
+      "end": 74.36
+    },
+    {
+      "word": "deaths",
+      "start": 74.36,
+      "end": 74.68
+    },
+    {
+      "word": "transformed",
+      "start": 74.68,
+      "end": 75.34
+    },
+    {
+      "word": "the",
+      "start": 75.34,
+      "end": 75.62
+    },
+    {
+      "word": "northwoods",
+      "start": 75.62,
+      "end": 76.1
+    },
+    {
+      "word": "forever.",
+      "start": 76.1,
+      "end": 76.38
+    },
+    {
+      "word": "In",
+      "start": 79.4,
+      "end": 80.0
+    },
+    {
+      "word": "the",
+      "start": 80.0,
+      "end": 80.12
+    },
+    {
+      "word": "late",
+      "start": 80.12,
+      "end": 80.32
+    },
+    {
+      "word": "1800s,",
+      "start": 80.32,
+      "end": 81.22
+    },
+    {
+      "word": "Pine",
+      "start": 81.4,
+      "end": 81.62
+    },
+    {
+      "word": "County",
+      "start": 81.62,
+      "end": 82.1
+    },
+    {
+      "word": "in",
+      "start": 82.1,
+      "end": 82.26
+    },
+    {
+      "word": "eastern",
+      "start": 82.26,
+      "end": 82.52
+    },
+    {
+      "word": "Minnesota",
+      "start": 82.52,
+      "end": 83.06
+    },
+    {
+      "word": "was",
+      "start": 83.06,
+      "end": 83.44
+    },
+    {
+      "word": "booming",
+      "start": 83.44,
+      "end": 83.8
+    },
+    {
+      "word": "lumber",
+      "start": 83.8,
+      "end": 84.1
+    },
+    {
+      "word": "country,",
+      "start": 84.1,
+      "end": 84.54
+    },
+    {
+      "word": "and",
+      "start": 85.2,
+      "end": 85.32
+    },
+    {
+      "word": "a",
+      "start": 85.32,
+      "end": 85.4
+    },
+    {
+      "word": "ticking",
+      "start": 85.4,
+      "end": 85.66
+    },
+    {
+      "word": "time",
+      "start": 85.66,
+      "end": 85.96
+    },
+    {
+      "word": "bomb.",
+      "start": 85.96,
+      "end": 86.26
+    },
+    {
+      "word": "Lumber",
+      "start": 87.04,
+      "end": 87.3
+    },
+    {
+      "word": "barons",
+      "start": 87.3,
+      "end": 87.74
+    },
+    {
+      "word": "clear",
+      "start": 87.74,
+      "end": 88.02
+    },
+    {
+      "word": "-cut",
+      "start": 88.02,
+      "end": 88.36
+    },
+    {
+      "word": "giant",
+      "start": 88.36,
+      "end": 88.72
+    },
+    {
+      "word": "white",
+      "start": 88.72,
+      "end": 89.04
+    },
+    {
+      "word": "pines",
+      "start": 89.04,
+      "end": 89.62
+    },
+    {
+      "word": "to",
+      "start": 89.62,
+      "end": 89.96
+    },
+    {
+      "word": "build",
+      "start": 89.96,
+      "end": 90.14
+    },
+    {
+      "word": "Chicago",
+      "start": 90.14,
+      "end": 90.44
+    },
+    {
+      "word": "and",
+      "start": 90.44,
+      "end": 90.9
+    },
+    {
+      "word": "Minneapolis,",
+      "start": 90.9,
+      "end": 91.16
+    },
+    {
+      "word": "stripping",
+      "start": 92.14,
+      "end": 92.28
+    },
+    {
+      "word": "the",
+      "start": 92.28,
+      "end": 92.58
+    },
+    {
+      "word": "trunks",
+      "start": 92.58,
+      "end": 92.86
+    },
+    {
+      "word": "and",
+      "start": 92.86,
+      "end": 93.1
+    },
+    {
+      "word": "leaving",
+      "start": 93.1,
+      "end": 93.34
+    },
+    {
+      "word": "mountains",
+      "start": 93.34,
+      "end": 93.76
+    },
+    {
+      "word": "of",
+      "start": 93.76,
+      "end": 94.0
+    },
+    {
+      "word": "resin",
+      "start": 94.0,
+      "end": 94.2
+    },
+    {
+      "word": "-soaked",
+      "start": 94.2,
+      "end": 94.72
+    },
+    {
+      "word": "branches",
+      "start": 94.72,
+      "end": 94.92
+    },
+    {
+      "word": "and",
+      "start": 94.92,
+      "end": 95.34
+    },
+    {
+      "word": "wood",
+      "start": 95.34,
+      "end": 95.54
+    },
+    {
+      "word": "chips,",
+      "start": 95.54,
+      "end": 95.78
+    },
+    {
+      "word": "called",
+      "start": 96.2,
+      "end": 96.52
+    },
+    {
+      "word": "Slash,",
+      "start": 96.52,
+      "end": 96.74
+    },
+    {
+      "word": "piled",
+      "start": 97.56,
+      "end": 97.7
+    },
+    {
+      "word": "chest",
+      "start": 97.7,
+      "end": 98.04
+    },
+    {
+      "word": "high",
+      "start": 98.04,
+      "end": 98.4
+    },
+    {
+      "word": "across",
+      "start": 98.4,
+      "end": 98.7
+    },
+    {
+      "word": "hundreds",
+      "start": 98.7,
+      "end": 99.14
+    },
+    {
+      "word": "of",
+      "start": 99.14,
+      "end": 99.36
+    },
+    {
+      "word": "square",
+      "start": 99.36,
+      "end": 99.56
+    },
+    {
+      "word": "miles.",
+      "start": 99.56,
+      "end": 100.02
+    },
+    {
+      "word": "Throughout",
+      "start": 100.7,
+      "end": 100.86
+    },
+    {
+      "word": "the",
+      "start": 100.86,
+      "end": 101.12
+    },
+    {
+      "word": "blisteringly",
+      "start": 101.12,
+      "end": 101.74
+    },
+    {
+      "word": "dry",
+      "start": 101.74,
+      "end": 102.04
+    },
+    {
+      "word": "summer",
+      "start": 102.04,
+      "end": 102.36
+    },
+    {
+      "word": "of",
+      "start": 102.36,
+      "end": 102.6
+    },
+    {
+      "word": "1894,",
+      "start": 102.6,
+      "end": 103.42
+    },
+    {
+      "word": "small",
+      "start": 103.86,
+      "end": 104.24
+    },
+    {
+      "word": "brush",
+      "start": 104.24,
+      "end": 104.54
+    },
+    {
+      "word": "fires",
+      "start": 104.54,
+      "end": 104.9
+    },
+    {
+      "word": "smoldered",
+      "start": 104.9,
+      "end": 105.6
+    },
+    {
+      "word": "lazily",
+      "start": 105.6,
+      "end": 106.12
+    },
+    {
+      "word": "along",
+      "start": 106.12,
+      "end": 106.34
+    },
+    {
+      "word": "railroad",
+      "start": 106.34,
+      "end": 106.66
+    },
+    {
+      "word": "tracks,",
+      "start": 106.66,
+      "end": 107.18
+    },
+    {
+      "word": "without",
+      "start": 107.54,
+      "end": 107.82
+    },
+    {
+      "word": "alarming",
+      "start": 107.82,
+      "end": 108.08
+    },
+    {
+      "word": "anyone.",
+      "start": 108.08,
+      "end": 108.5
+    },
+    {
+      "word": "Then,",
+      "start": 109.4,
+      "end": 109.8
+    },
+    {
+      "word": "on",
+      "start": 110.14,
+      "end": 110.4
+    },
+    {
+      "word": "the",
+      "start": 110.4,
+      "end": 110.5
+    },
+    {
+      "word": "afternoon",
+      "start": 110.5,
+      "end": 110.8
+    },
+    {
+      "word": "of",
+      "start": 110.8,
+      "end": 111.06
+    },
+    {
+      "word": "Saturday,",
+      "start": 111.06,
+      "end": 111.32
+    },
+    {
+      "word": "September",
+      "start": 111.88,
+      "end": 112.26
+    },
+    {
+      "word": "1,",
+      "start": 112.26,
+      "end": 112.58
+    },
+    {
+      "word": "1894,",
+      "start": 112.7,
+      "end": 113.54
+    },
+    {
+      "word": "a",
+      "start": 113.98,
+      "end": 114.12
+    },
+    {
+      "word": "temperature",
+      "start": 114.12,
+      "end": 114.44
+    },
+    {
+      "word": "-inversion",
+      "start": 114.44,
+      "end": 114.92
+    },
+    {
+      "word": "trapped",
+      "start": 114.92,
+      "end": 115.32
+    },
+    {
+      "word": "superheated",
+      "start": 115.32,
+      "end": 116.1
+    },
+    {
+      "word": "air",
+      "start": 116.1,
+      "end": 116.3
+    },
+    {
+      "word": "over",
+      "start": 116.3,
+      "end": 116.56
+    },
+    {
+      "word": "the",
+      "start": 116.56,
+      "end": 116.68
+    },
+    {
+      "word": "parched",
+      "start": 116.68,
+      "end": 117.04
+    },
+    {
+      "word": "woods,",
+      "start": 117.04,
+      "end": 117.26
+    },
+    {
+      "word": "two",
+      "start": 118.06,
+      "end": 118.24
+    },
+    {
+      "word": "separate",
+      "start": 118.24,
+      "end": 118.66
+    },
+    {
+      "word": "brush",
+      "start": 118.66,
+      "end": 118.92
+    },
+    {
+      "word": "fires",
+      "start": 118.92,
+      "end": 119.26
+    },
+    {
+      "word": "suddenly",
+      "start": 119.26,
+      "end": 119.72
+    },
+    {
+      "word": "merged",
+      "start": 119.72,
+      "end": 120.08
+    },
+    {
+      "word": "south",
+      "start": 120.08,
+      "end": 120.44
+    },
+    {
+      "word": "of",
+      "start": 120.44,
+      "end": 120.68
+    },
+    {
+      "word": "the",
+      "start": 120.68,
+      "end": 120.78
+    },
+    {
+      "word": "lumber",
+      "start": 120.78,
+      "end": 120.96
+    },
+    {
+      "word": "town",
+      "start": 120.96,
+      "end": 121.3
+    },
+    {
+      "word": "of",
+      "start": 121.3,
+      "end": 121.48
+    },
+    {
+      "word": "Hinkley,",
+      "start": 121.48,
+      "end": 121.82
+    },
+    {
+      "word": "sucking",
+      "start": 122.38,
+      "end": 122.62
+    },
+    {
+      "word": "oxygen",
+      "start": 122.62,
+      "end": 123.08
+    },
+    {
+      "word": "inward",
+      "start": 123.08,
+      "end": 123.52
+    },
+    {
+      "word": "and",
+      "start": 123.52,
+      "end": 124.16
+    },
+    {
+      "word": "exploding",
+      "start": 124.16,
+      "end": 124.52
+    },
+    {
+      "word": "into",
+      "start": 124.52,
+      "end": 124.94
+    },
+    {
+      "word": "a",
+      "start": 124.94,
+      "end": 125.08
+    },
+    {
+      "word": "roaring",
+      "start": 125.08,
+      "end": 125.32
+    },
+    {
+      "word": "cyclone",
+      "start": 125.32,
+      "end": 126.0
+    },
+    {
+      "word": "of",
+      "start": 126.0,
+      "end": 126.08
+    },
+    {
+      "word": "flame",
+      "start": 126.08,
+      "end": 126.36
+    },
+    {
+      "word": "estimated",
+      "start": 126.36,
+      "end": 127.04
+    },
+    {
+      "word": "at",
+      "start": 127.04,
+      "end": 127.38
+    },
+    {
+      "word": "2",
+      "start": 127.38,
+      "end": 127.62
+    },
+    {
+      "word": ",000",
+      "start": 127.62,
+      "end": 128.02
+    },
+    {
+      "word": "degrees",
+      "start": 128.02,
+      "end": 128.3
+    },
+    {
+      "word": "Fahrenheit.",
+      "start": 128.3,
+      "end": 128.86
+    },
+    {
+      "word": "Eyewitnesses",
+      "start": 129.54,
+      "end": 130.1
+    },
+    {
+      "word": "saw",
+      "start": 130.1,
+      "end": 130.34
+    },
+    {
+      "word": "tornadoes",
+      "start": 130.34,
+      "end": 130.88
+    },
+    {
+      "word": "of",
+      "start": 130.88,
+      "end": 131.12
+    },
+    {
+      "word": "blue",
+      "start": 131.12,
+      "end": 131.34
+    },
+    {
+      "word": "-white",
+      "start": 131.34,
+      "end": 131.64
+    },
+    {
+      "word": "fire",
+      "start": 131.64,
+      "end": 132.02
+    },
+    {
+      "word": "leap",
+      "start": 132.02,
+      "end": 132.3
+    },
+    {
+      "word": "miles",
+      "start": 132.3,
+      "end": 132.6
+    },
+    {
+      "word": "ahead",
+      "start": 132.6,
+      "end": 133.04
+    },
+    {
+      "word": "of",
+      "start": 133.04,
+      "end": 133.14
+    },
+    {
+      "word": "the",
+      "start": 133.14,
+      "end": 133.24
+    },
+    {
+      "word": "main",
+      "start": 133.24,
+      "end": 133.4
+    },
+    {
+      "word": "front,",
+      "start": 133.4,
+      "end": 133.74
+    },
+    {
+      "word": "igniting",
+      "start": 134.12,
+      "end": 134.7
+    },
+    {
+      "word": "pine",
+      "start": 134.7,
+      "end": 134.9
+    },
+    {
+      "word": "houses",
+      "start": 134.9,
+      "end": 135.34
+    },
+    {
+      "word": "before",
+      "start": 135.34,
+      "end": 135.82
+    },
+    {
+      "word": "flames",
+      "start": 135.82,
+      "end": 136.22
+    },
+    {
+      "word": "even",
+      "start": 136.22,
+      "end": 136.52
+    },
+    {
+      "word": "touched",
+      "start": 136.52,
+      "end": 136.8
+    },
+    {
+      "word": "them.",
+      "start": 136.8,
+      "end": 137.08
+    },
+    {
+      "word": "Within",
+      "start": 137.92,
+      "end": 138.1
+    },
+    {
+      "word": "20",
+      "start": 138.1,
+      "end": 138.42
+    },
+    {
+      "word": "minutes,",
+      "start": 138.42,
+      "end": 138.78
+    },
+    {
+      "word": "Hinkley,",
+      "start": 139.08,
+      "end": 139.42
+    },
+    {
+      "word": "a",
+      "start": 139.68,
+      "end": 139.84
+    },
+    {
+      "word": "proud",
+      "start": 139.84,
+      "end": 140.08
+    },
+    {
+      "word": "railroad",
+      "start": 140.08,
+      "end": 140.46
+    },
+    {
+      "word": "hub",
+      "start": 140.46,
+      "end": 140.88
+    },
+    {
+      "word": "of",
+      "start": 140.88,
+      "end": 141.02
+    },
+    {
+      "word": "1",
+      "start": 141.02,
+      "end": 141.26
+    },
+    {
+      "word": ",200",
+      "start": 141.26,
+      "end": 141.84
+    },
+    {
+      "word": "people,",
+      "start": 141.84,
+      "end": 142.52
+    },
+    {
+      "word": "was",
+      "start": 142.78,
+      "end": 142.94
+    },
+    {
+      "word": "gone.",
+      "start": 142.94,
+      "end": 143.18
+    },
+    {
+      "word": "Towns",
+      "start": 143.94,
+      "end": 144.28
+    },
+    {
+      "word": "like",
+      "start": 144.28,
+      "end": 144.56
+    },
+    {
+      "word": "Sandstone,",
+      "start": 144.56,
+      "end": 145.2
+    },
+    {
+      "word": "Mission",
+      "start": 145.54,
+      "end": 145.74
+    },
+    {
+      "word": "Creek,",
+      "start": 145.74,
+      "end": 146.0
+    },
+    {
+      "word": "and",
+      "start": 146.34,
+      "end": 146.36
+    },
+    {
+      "word": "Brook",
+      "start": 146.36,
+      "end": 146.54
+    },
+    {
+      "word": "Park",
+      "start": 146.54,
+      "end": 146.84
+    },
+    {
+      "word": "vanished",
+      "start": 146.84,
+      "end": 147.2
+    },
+    {
+      "word": "into",
+      "start": 147.2,
+      "end": 147.64
+    },
+    {
+      "word": "White",
+      "start": 147.64,
+      "end": 147.9
+    },
+    {
+      "word": "Ash.",
+      "start": 147.9,
+      "end": 148.18
+    },
+    {
+      "word": "Desperate",
+      "start": 148.98,
+      "end": 149.3
+    },
+    {
+      "word": "residents",
+      "start": 149.3,
+      "end": 149.58
+    },
+    {
+      "word": "jumped",
+      "start": 149.58,
+      "end": 150.06
+    },
+    {
+      "word": "into",
+      "start": 150.06,
+      "end": 150.42
+    },
+    {
+      "word": "the",
+      "start": 150.42,
+      "end": 150.56
+    },
+    {
+      "word": "shallow",
+      "start": 150.56,
+      "end": 150.88
+    },
+    {
+      "word": "grindstone",
+      "start": 150.88,
+      "end": 151.56
+    },
+    {
+      "word": "river,",
+      "start": 151.56,
+      "end": 151.84
+    },
+    {
+      "word": "or",
+      "start": 152.3,
+      "end": 152.48
+    },
+    {
+      "word": "huddled",
+      "start": 152.48,
+      "end": 152.8
+    },
+    {
+      "word": "inside",
+      "start": 152.8,
+      "end": 153.16
+    },
+    {
+      "word": "town",
+      "start": 153.16,
+      "end": 153.56
+    },
+    {
+      "word": "gravel",
+      "start": 153.56,
+      "end": 153.8
+    },
+    {
+      "word": "pits,",
+      "start": 153.8,
+      "end": 154.18
+    },
+    {
+      "word": "while",
+      "start": 154.18,
+      "end": 154.86
+    },
+    {
+      "word": "blazing",
+      "start": 154.86,
+      "end": 155.24
+    },
+    {
+      "word": "embers",
+      "start": 155.24,
+      "end": 155.7
+    },
+    {
+      "word": "rained",
+      "start": 155.7,
+      "end": 156.08
+    },
+    {
+      "word": "from",
+      "start": 156.08,
+      "end": 156.32
+    },
+    {
+      "word": "an",
+      "start": 156.32,
+      "end": 156.46
+    },
+    {
+      "word": "ink",
+      "start": 156.46,
+      "end": 156.68
+    },
+    {
+      "word": "-black",
+      "start": 156.68,
+      "end": 156.96
+    },
+    {
+      "word": "afternoon",
+      "start": 156.96,
+      "end": 157.44
+    },
+    {
+      "word": "sky.",
+      "start": 157.44,
+      "end": 157.88
+    },
+    {
+      "word": "By",
+      "start": 158.84,
+      "end": 159.1
+    },
+    {
+      "word": "sunset,",
+      "start": 159.1,
+      "end": 159.34
+    },
+    {
+      "word": "at",
+      "start": 159.92,
+      "end": 160.18
+    },
+    {
+      "word": "least",
+      "start": 160.18,
+      "end": 160.32
+    },
+    {
+      "word": "418",
+      "start": 160.32,
+      "end": 160.74
+    },
+    {
+      "word": "people",
+      "start": 160.74,
+      "end": 161.58
+    },
+    {
+      "word": "were",
+      "start": 161.58,
+      "end": 161.86
+    },
+    {
+      "word": "officially",
+      "start": 161.86,
+      "end": 162.2
+    },
+    {
+      "word": "dead,",
+      "start": 162.2,
+      "end": 162.66
+    },
+    {
+      "word": "and",
+      "start": 163.32,
+      "end": 163.4
+    },
+    {
+      "word": "historians",
+      "start": 163.4,
+      "end": 163.82
+    },
+    {
+      "word": "suspect",
+      "start": 163.82,
+      "end": 164.36
+    },
+    {
+      "word": "the",
+      "start": 164.36,
+      "end": 164.66
+    },
+    {
+      "word": "real",
+      "start": 164.66,
+      "end": 164.82
+    },
+    {
+      "word": "toll",
+      "start": 164.82,
+      "end": 165.12
+    },
+    {
+      "word": "topped",
+      "start": 165.12,
+      "end": 165.6
+    },
+    {
+      "word": "500.",
+      "start": 165.6,
+      "end": 165.98
+    },
+    {
+      "word": "Almost",
+      "start": 166.9,
+      "end": 167.3
+    },
+    {
+      "word": "no",
+      "start": 167.3,
+      "end": 167.62
+    },
+    {
+      "word": "measurable",
+      "start": 167.62,
+      "end": 168.0
+    },
+    {
+      "word": "rain",
+      "start": 168.0,
+      "end": 168.42
+    },
+    {
+      "word": "had",
+      "start": 168.42,
+      "end": 168.62
+    },
+    {
+      "word": "fallen",
+      "start": 168.62,
+      "end": 168.88
+    },
+    {
+      "word": "across",
+      "start": 168.88,
+      "end": 169.24
+    },
+    {
+      "word": "eastern",
+      "start": 169.24,
+      "end": 169.54
+    },
+    {
+      "word": "Minnesota",
+      "start": 169.54,
+      "end": 170.14
+    },
+    {
+      "word": "for",
+      "start": 170.14,
+      "end": 170.5
+    },
+    {
+      "word": "three",
+      "start": 170.5,
+      "end": 170.72
+    },
+    {
+      "word": "straight",
+      "start": 170.72,
+      "end": 171.06
+    },
+    {
+      "word": "months,",
+      "start": 171.06,
+      "end": 171.36
+    },
+    {
+      "word": "leaving",
+      "start": 171.88,
+      "end": 172.22
+    },
+    {
+      "word": "smoke",
+      "start": 172.22,
+      "end": 172.56
+    },
+    {
+      "word": "hanging",
+      "start": 172.56,
+      "end": 172.92
+    },
+    {
+      "word": "over",
+      "start": 172.92,
+      "end": 173.3
+    },
+    {
+      "word": "every",
+      "start": 173.3,
+      "end": 173.66
+    },
+    {
+      "word": "rail",
+      "start": 173.66,
+      "end": 173.92
+    },
+    {
+      "word": "depot",
+      "start": 173.92,
+      "end": 174.16
+    },
+    {
+      "word": "day",
+      "start": 174.16,
+      "end": 174.6
+    },
+    {
+      "word": "after",
+      "start": 174.6,
+      "end": 174.9
+    },
+    {
+      "word": "day,",
+      "start": 174.9,
+      "end": 175.24
+    },
+    {
+      "word": "until",
+      "start": 175.7,
+      "end": 176.0
+    },
+    {
+      "word": "towns",
+      "start": 176.0,
+      "end": 176.3
+    },
+    {
+      "word": "people",
+      "start": 176.3,
+      "end": 176.7
+    },
+    {
+      "word": "barely",
+      "start": 176.7,
+      "end": 177.04
+    },
+    {
+      "word": "noticed",
+      "start": 177.04,
+      "end": 177.42
+    },
+    {
+      "word": "the",
+      "start": 177.42,
+      "end": 177.66
+    },
+    {
+      "word": "smell.",
+      "start": 177.66,
+      "end": 177.9
+    },
+    {
+      "word": "Hundreds",
+      "start": 180.92,
+      "end": 181.6
+    },
+    {
+      "word": "more",
+      "start": 181.6,
+      "end": 182.02
+    },
+    {
+      "word": "would",
+      "start": 182.02,
+      "end": 182.26
+    },
+    {
+      "word": "have",
+      "start": 182.26,
+      "end": 182.36
+    },
+    {
+      "word": "perished",
+      "start": 182.36,
+      "end": 182.68
+    },
+    {
+      "word": "at",
+      "start": 182.68,
+      "end": 182.88
+    },
+    {
+      "word": "Hinkley",
+      "start": 182.88,
+      "end": 183.28
+    },
+    {
+      "word": "except",
+      "start": 183.28,
+      "end": 183.52
+    },
+    {
+      "word": "for",
+      "start": 183.52,
+      "end": 183.8
+    },
+    {
+      "word": "two",
+      "start": 183.8,
+      "end": 184.06
+    },
+    {
+      "word": "legendary",
+      "start": 184.06,
+      "end": 184.5
+    },
+    {
+      "word": "acts",
+      "start": 184.5,
+      "end": 184.98
+    },
+    {
+      "word": "of",
+      "start": 184.98,
+      "end": 185.22
+    },
+    {
+      "word": "railroad",
+      "start": 185.22,
+      "end": 185.42
+    },
+    {
+      "word": "courage",
+      "start": 185.42,
+      "end": 185.9
+    },
+    {
+      "word": "that",
+      "start": 185.9,
+      "end": 186.32
+    },
+    {
+      "word": "unfolded",
+      "start": 186.32,
+      "end": 186.48
+    },
+    {
+      "word": "almost",
+      "start": 186.48,
+      "end": 187.14
+    },
+    {
+      "word": "simultaneously.",
+      "start": 187.14,
+      "end": 187.58
+    },
+    {
+      "word": "First,",
+      "start": 188.96,
+      "end": 189.3
+    },
+    {
+      "word": "southbound",
+      "start": 189.7,
+      "end": 190.38
+    },
+    {
+      "word": "St.",
+      "start": 190.38,
+      "end": 190.66
+    },
+    {
+      "word": "Paul",
+      "start": 190.76,
+      "end": 191.04
+    },
+    {
+      "word": "and",
+      "start": 191.04,
+      "end": 191.3
+    },
+    {
+      "word": "Duluth",
+      "start": 191.3,
+      "end": 191.64
+    },
+    {
+      "word": "limited",
+      "start": 191.64,
+      "end": 191.94
+    },
+    {
+      "word": "number",
+      "start": 191.94,
+      "end": 192.26
+    },
+    {
+      "word": "four",
+      "start": 192.26,
+      "end": 192.72
+    },
+    {
+      "word": "pulled",
+      "start": 192.72,
+      "end": 193.02
+    },
+    {
+      "word": "straight",
+      "start": 193.02,
+      "end": 193.38
+    },
+    {
+      "word": "into",
+      "start": 193.38,
+      "end": 193.68
+    },
+    {
+      "word": "the",
+      "start": 193.68,
+      "end": 193.86
+    },
+    {
+      "word": "burning",
+      "start": 193.86,
+      "end": 194.1
+    },
+    {
+      "word": "Hinkley",
+      "start": 194.1,
+      "end": 194.66
+    },
+    {
+      "word": "depot",
+      "start": 194.66,
+      "end": 194.82
+    },
+    {
+      "word": "under",
+      "start": 194.82,
+      "end": 195.38
+    },
+    {
+      "word": "veteran",
+      "start": 195.38,
+      "end": 195.66
+    },
+    {
+      "word": "engineer",
+      "start": 195.66,
+      "end": 196.24
+    },
+    {
+      "word": "James",
+      "start": 196.24,
+      "end": 196.62
+    },
+    {
+      "word": "Root.",
+      "start": 196.62,
+      "end": 196.96
+    },
+    {
+      "word": "As",
+      "start": 197.68,
+      "end": 197.72
+    },
+    {
+      "word": "flames",
+      "start": 197.72,
+      "end": 197.98
+    },
+    {
+      "word": "engulfed",
+      "start": 197.98,
+      "end": 198.3
+    },
+    {
+      "word": "the",
+      "start": 198.3,
+      "end": 198.8
+    },
+    {
+      "word": "wooden",
+      "start": 198.8,
+      "end": 198.96
+    },
+    {
+      "word": "passenger",
+      "start": 198.96,
+      "end": 199.36
+    },
+    {
+      "word": "cars,",
+      "start": 199.36,
+      "end": 199.84
+    },
+    {
+      "word": "terrified",
+      "start": 200.54,
+      "end": 200.76
+    },
+    {
+      "word": "townspeople",
+      "start": 200.76,
+      "end": 201.7
+    },
+    {
+      "word": "swarmed",
+      "start": 201.7,
+      "end": 202.12
+    },
+    {
+      "word": "aboard",
+      "start": 202.12,
+      "end": 202.38
+    },
+    {
+      "word": "until",
+      "start": 202.38,
+      "end": 202.74
+    },
+    {
+      "word": "nearly",
+      "start": 202.74,
+      "end": 203.12
+    },
+    {
+      "word": "200",
+      "start": 203.12,
+      "end": 203.56
+    },
+    {
+      "word": "refugees",
+      "start": 203.56,
+      "end": 204.26
+    },
+    {
+      "word": "packed",
+      "start": 204.26,
+      "end": 204.6
+    },
+    {
+      "word": "the",
+      "start": 204.6,
+      "end": 204.86
+    },
+    {
+      "word": "aisles.",
+      "start": 204.86,
+      "end": 205.3
+    },
+    {
+      "word": "With",
+      "start": 205.96,
+      "end": 206.16
+    },
+    {
+      "word": "the",
+      "start": 206.16,
+      "end": 206.3
+    },
+    {
+      "word": "tracks",
+      "start": 206.3,
+      "end": 206.54
+    },
+    {
+      "word": "ahead",
+      "start": 206.54,
+      "end": 206.9
+    },
+    {
+      "word": "blocked",
+      "start": 206.9,
+      "end": 207.24
+    },
+    {
+      "word": "by",
+      "start": 207.24,
+      "end": 207.52
+    },
+    {
+      "word": "fire,",
+      "start": 207.52,
+      "end": 207.92
+    },
+    {
+      "word": "Root",
+      "start": 208.4,
+      "end": 208.58
+    },
+    {
+      "word": "slammed",
+      "start": 208.58,
+      "end": 208.88
+    },
+    {
+      "word": "the",
+      "start": 208.88,
+      "end": 209.2
+    },
+    {
+      "word": "steam",
+      "start": 209.2,
+      "end": 209.4
+    },
+    {
+      "word": "engine",
+      "start": 209.4,
+      "end": 209.74
+    },
+    {
+      "word": "into",
+      "start": 209.74,
+      "end": 209.98
+    },
+    {
+      "word": "reverse",
+      "start": 209.98,
+      "end": 210.34
+    },
+    {
+      "word": "and",
+      "start": 210.34,
+      "end": 210.7
+    },
+    {
+      "word": "backed",
+      "start": 210.7,
+      "end": 210.94
+    },
+    {
+      "word": "six",
+      "start": 210.94,
+      "end": 211.36
+    },
+    {
+      "word": "agonizing",
+      "start": 211.36,
+      "end": 212.02
+    },
+    {
+      "word": "miles",
+      "start": 212.02,
+      "end": 212.3
+    },
+    {
+      "word": "north",
+      "start": 212.3,
+      "end": 212.64
+    },
+    {
+      "word": "toward",
+      "start": 212.64,
+      "end": 213.04
+    },
+    {
+      "word": "a",
+      "start": 213.04,
+      "end": 213.16
+    },
+    {
+      "word": "muddy",
+      "start": 213.16,
+      "end": 213.34
+    },
+    {
+      "word": "pond",
+      "start": 213.34,
+      "end": 213.74
+    },
+    {
+      "word": "called",
+      "start": 213.74,
+      "end": 214.1
+    },
+    {
+      "word": "Skunk",
+      "start": 214.1,
+      "end": 214.5
+    },
+    {
+      "word": "Lake.",
+      "start": 214.5,
+      "end": 214.72
+    },
+    {
+      "word": "Burning",
+      "start": 215.32,
+      "end": 215.64
+    },
+    {
+      "word": "glass",
+      "start": 215.64,
+      "end": 215.92
+    },
+    {
+      "word": "shattered",
+      "start": 215.92,
+      "end": 216.36
+    },
+    {
+      "word": "into",
+      "start": 216.36,
+      "end": 216.72
+    },
+    {
+      "word": "his",
+      "start": 216.72,
+      "end": 216.9
+    },
+    {
+      "word": "cab,",
+      "start": 216.9,
+      "end": 217.1
+    },
+    {
+      "word": "scorching",
+      "start": 217.7,
+      "end": 218.08
+    },
+    {
+      "word": "his",
+      "start": 218.08,
+      "end": 218.26
+    },
+    {
+      "word": "neck",
+      "start": 218.26,
+      "end": 218.46
+    },
+    {
+      "word": "and",
+      "start": 218.46,
+      "end": 218.64
+    },
+    {
+      "word": "hands,",
+      "start": 218.64,
+      "end": 218.9
+    },
+    {
+      "word": "his",
+      "start": 219.48,
+      "end": 219.6
+    },
+    {
+      "word": "firemen",
+      "start": 219.6,
+      "end": 220.12
+    },
+    {
+      "word": "doused",
+      "start": 220.12,
+      "end": 220.46
+    },
+    {
+      "word": "him",
+      "start": 220.46,
+      "end": 220.68
+    },
+    {
+      "word": "with",
+      "start": 220.68,
+      "end": 220.78
+    },
+    {
+      "word": "water",
+      "start": 220.78,
+      "end": 220.98
+    },
+    {
+      "word": "buckets",
+      "start": 220.98,
+      "end": 221.32
+    },
+    {
+      "word": "from",
+      "start": 221.32,
+      "end": 221.64
+    },
+    {
+      "word": "the",
+      "start": 221.64,
+      "end": 221.76
+    },
+    {
+      "word": "tender",
+      "start": 221.76,
+      "end": 221.98
+    },
+    {
+      "word": "as",
+      "start": 221.98,
+      "end": 222.6
+    },
+    {
+      "word": "Root",
+      "start": 222.6,
+      "end": 222.82
+    },
+    {
+      "word": "literally",
+      "start": 222.82,
+      "end": 223.28
+    },
+    {
+      "word": "fainted",
+      "start": 223.28,
+      "end": 223.72
+    },
+    {
+      "word": "and",
+      "start": 223.72,
+      "end": 224.04
+    },
+    {
+      "word": "woke",
+      "start": 224.04,
+      "end": 224.22
+    },
+    {
+      "word": "back",
+      "start": 224.22,
+      "end": 224.48
+    },
+    {
+      "word": "up",
+      "start": 224.48,
+      "end": 224.72
+    },
+    {
+      "word": "with",
+      "start": 224.72,
+      "end": 224.88
+    },
+    {
+      "word": "his",
+      "start": 224.88,
+      "end": 225.02
+    },
+    {
+      "word": "hands",
+      "start": 225.02,
+      "end": 225.26
+    },
+    {
+      "word": "still",
+      "start": 225.26,
+      "end": 225.64
+    },
+    {
+      "word": "locked",
+      "start": 225.64,
+      "end": 225.88
+    },
+    {
+      "word": "on",
+      "start": 225.88,
+      "end": 226.06
+    },
+    {
+      "word": "the",
+      "start": 226.06,
+      "end": 226.18
+    },
+    {
+      "word": "throttle.",
+      "start": 226.18,
+      "end": 226.42
+    },
+    {
+      "word": "Reaching",
+      "start": 227.14,
+      "end": 227.52
+    },
+    {
+      "word": "Skunk",
+      "start": 227.52,
+      "end": 227.94
+    },
+    {
+      "word": "Lake",
+      "start": 227.94,
+      "end": 228.2
+    },
+    {
+      "word": "just",
+      "start": 228.2,
+      "end": 228.62
+    },
+    {
+      "word": "as",
+      "start": 228.62,
+      "end": 228.84
+    },
+    {
+      "word": "the",
+      "start": 228.84,
+      "end": 228.96
+    },
+    {
+      "word": "wooden",
+      "start": 228.96,
+      "end": 229.16
+    },
+    {
+      "word": "coaches",
+      "start": 229.16,
+      "end": 229.52
+    },
+    {
+      "word": "burst",
+      "start": 229.52,
+      "end": 229.92
+    },
+    {
+      "word": "into",
+      "start": 229.92,
+      "end": 230.24
+    },
+    {
+      "word": "flames,",
+      "start": 230.24,
+      "end": 230.58
+    },
+    {
+      "word": "Root",
+      "start": 231.24,
+      "end": 231.46
+    },
+    {
+      "word": "led",
+      "start": 231.46,
+      "end": 231.7
+    },
+    {
+      "word": "everyone",
+      "start": 231.7,
+      "end": 232.12
+    },
+    {
+      "word": "into",
+      "start": 232.12,
+      "end": 232.4
+    },
+    {
+      "word": "the",
+      "start": 232.4,
+      "end": 232.6
+    },
+    {
+      "word": "muddy",
+      "start": 232.6,
+      "end": 232.9
+    },
+    {
+      "word": "water,",
+      "start": 232.9,
+      "end": 233.18
+    },
+    {
+      "word": "saving",
+      "start": 233.64,
+      "end": 234.04
+    },
+    {
+      "word": "virtually",
+      "start": 234.04,
+      "end": 234.38
+    },
+    {
+      "word": "every",
+      "start": 234.38,
+      "end": 234.86
+    },
+    {
+      "word": "passenger",
+      "start": 234.86,
+      "end": 235.38
+    },
+    {
+      "word": "aboard.",
+      "start": 235.38,
+      "end": 235.7
+    },
+    {
+      "word": "At",
+      "start": 236.74,
+      "end": 236.94
+    },
+    {
+      "word": "that",
+      "start": 236.94,
+      "end": 237.08
+    },
+    {
+      "word": "same",
+      "start": 237.08,
+      "end": 237.32
+    },
+    {
+      "word": "hour,",
+      "start": 237.32,
+      "end": 237.72
+    },
+    {
+      "word": "a",
+      "start": 237.98,
+      "end": 238.14
+    },
+    {
+      "word": "second",
+      "start": 238.14,
+      "end": 238.46
+    },
+    {
+      "word": "rescue",
+      "start": 238.46,
+      "end": 238.68
+    },
+    {
+      "word": "train",
+      "start": 238.68,
+      "end": 239.18
+    },
+    {
+      "word": "on",
+      "start": 239.18,
+      "end": 239.38
+    },
+    {
+      "word": "the",
+      "start": 239.38,
+      "end": 239.48
+    },
+    {
+      "word": "eastern",
+      "start": 239.48,
+      "end": 239.78
+    },
+    {
+      "word": "Minnesota",
+      "start": 239.78,
+      "end": 240.12
+    },
+    {
+      "word": "railway",
+      "start": 240.12,
+      "end": 240.6
+    },
+    {
+      "word": "loaded",
+      "start": 240.6,
+      "end": 241.16
+    },
+    {
+      "word": "nearly",
+      "start": 241.16,
+      "end": 241.44
+    },
+    {
+      "word": "500",
+      "start": 241.44,
+      "end": 241.92
+    },
+    {
+      "word": "fleeing",
+      "start": 241.92,
+      "end": 242.48
+    },
+    {
+      "word": "residents",
+      "start": 242.48,
+      "end": 242.94
+    },
+    {
+      "word": "and",
+      "start": 242.94,
+      "end": 243.38
+    },
+    {
+      "word": "charged",
+      "start": 243.38,
+      "end": 243.66
+    },
+    {
+      "word": "north",
+      "start": 243.66,
+      "end": 243.98
+    },
+    {
+      "word": "toward",
+      "start": 243.98,
+      "end": 244.38
+    },
+    {
+      "word": "Superior",
+      "start": 244.38,
+      "end": 244.74
+    },
+    {
+      "word": "Wisconsin,",
+      "start": 244.74,
+      "end": 245.36
+    },
+    {
+      "word": "roaring",
+      "start": 246.06,
+      "end": 246.24
+    },
+    {
+      "word": "across",
+      "start": 246.24,
+      "end": 246.72
+    },
+    {
+      "word": "the",
+      "start": 246.72,
+      "end": 247.02
+    },
+    {
+      "word": "towering",
+      "start": 247.02,
+      "end": 247.38
+    },
+    {
+      "word": "wooden",
+      "start": 247.38,
+      "end": 247.72
+    },
+    {
+      "word": "Kettle",
+      "start": 247.72,
+      "end": 248.1
+    },
+    {
+      "word": "River",
+      "start": 248.1,
+      "end": 248.32
+    },
+    {
+      "word": "High",
+      "start": 248.32,
+      "end": 248.66
+    },
+    {
+      "word": "Bridge",
+      "start": 248.66,
+      "end": 248.92
+    },
+    {
+      "word": "just",
+      "start": 248.92,
+      "end": 249.38
+    },
+    {
+      "word": "seconds",
+      "start": 249.38,
+      "end": 249.68
+    },
+    {
+      "word": "before",
+      "start": 249.68,
+      "end": 250.16
+    },
+    {
+      "word": "its",
+      "start": 250.16,
+      "end": 250.38
+    },
+    {
+      "word": "blazing",
+      "start": 250.38,
+      "end": 250.6
+    },
+    {
+      "word": "timbers",
+      "start": 250.6,
+      "end": 251.2
+    },
+    {
+      "word": "collapsed",
+      "start": 251.2,
+      "end": 251.44
+    },
+    {
+      "word": "into",
+      "start": 251.44,
+      "end": 251.9
+    },
+    {
+      "word": "the",
+      "start": 251.9,
+      "end": 252.08
+    },
+    {
+      "word": "gorge",
+      "start": 252.08,
+      "end": 252.32
+    },
+    {
+      "word": "behind",
+      "start": 252.32,
+      "end": 252.7
+    },
+    {
+      "word": "them.",
+      "start": 252.7,
+      "end": 252.96
+    },
+    {
+      "word": "Together,",
+      "start": 253.56,
+      "end": 253.82
+    },
+    {
+      "word": "those",
+      "start": 254.46,
+      "end": 254.62
+    },
+    {
+      "word": "two",
+      "start": 254.62,
+      "end": 254.86
+    },
+    {
+      "word": "iron",
+      "start": 254.86,
+      "end": 255.2
+    },
+    {
+      "word": "horses",
+      "start": 255.2,
+      "end": 255.58
+    },
+    {
+      "word": "pulled",
+      "start": 255.58,
+      "end": 255.96
+    },
+    {
+      "word": "roughly",
+      "start": 255.96,
+      "end": 256.34
+    },
+    {
+      "word": "600",
+      "start": 256.34,
+      "end": 256.78
+    },
+    {
+      "word": "Minnesotans",
+      "start": 256.78,
+      "end": 257.74
+    },
+    {
+      "word": "straight",
+      "start": 257.74,
+      "end": 258.02
+    },
+    {
+      "word": "out",
+      "start": 258.02,
+      "end": 258.3
+    },
+    {
+      "word": "of",
+      "start": 258.3,
+      "end": 258.38
+    },
+    {
+      "word": "the",
+      "start": 258.38,
+      "end": 258.52
+    },
+    {
+      "word": "jaws",
+      "start": 258.52,
+      "end": 258.7
+    },
+    {
+      "word": "of",
+      "start": 258.7,
+      "end": 258.98
+    },
+    {
+      "word": "death.",
+      "start": 258.98,
+      "end": 259.22
+    },
+    {
+      "word": "Alongside",
+      "start": 259.94,
+      "end": 260.52
+    },
+    {
+      "word": "Root's",
+      "start": 260.52,
+      "end": 260.94
+    },
+    {
+      "word": "legendary",
+      "start": 260.94,
+      "end": 261.24
+    },
+    {
+      "word": "reverse",
+      "start": 261.24,
+      "end": 261.78
+    },
+    {
+      "word": "run,",
+      "start": 261.78,
+      "end": 262.18
+    },
+    {
+      "word": "engineer",
+      "start": 262.72,
+      "end": 263.16
+    },
+    {
+      "word": "William",
+      "start": 263.16,
+      "end": 263.48
+    },
+    {
+      "word": "Best",
+      "start": 263.48,
+      "end": 263.88
+    },
+    {
+      "word": "and",
+      "start": 263.88,
+      "end": 264.18
+    },
+    {
+      "word": "conductor",
+      "start": 264.18,
+      "end": 264.46
+    },
+    {
+      "word": "Edward",
+      "start": 264.46,
+      "end": 264.9
+    },
+    {
+      "word": "Powers",
+      "start": 264.9,
+      "end": 265.32
+    },
+    {
+      "word": "kept",
+      "start": 265.32,
+      "end": 266.0
+    },
+    {
+      "word": "the",
+      "start": 266.0,
+      "end": 266.22
+    },
+    {
+      "word": "eastern",
+      "start": 266.22,
+      "end": 266.5
+    },
+    {
+      "word": "Minnesota",
+      "start": 266.5,
+      "end": 266.88
+    },
+    {
+      "word": "relief",
+      "start": 266.88,
+      "end": 267.38
+    },
+    {
+      "word": "train",
+      "start": 267.38,
+      "end": 267.7
+    },
+    {
+      "word": "rolling",
+      "start": 267.7,
+      "end": 268.14
+    },
+    {
+      "word": "straight",
+      "start": 268.14,
+      "end": 268.48
+    },
+    {
+      "word": "through",
+      "start": 268.48,
+      "end": 268.84
+    },
+    {
+      "word": "roaring",
+      "start": 268.84,
+      "end": 269.22
+    },
+    {
+      "word": "walls",
+      "start": 269.22,
+      "end": 269.58
+    },
+    {
+      "word": "of",
+      "start": 269.58,
+      "end": 269.78
+    },
+    {
+      "word": "sparks",
+      "start": 269.78,
+      "end": 270.04
+    },
+    {
+      "word": "without",
+      "start": 270.04,
+      "end": 270.52
+    },
+    {
+      "word": "slowing",
+      "start": 270.52,
+      "end": 270.92
+    },
+    {
+      "word": "once.",
+      "start": 270.92,
+      "end": 271.28
+    },
+    {
+      "word": "After",
+      "start": 274.6,
+      "end": 274.98
+    },
+    {
+      "word": "Hinkley,",
+      "start": 274.98,
+      "end": 275.42
+    },
+    {
+      "word": "Minnesota",
+      "start": 275.6,
+      "end": 275.72
+    },
+    {
+      "word": "hired",
+      "start": 275.72,
+      "end": 276.28
+    },
+    {
+      "word": "its",
+      "start": 276.28,
+      "end": 276.52
+    },
+    {
+      "word": "very",
+      "start": 276.52,
+      "end": 276.76
+    },
+    {
+      "word": "first",
+      "start": 276.76,
+      "end": 277.26
+    },
+    {
+      "word": "chief",
+      "start": 277.26,
+      "end": 277.56
+    },
+    {
+      "word": "fire",
+      "start": 277.56,
+      "end": 277.98
+    },
+    {
+      "word": "warden,",
+      "start": 277.98,
+      "end": 278.42
+    },
+    {
+      "word": "yet",
+      "start": 278.8,
+      "end": 279.12
+    },
+    {
+      "word": "timber",
+      "start": 279.12,
+      "end": 279.36
+    },
+    {
+      "word": "companies",
+      "start": 279.36,
+      "end": 279.84
+    },
+    {
+      "word": "lobbied",
+      "start": 279.84,
+      "end": 280.18
+    },
+    {
+      "word": "hard",
+      "start": 280.18,
+      "end": 280.58
+    },
+    {
+      "word": "against",
+      "start": 280.58,
+      "end": 280.92
+    },
+    {
+      "word": "costly",
+      "start": 280.92,
+      "end": 281.24
+    },
+    {
+      "word": "cleanup",
+      "start": 281.24,
+      "end": 281.8
+    },
+    {
+      "word": "laws,",
+      "start": 281.8,
+      "end": 282.08
+    },
+    {
+      "word": "and",
+      "start": 282.84,
+      "end": 282.94
+    },
+    {
+      "word": "two",
+      "start": 282.94,
+      "end": 283.14
+    },
+    {
+      "word": "decades",
+      "start": 283.14,
+      "end": 283.36
+    },
+    {
+      "word": "later,",
+      "start": 283.36,
+      "end": 284.18
+    },
+    {
+      "word": "dried",
+      "start": 284.36,
+      "end": 284.48
+    },
+    {
+      "word": "out",
+      "start": 284.48,
+      "end": 284.78
+    },
+    {
+      "word": "peat",
+      "start": 284.78,
+      "end": 285.12
+    },
+    {
+      "word": "bogs",
+      "start": 285.12,
+      "end": 285.46
+    },
+    {
+      "word": "and",
+      "start": 285.46,
+      "end": 285.94
+    },
+    {
+      "word": "fresh",
+      "start": 285.94,
+      "end": 286.2
+    },
+    {
+      "word": "logging",
+      "start": 286.2,
+      "end": 286.64
+    },
+    {
+      "word": "slash",
+      "start": 286.64,
+      "end": 287.0
+    },
+    {
+      "word": "still",
+      "start": 287.0,
+      "end": 287.54
+    },
+    {
+      "word": "ringed",
+      "start": 287.54,
+      "end": 287.98
+    },
+    {
+      "word": "the",
+      "start": 287.98,
+      "end": 288.08
+    },
+    {
+      "word": "northwoods.",
+      "start": 288.08,
+      "end": 288.54
+    },
+    {
+      "word": "On",
+      "start": 289.1,
+      "end": 289.38
+    },
+    {
+      "word": "Saturday,",
+      "start": 289.38,
+      "end": 289.72
+    },
+    {
+      "word": "October",
+      "start": 289.72,
+      "end": 290.52
+    },
+    {
+      "word": "12,",
+      "start": 290.52,
+      "end": 290.8
+    },
+    {
+      "word": "1918,",
+      "start": 291.08,
+      "end": 291.52
+    },
+    {
+      "word": "while",
+      "start": 292.32,
+      "end": 292.52
+    },
+    {
+      "word": "America's",
+      "start": 292.52,
+      "end": 293.04
+    },
+    {
+      "word": "attention",
+      "start": 293.04,
+      "end": 293.28
+    },
+    {
+      "word": "focused",
+      "start": 293.28,
+      "end": 293.76
+    },
+    {
+      "word": "on",
+      "start": 293.76,
+      "end": 294.08
+    },
+    {
+      "word": "World",
+      "start": 294.08,
+      "end": 294.3
+    },
+    {
+      "word": "War",
+      "start": 294.3,
+      "end": 294.6
+    },
+    {
+      "word": "I",
+      "start": 294.6,
+      "end": 294.88
+    },
+    {
+      "word": "trenches",
+      "start": 294.88,
+      "end": 295.12
+    },
+    {
+      "word": "in",
+      "start": 295.12,
+      "end": 295.48
+    },
+    {
+      "word": "France,",
+      "start": 295.48,
+      "end": 295.8
+    },
+    {
+      "word": "and",
+      "start": 296.26,
+      "end": 296.4
+    },
+    {
+      "word": "the",
+      "start": 296.4,
+      "end": 296.48
+    },
+    {
+      "word": "deadly",
+      "start": 296.48,
+      "end": 296.76
+    },
+    {
+      "word": "Spanish",
+      "start": 296.76,
+      "end": 297.24
+    },
+    {
+      "word": "flu",
+      "start": 297.24,
+      "end": 297.5
+    },
+    {
+      "word": "pandemic,",
+      "start": 297.5,
+      "end": 298.08
+    },
+    {
+      "word": "history",
+      "start": 298.46,
+      "end": 298.86
+    },
+    {
+      "word": "repeated",
+      "start": 298.86,
+      "end": 299.44
+    },
+    {
+      "word": "itself",
+      "start": 299.44,
+      "end": 299.82
+    },
+    {
+      "word": "on",
+      "start": 299.82,
+      "end": 300.16
+    },
+    {
+      "word": "an",
+      "start": 300.16,
+      "end": 300.24
+    },
+    {
+      "word": "even",
+      "start": 300.24,
+      "end": 300.48
+    },
+    {
+      "word": "more",
+      "start": 300.48,
+      "end": 300.78
+    },
+    {
+      "word": "terrifying",
+      "start": 300.78,
+      "end": 301.12
+    },
+    {
+      "word": "scale.",
+      "start": 301.12,
+      "end": 301.9
+    },
+    {
+      "word": "Locomotive",
+      "start": 302.54,
+      "end": 303.08
+    },
+    {
+      "word": "sparks",
+      "start": 303.08,
+      "end": 303.4
+    },
+    {
+      "word": "had",
+      "start": 303.4,
+      "end": 303.72
+    },
+    {
+      "word": "ignited",
+      "start": 303.72,
+      "end": 303.96
+    },
+    {
+      "word": "dozens",
+      "start": 303.96,
+      "end": 304.42
+    },
+    {
+      "word": "of",
+      "start": 304.42,
+      "end": 304.72
+    },
+    {
+      "word": "small",
+      "start": 304.72,
+      "end": 304.98
+    },
+    {
+      "word": "peat",
+      "start": 304.98,
+      "end": 305.34
+    },
+    {
+      "word": "fires",
+      "start": 305.34,
+      "end": 305.5
+    },
+    {
+      "word": "across",
+      "start": 305.5,
+      "end": 305.94
+    },
+    {
+      "word": "Carleton",
+      "start": 305.94,
+      "end": 306.46
+    },
+    {
+      "word": "and",
+      "start": 306.46,
+      "end": 306.72
+    },
+    {
+      "word": "Sink",
+      "start": 306.72,
+      "end": 306.98
+    },
+    {
+      "word": "by.",
+      "start": 306.98,
+      "end": 307.2
+    },
+    {
+      "word": "Louis",
+      "start": 307.7,
+      "end": 308.0
+    },
+    {
+      "word": "counties",
+      "start": 308.0,
+      "end": 308.36
+    },
+    {
+      "word": "during",
+      "start": 308.36,
+      "end": 308.8
+    },
+    {
+      "word": "a",
+      "start": 308.8,
+      "end": 308.96
+    },
+    {
+      "word": "bone",
+      "start": 308.96,
+      "end": 309.16
+    },
+    {
+      "word": "dry",
+      "start": 309.16,
+      "end": 309.5
+    },
+    {
+      "word": "autumn.",
+      "start": 309.5,
+      "end": 309.82
+    },
+    {
+      "word": "That",
+      "start": 310.4,
+      "end": 310.66
+    },
+    {
+      "word": "afternoon,",
+      "start": 310.66,
+      "end": 311.08
+    },
+    {
+      "word": "a",
+      "start": 311.6,
+      "end": 311.7
+    },
+    {
+      "word": "brutal",
+      "start": 311.7,
+      "end": 311.96
+    },
+    {
+      "word": "cold",
+      "start": 311.96,
+      "end": 312.3
+    },
+    {
+      "word": "front",
+      "start": 312.3,
+      "end": 312.62
+    },
+    {
+      "word": "slammed",
+      "start": 312.62,
+      "end": 312.94
+    },
+    {
+      "word": "down",
+      "start": 312.94,
+      "end": 313.38
+    },
+    {
+      "word": "with",
+      "start": 313.38,
+      "end": 313.58
+    },
+    {
+      "word": "hurricane",
+      "start": 313.58,
+      "end": 313.88
+    },
+    {
+      "word": "force",
+      "start": 313.88,
+      "end": 314.32
+    },
+    {
+      "word": "gusts",
+      "start": 314.32,
+      "end": 314.94
+    },
+    {
+      "word": "hitting",
+      "start": 314.94,
+      "end": 315.08
+    },
+    {
+      "word": "76",
+      "start": 315.08,
+      "end": 315.68
+    },
+    {
+      "word": "miles",
+      "start": 315.68,
+      "end": 316.08
+    },
+    {
+      "word": "per",
+      "start": 316.08,
+      "end": 316.36
+    },
+    {
+      "word": "hour,",
+      "start": 316.36,
+      "end": 316.68
+    },
+    {
+      "word": "fusing",
+      "start": 317.12,
+      "end": 317.4
+    },
+    {
+      "word": "scattered",
+      "start": 317.4,
+      "end": 317.92
+    },
+    {
+      "word": "blazes",
+      "start": 317.92,
+      "end": 318.36
+    },
+    {
+      "word": "into",
+      "start": 318.36,
+      "end": 318.64
+    },
+    {
+      "word": "multiple",
+      "start": 318.64,
+      "end": 318.94
+    },
+    {
+      "word": "racing",
+      "start": 318.94,
+      "end": 319.52
+    },
+    {
+      "word": "walls",
+      "start": 319.52,
+      "end": 319.72
+    },
+    {
+      "word": "of",
+      "start": 319.72,
+      "end": 319.96
+    },
+    {
+      "word": "fire",
+      "start": 319.96,
+      "end": 320.26
+    },
+    {
+      "word": "across",
+      "start": 320.26,
+      "end": 320.64
+    },
+    {
+      "word": "1",
+      "start": 320.64,
+      "end": 320.88
+    },
+    {
+      "word": ",500",
+      "start": 320.88,
+      "end": 321.16
+    },
+    {
+      "word": "square",
+      "start": 321.16,
+      "end": 321.74
+    },
+    {
+      "word": "miles.",
+      "start": 321.74,
+      "end": 322.14
+    },
+    {
+      "word": "The",
+      "start": 322.76,
+      "end": 322.88
+    },
+    {
+      "word": "bustling",
+      "start": 322.88,
+      "end": 323.3
+    },
+    {
+      "word": "Mill",
+      "start": 323.3,
+      "end": 323.56
+    },
+    {
+      "word": "City",
+      "start": 323.56,
+      "end": 323.9
+    },
+    {
+      "word": "of",
+      "start": 323.9,
+      "end": 324.1
+    },
+    {
+      "word": "Cloquet,",
+      "start": 324.1,
+      "end": 324.54
+    },
+    {
+      "word": "home",
+      "start": 324.88,
+      "end": 325.14
+    },
+    {
+      "word": "to",
+      "start": 325.14,
+      "end": 325.34
+    },
+    {
+      "word": "12",
+      "start": 325.34,
+      "end": 325.72
+    },
+    {
+      "word": ",000",
+      "start": 325.72,
+      "end": 326.1
+    },
+    {
+      "word": "people,",
+      "start": 326.1,
+      "end": 326.48
+    },
+    {
+      "word": "burned",
+      "start": 326.74,
+      "end": 326.92
+    },
+    {
+      "word": "completely",
+      "start": 326.92,
+      "end": 327.48
+    },
+    {
+      "word": "flat",
+      "start": 327.48,
+      "end": 327.88
+    },
+    {
+      "word": "within",
+      "start": 327.88,
+      "end": 328.18
+    },
+    {
+      "word": "hours,",
+      "start": 328.18,
+      "end": 328.58
+    },
+    {
+      "word": "though",
+      "start": 329.14,
+      "end": 329.4
+    },
+    {
+      "word": "emergency",
+      "start": 329.4,
+      "end": 329.74
+    },
+    {
+      "word": "boxcar",
+      "start": 329.74,
+      "end": 330.46
+    },
+    {
+      "word": "trains",
+      "start": 330.46,
+      "end": 330.78
+    },
+    {
+      "word": "miraculously",
+      "start": 330.78,
+      "end": 331.5
+    },
+    {
+      "word": "evacuated",
+      "start": 331.5,
+      "end": 331.86
+    },
+    {
+      "word": "almost",
+      "start": 331.86,
+      "end": 332.6
+    },
+    {
+      "word": "the",
+      "start": 332.6,
+      "end": 332.82
+    },
+    {
+      "word": "entire",
+      "start": 332.82,
+      "end": 333.06
+    },
+    {
+      "word": "town",
+      "start": 333.06,
+      "end": 333.52
+    },
+    {
+      "word": "to",
+      "start": 333.52,
+      "end": 333.74
+    },
+    {
+      "word": "Superior.",
+      "start": 333.74,
+      "end": 334.0
+    },
+    {
+      "word": "South",
+      "start": 334.82,
+      "end": 335.16
+    },
+    {
+      "word": "in",
+      "start": 335.16,
+      "end": 335.42
+    },
+    {
+      "word": "Moose",
+      "start": 335.42,
+      "end": 335.6
+    },
+    {
+      "word": "Lake",
+      "start": 335.6,
+      "end": 335.92
+    },
+    {
+      "word": "and",
+      "start": 335.92,
+      "end": 336.14
+    },
+    {
+      "word": "Kettle",
+      "start": 336.14,
+      "end": 336.4
+    },
+    {
+      "word": "River,",
+      "start": 336.4,
+      "end": 336.7
+    },
+    {
+      "word": "there",
+      "start": 337.08,
+      "end": 337.26
+    },
+    {
+      "word": "was",
+      "start": 337.26,
+      "end": 337.36
+    },
+    {
+      "word": "no",
+      "start": 337.36,
+      "end": 337.6
+    },
+    {
+      "word": "time",
+      "start": 337.6,
+      "end": 337.9
+    },
+    {
+      "word": "for",
+      "start": 337.9,
+      "end": 338.1
+    },
+    {
+      "word": "trains.",
+      "start": 338.1,
+      "end": 338.4
+    },
+    {
+      "word": "Over",
+      "start": 339.12,
+      "end": 339.32
+    },
+    {
+      "word": "200",
+      "start": 339.32,
+      "end": 339.62
+    },
+    {
+      "word": "residents",
+      "start": 339.62,
+      "end": 340.16
+    },
+    {
+      "word": "perished",
+      "start": 340.16,
+      "end": 340.66
+    },
+    {
+      "word": "in",
+      "start": 340.66,
+      "end": 340.98
+    },
+    {
+      "word": "Root",
+      "start": 340.98,
+      "end": 341.2
+    },
+    {
+      "word": "Sellers,",
+      "start": 341.2,
+      "end": 341.74
+    },
+    {
+      "word": "ditches,",
+      "start": 342.0,
+      "end": 342.24
+    },
+    {
+      "word": "and",
+      "start": 342.66,
+      "end": 342.84
+    },
+    {
+      "word": "along",
+      "start": 342.84,
+      "end": 343.02
+    },
+    {
+      "word": "a",
+      "start": 343.02,
+      "end": 343.22
+    },
+    {
+      "word": "sharp",
+      "start": 343.22,
+      "end": 343.42
+    },
+    {
+      "word": "curve",
+      "start": 343.42,
+      "end": 343.8
+    },
+    {
+      "word": "on",
+      "start": 343.8,
+      "end": 344.06
+    },
+    {
+      "word": "Highway",
+      "start": 344.06,
+      "end": 344.3
+    },
+    {
+      "word": "73,",
+      "start": 344.3,
+      "end": 344.76
+    },
+    {
+      "word": "where",
+      "start": 345.42,
+      "end": 345.44
+    },
+    {
+      "word": "25",
+      "start": 345.44,
+      "end": 345.78
+    },
+    {
+      "word": "fleeing",
+      "start": 345.78,
+      "end": 346.36
+    },
+    {
+      "word": "motorists",
+      "start": 346.36,
+      "end": 346.78
+    },
+    {
+      "word": "burned",
+      "start": 346.78,
+      "end": 347.28
+    },
+    {
+      "word": "in",
+      "start": 347.28,
+      "end": 347.54
+    },
+    {
+      "word": "their",
+      "start": 347.54,
+      "end": 347.66
+    },
+    {
+      "word": "Model",
+      "start": 347.66,
+      "end": 347.82
+    },
+    {
+      "word": "T's,",
+      "start": 347.82,
+      "end": 348.48
+    },
+    {
+      "word": "forever",
+      "start": 348.72,
+      "end": 349.0
+    },
+    {
+      "word": "named",
+      "start": 349.0,
+      "end": 349.44
+    },
+    {
+      "word": "Dead",
+      "start": 349.44,
+      "end": 349.78
+    },
+    {
+      "word": "Man's",
+      "start": 349.78,
+      "end": 350.2
+    },
+    {
+      "word": "Curve.",
+      "start": 350.2,
+      "end": 350.38
+    },
+    {
+      "word": "By",
+      "start": 351.16,
+      "end": 351.4
+    },
+    {
+      "word": "evening,",
+      "start": 351.4,
+      "end": 351.7
+    },
+    {
+      "word": "roaring",
+      "start": 352.16,
+      "end": 352.46
+    },
+    {
+      "word": "flames",
+      "start": 352.46,
+      "end": 352.82
+    },
+    {
+      "word": "crashed",
+      "start": 352.82,
+      "end": 353.24
+    },
+    {
+      "word": "straight",
+      "start": 353.24,
+      "end": 353.82
+    },
+    {
+      "word": "into",
+      "start": 353.82,
+      "end": 354.02
+    },
+    {
+      "word": "the",
+      "start": 354.02,
+      "end": 354.18
+    },
+    {
+      "word": "outer",
+      "start": 354.18,
+      "end": 354.36
+    },
+    {
+      "word": "hillside",
+      "start": 354.36,
+      "end": 354.94
+    },
+    {
+      "word": "neighborhoods",
+      "start": 354.94,
+      "end": 355.32
+    },
+    {
+      "word": "of",
+      "start": 355.32,
+      "end": 355.64
+    },
+    {
+      "word": "Duluth,",
+      "start": 355.64,
+      "end": 356.02
+    },
+    {
+      "word": "only",
+      "start": 356.44,
+      "end": 356.84
+    },
+    {
+      "word": "when",
+      "start": 356.84,
+      "end": 357.04
+    },
+    {
+      "word": "the",
+      "start": 357.04,
+      "end": 357.16
+    },
+    {
+      "word": "ferocious",
+      "start": 357.16,
+      "end": 357.48
+    },
+    {
+      "word": "winds",
+      "start": 357.48,
+      "end": 357.88
+    },
+    {
+      "word": "abruptly",
+      "start": 357.88,
+      "end": 358.36
+    },
+    {
+      "word": "died",
+      "start": 358.36,
+      "end": 358.76
+    },
+    {
+      "word": "down",
+      "start": 358.76,
+      "end": 359.12
+    },
+    {
+      "word": "around",
+      "start": 359.12,
+      "end": 359.4
+    },
+    {
+      "word": "9",
+      "start": 359.4,
+      "end": 359.68
+    },
+    {
+      "word": "o",
+      "start": 359.68,
+      "end": 359.8
+    },
+    {
+      "word": "'clock",
+      "start": 359.8,
+      "end": 360.06
+    },
+    {
+      "word": "along",
+      "start": 360.06,
+      "end": 360.4
+    },
+    {
+      "word": "Lake",
+      "start": 360.4,
+      "end": 360.64
+    },
+    {
+      "word": "Superior's",
+      "start": 360.64,
+      "end": 361.32
+    },
+    {
+      "word": "cold",
+      "start": 361.32,
+      "end": 361.5
+    },
+    {
+      "word": "shore",
+      "start": 361.5,
+      "end": 361.82
+    },
+    {
+      "word": "did",
+      "start": 361.82,
+      "end": 362.18
+    },
+    {
+      "word": "downtown",
+      "start": 362.18,
+      "end": 362.5
+    },
+    {
+      "word": "Duluth",
+      "start": 362.5,
+      "end": 363.14
+    },
+    {
+      "word": "escape",
+      "start": 363.14,
+      "end": 363.4
+    },
+    {
+      "word": "becoming",
+      "start": 363.4,
+      "end": 363.92
+    },
+    {
+      "word": "a",
+      "start": 363.92,
+      "end": 364.08
+    },
+    {
+      "word": "third",
+      "start": 364.08,
+      "end": 364.3
+    },
+    {
+      "word": "American",
+      "start": 364.3,
+      "end": 364.86
+    },
+    {
+      "word": "inferno.",
+      "start": 364.86,
+      "end": 365.26
+    },
+    {
+      "word": "Officially,",
+      "start": 366.18,
+      "end": 366.76
+    },
+    {
+      "word": "453",
+      "start": 367.1,
+      "end": 368.36
+    },
+    {
+      "word": "people",
+      "start": 368.36,
+      "end": 368.72
+    },
+    {
+      "word": "died,",
+      "start": 368.72,
+      "end": 369.06
+    },
+    {
+      "word": "and",
+      "start": 369.06,
+      "end": 369.68
+    },
+    {
+      "word": "38",
+      "start": 369.68,
+      "end": 370.02
+    },
+    {
+      "word": "towns",
+      "start": 370.02,
+      "end": 370.58
+    },
+    {
+      "word": "lay",
+      "start": 370.58,
+      "end": 370.86
+    },
+    {
+      "word": "in",
+      "start": 370.86,
+      "end": 371.02
+    },
+    {
+      "word": "ruins,",
+      "start": 371.02,
+      "end": 371.24
+    },
+    {
+      "word": "making",
+      "start": 371.8,
+      "end": 372.14
+    },
+    {
+      "word": "1918",
+      "start": 372.14,
+      "end": 372.7
+    },
+    {
+      "word": "Minnesota's",
+      "start": 372.7,
+      "end": 373.78
+    },
+    {
+      "word": "deadliest",
+      "start": 373.78,
+      "end": 374.08
+    },
+    {
+      "word": "natural",
+      "start": 374.08,
+      "end": 374.58
+    },
+    {
+      "word": "disaster",
+      "start": 374.58,
+      "end": 375.26
+    },
+    {
+      "word": "ever",
+      "start": 375.26,
+      "end": 375.56
+    },
+    {
+      "word": "recorded.",
+      "start": 375.56,
+      "end": 375.94
+    },
+    {
+      "word": "Across",
+      "start": 376.74,
+      "end": 376.94
+    },
+    {
+      "word": "Moosehead",
+      "start": 376.94,
+      "end": 377.6
+    },
+    {
+      "word": "Lake,",
+      "start": 377.6,
+      "end": 377.86
+    },
+    {
+      "word": "families",
+      "start": 378.26,
+      "end": 378.78
+    },
+    {
+      "word": "who",
+      "start": 378.78,
+      "end": 379.0
+    },
+    {
+      "word": "waited",
+      "start": 379.0,
+      "end": 379.26
+    },
+    {
+      "word": "neck",
+      "start": 379.26,
+      "end": 379.58
+    },
+    {
+      "word": "deep",
+      "start": 379.58,
+      "end": 379.88
+    },
+    {
+      "word": "into",
+      "start": 379.88,
+      "end": 380.08
+    },
+    {
+      "word": "freezing",
+      "start": 380.08,
+      "end": 380.46
+    },
+    {
+      "word": "autumn",
+      "start": 380.46,
+      "end": 380.86
+    },
+    {
+      "word": "water,",
+      "start": 380.86,
+      "end": 381.28
+    },
+    {
+      "word": "watched",
+      "start": 381.66,
+      "end": 381.92
+    },
+    {
+      "word": "their",
+      "start": 381.92,
+      "end": 382.22
+    },
+    {
+      "word": "homes,",
+      "start": 382.22,
+      "end": 382.48
+    },
+    {
+      "word": "churches,",
+      "start": 382.56,
+      "end": 382.94
+    },
+    {
+      "word": "and",
+      "start": 383.18,
+      "end": 383.32
+    },
+    {
+      "word": "barns",
+      "start": 383.32,
+      "end": 383.8
+    },
+    {
+      "word": "vanish",
+      "start": 383.8,
+      "end": 384.06
+    },
+    {
+      "word": "in",
+      "start": 384.06,
+      "end": 384.34
+    },
+    {
+      "word": "sheets",
+      "start": 384.34,
+      "end": 384.54
+    },
+    {
+      "word": "of",
+      "start": 384.54,
+      "end": 384.86
+    },
+    {
+      "word": "glowing",
+      "start": 384.86,
+      "end": 385.12
+    },
+    {
+      "word": "sparks",
+      "start": 385.12,
+      "end": 385.5
+    },
+    {
+      "word": "across",
+      "start": 385.5,
+      "end": 385.9
+    },
+    {
+      "word": "the",
+      "start": 385.9,
+      "end": 386.2
+    },
+    {
+      "word": "opposite",
+      "start": 386.2,
+      "end": 386.64
+    },
+    {
+      "word": "shoreline.",
+      "start": 386.64,
+      "end": 387.12
+    },
+    {
+      "word": "Together,",
+      "start": 390.04,
+      "end": 390.78
+    },
+    {
+      "word": "the",
+      "start": 391.34,
+      "end": 391.48
+    },
+    {
+      "word": "Twin",
+      "start": 391.48,
+      "end": 391.66
+    },
+    {
+      "word": "Fires",
+      "start": 391.66,
+      "end": 391.96
+    },
+    {
+      "word": "of",
+      "start": 391.96,
+      "end": 392.32
+    },
+    {
+      "word": "1894",
+      "start": 392.32,
+      "end": 393.26
+    },
+    {
+      "word": "and",
+      "start": 393.26,
+      "end": 393.5
+    },
+    {
+      "word": "1918",
+      "start": 393.5,
+      "end": 394.06
+    },
+    {
+      "word": "claimed",
+      "start": 394.06,
+      "end": 394.58
+    },
+    {
+      "word": "more",
+      "start": 394.58,
+      "end": 394.98
+    },
+    {
+      "word": "than",
+      "start": 394.98,
+      "end": 395.14
+    },
+    {
+      "word": "870",
+      "start": 395.14,
+      "end": 396.02
+    },
+    {
+      "word": "lives,",
+      "start": 396.02,
+      "end": 396.4
+    },
+    {
+      "word": "left",
+      "start": 396.92,
+      "end": 397.28
+    },
+    {
+      "word": "52",
+      "start": 397.28,
+      "end": 397.82
+    },
+    {
+      "word": ",000",
+      "start": 397.82,
+      "end": 398.4
+    },
+    {
+      "word": "Minnesotans",
+      "start": 398.4,
+      "end": 398.98
+    },
+    {
+      "word": "homeless,",
+      "start": 398.98,
+      "end": 399.22
+    },
+    {
+      "word": "and",
+      "start": 399.86,
+      "end": 400.04
+    },
+    {
+      "word": "finally",
+      "start": 400.04,
+      "end": 400.4
+    },
+    {
+      "word": "forced",
+      "start": 400.4,
+      "end": 400.76
+    },
+    {
+      "word": "a",
+      "start": 400.76,
+      "end": 400.96
+    },
+    {
+      "word": "permanent",
+      "start": 400.96,
+      "end": 401.32
+    },
+    {
+      "word": "change",
+      "start": 401.32,
+      "end": 401.62
+    },
+    {
+      "word": "in",
+      "start": 401.62,
+      "end": 401.92
+    },
+    {
+      "word": "how",
+      "start": 401.92,
+      "end": 402.06
+    },
+    {
+      "word": "America",
+      "start": 402.06,
+      "end": 402.4
+    },
+    {
+      "word": "managed",
+      "start": 402.4,
+      "end": 402.9
+    },
+    {
+      "word": "Northern",
+      "start": 402.9,
+      "end": 403.2
+    },
+    {
+      "word": "forests.",
+      "start": 403.2,
+      "end": 403.68
+    },
+    {
+      "word": "Railroads",
+      "start": 404.54,
+      "end": 405.14
+    },
+    {
+      "word": "were",
+      "start": 405.14,
+      "end": 405.38
+    },
+    {
+      "word": "forced",
+      "start": 405.38,
+      "end": 405.62
+    },
+    {
+      "word": "to",
+      "start": 405.62,
+      "end": 405.86
+    },
+    {
+      "word": "install",
+      "start": 405.86,
+      "end": 406.18
+    },
+    {
+      "word": "strict",
+      "start": 406.18,
+      "end": 406.52
+    },
+    {
+      "word": "spark",
+      "start": 406.52,
+      "end": 406.94
+    },
+    {
+      "word": "arresters",
+      "start": 406.94,
+      "end": 407.56
+    },
+    {
+      "word": "and",
+      "start": 407.56,
+      "end": 407.76
+    },
+    {
+      "word": "patrol",
+      "start": 407.76,
+      "end": 408.02
+    },
+    {
+      "word": "dry",
+      "start": 408.02,
+      "end": 408.38
+    },
+    {
+      "word": "corridors.",
+      "start": 408.38,
+      "end": 408.86
+    },
+    {
+      "word": "Logging",
+      "start": 409.84,
+      "end": 410.24
+    },
+    {
+      "word": "companies",
+      "start": 410.24,
+      "end": 410.54
+    },
+    {
+      "word": "faced",
+      "start": 410.54,
+      "end": 410.88
+    },
+    {
+      "word": "tough",
+      "start": 410.88,
+      "end": 411.38
+    },
+    {
+      "word": "slash",
+      "start": 411.38,
+      "end": 411.72
+    },
+    {
+      "word": "disposal",
+      "start": 411.72,
+      "end": 412.08
+    },
+    {
+      "word": "mandates,",
+      "start": 412.08,
+      "end": 412.72
+    },
+    {
+      "word": "and",
+      "start": 413.34,
+      "end": 413.56
+    },
+    {
+      "word": "the",
+      "start": 413.56,
+      "end": 413.68
+    },
+    {
+      "word": "Minnesota",
+      "start": 413.68,
+      "end": 413.9
+    },
+    {
+      "word": "Forest",
+      "start": 413.9,
+      "end": 414.36
+    },
+    {
+      "word": "Service",
+      "start": 414.36,
+      "end": 414.86
+    },
+    {
+      "word": "expanded",
+      "start": 414.86,
+      "end": 415.26
+    },
+    {
+      "word": "dramatically,",
+      "start": 415.26,
+      "end": 416.02
+    },
+    {
+      "word": "building",
+      "start": 416.48,
+      "end": 416.78
+    },
+    {
+      "word": "steel",
+      "start": 416.78,
+      "end": 417.12
+    },
+    {
+      "word": "fire",
+      "start": 417.12,
+      "end": 417.56
+    },
+    {
+      "word": "lookout",
+      "start": 417.56,
+      "end": 417.84
+    },
+    {
+      "word": "towers",
+      "start": 417.84,
+      "end": 418.32
+    },
+    {
+      "word": "across",
+      "start": 418.32,
+      "end": 418.6
+    },
+    {
+      "word": "the",
+      "start": 418.6,
+      "end": 418.9
+    },
+    {
+      "word": "Northwoods,",
+      "start": 418.9,
+      "end": 419.4
+    },
+    {
+      "word": "opening",
+      "start": 419.86,
+      "end": 420.22
+    },
+    {
+      "word": "ranger",
+      "start": 420.22,
+      "end": 420.44
+    },
+    {
+      "word": "stations,",
+      "start": 420.44,
+      "end": 420.92
+    },
+    {
+      "word": "and",
+      "start": 421.48,
+      "end": 421.68
+    },
+    {
+      "word": "pioneering",
+      "start": 421.68,
+      "end": 422.06
+    },
+    {
+      "word": "rapid",
+      "start": 422.06,
+      "end": 422.48
+    },
+    {
+      "word": "firefighting",
+      "start": 422.48,
+      "end": 423.26
+    },
+    {
+      "word": "networks",
+      "start": 423.26,
+      "end": 423.5
+    },
+    {
+      "word": "that",
+      "start": 423.5,
+      "end": 423.94
+    },
+    {
+      "word": "would",
+      "start": 423.94,
+      "end": 424.06
+    },
+    {
+      "word": "inspire",
+      "start": 424.06,
+      "end": 424.32
+    },
+    {
+      "word": "federal",
+      "start": 424.32,
+      "end": 424.8
+    },
+    {
+      "word": "forestry",
+      "start": 424.8,
+      "end": 425.4
+    },
+    {
+      "word": "nationwide.",
+      "start": 425.4,
+      "end": 425.78
+    },
+    {
+      "word": "Survivors",
+      "start": 426.82,
+      "end": 427.1
+    },
+    {
+      "word": "also",
+      "start": 427.1,
+      "end": 427.64
+    },
+    {
+      "word": "fought",
+      "start": 427.64,
+      "end": 428.04
+    },
+    {
+      "word": "a",
+      "start": 428.04,
+      "end": 428.16
+    },
+    {
+      "word": "landmark",
+      "start": 428.16,
+      "end": 428.46
+    },
+    {
+      "word": "legal",
+      "start": 428.46,
+      "end": 428.82
+    },
+    {
+      "word": "battle",
+      "start": 428.82,
+      "end": 429.24
+    },
+    {
+      "word": "against",
+      "start": 429.24,
+      "end": 429.58
+    },
+    {
+      "word": "the",
+      "start": 429.58,
+      "end": 429.74
+    },
+    {
+      "word": "federally",
+      "start": 429.74,
+      "end": 430.1
+    },
+    {
+      "word": "operated",
+      "start": 430.1,
+      "end": 430.74
+    },
+    {
+      "word": "wartime",
+      "start": 430.74,
+      "end": 430.98
+    },
+    {
+      "word": "railroad",
+      "start": 430.98,
+      "end": 431.56
+    },
+    {
+      "word": "administration,",
+      "start": 431.56,
+      "end": 432.08
+    },
+    {
+      "word": "winning",
+      "start": 432.94,
+      "end": 433.18
+    },
+    {
+      "word": "millions",
+      "start": 433.18,
+      "end": 433.58
+    },
+    {
+      "word": "in",
+      "start": 433.58,
+      "end": 433.84
+    },
+    {
+      "word": "historic",
+      "start": 433.84,
+      "end": 434.2
+    },
+    {
+      "word": "damage",
+      "start": 434.2,
+      "end": 434.54
+    },
+    {
+      "word": "claims",
+      "start": 434.54,
+      "end": 434.94
+    },
+    {
+      "word": "years",
+      "start": 434.94,
+      "end": 435.36
+    },
+    {
+      "word": "after",
+      "start": 435.36,
+      "end": 435.76
+    },
+    {
+      "word": "the",
+      "start": 435.76,
+      "end": 435.88
+    },
+    {
+      "word": "embers",
+      "start": 435.88,
+      "end": 436.22
+    },
+    {
+      "word": "cooled.",
+      "start": 436.22,
+      "end": 436.54
+    },
+    {
+      "word": "Today,",
+      "start": 437.28,
+      "end": 437.6
+    },
+    {
+      "word": "drive",
+      "start": 438.04,
+      "end": 438.4
+    },
+    {
+      "word": "North",
+      "start": 438.4,
+      "end": 438.68
+    },
+    {
+      "word": "along",
+      "start": 438.68,
+      "end": 439.08
+    },
+    {
+      "word": "Interstate",
+      "start": 439.08,
+      "end": 439.46
+    },
+    {
+      "word": "35",
+      "start": 439.46,
+      "end": 440.26
+    },
+    {
+      "word": "between",
+      "start": 440.26,
+      "end": 440.76
+    },
+    {
+      "word": "Hinkley,",
+      "start": 440.76,
+      "end": 441.26
+    },
+    {
+      "word": "Moose",
+      "start": 441.44,
+      "end": 441.56
+    },
+    {
+      "word": "Lake,",
+      "start": 441.56,
+      "end": 441.86
+    },
+    {
+      "word": "and",
+      "start": 442.04,
+      "end": 442.08
+    },
+    {
+      "word": "Cloquet,",
+      "start": 442.08,
+      "end": 442.56
+    },
+    {
+      "word": "and",
+      "start": 443.0,
+      "end": 443.18
+    },
+    {
+      "word": "you",
+      "start": 443.18,
+      "end": 443.28
+    },
+    {
+      "word": "travel",
+      "start": 443.28,
+      "end": 443.52
+    },
+    {
+      "word": "through",
+      "start": 443.52,
+      "end": 443.86
+    },
+    {
+      "word": "peaceful",
+      "start": 443.86,
+      "end": 444.1
+    },
+    {
+      "word": "green",
+      "start": 444.1,
+      "end": 444.48
+    },
+    {
+      "word": "birch",
+      "start": 444.48,
+      "end": 445.0
+    },
+    {
+      "word": "and",
+      "start": 445.0,
+      "end": 445.08
+    },
+    {
+      "word": "pine",
+      "start": 445.08,
+      "end": 445.3
+    },
+    {
+      "word": "forests,",
+      "start": 445.3,
+      "end": 445.76
+    },
+    {
+      "word": "where",
+      "start": 446.16,
+      "end": 446.24
+    },
+    {
+      "word": "few",
+      "start": 446.24,
+      "end": 446.46
+    },
+    {
+      "word": "travelers",
+      "start": 446.46,
+      "end": 446.84
+    },
+    {
+      "word": "ever",
+      "start": 446.84,
+      "end": 447.2
+    },
+    {
+      "word": "guess",
+      "start": 447.2,
+      "end": 447.48
+    },
+    {
+      "word": "what",
+      "start": 447.48,
+      "end": 447.76
+    },
+    {
+      "word": "happened",
+      "start": 447.76,
+      "end": 448.04
+    },
+    {
+      "word": "beneath",
+      "start": 448.04,
+      "end": 448.38
+    },
+    {
+      "word": "those",
+      "start": 448.38,
+      "end": 448.64
+    },
+    {
+      "word": "trees.",
+      "start": 448.64,
+      "end": 448.92
+    },
+    {
+      "word": "Yet",
+      "start": 449.64,
+      "end": 449.9
+    },
+    {
+      "word": "stop",
+      "start": 449.9,
+      "end": 450.2
+    },
+    {
+      "word": "at",
+      "start": 450.2,
+      "end": 450.42
+    },
+    {
+      "word": "the",
+      "start": 450.42,
+      "end": 450.52
+    },
+    {
+      "word": "old",
+      "start": 450.52,
+      "end": 450.72
+    },
+    {
+      "word": "Northern",
+      "start": 450.72,
+      "end": 451.14
+    },
+    {
+      "word": "Pacific",
+      "start": 451.14,
+      "end": 451.48
+    },
+    {
+      "word": "Depot",
+      "start": 451.48,
+      "end": 451.82
+    },
+    {
+      "word": "and",
+      "start": 451.82,
+      "end": 452.2
+    },
+    {
+      "word": "Hinkley,",
+      "start": 452.2,
+      "end": 452.6
+    },
+    {
+      "word": "now",
+      "start": 452.6,
+      "end": 453.2
+    },
+    {
+      "word": "the",
+      "start": 453.2,
+      "end": 453.46
+    },
+    {
+      "word": "Hinkley",
+      "start": 453.46,
+      "end": 453.8
+    },
+    {
+      "word": "Fire",
+      "start": 453.8,
+      "end": 454.02
+    },
+    {
+      "word": "Museum,",
+      "start": 454.02,
+      "end": 454.32
+    },
+    {
+      "word": "or",
+      "start": 454.88,
+      "end": 454.96
+    },
+    {
+      "word": "walk",
+      "start": 454.96,
+      "end": 455.16
+    },
+    {
+      "word": "the",
+      "start": 455.16,
+      "end": 455.4
+    },
+    {
+      "word": "quiet",
+      "start": 455.4,
+      "end": 455.74
+    },
+    {
+      "word": "Willard",
+      "start": 455.74,
+      "end": 456.14
+    },
+    {
+      "word": "Munger",
+      "start": 456.14,
+      "end": 456.46
+    },
+    {
+      "word": "Trail",
+      "start": 456.46,
+      "end": 456.74
+    },
+    {
+      "word": "built",
+      "start": 456.74,
+      "end": 457.04
+    },
+    {
+      "word": "along",
+      "start": 457.04,
+      "end": 457.42
+    },
+    {
+      "word": "the",
+      "start": 457.42,
+      "end": 457.58
+    },
+    {
+      "word": "very",
+      "start": 457.58,
+      "end": 457.8
+    },
+    {
+      "word": "railroad",
+      "start": 457.8,
+      "end": 458.18
+    },
+    {
+      "word": "grade",
+      "start": 458.18,
+      "end": 458.58
+    },
+    {
+      "word": "James",
+      "start": 458.58,
+      "end": 458.92
+    },
+    {
+      "word": "Root",
+      "start": 458.92,
+      "end": 459.26
+    },
+    {
+      "word": "backed",
+      "start": 459.26,
+      "end": 459.52
+    },
+    {
+      "word": "his",
+      "start": 459.52,
+      "end": 459.76
+    },
+    {
+      "word": "flaming",
+      "start": 459.76,
+      "end": 460.02
+    },
+    {
+      "word": "train",
+      "start": 460.02,
+      "end": 460.36
+    },
+    {
+      "word": "down,",
+      "start": 460.36,
+      "end": 460.72
+    },
+    {
+      "word": "or",
+      "start": 461.26,
+      "end": 461.46
+    },
+    {
+      "word": "visit",
+      "start": 461.46,
+      "end": 461.66
+    },
+    {
+      "word": "the",
+      "start": 461.66,
+      "end": 461.88
+    },
+    {
+      "word": "Sombre",
+      "start": 461.88,
+      "end": 462.32
+    },
+    {
+      "word": "granite",
+      "start": 462.32,
+      "end": 462.64
+    },
+    {
+      "word": "monument",
+      "start": 462.64,
+      "end": 463.0
+    },
+    {
+      "word": "at",
+      "start": 463.0,
+      "end": 463.34
+    },
+    {
+      "word": "Moose",
+      "start": 463.34,
+      "end": 463.52
+    },
+    {
+      "word": "Lake,",
+      "start": 463.52,
+      "end": 463.84
+    },
+    {
+      "word": "and",
+      "start": 464.24,
+      "end": 464.48
+    },
+    {
+      "word": "the",
+      "start": 464.48,
+      "end": 464.56
+    },
+    {
+      "word": "memory",
+      "start": 464.56,
+      "end": 464.84
+    },
+    {
+      "word": "of",
+      "start": 464.84,
+      "end": 465.04
+    },
+    {
+      "word": "those",
+      "start": 465.04,
+      "end": 465.22
+    },
+    {
+      "word": "two",
+      "start": 465.22,
+      "end": 465.48
+    },
+    {
+      "word": "terrifying",
+      "start": 465.48,
+      "end": 465.9
+    },
+    {
+      "word": "afternoons",
+      "start": 465.9,
+      "end": 466.78
+    },
+    {
+      "word": "comes",
+      "start": 466.78,
+      "end": 466.94
+    },
+    {
+      "word": "rushing",
+      "start": 466.94,
+      "end": 467.18
+    },
+    {
+      "word": "back.",
+      "start": 467.18,
+      "end": 467.62
+    },
+    {
+      "word": "Did",
+      "start": 468.2,
+      "end": 468.3
+    },
+    {
+      "word": "your",
+      "start": 468.3,
+      "end": 468.44
+    },
+    {
+      "word": "family",
+      "start": 468.44,
+      "end": 468.72
+    },
+    {
+      "word": "have",
+      "start": 468.72,
+      "end": 469.04
+    },
+    {
+      "word": "roots",
+      "start": 469.04,
+      "end": 469.24
+    },
+    {
+      "word": "in",
+      "start": 469.24,
+      "end": 469.5
+    },
+    {
+      "word": "Northern",
+      "start": 469.5,
+      "end": 469.74
+    },
+    {
+      "word": "Minnesota",
+      "start": 469.74,
+      "end": 470.26
+    },
+    {
+      "word": "during",
+      "start": 470.26,
+      "end": 470.7
+    },
+    {
+      "word": "1894",
+      "start": 470.7,
+      "end": 471.66
+    },
+    {
+      "word": "or",
+      "start": 471.66,
+      "end": 471.88
+    },
+    {
+      "word": "1918,",
+      "start": 471.88,
+      "end": 472.2
+    },
+    {
+      "word": "or",
+      "start": 472.56,
+      "end": 473.3
+    },
+    {
+      "word": "have",
+      "start": 473.3,
+      "end": 473.44
+    },
+    {
+      "word": "you",
+      "start": 473.44,
+      "end": 473.54
+    },
+    {
+      "word": "ever",
+      "start": 473.54,
+      "end": 473.76
+    },
+    {
+      "word": "visited",
+      "start": 473.76,
+      "end": 474.1
+    },
+    {
+      "word": "the",
+      "start": 474.1,
+      "end": 474.3
+    },
+    {
+      "word": "Hinkley",
+      "start": 474.3,
+      "end": 474.64
+    },
+    {
+      "word": "Fire",
+      "start": 474.64,
+      "end": 474.92
+    },
+    {
+      "word": "Museum?",
+      "start": 474.92,
+      "end": 475.16
+    },
+    {
+      "word": "Tell",
+      "start": 475.94,
+      "end": 476.28
+    },
+    {
+      "word": "us",
+      "start": 476.28,
+      "end": 476.44
+    },
+    {
+      "word": "which",
+      "start": 476.44,
+      "end": 476.64
+    },
+    {
+      "word": "state",
+      "start": 476.64,
+      "end": 476.9
+    },
+    {
+      "word": "you're",
+      "start": 476.9,
+      "end": 477.1
+    },
+    {
+      "word": "watching",
+      "start": 477.1,
+      "end": 477.44
+    },
+    {
+      "word": "from",
+      "start": 477.44,
+      "end": 477.72
+    },
+    {
+      "word": "down",
+      "start": 477.72,
+      "end": 477.88
+    },
+    {
+      "word": "in",
+      "start": 477.88,
+      "end": 478.06
+    },
+    {
+      "word": "the",
+      "start": 478.06,
+      "end": 478.14
+    },
+    {
+      "word": "comments,",
+      "start": 478.14,
+      "end": 478.38
+    },
+    {
+      "word": "and",
+      "start": 478.38,
+      "end": 479.18
+    },
+    {
+      "word": "subscribe",
+      "start": 479.18,
+      "end": 479.48
+    },
+    {
+      "word": "to",
+      "start": 479.48,
+      "end": 479.84
+    },
+    {
+      "word": "Heartland",
+      "start": 479.84,
+      "end": 480.22
+    },
+    {
+      "word": "Mapped",
+      "start": 480.22,
+      "end": 480.6
+    },
+    {
+      "word": "for",
+      "start": 480.6,
+      "end": 480.88
+    },
+    {
+      "word": "more",
+      "start": 480.88,
+      "end": 481.08
+    },
+    {
+      "word": "forgotten",
+      "start": 481.08,
+      "end": 481.48
+    },
+    {
+      "word": "chapters",
+      "start": 481.48,
+      "end": 481.88
+    },
+    {
+      "word": "of",
+      "start": 481.88,
+      "end": 482.26
+    },
+    {
+      "word": "the",
+      "start": 482.26,
+      "end": 482.36
+    },
+    {
+      "word": "American",
+      "start": 482.36,
+      "end": 482.66
+    },
+    {
+      "word": "Heartland.",
+      "start": 482.66,
+      "end": 483.22
+    }
+  ]
+}

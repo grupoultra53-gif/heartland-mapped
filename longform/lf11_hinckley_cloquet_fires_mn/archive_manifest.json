@@ -1,0 +1,131 @@
+{
+  "episode": "lf11_hinckley_cloquet_fires_mn",
+  "items": [
+    {
+      "id": "arc_01_hinckley_monument",
+      "caption": "Great Hinckley Fire memorial monument in Hinckley, Minnesota",
+      "category": "archive",
+      "commons_file": "File:Great Hinckley Fire monument for the September 1894 forest fire around Hinckley, Minnesota (cropped).png"
+    },
+    {
+      "id": "arc_02_hinckley_memorial_1920s",
+      "caption": "Hinckley Fire Memorial honoring the 1894 victims (circa 1920s)",
+      "category": "archive",
+      "commons_file": "File:Hinckley Fire Memorial, circa 1920s.jpg"
+    },
+    {
+      "id": "arc_03_usfs_minnesota_fire",
+      "caption": "U.S. Forest Service historical Minnesota wildfire archive photograph",
+      "category": "archive",
+      "commons_file": "File:Historical Forest Service Photos (19690815-FS-Minnesota-DAH-519548).png"
+    },
+    {
+      "id": "arc_04_banner_logging_mn",
+      "caption": "Massive northern Minnesota pine logging load (Library of Congress)",
+      "category": "archive",
+      "commons_file": "File:Banner load, Pine Island, Minn. Largest load of logs ever hauled on sleighs by horses - L.H. Halverson, photographer, Blackduck, Minn. LCCN90706237.jpg"
+    },
+    {
+      "id": "arc_05_loading_logs_rail",
+      "caption": "Loading northern Minnesota white pine onto logging railroad cars",
+      "category": "archive",
+      "commons_file": "File:Loading Logs Onto a Railroad Car for Shipment to the Sawmill - DPLA - b1325779af7bdc774b93e7c40f9b8655.jpg"
+    },
+    {
+      "id": "arc_06_logging_train_walker",
+      "caption": "Steam logging train running through dry northern Minnesota timberlands",
+      "category": "archive",
+      "commons_file": "File:Logging Train at Walker - DPLA - 1d1fc91d0f45f45f3e4e1933da569b33.jpg"
+    },
+    {
+      "id": "arc_07_logging_slash_nara",
+      "caption": "Cutover pine woods and timber slash piles in northern Minnesota (NARA)",
+      "category": "archive",
+      "commons_file": "File:Logging activities - NARA - 285749.jpg"
+    },
+    {
+      "id": "arc_08_decking_logs_1918",
+      "caption": "Minnesota logging operations during the bone-dry year of 1918",
+      "category": "archive",
+      "commons_file": "File:Decking logs on Virginia Rainy Lake Sale, 1918 (5187481853).jpg"
+    },
+    {
+      "id": "arc_09_cloquet_fire_map_1918",
+      "caption": "Official historical perimeter map of the October 12, 1918 Cloquet-Moose Lake Fire",
+      "category": "archive",
+      "commons_file": "File:1918 Cloquet fire map.webp"
+    },
+    {
+      "id": "arc_10_cloquet_damaged_dpla",
+      "caption": "Burned ruins after the October 1918 Minnesota firestorm (DPLA)",
+      "category": "archive",
+      "commons_file": "File:Damaged Properties - Minnesota - DPLA - f63fb2e68f4fc69025b7383ec64b717a.jpg"
+    },
+    {
+      "id": "arc_11_fires_autumn_marker",
+      "caption": "Historic marker commemorating the Fires of Autumn 1918 in Minnesota",
+      "category": "archive",
+      "commons_file": "File:Fires of Autumn 1918 side 1-Historic Marker.jpg"
+    },
+    {
+      "id": "arc_12_duluth_bluffs_1898",
+      "caption": "Panoramic view of Duluth and Lake Superior from the bluffs (c. 1898)",
+      "category": "archive",
+      "commons_file": "File:General view from bluffs, Duluth, Minn. c1898.jpg"
+    },
+    {
+      "id": "arc_13_duluth_aerial_1920",
+      "caption": "Duluth Aerial Bridge and harbor on Lake Superior (c. 1920)",
+      "category": "archive",
+      "commons_file": "File:Aerial transfer bridge (ferry), Duluth, Minnesota, ca.1920 (CHS-5034).jpg"
+    },
+    {
+      "id": "arc_14_mn_lookout_nara",
+      "caption": "Early Minnesota State Forest Service steel fire lookout tower (NARA)",
+      "category": "archive",
+      "commons_file": "File:Photograph of Minnesota State Forest Service Lookout Tower - NARA - 2127418.jpg"
+    },
+    {
+      "id": "arc_15_skibo_tower_1966",
+      "caption": "Northwoods fire lookout tower guarding regrown Minnesota forests",
+      "category": "archive",
+      "commons_file": "File:Skibo Lookout Tower, 1966 (5188110874).jpg"
+    },
+    {
+      "id": "today_01_hinckley_museum",
+      "caption": "Hinckley Fire Museum inside the historic rebuilt Northern Pacific Depot today",
+      "category": "today",
+      "commons_file": "File:Hinckley Fire Museum, Hinckley, Minnesota-01.jpg"
+    },
+    {
+      "id": "today_02_hinckley_exhibits",
+      "caption": "Railroad and 1894 firestorm exhibits inside the Hinckley Fire Museum",
+      "category": "today",
+      "commons_file": "File:Exhibits, Hinckley Fire Museum, Hinckley, Minnesota-03.jpg"
+    },
+    {
+      "id": "today_03_munger_trail_1",
+      "caption": "Willard Munger State Trail following James Root's historic 1894 railroad grade",
+      "category": "today",
+      "commons_file": "File:Over the Willard Munger State Trail.jpg"
+    },
+    {
+      "id": "today_04_munger_trail_2",
+      "caption": "Regrown birch and pine forests lining the Willard Munger Trail today",
+      "category": "today",
+      "commons_file": "File:Willard Munger State Trail, Thomson, MN.jpg"
+    },
+    {
+      "id": "today_05_duluth_today",
+      "caption": "Duluth harbor and Lake Superior shoreline today — spared in October 1918",
+      "category": "today",
+      "commons_file": "File:Duluth, MN - Aerial Lift Bridge and harbor, aerial, August 2024 (cropped).jpg"
+    },
+    {
+      "id": "today_06_cloquet_today",
+      "caption": "Rebuilt Cloquet, Minnesota along the St. Louis River today",
+      "category": "today",
+      "commons_file": "File:Cloquet, Minnesota (51967360473).jpg"
+    }
+  ]
+}

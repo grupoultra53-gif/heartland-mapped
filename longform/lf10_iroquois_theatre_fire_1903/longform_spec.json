@@ -1,0 +1,1340 @@
+{
+  "episode": "lf10_iroquois_theatre_fire_1903",
+  "title": "The 1903 Iroquois Theatre Fire: How 'Fireproof' Doors Killed 602 in 15 Minutes",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: How 'Fireproof' Doors Killed 602 in 15 Minutes"
+    },
+    {
+      "start": 79.48,
+      "title": "1. The Palace Advertised as 'Absolutely Fireproof'"
+    },
+    {
+      "start": 177.76,
+      "title": "2. 3:15 PM: The Stage Spark & Backdraft Fireball"
+    },
+    {
+      "start": 268.21,
+      "title": "3. Locked Gates, Inward Doors & Death Alley"
+    },
+    {
+      "start": 366.33,
+      "title": "4. No Prison Time — Yet the Invention That Saved Millions"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 38.84,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 79.63,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 177.91,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 214.12,
+      "type": "whoosh",
+      "gain": 0.52
+    },
+    {
+      "t": 268.36,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 302.56,
+      "type": "bell",
+      "gain": 0.46
+    },
+    {
+      "t": 366.48,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      33.19,
+      34.69
+    ],
+    [
+      262.46,
+      263.96
+    ],
+    [
+      360.58,
+      362.08
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_loop_map",
+      "type": "map",
+      "duration": 13.803,
+      "image": "maps/map_01_randolph_st_loop_1903.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.05,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "602 DEAD",
+          "label": "IROQUOIS THEATRE · CHICAGO · 15 MINUTES",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_crash_bar",
+      "type": "today",
+      "duration": 11.759,
+      "image": "today/today_03_crash_bar_doors.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.88,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Born From 15 Minutes of Terror in Chicago",
+          "subtitle": "Why every public exit door in America pushes outward today",
+          "start": 0.6,
+          "end": 11.26
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Scott Brody (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 11.46
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_exterior",
+      "type": "archive",
+      "duration": 12.781,
+      "image": "archive/arc_01_iroquois_exterior.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.39,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Absolutely Fireproof.\""
+          ],
+          "attribution": "Iroquois Theatre Billboard Slogan — December 1903",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 12.28
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_chart_map",
+      "type": "map",
+      "duration": 20.971,
+      "image": "maps/map_05_602_vs_chicago_fire_chart.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.02,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.0,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.02,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.0,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Deadliest Single-Building Fire in U.S. History",
+          "subtitle": "Twice the death toll of the 1871 Great Chicago Fire — in 15 minutes",
+          "start": 0.6,
+          "end": 20.47
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_bluebeard",
+      "type": "archive",
+      "duration": 20.165,
+      "image": "archive/arc_06_bluebeard_after.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.04,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.08,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.12,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How One Holiday Matinee Rewrote Fire Safety Codes Worldwide",
+          "start": 0.6,
+          "end": 19.66
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "NOV - DEC 1903",
+        "title": "ABSOLUTELY FIREPROOF",
+        "subtitle": "Chicago's Gilded Palace Built on Fatal Shortcuts"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_stage_cast",
+      "type": "archive",
+      "duration": 23.285,
+      "image": "archive/arc_03_stage_scene.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.82,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.64,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "December 30, 1903 · Holiday Matinee of Mr. Blue Beard",
+          "subtitle": "Nearly 2,000 mothers, teachers & children packed past legal capacity",
+          "start": 0.6,
+          "end": 22.79
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_eddie_foy_pair",
+      "type": "composite_pair",
+      "duration": 23.285,
+      "image": "archive/arc_09_eddie_foy_portrait.jpg",
+      "image_b": "archive/arc_10_eddie_foy_family.jpg",
+      "label_a": "Vaudeville Star Eddie Foy Sr.",
+      "label_b": "A Beloved Family Holiday Show",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.82,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.64,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Rushed Open Five Weeks Before Christmas",
+          "subtitle": "No fire alarm box, no stage sprinklers, and no water hoses",
+          "start": 0.6,
+          "end": 22.79
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_flaws_map",
+      "type": "map",
+      "duration": 26.08,
+      "image": "maps/map_02_fireproof_flaws_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.22,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.43,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.65,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.86,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Four Hidden Traps Built Into the 'Fireproof' Hall",
+          "subtitle": "Nailed roof vents · Draped hidden exits · Locked gates · Inward doors",
+          "start": 0.6,
+          "end": 25.58
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_cutaway_1903",
+      "type": "archive",
+      "duration": 23.286,
+      "image": "archive/arc_02_cutaway_diagram.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.82,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.64,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.46,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Inspectors Looked the Other Way",
+          "subtitle": "A fire captain privately warned it was a deathtrap before opening night",
+          "start": 0.6,
+          "end": 22.79
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "DEC 30, 1903 · 3:15 PM",
+        "title": "THE BACKDRAFT FIREBALL",
+        "subtitle": "A Single Stage Spark Turns the Hall Into a Furnace"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s12_ch2_french_press",
+      "type": "archive",
+      "duration": 21.805,
+      "image": "archive/arc_08_french_press_1904.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.45,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.9,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.35,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "3:15 PM · An Arc Light Brushed a Muslin Curtain",
+          "subtitle": "Eddie Foy ran to the footlights begging the crowd not to stampede",
+          "start": 0.6,
+          "end": 21.3
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_backdraft_map",
+      "type": "map",
+      "duration": 24.422,
+      "image": "maps/map_03_backdraft_fireball_diagram.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.88,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.77,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.65,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.54,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Jammed Curtain + Nailed Roof Vents + Open Rear Doors",
+          "subtitle": "Icy alley air blasted a superheated fireball straight into the balconies",
+          "start": 0.6,
+          "end": 23.92
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_scale_graphic",
+      "type": "graphic",
+      "duration": 20.061,
+      "graphic_type": "scale_compare",
+      "headline": "THE 1903 IROQUOIS THEATRE TRAGEDY",
+      "left": {
+        "title": "GREAT CHICAGO FIRE (1871)",
+        "value": "~300",
+        "subtitle": "Dead over 2 days · 3.3 sq miles burned"
+      },
+      "right": {
+        "title": "IROQUOIS THEATRE (1903)",
+        "value": "602",
+        "subtitle": "Dead in 15 minutes · 1 marble hall"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 6.69,
+          "zoom": 1.02
+        },
+        {
+          "t": 13.37,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_balcony_exit",
+      "type": "archive",
+      "duration": 21.806,
+      "image": "archive/arc_05_balcony_exit.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.45,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.9,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.35,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The 'Asbestos' Curtain Was Mostly Wood Pulp",
+          "subtitle": "It snagged halfway down on a light reflector and burned like paper",
+          "start": 0.6,
+          "end": 21.31
+        },
+        {
+          "type": "credit",
+          "text": "Photo: http://fire-truck.ru/encyclo (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 21.51
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE TRAPPED BALCONIES",
+        "title": "DEATH ALLEY",
+        "subtitle": "Inward-Swinging Doors & Unfinished Fire Escapes"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s17_ch3_measuring_exit",
+      "type": "archive",
+      "duration": 23.022,
+      "image": "archive/arc_04_measuring_exit.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.76,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.51,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.27,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Locked Iron Accordion Gates & Inward-Opening Doors",
+          "subtitle": "Once crowds pressed against inward wood, nobody could pull doors open",
+          "start": 0.6,
+          "end": 22.52
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_death_alley_map",
+      "type": "map",
+      "duration": 24.864,
+      "image": "maps/map_04_death_alley_escapes.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.97,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.95,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.92,
+          "zoom": 1.14,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.89,
+          "zoom": 1.0,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Death Alley: Unfinished Ladders & a Plank Bridge",
+          "subtitle": "Painters across the narrow alley shoved planks out to save a dozen lives",
+          "start": 0.6,
+          "end": 24.36
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_escapees_planks",
+      "type": "archive",
+      "duration": 23.943,
+      "image": "archive/arc_07_escapees_planks.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.79,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.58,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.37,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.15,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Contemporary Sketch: Crossing Over Death Alley",
+          "subtitle": "Shopkeepers dragged coats & mattresses into the icy street below",
+          "start": 0.6,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_harrison_grim_pair",
+      "type": "composite_pair",
+      "duration": 23.944,
+      "image": "archive/arc_11_mayor_harrison.jpg",
+      "image_b": "archive/arc_12_grim_teacher_1912.jpg",
+      "label_a": "Mayor Carter Harrison Jr.",
+      "label_b": "1912 Safety Lesson Cartoon",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.79,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.58,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.37,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.16,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "By 3:30 PM · 575 Dead Inside an Intact Marble Hall",
+          "subtitle": "27 more perished in hospitals — bringing the final toll to 602",
+          "start": 0.6,
+          "end": 23.44
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "1904 - TODAY",
+        "title": "THE PANIC BAR LEGACY",
+        "subtitle": "Outward Doors, Fire Codes & Randolph Street Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s22_ch4_montrose_memorial",
+      "type": "today",
+      "duration": 18.388,
+      "image": "today/today_05_montrose_memorial.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.6,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.19,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.79,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Not a Single Executive Served a Day in Prison",
+          "subtitle": "Yet public fury rewrote public-building fire laws overnight",
+          "start": 0.6,
+          "end": 17.89
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Nick Number (CC BY 4.0)",
+          "start": 0.4,
+          "end": 18.09
+        }
+      ]
+    },
+    {
+      "id": "s23_ch4_panic_bar_map",
+      "type": "map",
+      "duration": 21.586,
+      "image": "maps/map_06_panic_bar_blueprint.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.4,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.79,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.19,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1908: Carl Prinzler Invents the Panic Crash Bar",
+          "subtitle": "One lean of body weight pops outward exit doors open instantly",
+          "start": 0.6,
+          "end": 21.09
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_crash_bars_today",
+      "type": "today",
+      "duration": 19.187,
+      "image": "today/today_04_automatic_bar_doors.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.8,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.59,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.39,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Outward Doors · Glowing Exit Signs · Roof Smoke Vents",
+          "subtitle": "Adopted across America and Europe within months of Chicago's grief",
+          "start": 0.6,
+          "end": 18.69
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Scott Brody (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 18.89
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_death_alley_nederlander_pair",
+      "type": "composite_pair",
+      "duration": 20.786,
+      "image": "today/today_01_death_alley.jpg",
+      "image_b": "today/today_02_oriental_nederlander.jpg",
+      "label_a": "Death Alley (Couch Place) Today",
+      "label_b": "Nederlander Theatre on Same Lot",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.39,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.59,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · West Randolph Street, Chicago",
+          "subtitle": "The quiet brick alley behind the theater still carries its grim name",
+          "start": 0.6,
+          "end": 20.29
+        }
+      ]
+    },
+    {
+      "id": "s26_ch4_chicago_theatre_then_now",
+      "type": "then_now",
+      "duration": 19.987,
+      "image": "today/today_06_chicago_theatre_ext.jpg",
+      "image_b": "today/today_07_chicago_theatre_int.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 9.59,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.0,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.99,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.99,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Every Crash Bar Honors 602 Lives Lost in 1903",
+          "subtitle": "A hidden safety revolution you touch every single week",
+          "start": 0.6,
+          "end": 19.49
+        }
+      ]
+    },
+    {
+      "id": "s27_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Had you ever heard of Chicago's 1903 Iroquois Theatre Fire? Comment below!",
+      "left_label": "WATCH NEXT: 1915 SS EASTLAND (CHICAGO)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

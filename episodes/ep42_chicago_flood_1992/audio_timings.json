@@ -1,0 +1,1710 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.337,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "On a sunny morning in 1992, 250 million gallons of river water secretly flooded downtown Chicago\u2014without a single drop of rain.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.78,
+      "end_sec": 7.32,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "a",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "sunny",
+          "start": 0.16,
+          "end": 0.3
+        },
+        {
+          "text": "morning",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "text": "in",
+          "start": 0.62,
+          "end": 0.76
+        },
+        {
+          "text": "1992",
+          "start": 0.76,
+          "end": 1.22
+        },
+        {
+          "text": "250",
+          "start": 1.92,
+          "end": 2.32
+        },
+        {
+          "text": "million",
+          "start": 2.32,
+          "end": 2.84
+        },
+        {
+          "text": "gallons",
+          "start": 2.84,
+          "end": 3.2
+        },
+        {
+          "text": "of",
+          "start": 3.2,
+          "end": 3.38
+        },
+        {
+          "text": "river",
+          "start": 3.38,
+          "end": 3.48
+        },
+        {
+          "text": "water",
+          "start": 3.48,
+          "end": 3.78
+        },
+        {
+          "text": "secretly",
+          "start": 3.78,
+          "end": 4.08
+        },
+        {
+          "text": "flooded",
+          "start": 4.08,
+          "end": 4.42
+        },
+        {
+          "text": "downtown",
+          "start": 4.42,
+          "end": 4.76
+        },
+        {
+          "text": "Chicago",
+          "start": 4.76,
+          "end": 5.16
+        },
+        {
+          "text": "without",
+          "start": 5.51,
+          "end": 5.76
+        },
+        {
+          "text": "a",
+          "start": 5.76,
+          "end": 5.92
+        },
+        {
+          "text": "single",
+          "start": 5.92,
+          "end": 6.14
+        },
+        {
+          "text": "drop",
+          "start": 6.14,
+          "end": 6.44
+        },
+        {
+          "text": "of",
+          "start": 6.44,
+          "end": 6.58
+        },
+        {
+          "text": "rain",
+          "start": 6.58,
+          "end": 6.78
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Forty feet beneath Chicago's Loop lay sixty miles of forgotten 1900s freight tunnels once used by tiny electric coal trains.",
+      "start_sec": 7.32,
+      "speech_end_sec": 13.08,
+      "end_sec": 13.48,
+      "words": [
+        {
+          "text": "Forty",
+          "start": 7.38,
+          "end": 7.62
+        },
+        {
+          "text": "feet",
+          "start": 7.62,
+          "end": 7.86
+        },
+        {
+          "text": "beneath",
+          "start": 7.86,
+          "end": 8.08
+        },
+        {
+          "text": "Chicago's",
+          "start": 8.08,
+          "end": 8.6
+        },
+        {
+          "text": "Loop",
+          "start": 8.6,
+          "end": 8.76
+        },
+        {
+          "text": "lay",
+          "start": 9.02,
+          "end": 9.2
+        },
+        {
+          "text": "sixty",
+          "start": 9.2,
+          "end": 9.48
+        },
+        {
+          "text": "miles",
+          "start": 9.48,
+          "end": 9.74
+        },
+        {
+          "text": "of",
+          "start": 9.74,
+          "end": 9.94
+        },
+        {
+          "text": "forgotten",
+          "start": 9.94,
+          "end": 10.18
+        },
+        {
+          "text": "1900s",
+          "start": 10.18,
+          "end": 10.94
+        },
+        {
+          "text": "freight",
+          "start": 10.94,
+          "end": 11.08
+        },
+        {
+          "text": "tunnels",
+          "start": 11.08,
+          "end": 11.3
+        },
+        {
+          "text": "once",
+          "start": 11.3,
+          "end": 11.56
+        },
+        {
+          "text": "used",
+          "start": 11.56,
+          "end": 11.8
+        },
+        {
+          "text": "by",
+          "start": 11.8,
+          "end": 12.0
+        },
+        {
+          "text": "tiny",
+          "start": 12.0,
+          "end": 12.22
+        },
+        {
+          "text": "electric",
+          "start": 12.22,
+          "end": 12.5
+        },
+        {
+          "text": "coal",
+          "start": 12.5,
+          "end": 12.76
+        },
+        {
+          "text": "trains",
+          "start": 12.76,
+          "end": 13.08
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Months earlier, construction workers replacing pilings at the Kinzie Street Bridge accidentally cracked one tunnel ceiling right beneath the Chicago River.",
+      "start_sec": 13.48,
+      "speech_end_sec": 19.4,
+      "end_sec": 19.84,
+      "words": [
+        {
+          "text": "Months",
+          "start": 13.54,
+          "end": 13.68
+        },
+        {
+          "text": "earlier",
+          "start": 13.68,
+          "end": 14.0
+        },
+        {
+          "text": "construction",
+          "start": 14.32,
+          "end": 14.48
+        },
+        {
+          "text": "workers",
+          "start": 14.48,
+          "end": 14.94
+        },
+        {
+          "text": "replacing",
+          "start": 14.94,
+          "end": 15.42
+        },
+        {
+          "text": "pilings",
+          "start": 15.42,
+          "end": 15.84
+        },
+        {
+          "text": "at",
+          "start": 15.84,
+          "end": 15.94
+        },
+        {
+          "text": "the",
+          "start": 15.94,
+          "end": 16.02
+        },
+        {
+          "text": "Kinzie",
+          "start": 16.02,
+          "end": 16.28
+        },
+        {
+          "text": "Street",
+          "start": 16.28,
+          "end": 16.46
+        },
+        {
+          "text": "Bridge",
+          "start": 16.46,
+          "end": 16.7
+        },
+        {
+          "text": "accidentally",
+          "start": 16.7,
+          "end": 17.16
+        },
+        {
+          "text": "cracked",
+          "start": 17.16,
+          "end": 17.46
+        },
+        {
+          "text": "one",
+          "start": 17.46,
+          "end": 17.76
+        },
+        {
+          "text": "tunnel",
+          "start": 17.76,
+          "end": 18.0
+        },
+        {
+          "text": "ceiling",
+          "start": 18.0,
+          "end": 18.2
+        },
+        {
+          "text": "right",
+          "start": 18.2,
+          "end": 18.5
+        },
+        {
+          "text": "beneath",
+          "start": 18.5,
+          "end": 18.74
+        },
+        {
+          "text": "the",
+          "start": 18.74,
+          "end": 18.9
+        },
+        {
+          "text": "Chicago",
+          "start": 18.9,
+          "end": 19.12
+        },
+        {
+          "text": "River",
+          "start": 19.12,
+          "end": 19.4
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "A telecom worker filmed the widening mud leak and warned City Hall\u2014yet bureaucratic delays stalled repairs until April 13, 1992.",
+      "start_sec": 19.84,
+      "speech_end_sec": 26.03,
+      "end_sec": 26.64,
+      "words": [
+        {
+          "text": "A",
+          "start": 19.9,
+          "end": 20.06
+        },
+        {
+          "text": "telecom",
+          "start": 20.06,
+          "end": 20.24
+        },
+        {
+          "text": "worker",
+          "start": 20.24,
+          "end": 20.56
+        },
+        {
+          "text": "filmed",
+          "start": 20.56,
+          "end": 20.86
+        },
+        {
+          "text": "the",
+          "start": 20.86,
+          "end": 21.06
+        },
+        {
+          "text": "widening",
+          "start": 21.06,
+          "end": 21.28
+        },
+        {
+          "text": "mud",
+          "start": 21.28,
+          "end": 21.56
+        },
+        {
+          "text": "leak",
+          "start": 21.56,
+          "end": 21.74
+        },
+        {
+          "text": "and",
+          "start": 21.74,
+          "end": 21.94
+        },
+        {
+          "text": "warned",
+          "start": 21.94,
+          "end": 22.12
+        },
+        {
+          "text": "City",
+          "start": 22.12,
+          "end": 22.36
+        },
+        {
+          "text": "Hall",
+          "start": 22.36,
+          "end": 22.6
+        },
+        {
+          "text": "yet",
+          "start": 22.98,
+          "end": 23.16
+        },
+        {
+          "text": "bureaucratic",
+          "start": 23.16,
+          "end": 23.38
+        },
+        {
+          "text": "delays",
+          "start": 23.38,
+          "end": 23.82
+        },
+        {
+          "text": "stalled",
+          "start": 23.82,
+          "end": 24.14
+        },
+        {
+          "text": "repairs",
+          "start": 24.14,
+          "end": 24.48
+        },
+        {
+          "text": "until",
+          "start": 24.48,
+          "end": 24.8
+        },
+        {
+          "text": "April",
+          "start": 24.8,
+          "end": 25.0
+        },
+        {
+          "text": "13",
+          "start": 25.0,
+          "end": 25.58
+        },
+        {
+          "text": "1992",
+          "start": 26.0,
+          "end": 26.03
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Suddenly, the tunnel roof blew out, opening a massive whirlpool in the river that poured water straight into skyscraper basements across downtown.",
+      "start_sec": 26.64,
+      "speech_end_sec": 32.66,
+      "end_sec": 33.28,
+      "words": [
+        {
+          "text": "Suddenly",
+          "start": 26.7,
+          "end": 27.0
+        },
+        {
+          "text": "the",
+          "start": 27.32,
+          "end": 27.44
+        },
+        {
+          "text": "tunnel",
+          "start": 27.44,
+          "end": 27.64
+        },
+        {
+          "text": "roof",
+          "start": 27.64,
+          "end": 27.82
+        },
+        {
+          "text": "blew",
+          "start": 27.82,
+          "end": 28.0
+        },
+        {
+          "text": "out",
+          "start": 28.0,
+          "end": 28.28
+        },
+        {
+          "text": "opening",
+          "start": 28.28,
+          "end": 28.84
+        },
+        {
+          "text": "a",
+          "start": 28.84,
+          "end": 28.98
+        },
+        {
+          "text": "massive",
+          "start": 28.98,
+          "end": 29.22
+        },
+        {
+          "text": "whirlpool",
+          "start": 29.22,
+          "end": 29.64
+        },
+        {
+          "text": "in",
+          "start": 29.64,
+          "end": 29.8
+        },
+        {
+          "text": "the",
+          "start": 29.8,
+          "end": 29.86
+        },
+        {
+          "text": "river",
+          "start": 29.86,
+          "end": 30.02
+        },
+        {
+          "text": "that",
+          "start": 30.02,
+          "end": 30.24
+        },
+        {
+          "text": "poured",
+          "start": 30.24,
+          "end": 30.4
+        },
+        {
+          "text": "water",
+          "start": 30.4,
+          "end": 30.62
+        },
+        {
+          "text": "straight",
+          "start": 30.62,
+          "end": 30.98
+        },
+        {
+          "text": "into",
+          "start": 30.98,
+          "end": 31.14
+        },
+        {
+          "text": "skyscraper",
+          "start": 31.14,
+          "end": 31.68
+        },
+        {
+          "text": "basements",
+          "start": 31.68,
+          "end": 32.02
+        },
+        {
+          "text": "across",
+          "start": 32.02,
+          "end": 32.24
+        },
+        {
+          "text": "downtown",
+          "start": 32.24,
+          "end": 32.66
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Fish swam beneath the Merchandise Mart, power failed, the Board of Trade shut down, and losses soared toward two billion dollars.",
+      "start_sec": 33.28,
+      "speech_end_sec": 39.46,
+      "end_sec": 39.46,
+      "words": [
+        {
+          "text": "Fish",
+          "start": 33.34,
+          "end": 33.48
+        },
+        {
+          "text": "swam",
+          "start": 33.48,
+          "end": 33.78
+        },
+        {
+          "text": "beneath",
+          "start": 33.78,
+          "end": 34.0
+        },
+        {
+          "text": "the",
+          "start": 34.0,
+          "end": 34.12
+        },
+        {
+          "text": "Merchandise",
+          "start": 34.12,
+          "end": 34.32
+        },
+        {
+          "text": "Mart",
+          "start": 34.32,
+          "end": 34.74
+        },
+        {
+          "text": "power",
+          "start": 35.1,
+          "end": 35.22
+        },
+        {
+          "text": "failed",
+          "start": 35.22,
+          "end": 35.52
+        },
+        {
+          "text": "the",
+          "start": 35.9,
+          "end": 35.98
+        },
+        {
+          "text": "Board",
+          "start": 35.98,
+          "end": 36.16
+        },
+        {
+          "text": "of",
+          "start": 36.16,
+          "end": 36.26
+        },
+        {
+          "text": "Trade",
+          "start": 36.26,
+          "end": 36.42
+        },
+        {
+          "text": "shut",
+          "start": 36.42,
+          "end": 36.64
+        },
+        {
+          "text": "down",
+          "start": 36.64,
+          "end": 36.86
+        },
+        {
+          "text": "and",
+          "start": 37.2,
+          "end": 37.36
+        },
+        {
+          "text": "losses",
+          "start": 37.36,
+          "end": 37.62
+        },
+        {
+          "text": "soared",
+          "start": 37.62,
+          "end": 37.88
+        },
+        {
+          "text": "toward",
+          "start": 37.88,
+          "end": 38.14
+        },
+        {
+          "text": "two",
+          "start": 38.14,
+          "end": 38.38
+        },
+        {
+          "text": "billion",
+          "start": 38.38,
+          "end": 38.54
+        },
+        {
+          "text": "dollars",
+          "start": 38.54,
+          "end": 39.46
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "In desperation, crews dumped rocks, debris, and famously old mattresses into the swirling vortex before sealing the breach with fast-setting concrete.",
+      "start_sec": 39.46,
+      "speech_end_sec": 45.84,
+      "end_sec": 46.48,
+      "words": [
+        {
+          "text": "In",
+          "start": 39.46,
+          "end": 39.54
+        },
+        {
+          "text": "desperation",
+          "start": 39.54,
+          "end": 39.86
+        },
+        {
+          "text": "crews",
+          "start": 40.26,
+          "end": 40.38
+        },
+        {
+          "text": "dumped",
+          "start": 40.38,
+          "end": 40.66
+        },
+        {
+          "text": "rocks",
+          "start": 40.66,
+          "end": 40.88
+        },
+        {
+          "text": "debris",
+          "start": 41.2,
+          "end": 41.4
+        },
+        {
+          "text": "and",
+          "start": 41.84,
+          "end": 41.9
+        },
+        {
+          "text": "famously",
+          "start": 41.9,
+          "end": 42.2
+        },
+        {
+          "text": "old",
+          "start": 42.2,
+          "end": 42.5
+        },
+        {
+          "text": "mattresses",
+          "start": 42.5,
+          "end": 42.9
+        },
+        {
+          "text": "into",
+          "start": 42.9,
+          "end": 43.1
+        },
+        {
+          "text": "the",
+          "start": 43.1,
+          "end": 43.26
+        },
+        {
+          "text": "swirling",
+          "start": 43.26,
+          "end": 43.48
+        },
+        {
+          "text": "vortex",
+          "start": 43.48,
+          "end": 43.82
+        },
+        {
+          "text": "before",
+          "start": 43.82,
+          "end": 44.16
+        },
+        {
+          "text": "sealing",
+          "start": 44.16,
+          "end": 44.46
+        },
+        {
+          "text": "the",
+          "start": 44.46,
+          "end": 44.64
+        },
+        {
+          "text": "breach",
+          "start": 44.64,
+          "end": 44.8
+        },
+        {
+          "text": "with",
+          "start": 44.8,
+          "end": 45.0
+        },
+        {
+          "text": "fast-setting",
+          "start": 45.0,
+          "end": 45.52
+        },
+        {
+          "text": "concrete",
+          "start": 45.52,
+          "end": 45.84
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment TUNNEL if you remember the Great Chicago Flood of 1992\u2014and now you know...",
+      "start_sec": 46.48,
+      "speech_end_sec": 50.1,
+      "end_sec": 50.337,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.54,
+          "end": 46.64
+        },
+        {
+          "text": "TUNNEL",
+          "start": 46.64,
+          "end": 46.98
+        },
+        {
+          "text": "if",
+          "start": 46.98,
+          "end": 47.2
+        },
+        {
+          "text": "you",
+          "start": 47.2,
+          "end": 47.28
+        },
+        {
+          "text": "remember",
+          "start": 47.28,
+          "end": 47.46
+        },
+        {
+          "text": "the",
+          "start": 47.46,
+          "end": 47.64
+        },
+        {
+          "text": "Great",
+          "start": 47.64,
+          "end": 47.82
+        },
+        {
+          "text": "Chicago",
+          "start": 47.82,
+          "end": 48.12
+        },
+        {
+          "text": "Flood",
+          "start": 48.12,
+          "end": 48.38
+        },
+        {
+          "text": "of",
+          "start": 48.38,
+          "end": 48.54
+        },
+        {
+          "text": "1992",
+          "start": 48.54,
+          "end": 48.98
+        },
+        {
+          "text": "and",
+          "start": 49.52,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "text": "you",
+          "start": 49.82,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.1
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "a",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "text": "sunny",
+      "start": 0.16,
+      "end": 0.3
+    },
+    {
+      "text": "morning",
+      "start": 0.3,
+      "end": 0.62
+    },
+    {
+      "text": "in",
+      "start": 0.62,
+      "end": 0.76
+    },
+    {
+      "text": "1992",
+      "start": 0.76,
+      "end": 1.22
+    },
+    {
+      "text": "250",
+      "start": 1.92,
+      "end": 2.32
+    },
+    {
+      "text": "million",
+      "start": 2.32,
+      "end": 2.84
+    },
+    {
+      "text": "gallons",
+      "start": 2.84,
+      "end": 3.2
+    },
+    {
+      "text": "of",
+      "start": 3.2,
+      "end": 3.38
+    },
+    {
+      "text": "river",
+      "start": 3.38,
+      "end": 3.48
+    },
+    {
+      "text": "water",
+      "start": 3.48,
+      "end": 3.78
+    },
+    {
+      "text": "secretly",
+      "start": 3.78,
+      "end": 4.08
+    },
+    {
+      "text": "flooded",
+      "start": 4.08,
+      "end": 4.42
+    },
+    {
+      "text": "downtown",
+      "start": 4.42,
+      "end": 4.76
+    },
+    {
+      "text": "Chicago",
+      "start": 4.76,
+      "end": 5.16
+    },
+    {
+      "text": "without",
+      "start": 5.51,
+      "end": 5.76
+    },
+    {
+      "text": "a",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "text": "single",
+      "start": 5.92,
+      "end": 6.14
+    },
+    {
+      "text": "drop",
+      "start": 6.14,
+      "end": 6.44
+    },
+    {
+      "text": "of",
+      "start": 6.44,
+      "end": 6.58
+    },
+    {
+      "text": "rain",
+      "start": 6.58,
+      "end": 6.78
+    },
+    {
+      "text": "Forty",
+      "start": 7.38,
+      "end": 7.62
+    },
+    {
+      "text": "feet",
+      "start": 7.62,
+      "end": 7.86
+    },
+    {
+      "text": "beneath",
+      "start": 7.86,
+      "end": 8.08
+    },
+    {
+      "text": "Chicago's",
+      "start": 8.08,
+      "end": 8.6
+    },
+    {
+      "text": "Loop",
+      "start": 8.6,
+      "end": 8.76
+    },
+    {
+      "text": "lay",
+      "start": 9.02,
+      "end": 9.2
+    },
+    {
+      "text": "sixty",
+      "start": 9.2,
+      "end": 9.48
+    },
+    {
+      "text": "miles",
+      "start": 9.48,
+      "end": 9.74
+    },
+    {
+      "text": "of",
+      "start": 9.74,
+      "end": 9.94
+    },
+    {
+      "text": "forgotten",
+      "start": 9.94,
+      "end": 10.18
+    },
+    {
+      "text": "1900s",
+      "start": 10.18,
+      "end": 10.94
+    },
+    {
+      "text": "freight",
+      "start": 10.94,
+      "end": 11.08
+    },
+    {
+      "text": "tunnels",
+      "start": 11.08,
+      "end": 11.3
+    },
+    {
+      "text": "once",
+      "start": 11.3,
+      "end": 11.56
+    },
+    {
+      "text": "used",
+      "start": 11.56,
+      "end": 11.8
+    },
+    {
+      "text": "by",
+      "start": 11.8,
+      "end": 12.0
+    },
+    {
+      "text": "tiny",
+      "start": 12.0,
+      "end": 12.22
+    },
+    {
+      "text": "electric",
+      "start": 12.22,
+      "end": 12.5
+    },
+    {
+      "text": "coal",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "text": "trains",
+      "start": 12.76,
+      "end": 13.08
+    },
+    {
+      "text": "Months",
+      "start": 13.54,
+      "end": 13.68
+    },
+    {
+      "text": "earlier",
+      "start": 13.68,
+      "end": 14.0
+    },
+    {
+      "text": "construction",
+      "start": 14.32,
+      "end": 14.48
+    },
+    {
+      "text": "workers",
+      "start": 14.48,
+      "end": 14.94
+    },
+    {
+      "text": "replacing",
+      "start": 14.94,
+      "end": 15.42
+    },
+    {
+      "text": "pilings",
+      "start": 15.42,
+      "end": 15.84
+    },
+    {
+      "text": "at",
+      "start": 15.84,
+      "end": 15.94
+    },
+    {
+      "text": "the",
+      "start": 15.94,
+      "end": 16.02
+    },
+    {
+      "text": "Kinzie",
+      "start": 16.02,
+      "end": 16.28
+    },
+    {
+      "text": "Street",
+      "start": 16.28,
+      "end": 16.46
+    },
+    {
+      "text": "Bridge",
+      "start": 16.46,
+      "end": 16.7
+    },
+    {
+      "text": "accidentally",
+      "start": 16.7,
+      "end": 17.16
+    },
+    {
+      "text": "cracked",
+      "start": 17.16,
+      "end": 17.46
+    },
+    {
+      "text": "one",
+      "start": 17.46,
+      "end": 17.76
+    },
+    {
+      "text": "tunnel",
+      "start": 17.76,
+      "end": 18.0
+    },
+    {
+      "text": "ceiling",
+      "start": 18.0,
+      "end": 18.2
+    },
+    {
+      "text": "right",
+      "start": 18.2,
+      "end": 18.5
+    },
+    {
+      "text": "beneath",
+      "start": 18.5,
+      "end": 18.74
+    },
+    {
+      "text": "the",
+      "start": 18.74,
+      "end": 18.9
+    },
+    {
+      "text": "Chicago",
+      "start": 18.9,
+      "end": 19.12
+    },
+    {
+      "text": "River",
+      "start": 19.12,
+      "end": 19.4
+    },
+    {
+      "text": "A",
+      "start": 19.9,
+      "end": 20.06
+    },
+    {
+      "text": "telecom",
+      "start": 20.06,
+      "end": 20.24
+    },
+    {
+      "text": "worker",
+      "start": 20.24,
+      "end": 20.56
+    },
+    {
+      "text": "filmed",
+      "start": 20.56,
+      "end": 20.86
+    },
+    {
+      "text": "the",
+      "start": 20.86,
+      "end": 21.06
+    },
+    {
+      "text": "widening",
+      "start": 21.06,
+      "end": 21.28
+    },
+    {
+      "text": "mud",
+      "start": 21.28,
+      "end": 21.56
+    },
+    {
+      "text": "leak",
+      "start": 21.56,
+      "end": 21.74
+    },
+    {
+      "text": "and",
+      "start": 21.74,
+      "end": 21.94
+    },
+    {
+      "text": "warned",
+      "start": 21.94,
+      "end": 22.12
+    },
+    {
+      "text": "City",
+      "start": 22.12,
+      "end": 22.36
+    },
+    {
+      "text": "Hall",
+      "start": 22.36,
+      "end": 22.6
+    },
+    {
+      "text": "yet",
+      "start": 22.98,
+      "end": 23.16
+    },
+    {
+      "text": "bureaucratic",
+      "start": 23.16,
+      "end": 23.38
+    },
+    {
+      "text": "delays",
+      "start": 23.38,
+      "end": 23.82
+    },
+    {
+      "text": "stalled",
+      "start": 23.82,
+      "end": 24.14
+    },
+    {
+      "text": "repairs",
+      "start": 24.14,
+      "end": 24.48
+    },
+    {
+      "text": "until",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "text": "April",
+      "start": 24.8,
+      "end": 25.0
+    },
+    {
+      "text": "13",
+      "start": 25.0,
+      "end": 25.58
+    },
+    {
+      "text": "1992",
+      "start": 26.0,
+      "end": 26.03
+    },
+    {
+      "text": "Suddenly",
+      "start": 26.7,
+      "end": 27.0
+    },
+    {
+      "text": "the",
+      "start": 27.32,
+      "end": 27.44
+    },
+    {
+      "text": "tunnel",
+      "start": 27.44,
+      "end": 27.64
+    },
+    {
+      "text": "roof",
+      "start": 27.64,
+      "end": 27.82
+    },
+    {
+      "text": "blew",
+      "start": 27.82,
+      "end": 28.0
+    },
+    {
+      "text": "out",
+      "start": 28.0,
+      "end": 28.28
+    },
+    {
+      "text": "opening",
+      "start": 28.28,
+      "end": 28.84
+    },
+    {
+      "text": "a",
+      "start": 28.84,
+      "end": 28.98
+    },
+    {
+      "text": "massive",
+      "start": 28.98,
+      "end": 29.22
+    },
+    {
+      "text": "whirlpool",
+      "start": 29.22,
+      "end": 29.64
+    },
+    {
+      "text": "in",
+      "start": 29.64,
+      "end": 29.8
+    },
+    {
+      "text": "the",
+      "start": 29.8,
+      "end": 29.86
+    },
+    {
+      "text": "river",
+      "start": 29.86,
+      "end": 30.02
+    },
+    {
+      "text": "that",
+      "start": 30.02,
+      "end": 30.24
+    },
+    {
+      "text": "poured",
+      "start": 30.24,
+      "end": 30.4
+    },
+    {
+      "text": "water",
+      "start": 30.4,
+      "end": 30.62
+    },
+    {
+      "text": "straight",
+      "start": 30.62,
+      "end": 30.98
+    },
+    {
+      "text": "into",
+      "start": 30.98,
+      "end": 31.14
+    },
+    {
+      "text": "skyscraper",
+      "start": 31.14,
+      "end": 31.68
+    },
+    {
+      "text": "basements",
+      "start": 31.68,
+      "end": 32.02
+    },
+    {
+      "text": "across",
+      "start": 32.02,
+      "end": 32.24
+    },
+    {
+      "text": "downtown",
+      "start": 32.24,
+      "end": 32.66
+    },
+    {
+      "text": "Fish",
+      "start": 33.34,
+      "end": 33.48
+    },
+    {
+      "text": "swam",
+      "start": 33.48,
+      "end": 33.78
+    },
+    {
+      "text": "beneath",
+      "start": 33.78,
+      "end": 34.0
+    },
+    {
+      "text": "the",
+      "start": 34.0,
+      "end": 34.12
+    },
+    {
+      "text": "Merchandise",
+      "start": 34.12,
+      "end": 34.32
+    },
+    {
+      "text": "Mart",
+      "start": 34.32,
+      "end": 34.74
+    },
+    {
+      "text": "power",
+      "start": 35.1,
+      "end": 35.22
+    },
+    {
+      "text": "failed",
+      "start": 35.22,
+      "end": 35.52
+    },
+    {
+      "text": "the",
+      "start": 35.9,
+      "end": 35.98
+    },
+    {
+      "text": "Board",
+      "start": 35.98,
+      "end": 36.16
+    },
+    {
+      "text": "of",
+      "start": 36.16,
+      "end": 36.26
+    },
+    {
+      "text": "Trade",
+      "start": 36.26,
+      "end": 36.42
+    },
+    {
+      "text": "shut",
+      "start": 36.42,
+      "end": 36.64
+    },
+    {
+      "text": "down",
+      "start": 36.64,
+      "end": 36.86
+    },
+    {
+      "text": "and",
+      "start": 37.2,
+      "end": 37.36
+    },
+    {
+      "text": "losses",
+      "start": 37.36,
+      "end": 37.62
+    },
+    {
+      "text": "soared",
+      "start": 37.62,
+      "end": 37.88
+    },
+    {
+      "text": "toward",
+      "start": 37.88,
+      "end": 38.14
+    },
+    {
+      "text": "two",
+      "start": 38.14,
+      "end": 38.38
+    },
+    {
+      "text": "billion",
+      "start": 38.38,
+      "end": 38.54
+    },
+    {
+      "text": "dollars",
+      "start": 38.54,
+      "end": 39.46
+    },
+    {
+      "text": "In",
+      "start": 39.46,
+      "end": 39.54
+    },
+    {
+      "text": "desperation",
+      "start": 39.54,
+      "end": 39.86
+    },
+    {
+      "text": "crews",
+      "start": 40.26,
+      "end": 40.38
+    },
+    {
+      "text": "dumped",
+      "start": 40.38,
+      "end": 40.66
+    },
+    {
+      "text": "rocks",
+      "start": 40.66,
+      "end": 40.88
+    },
+    {
+      "text": "debris",
+      "start": 41.2,
+      "end": 41.4
+    },
+    {
+      "text": "and",
+      "start": 41.84,
+      "end": 41.9
+    },
+    {
+      "text": "famously",
+      "start": 41.9,
+      "end": 42.2
+    },
+    {
+      "text": "old",
+      "start": 42.2,
+      "end": 42.5
+    },
+    {
+      "text": "mattresses",
+      "start": 42.5,
+      "end": 42.9
+    },
+    {
+      "text": "into",
+      "start": 42.9,
+      "end": 43.1
+    },
+    {
+      "text": "the",
+      "start": 43.1,
+      "end": 43.26
+    },
+    {
+      "text": "swirling",
+      "start": 43.26,
+      "end": 43.48
+    },
+    {
+      "text": "vortex",
+      "start": 43.48,
+      "end": 43.82
+    },
+    {
+      "text": "before",
+      "start": 43.82,
+      "end": 44.16
+    },
+    {
+      "text": "sealing",
+      "start": 44.16,
+      "end": 44.46
+    },
+    {
+      "text": "the",
+      "start": 44.46,
+      "end": 44.64
+    },
+    {
+      "text": "breach",
+      "start": 44.64,
+      "end": 44.8
+    },
+    {
+      "text": "with",
+      "start": 44.8,
+      "end": 45.0
+    },
+    {
+      "text": "fast-setting",
+      "start": 45.0,
+      "end": 45.52
+    },
+    {
+      "text": "concrete",
+      "start": 45.52,
+      "end": 45.84
+    },
+    {
+      "text": "Comment",
+      "start": 46.54,
+      "end": 46.64
+    },
+    {
+      "text": "TUNNEL",
+      "start": 46.64,
+      "end": 46.98
+    },
+    {
+      "text": "if",
+      "start": 46.98,
+      "end": 47.2
+    },
+    {
+      "text": "you",
+      "start": 47.2,
+      "end": 47.28
+    },
+    {
+      "text": "remember",
+      "start": 47.28,
+      "end": 47.46
+    },
+    {
+      "text": "the",
+      "start": 47.46,
+      "end": 47.64
+    },
+    {
+      "text": "Great",
+      "start": 47.64,
+      "end": 47.82
+    },
+    {
+      "text": "Chicago",
+      "start": 47.82,
+      "end": 48.12
+    },
+    {
+      "text": "Flood",
+      "start": 48.12,
+      "end": 48.38
+    },
+    {
+      "text": "of",
+      "start": 48.38,
+      "end": 48.54
+    },
+    {
+      "text": "1992",
+      "start": 48.54,
+      "end": 48.98
+    },
+    {
+      "text": "and",
+      "start": 49.52,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.82
+    },
+    {
+      "text": "you",
+      "start": 49.82,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.1
+    }
+  ]
+}

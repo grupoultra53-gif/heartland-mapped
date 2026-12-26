@@ -1,0 +1,1750 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.34,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "For 58 straight years, the deadliest single tornado in modern America didn't hit Kansas or Oklahoma\u2014it hit Flint, Michigan.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.76,
+      "end_sec": 6.48,
+      "words": [
+        {
+          "text": "For",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "58",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "straight",
+          "start": 0.44,
+          "end": 0.78
+        },
+        {
+          "text": "years",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "text": "the",
+          "start": 1.5,
+          "end": 1.54
+        },
+        {
+          "text": "deadliest",
+          "start": 1.54,
+          "end": 1.78
+        },
+        {
+          "text": "single",
+          "start": 1.78,
+          "end": 2.16
+        },
+        {
+          "text": "tornado",
+          "start": 2.16,
+          "end": 2.42
+        },
+        {
+          "text": "in",
+          "start": 2.42,
+          "end": 2.74
+        },
+        {
+          "text": "modern",
+          "start": 2.74,
+          "end": 2.9
+        },
+        {
+          "text": "America",
+          "start": 2.9,
+          "end": 3.28
+        },
+        {
+          "text": "didn't",
+          "start": 3.28,
+          "end": 3.6
+        },
+        {
+          "text": "hit",
+          "start": 3.6,
+          "end": 3.72
+        },
+        {
+          "text": "Kansas",
+          "start": 3.72,
+          "end": 4.02
+        },
+        {
+          "text": "or",
+          "start": 4.02,
+          "end": 4.24
+        },
+        {
+          "text": "Oklahoma",
+          "start": 4.24,
+          "end": 4.46
+        },
+        {
+          "text": "it",
+          "start": 5.06,
+          "end": 5.14
+        },
+        {
+          "text": "hit",
+          "start": 5.14,
+          "end": 5.22
+        },
+        {
+          "text": "Flint",
+          "start": 5.22,
+          "end": 5.42
+        },
+        {
+          "text": "Michigan",
+          "start": 5.56,
+          "end": 5.76
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "At 8:30 PM on June 8, 1953, a half-mile-wide F5 monster dropped straight onto the working-class Beecher neighborhood north of Flint.",
+      "start_sec": 6.48,
+      "speech_end_sec": 13.02,
+      "end_sec": 13.44,
+      "words": [
+        {
+          "text": "At",
+          "start": 6.54,
+          "end": 6.62
+        },
+        {
+          "text": "8",
+          "start": 6.62,
+          "end": 6.78
+        },
+        {
+          "text": "30",
+          "start": 6.78,
+          "end": 7.02
+        },
+        {
+          "text": "PM",
+          "start": 7.02,
+          "end": 7.28
+        },
+        {
+          "text": "on",
+          "start": 7.28,
+          "end": 7.42
+        },
+        {
+          "text": "June",
+          "start": 7.42,
+          "end": 7.56
+        },
+        {
+          "text": "8",
+          "start": 7.56,
+          "end": 7.78
+        },
+        {
+          "text": "1953",
+          "start": 7.94,
+          "end": 8.52
+        },
+        {
+          "text": "a",
+          "start": 8.88,
+          "end": 9.04
+        },
+        {
+          "text": "half-mile-wide",
+          "start": 9.04,
+          "end": 9.68
+        },
+        {
+          "text": "F5",
+          "start": 9.68,
+          "end": 10.14
+        },
+        {
+          "text": "monster",
+          "start": 10.14,
+          "end": 10.32
+        },
+        {
+          "text": "dropped",
+          "start": 10.32,
+          "end": 10.7
+        },
+        {
+          "text": "straight",
+          "start": 10.7,
+          "end": 11.0
+        },
+        {
+          "text": "onto",
+          "start": 11.0,
+          "end": 11.16
+        },
+        {
+          "text": "the",
+          "start": 11.16,
+          "end": 11.32
+        },
+        {
+          "text": "working-class",
+          "start": 11.32,
+          "end": 11.72
+        },
+        {
+          "text": "Beecher",
+          "start": 11.72,
+          "end": 12.12
+        },
+        {
+          "text": "neighborhood",
+          "start": 12.12,
+          "end": 12.44
+        },
+        {
+          "text": "north",
+          "start": 12.44,
+          "end": 12.66
+        },
+        {
+          "text": "of",
+          "start": 12.66,
+          "end": 12.8
+        },
+        {
+          "text": "Flint",
+          "start": 12.8,
+          "end": 13.02
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Remember, the Weather Bureau had only ended its ban on the word 'tornado' three years earlier\u2014and Michigan had almost no warning sirens.",
+      "start_sec": 13.44,
+      "speech_end_sec": 18.9,
+      "end_sec": 19.5,
+      "words": [
+        {
+          "text": "Remember",
+          "start": 13.5,
+          "end": 13.7
+        },
+        {
+          "text": "the",
+          "start": 14.02,
+          "end": 14.16
+        },
+        {
+          "text": "Weather",
+          "start": 14.16,
+          "end": 14.3
+        },
+        {
+          "text": "Bureau",
+          "start": 14.3,
+          "end": 14.5
+        },
+        {
+          "text": "had",
+          "start": 14.5,
+          "end": 14.74
+        },
+        {
+          "text": "only",
+          "start": 14.74,
+          "end": 14.88
+        },
+        {
+          "text": "ended",
+          "start": 14.88,
+          "end": 15.16
+        },
+        {
+          "text": "its",
+          "start": 15.16,
+          "end": 15.34
+        },
+        {
+          "text": "ban",
+          "start": 15.34,
+          "end": 15.48
+        },
+        {
+          "text": "on",
+          "start": 15.48,
+          "end": 15.62
+        },
+        {
+          "text": "the",
+          "start": 15.62,
+          "end": 15.7
+        },
+        {
+          "text": "word",
+          "start": 15.7,
+          "end": 15.82
+        },
+        {
+          "text": "tornado",
+          "start": 15.82,
+          "end": 16.08
+        },
+        {
+          "text": "three",
+          "start": 16.08,
+          "end": 16.5
+        },
+        {
+          "text": "years",
+          "start": 16.5,
+          "end": 16.68
+        },
+        {
+          "text": "earlier",
+          "start": 16.68,
+          "end": 16.96
+        },
+        {
+          "text": "and",
+          "start": 17.36,
+          "end": 17.42
+        },
+        {
+          "text": "Michigan",
+          "start": 17.42,
+          "end": 17.6
+        },
+        {
+          "text": "had",
+          "start": 17.6,
+          "end": 17.82
+        },
+        {
+          "text": "almost",
+          "start": 17.82,
+          "end": 18.04
+        },
+        {
+          "text": "no",
+          "start": 18.04,
+          "end": 18.3
+        },
+        {
+          "text": "warning",
+          "start": 18.3,
+          "end": 18.56
+        },
+        {
+          "text": "sirens",
+          "start": 18.56,
+          "end": 18.9
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Families were eating dinner or getting children ready for bed when 260-mile-per-hour winds erased entire rows of homes down to bare foundations.",
+      "start_sec": 19.5,
+      "speech_end_sec": 25.24,
+      "end_sec": 25.24,
+      "words": [
+        {
+          "text": "Families",
+          "start": 19.56,
+          "end": 19.74
+        },
+        {
+          "text": "were",
+          "start": 19.74,
+          "end": 19.96
+        },
+        {
+          "text": "eating",
+          "start": 19.96,
+          "end": 20.1
+        },
+        {
+          "text": "dinner",
+          "start": 20.1,
+          "end": 20.34
+        },
+        {
+          "text": "or",
+          "start": 20.34,
+          "end": 20.66
+        },
+        {
+          "text": "getting",
+          "start": 20.66,
+          "end": 20.8
+        },
+        {
+          "text": "children",
+          "start": 20.8,
+          "end": 21.08
+        },
+        {
+          "text": "ready",
+          "start": 21.08,
+          "end": 21.3
+        },
+        {
+          "text": "for",
+          "start": 21.3,
+          "end": 21.48
+        },
+        {
+          "text": "bed",
+          "start": 21.48,
+          "end": 21.66
+        },
+        {
+          "text": "when",
+          "start": 21.66,
+          "end": 21.8
+        },
+        {
+          "text": "260-mile-per-hour",
+          "start": 21.8,
+          "end": 22.94
+        },
+        {
+          "text": "winds",
+          "start": 22.94,
+          "end": 23.16
+        },
+        {
+          "text": "erased",
+          "start": 23.16,
+          "end": 23.38
+        },
+        {
+          "text": "entire",
+          "start": 23.38,
+          "end": 23.76
+        },
+        {
+          "text": "rows",
+          "start": 23.76,
+          "end": 24.04
+        },
+        {
+          "text": "of",
+          "start": 24.04,
+          "end": 24.2
+        },
+        {
+          "text": "homes",
+          "start": 24.2,
+          "end": 24.34
+        },
+        {
+          "text": "down",
+          "start": 24.34,
+          "end": 24.6
+        },
+        {
+          "text": "to",
+          "start": 24.6,
+          "end": 24.72
+        },
+        {
+          "text": "bare",
+          "start": 24.72,
+          "end": 24.86
+        },
+        {
+          "text": "foundations",
+          "start": 24.86,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Cars were hurled hundreds of yards like toys, and in minutes 116 neighbors were dead and 844 injured\u2014including entire families wiped out together.",
+      "start_sec": 25.24,
+      "speech_end_sec": 33.1,
+      "end_sec": 33.7,
+      "words": [
+        {
+          "text": "Cars",
+          "start": 25.24,
+          "end": 26.0
+        },
+        {
+          "text": "were",
+          "start": 26.0,
+          "end": 26.26
+        },
+        {
+          "text": "hurled",
+          "start": 26.26,
+          "end": 26.48
+        },
+        {
+          "text": "hundreds",
+          "start": 26.48,
+          "end": 26.78
+        },
+        {
+          "text": "of",
+          "start": 26.78,
+          "end": 26.94
+        },
+        {
+          "text": "yards",
+          "start": 26.94,
+          "end": 27.1
+        },
+        {
+          "text": "like",
+          "start": 27.1,
+          "end": 27.32
+        },
+        {
+          "text": "toys",
+          "start": 27.32,
+          "end": 27.5
+        },
+        {
+          "text": "and",
+          "start": 28.02,
+          "end": 28.05
+        },
+        {
+          "text": "in",
+          "start": 28.04,
+          "end": 28.12
+        },
+        {
+          "text": "minutes",
+          "start": 28.12,
+          "end": 28.32
+        },
+        {
+          "text": "116",
+          "start": 28.32,
+          "end": 28.6
+        },
+        {
+          "text": "neighbors",
+          "start": 28.6,
+          "end": 29.32
+        },
+        {
+          "text": "were",
+          "start": 29.32,
+          "end": 29.52
+        },
+        {
+          "text": "dead",
+          "start": 29.52,
+          "end": 29.72
+        },
+        {
+          "text": "and",
+          "start": 29.72,
+          "end": 30.12
+        },
+        {
+          "text": "844",
+          "start": 30.12,
+          "end": 30.48
+        },
+        {
+          "text": "injured",
+          "start": 30.48,
+          "end": 31.22
+        },
+        {
+          "text": "including",
+          "start": 31.56,
+          "end": 31.76
+        },
+        {
+          "text": "entire",
+          "start": 31.76,
+          "end": 31.96
+        },
+        {
+          "text": "families",
+          "start": 31.96,
+          "end": 32.48
+        },
+        {
+          "text": "wiped",
+          "start": 32.48,
+          "end": 32.66
+        },
+        {
+          "text": "out",
+          "start": 32.66,
+          "end": 32.86
+        },
+        {
+          "text": "together",
+          "start": 32.86,
+          "end": 33.1
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Worse still, the exact same weather system raced east the very next day, killing 94 more people in Worcester, Massachusetts.",
+      "start_sec": 33.7,
+      "speech_end_sec": 38.86,
+      "end_sec": 39.42,
+      "words": [
+        {
+          "text": "Worse",
+          "start": 33.76,
+          "end": 33.84
+        },
+        {
+          "text": "still",
+          "start": 33.84,
+          "end": 34.12
+        },
+        {
+          "text": "the",
+          "start": 34.4,
+          "end": 34.54
+        },
+        {
+          "text": "exact",
+          "start": 34.54,
+          "end": 34.64
+        },
+        {
+          "text": "same",
+          "start": 34.64,
+          "end": 35.0
+        },
+        {
+          "text": "weather",
+          "start": 35.0,
+          "end": 35.16
+        },
+        {
+          "text": "system",
+          "start": 35.16,
+          "end": 35.5
+        },
+        {
+          "text": "raced",
+          "start": 35.5,
+          "end": 35.68
+        },
+        {
+          "text": "east",
+          "start": 35.68,
+          "end": 35.94
+        },
+        {
+          "text": "the",
+          "start": 36.12,
+          "end": 36.15
+        },
+        {
+          "text": "very",
+          "start": 36.12,
+          "end": 36.28
+        },
+        {
+          "text": "next",
+          "start": 36.28,
+          "end": 36.48
+        },
+        {
+          "text": "day",
+          "start": 36.48,
+          "end": 36.68
+        },
+        {
+          "text": "killing",
+          "start": 36.98,
+          "end": 37.16
+        },
+        {
+          "text": "94",
+          "start": 37.16,
+          "end": 37.42
+        },
+        {
+          "text": "more",
+          "start": 37.42,
+          "end": 37.8
+        },
+        {
+          "text": "people",
+          "start": 37.8,
+          "end": 38.06
+        },
+        {
+          "text": "in",
+          "start": 38.06,
+          "end": 38.18
+        },
+        {
+          "text": "Worcester",
+          "start": 38.18,
+          "end": 38.3
+        },
+        {
+          "text": "Massachusetts",
+          "start": 38.52,
+          "end": 38.86
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Shocked by back-to-back blind tragedies, Congress rushed funding for nationwide weather radar and modern tornado warning networks across the Midwest.",
+      "start_sec": 39.42,
+      "speech_end_sec": 45.34,
+      "end_sec": 46.14,
+      "words": [
+        {
+          "text": "Shocked",
+          "start": 39.48,
+          "end": 39.7
+        },
+        {
+          "text": "by",
+          "start": 39.7,
+          "end": 39.9
+        },
+        {
+          "text": "back-to-back",
+          "start": 39.9,
+          "end": 40.36
+        },
+        {
+          "text": "blind",
+          "start": 40.36,
+          "end": 40.56
+        },
+        {
+          "text": "tragedies",
+          "start": 40.56,
+          "end": 40.88
+        },
+        {
+          "text": "Congress",
+          "start": 41.36,
+          "end": 41.6
+        },
+        {
+          "text": "rushed",
+          "start": 41.6,
+          "end": 41.88
+        },
+        {
+          "text": "funding",
+          "start": 41.88,
+          "end": 42.2
+        },
+        {
+          "text": "for",
+          "start": 42.2,
+          "end": 42.4
+        },
+        {
+          "text": "nationwide",
+          "start": 42.4,
+          "end": 42.58
+        },
+        {
+          "text": "weather",
+          "start": 42.58,
+          "end": 43.08
+        },
+        {
+          "text": "radar",
+          "start": 43.08,
+          "end": 43.38
+        },
+        {
+          "text": "and",
+          "start": 43.38,
+          "end": 43.58
+        },
+        {
+          "text": "modern",
+          "start": 43.58,
+          "end": 43.74
+        },
+        {
+          "text": "tornado",
+          "start": 43.74,
+          "end": 44.06
+        },
+        {
+          "text": "warning",
+          "start": 44.06,
+          "end": 44.38
+        },
+        {
+          "text": "networks",
+          "start": 44.38,
+          "end": 44.68
+        },
+        {
+          "text": "across",
+          "start": 44.68,
+          "end": 44.98
+        },
+        {
+          "text": "the",
+          "start": 44.98,
+          "end": 45.2
+        },
+        {
+          "text": "Midwest",
+          "start": 45.2,
+          "end": 45.34
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment SIREN if you never knew Michigan held that 58-year tornado record\u2014and now you know...",
+      "start_sec": 46.14,
+      "speech_end_sec": 50.12,
+      "end_sec": 50.34,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.2,
+          "end": 46.38
+        },
+        {
+          "text": "SIREN",
+          "start": 46.38,
+          "end": 46.84
+        },
+        {
+          "text": "if",
+          "start": 46.84,
+          "end": 47.02
+        },
+        {
+          "text": "you",
+          "start": 47.02,
+          "end": 47.1
+        },
+        {
+          "text": "never",
+          "start": 47.1,
+          "end": 47.26
+        },
+        {
+          "text": "knew",
+          "start": 47.26,
+          "end": 47.48
+        },
+        {
+          "text": "Michigan",
+          "start": 47.48,
+          "end": 47.68
+        },
+        {
+          "text": "held",
+          "start": 47.68,
+          "end": 47.94
+        },
+        {
+          "text": "that",
+          "start": 47.94,
+          "end": 48.1
+        },
+        {
+          "text": "58-year",
+          "start": 48.1,
+          "end": 48.66
+        },
+        {
+          "text": "tornado",
+          "start": 48.66,
+          "end": 48.88
+        },
+        {
+          "text": "record",
+          "start": 48.88,
+          "end": 49.24
+        },
+        {
+          "text": "and",
+          "start": 49.48,
+          "end": 49.66
+        },
+        {
+          "text": "now",
+          "start": 49.66,
+          "end": 49.8
+        },
+        {
+          "text": "you",
+          "start": 49.8,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.12
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "For",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "58",
+      "start": 0.08,
+      "end": 0.44
+    },
+    {
+      "text": "straight",
+      "start": 0.44,
+      "end": 0.78
+    },
+    {
+      "text": "years",
+      "start": 0.78,
+      "end": 1.08
+    },
+    {
+      "text": "the",
+      "start": 1.5,
+      "end": 1.54
+    },
+    {
+      "text": "deadliest",
+      "start": 1.54,
+      "end": 1.78
+    },
+    {
+      "text": "single",
+      "start": 1.78,
+      "end": 2.16
+    },
+    {
+      "text": "tornado",
+      "start": 2.16,
+      "end": 2.42
+    },
+    {
+      "text": "in",
+      "start": 2.42,
+      "end": 2.74
+    },
+    {
+      "text": "modern",
+      "start": 2.74,
+      "end": 2.9
+    },
+    {
+      "text": "America",
+      "start": 2.9,
+      "end": 3.28
+    },
+    {
+      "text": "didn't",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "hit",
+      "start": 3.6,
+      "end": 3.72
+    },
+    {
+      "text": "Kansas",
+      "start": 3.72,
+      "end": 4.02
+    },
+    {
+      "text": "or",
+      "start": 4.02,
+      "end": 4.24
+    },
+    {
+      "text": "Oklahoma",
+      "start": 4.24,
+      "end": 4.46
+    },
+    {
+      "text": "it",
+      "start": 5.06,
+      "end": 5.14
+    },
+    {
+      "text": "hit",
+      "start": 5.14,
+      "end": 5.22
+    },
+    {
+      "text": "Flint",
+      "start": 5.22,
+      "end": 5.42
+    },
+    {
+      "text": "Michigan",
+      "start": 5.56,
+      "end": 5.76
+    },
+    {
+      "text": "At",
+      "start": 6.54,
+      "end": 6.62
+    },
+    {
+      "text": "8",
+      "start": 6.62,
+      "end": 6.78
+    },
+    {
+      "text": "30",
+      "start": 6.78,
+      "end": 7.02
+    },
+    {
+      "text": "PM",
+      "start": 7.02,
+      "end": 7.28
+    },
+    {
+      "text": "on",
+      "start": 7.28,
+      "end": 7.42
+    },
+    {
+      "text": "June",
+      "start": 7.42,
+      "end": 7.56
+    },
+    {
+      "text": "8",
+      "start": 7.56,
+      "end": 7.78
+    },
+    {
+      "text": "1953",
+      "start": 7.94,
+      "end": 8.52
+    },
+    {
+      "text": "a",
+      "start": 8.88,
+      "end": 9.04
+    },
+    {
+      "text": "half-mile-wide",
+      "start": 9.04,
+      "end": 9.68
+    },
+    {
+      "text": "F5",
+      "start": 9.68,
+      "end": 10.14
+    },
+    {
+      "text": "monster",
+      "start": 10.14,
+      "end": 10.32
+    },
+    {
+      "text": "dropped",
+      "start": 10.32,
+      "end": 10.7
+    },
+    {
+      "text": "straight",
+      "start": 10.7,
+      "end": 11.0
+    },
+    {
+      "text": "onto",
+      "start": 11.0,
+      "end": 11.16
+    },
+    {
+      "text": "the",
+      "start": 11.16,
+      "end": 11.32
+    },
+    {
+      "text": "working-class",
+      "start": 11.32,
+      "end": 11.72
+    },
+    {
+      "text": "Beecher",
+      "start": 11.72,
+      "end": 12.12
+    },
+    {
+      "text": "neighborhood",
+      "start": 12.12,
+      "end": 12.44
+    },
+    {
+      "text": "north",
+      "start": 12.44,
+      "end": 12.66
+    },
+    {
+      "text": "of",
+      "start": 12.66,
+      "end": 12.8
+    },
+    {
+      "text": "Flint",
+      "start": 12.8,
+      "end": 13.02
+    },
+    {
+      "text": "Remember",
+      "start": 13.5,
+      "end": 13.7
+    },
+    {
+      "text": "the",
+      "start": 14.02,
+      "end": 14.16
+    },
+    {
+      "text": "Weather",
+      "start": 14.16,
+      "end": 14.3
+    },
+    {
+      "text": "Bureau",
+      "start": 14.3,
+      "end": 14.5
+    },
+    {
+      "text": "had",
+      "start": 14.5,
+      "end": 14.74
+    },
+    {
+      "text": "only",
+      "start": 14.74,
+      "end": 14.88
+    },
+    {
+      "text": "ended",
+      "start": 14.88,
+      "end": 15.16
+    },
+    {
+      "text": "its",
+      "start": 15.16,
+      "end": 15.34
+    },
+    {
+      "text": "ban",
+      "start": 15.34,
+      "end": 15.48
+    },
+    {
+      "text": "on",
+      "start": 15.48,
+      "end": 15.62
+    },
+    {
+      "text": "the",
+      "start": 15.62,
+      "end": 15.7
+    },
+    {
+      "text": "word",
+      "start": 15.7,
+      "end": 15.82
+    },
+    {
+      "text": "tornado",
+      "start": 15.82,
+      "end": 16.08
+    },
+    {
+      "text": "three",
+      "start": 16.08,
+      "end": 16.5
+    },
+    {
+      "text": "years",
+      "start": 16.5,
+      "end": 16.68
+    },
+    {
+      "text": "earlier",
+      "start": 16.68,
+      "end": 16.96
+    },
+    {
+      "text": "and",
+      "start": 17.36,
+      "end": 17.42
+    },
+    {
+      "text": "Michigan",
+      "start": 17.42,
+      "end": 17.6
+    },
+    {
+      "text": "had",
+      "start": 17.6,
+      "end": 17.82
+    },
+    {
+      "text": "almost",
+      "start": 17.82,
+      "end": 18.04
+    },
+    {
+      "text": "no",
+      "start": 18.04,
+      "end": 18.3
+    },
+    {
+      "text": "warning",
+      "start": 18.3,
+      "end": 18.56
+    },
+    {
+      "text": "sirens",
+      "start": 18.56,
+      "end": 18.9
+    },
+    {
+      "text": "Families",
+      "start": 19.56,
+      "end": 19.74
+    },
+    {
+      "text": "were",
+      "start": 19.74,
+      "end": 19.96
+    },
+    {
+      "text": "eating",
+      "start": 19.96,
+      "end": 20.1
+    },
+    {
+      "text": "dinner",
+      "start": 20.1,
+      "end": 20.34
+    },
+    {
+      "text": "or",
+      "start": 20.34,
+      "end": 20.66
+    },
+    {
+      "text": "getting",
+      "start": 20.66,
+      "end": 20.8
+    },
+    {
+      "text": "children",
+      "start": 20.8,
+      "end": 21.08
+    },
+    {
+      "text": "ready",
+      "start": 21.08,
+      "end": 21.3
+    },
+    {
+      "text": "for",
+      "start": 21.3,
+      "end": 21.48
+    },
+    {
+      "text": "bed",
+      "start": 21.48,
+      "end": 21.66
+    },
+    {
+      "text": "when",
+      "start": 21.66,
+      "end": 21.8
+    },
+    {
+      "text": "260-mile-per-hour",
+      "start": 21.8,
+      "end": 22.94
+    },
+    {
+      "text": "winds",
+      "start": 22.94,
+      "end": 23.16
+    },
+    {
+      "text": "erased",
+      "start": 23.16,
+      "end": 23.38
+    },
+    {
+      "text": "entire",
+      "start": 23.38,
+      "end": 23.76
+    },
+    {
+      "text": "rows",
+      "start": 23.76,
+      "end": 24.04
+    },
+    {
+      "text": "of",
+      "start": 24.04,
+      "end": 24.2
+    },
+    {
+      "text": "homes",
+      "start": 24.2,
+      "end": 24.34
+    },
+    {
+      "text": "down",
+      "start": 24.34,
+      "end": 24.6
+    },
+    {
+      "text": "to",
+      "start": 24.6,
+      "end": 24.72
+    },
+    {
+      "text": "bare",
+      "start": 24.72,
+      "end": 24.86
+    },
+    {
+      "text": "foundations",
+      "start": 24.86,
+      "end": 25.24
+    },
+    {
+      "text": "Cars",
+      "start": 25.24,
+      "end": 26.0
+    },
+    {
+      "text": "were",
+      "start": 26.0,
+      "end": 26.26
+    },
+    {
+      "text": "hurled",
+      "start": 26.26,
+      "end": 26.48
+    },
+    {
+      "text": "hundreds",
+      "start": 26.48,
+      "end": 26.78
+    },
+    {
+      "text": "of",
+      "start": 26.78,
+      "end": 26.94
+    },
+    {
+      "text": "yards",
+      "start": 26.94,
+      "end": 27.1
+    },
+    {
+      "text": "like",
+      "start": 27.1,
+      "end": 27.32
+    },
+    {
+      "text": "toys",
+      "start": 27.32,
+      "end": 27.5
+    },
+    {
+      "text": "and",
+      "start": 28.02,
+      "end": 28.05
+    },
+    {
+      "text": "in",
+      "start": 28.04,
+      "end": 28.12
+    },
+    {
+      "text": "minutes",
+      "start": 28.12,
+      "end": 28.32
+    },
+    {
+      "text": "116",
+      "start": 28.32,
+      "end": 28.6
+    },
+    {
+      "text": "neighbors",
+      "start": 28.6,
+      "end": 29.32
+    },
+    {
+      "text": "were",
+      "start": 29.32,
+      "end": 29.52
+    },
+    {
+      "text": "dead",
+      "start": 29.52,
+      "end": 29.72
+    },
+    {
+      "text": "and",
+      "start": 29.72,
+      "end": 30.12
+    },
+    {
+      "text": "844",
+      "start": 30.12,
+      "end": 30.48
+    },
+    {
+      "text": "injured",
+      "start": 30.48,
+      "end": 31.22
+    },
+    {
+      "text": "including",
+      "start": 31.56,
+      "end": 31.76
+    },
+    {
+      "text": "entire",
+      "start": 31.76,
+      "end": 31.96
+    },
+    {
+      "text": "families",
+      "start": 31.96,
+      "end": 32.48
+    },
+    {
+      "text": "wiped",
+      "start": 32.48,
+      "end": 32.66
+    },
+    {
+      "text": "out",
+      "start": 32.66,
+      "end": 32.86
+    },
+    {
+      "text": "together",
+      "start": 32.86,
+      "end": 33.1
+    },
+    {
+      "text": "Worse",
+      "start": 33.76,
+      "end": 33.84
+    },
+    {
+      "text": "still",
+      "start": 33.84,
+      "end": 34.12
+    },
+    {
+      "text": "the",
+      "start": 34.4,
+      "end": 34.54
+    },
+    {
+      "text": "exact",
+      "start": 34.54,
+      "end": 34.64
+    },
+    {
+      "text": "same",
+      "start": 34.64,
+      "end": 35.0
+    },
+    {
+      "text": "weather",
+      "start": 35.0,
+      "end": 35.16
+    },
+    {
+      "text": "system",
+      "start": 35.16,
+      "end": 35.5
+    },
+    {
+      "text": "raced",
+      "start": 35.5,
+      "end": 35.68
+    },
+    {
+      "text": "east",
+      "start": 35.68,
+      "end": 35.94
+    },
+    {
+      "text": "the",
+      "start": 36.12,
+      "end": 36.15
+    },
+    {
+      "text": "very",
+      "start": 36.12,
+      "end": 36.28
+    },
+    {
+      "text": "next",
+      "start": 36.28,
+      "end": 36.48
+    },
+    {
+      "text": "day",
+      "start": 36.48,
+      "end": 36.68
+    },
+    {
+      "text": "killing",
+      "start": 36.98,
+      "end": 37.16
+    },
+    {
+      "text": "94",
+      "start": 37.16,
+      "end": 37.42
+    },
+    {
+      "text": "more",
+      "start": 37.42,
+      "end": 37.8
+    },
+    {
+      "text": "people",
+      "start": 37.8,
+      "end": 38.06
+    },
+    {
+      "text": "in",
+      "start": 38.06,
+      "end": 38.18
+    },
+    {
+      "text": "Worcester",
+      "start": 38.18,
+      "end": 38.3
+    },
+    {
+      "text": "Massachusetts",
+      "start": 38.52,
+      "end": 38.86
+    },
+    {
+      "text": "Shocked",
+      "start": 39.48,
+      "end": 39.7
+    },
+    {
+      "text": "by",
+      "start": 39.7,
+      "end": 39.9
+    },
+    {
+      "text": "back-to-back",
+      "start": 39.9,
+      "end": 40.36
+    },
+    {
+      "text": "blind",
+      "start": 40.36,
+      "end": 40.56
+    },
+    {
+      "text": "tragedies",
+      "start": 40.56,
+      "end": 40.88
+    },
+    {
+      "text": "Congress",
+      "start": 41.36,
+      "end": 41.6
+    },
+    {
+      "text": "rushed",
+      "start": 41.6,
+      "end": 41.88
+    },
+    {
+      "text": "funding",
+      "start": 41.88,
+      "end": 42.2
+    },
+    {
+      "text": "for",
+      "start": 42.2,
+      "end": 42.4
+    },
+    {
+      "text": "nationwide",
+      "start": 42.4,
+      "end": 42.58
+    },
+    {
+      "text": "weather",
+      "start": 42.58,
+      "end": 43.08
+    },
+    {
+      "text": "radar",
+      "start": 43.08,
+      "end": 43.38
+    },
+    {
+      "text": "and",
+      "start": 43.38,
+      "end": 43.58
+    },
+    {
+      "text": "modern",
+      "start": 43.58,
+      "end": 43.74
+    },
+    {
+      "text": "tornado",
+      "start": 43.74,
+      "end": 44.06
+    },
+    {
+      "text": "warning",
+      "start": 44.06,
+      "end": 44.38
+    },
+    {
+      "text": "networks",
+      "start": 44.38,
+      "end": 44.68
+    },
+    {
+      "text": "across",
+      "start": 44.68,
+      "end": 44.98
+    },
+    {
+      "text": "the",
+      "start": 44.98,
+      "end": 45.2
+    },
+    {
+      "text": "Midwest",
+      "start": 45.2,
+      "end": 45.34
+    },
+    {
+      "text": "Comment",
+      "start": 46.2,
+      "end": 46.38
+    },
+    {
+      "text": "SIREN",
+      "start": 46.38,
+      "end": 46.84
+    },
+    {
+      "text": "if",
+      "start": 46.84,
+      "end": 47.02
+    },
+    {
+      "text": "you",
+      "start": 47.02,
+      "end": 47.1
+    },
+    {
+      "text": "never",
+      "start": 47.1,
+      "end": 47.26
+    },
+    {
+      "text": "knew",
+      "start": 47.26,
+      "end": 47.48
+    },
+    {
+      "text": "Michigan",
+      "start": 47.48,
+      "end": 47.68
+    },
+    {
+      "text": "held",
+      "start": 47.68,
+      "end": 47.94
+    },
+    {
+      "text": "that",
+      "start": 47.94,
+      "end": 48.1
+    },
+    {
+      "text": "58-year",
+      "start": 48.1,
+      "end": 48.66
+    },
+    {
+      "text": "tornado",
+      "start": 48.66,
+      "end": 48.88
+    },
+    {
+      "text": "record",
+      "start": 48.88,
+      "end": 49.24
+    },
+    {
+      "text": "and",
+      "start": 49.48,
+      "end": 49.66
+    },
+    {
+      "text": "now",
+      "start": 49.66,
+      "end": 49.8
+    },
+    {
+      "text": "you",
+      "start": 49.8,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.12
+    }
+  ]
+}

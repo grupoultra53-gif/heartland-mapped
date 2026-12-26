@@ -1,0 +1,1770 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 55.502,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1876, an experimental all-iron Ohio train bridge snapped in half during a freezing blizzard, plunging a packed express train seventy feet down.",
+      "start_sec": 0.0,
+      "speech_end_sec": 7.36,
+      "end_sec": 7.76,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1876",
+          "start": 0.08,
+          "end": 0.8
+        },
+        {
+          "text": "an",
+          "start": 1.22,
+          "end": 1.34
+        },
+        {
+          "text": "experimental",
+          "start": 1.34,
+          "end": 1.66
+        },
+        {
+          "text": "all-iron",
+          "start": 1.66,
+          "end": 2.4
+        },
+        {
+          "text": "Ohio",
+          "start": 2.4,
+          "end": 2.5
+        },
+        {
+          "text": "train",
+          "start": 2.5,
+          "end": 2.96
+        },
+        {
+          "text": "bridge",
+          "start": 2.96,
+          "end": 3.2
+        },
+        {
+          "text": "snapped",
+          "start": 3.2,
+          "end": 3.5
+        },
+        {
+          "text": "in",
+          "start": 3.5,
+          "end": 3.72
+        },
+        {
+          "text": "half",
+          "start": 3.72,
+          "end": 3.92
+        },
+        {
+          "text": "during",
+          "start": 3.92,
+          "end": 4.18
+        },
+        {
+          "text": "a",
+          "start": 4.18,
+          "end": 4.28
+        },
+        {
+          "text": "freezing",
+          "start": 4.28,
+          "end": 4.48
+        },
+        {
+          "text": "blizzard",
+          "start": 4.48,
+          "end": 4.92
+        },
+        {
+          "text": "plunging",
+          "start": 5.22,
+          "end": 5.58
+        },
+        {
+          "text": "a",
+          "start": 5.58,
+          "end": 5.66
+        },
+        {
+          "text": "packed",
+          "start": 5.66,
+          "end": 5.84
+        },
+        {
+          "text": "express",
+          "start": 5.84,
+          "end": 6.14
+        },
+        {
+          "text": "train",
+          "start": 6.14,
+          "end": 6.48
+        },
+        {
+          "text": "seventy",
+          "start": 6.48,
+          "end": 6.8
+        },
+        {
+          "text": "feet",
+          "start": 6.8,
+          "end": 7.06
+        },
+        {
+          "text": "down",
+          "start": 7.06,
+          "end": 7.36
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Built by railroad president Amasa Stone, the 150-foot span over the Ashtabula River copied a wooden Howe truss design straight into cast and wrought iron.",
+      "start_sec": 7.76,
+      "speech_end_sec": 15.08,
+      "end_sec": 15.46,
+      "words": [
+        {
+          "text": "Built",
+          "start": 7.82,
+          "end": 7.92
+        },
+        {
+          "text": "by",
+          "start": 7.92,
+          "end": 8.16
+        },
+        {
+          "text": "railroad",
+          "start": 8.16,
+          "end": 8.34
+        },
+        {
+          "text": "president",
+          "start": 8.34,
+          "end": 8.76
+        },
+        {
+          "text": "Amasa",
+          "start": 8.76,
+          "end": 9.1
+        },
+        {
+          "text": "Stone",
+          "start": 9.1,
+          "end": 9.44
+        },
+        {
+          "text": "the",
+          "start": 9.82,
+          "end": 9.98
+        },
+        {
+          "text": "150-foot",
+          "start": 9.98,
+          "end": 10.92
+        },
+        {
+          "text": "span",
+          "start": 10.92,
+          "end": 11.16
+        },
+        {
+          "text": "over",
+          "start": 11.16,
+          "end": 11.42
+        },
+        {
+          "text": "the",
+          "start": 11.42,
+          "end": 11.54
+        },
+        {
+          "text": "Ashtabula",
+          "start": 11.54,
+          "end": 11.94
+        },
+        {
+          "text": "River",
+          "start": 11.94,
+          "end": 12.16
+        },
+        {
+          "text": "copied",
+          "start": 12.16,
+          "end": 12.54
+        },
+        {
+          "text": "a",
+          "start": 12.54,
+          "end": 12.64
+        },
+        {
+          "text": "wooden",
+          "start": 12.64,
+          "end": 12.82
+        },
+        {
+          "text": "Howe",
+          "start": 12.82,
+          "end": 13.08
+        },
+        {
+          "text": "truss",
+          "start": 13.08,
+          "end": 13.32
+        },
+        {
+          "text": "design",
+          "start": 13.32,
+          "end": 13.68
+        },
+        {
+          "text": "straight",
+          "start": 13.68,
+          "end": 13.98
+        },
+        {
+          "text": "into",
+          "start": 13.98,
+          "end": 14.22
+        },
+        {
+          "text": "cast",
+          "start": 14.22,
+          "end": 14.46
+        },
+        {
+          "text": "and",
+          "start": 14.46,
+          "end": 14.68
+        },
+        {
+          "text": "wrought",
+          "start": 14.68,
+          "end": 14.82
+        },
+        {
+          "text": "iron",
+          "start": 14.82,
+          "end": 15.08
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "His own chief engineer warned the iron castings were dangerously flawed, yet the bridge stayed open for eleven harsh winters.",
+      "start_sec": 15.46,
+      "speech_end_sec": 20.5,
+      "end_sec": 21.0,
+      "words": [
+        {
+          "text": "His",
+          "start": 15.52,
+          "end": 15.74
+        },
+        {
+          "text": "own",
+          "start": 15.74,
+          "end": 15.86
+        },
+        {
+          "text": "chief",
+          "start": 15.86,
+          "end": 16.02
+        },
+        {
+          "text": "engineer",
+          "start": 16.02,
+          "end": 16.34
+        },
+        {
+          "text": "warned",
+          "start": 16.34,
+          "end": 16.66
+        },
+        {
+          "text": "the",
+          "start": 16.66,
+          "end": 16.88
+        },
+        {
+          "text": "iron",
+          "start": 16.88,
+          "end": 17.04
+        },
+        {
+          "text": "castings",
+          "start": 17.04,
+          "end": 17.46
+        },
+        {
+          "text": "were",
+          "start": 17.46,
+          "end": 17.6
+        },
+        {
+          "text": "dangerously",
+          "start": 17.6,
+          "end": 17.96
+        },
+        {
+          "text": "flawed",
+          "start": 17.96,
+          "end": 18.32
+        },
+        {
+          "text": "yet",
+          "start": 18.74,
+          "end": 18.84
+        },
+        {
+          "text": "the",
+          "start": 18.84,
+          "end": 18.96
+        },
+        {
+          "text": "bridge",
+          "start": 18.96,
+          "end": 19.12
+        },
+        {
+          "text": "stayed",
+          "start": 19.12,
+          "end": 19.36
+        },
+        {
+          "text": "open",
+          "start": 19.36,
+          "end": 19.66
+        },
+        {
+          "text": "for",
+          "start": 19.66,
+          "end": 19.84
+        },
+        {
+          "text": "eleven",
+          "start": 19.84,
+          "end": 20.02
+        },
+        {
+          "text": "harsh",
+          "start": 20.02,
+          "end": 20.28
+        },
+        {
+          "text": "winters",
+          "start": 20.28,
+          "end": 20.5
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "On the howling blizzard night of December 29, 1876, two heavy steam locomotives pulled the eleven-car Pacific Express onto the snow-packed span.",
+      "start_sec": 21.0,
+      "speech_end_sec": 28.22,
+      "end_sec": 28.82,
+      "words": [
+        {
+          "text": "On",
+          "start": 21.06,
+          "end": 21.26
+        },
+        {
+          "text": "the",
+          "start": 21.26,
+          "end": 21.36
+        },
+        {
+          "text": "howling",
+          "start": 21.36,
+          "end": 21.64
+        },
+        {
+          "text": "blizzard",
+          "start": 21.64,
+          "end": 21.94
+        },
+        {
+          "text": "night",
+          "start": 21.94,
+          "end": 22.12
+        },
+        {
+          "text": "of",
+          "start": 22.12,
+          "end": 22.26
+        },
+        {
+          "text": "December",
+          "start": 22.26,
+          "end": 22.48
+        },
+        {
+          "text": "29",
+          "start": 22.48,
+          "end": 22.88
+        },
+        {
+          "text": "1876",
+          "start": 23.26,
+          "end": 23.88
+        },
+        {
+          "text": "two",
+          "start": 24.36,
+          "end": 24.56
+        },
+        {
+          "text": "heavy",
+          "start": 24.56,
+          "end": 24.8
+        },
+        {
+          "text": "steam",
+          "start": 24.8,
+          "end": 25.02
+        },
+        {
+          "text": "locomotives",
+          "start": 25.02,
+          "end": 25.56
+        },
+        {
+          "text": "pulled",
+          "start": 25.56,
+          "end": 25.78
+        },
+        {
+          "text": "the",
+          "start": 25.78,
+          "end": 25.96
+        },
+        {
+          "text": "eleven-car",
+          "start": 25.96,
+          "end": 26.4
+        },
+        {
+          "text": "Pacific",
+          "start": 26.4,
+          "end": 26.7
+        },
+        {
+          "text": "Express",
+          "start": 26.7,
+          "end": 27.1
+        },
+        {
+          "text": "onto",
+          "start": 27.1,
+          "end": 27.36
+        },
+        {
+          "text": "the",
+          "start": 27.36,
+          "end": 27.54
+        },
+        {
+          "text": "snow-packed",
+          "start": 27.54,
+          "end": 27.92
+        },
+        {
+          "text": "span",
+          "start": 27.92,
+          "end": 28.22
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "With an ear-splitting crack, brittle subzero iron gave way\u2014dropping every passenger coach seventy feet straight into the frozen Ashtabula gorge.",
+      "start_sec": 28.82,
+      "speech_end_sec": 35.16,
+      "end_sec": 35.64,
+      "words": [
+        {
+          "text": "With",
+          "start": 28.88,
+          "end": 28.96
+        },
+        {
+          "text": "an",
+          "start": 28.96,
+          "end": 29.04
+        },
+        {
+          "text": "ear-splitting",
+          "start": 29.04,
+          "end": 29.48
+        },
+        {
+          "text": "crack",
+          "start": 29.48,
+          "end": 29.72
+        },
+        {
+          "text": "brittle",
+          "start": 30.06,
+          "end": 30.24
+        },
+        {
+          "text": "subzero",
+          "start": 30.24,
+          "end": 30.72
+        },
+        {
+          "text": "iron",
+          "start": 30.72,
+          "end": 31.06
+        },
+        {
+          "text": "gave",
+          "start": 31.06,
+          "end": 31.22
+        },
+        {
+          "text": "way",
+          "start": 31.22,
+          "end": 31.5
+        },
+        {
+          "text": "dropping",
+          "start": 31.78,
+          "end": 32.04
+        },
+        {
+          "text": "every",
+          "start": 32.04,
+          "end": 32.36
+        },
+        {
+          "text": "passenger",
+          "start": 32.36,
+          "end": 32.64
+        },
+        {
+          "text": "coach",
+          "start": 32.64,
+          "end": 32.98
+        },
+        {
+          "text": "seventy",
+          "start": 32.98,
+          "end": 33.28
+        },
+        {
+          "text": "feet",
+          "start": 33.28,
+          "end": 33.58
+        },
+        {
+          "text": "straight",
+          "start": 33.58,
+          "end": 33.8
+        },
+        {
+          "text": "into",
+          "start": 33.8,
+          "end": 34.04
+        },
+        {
+          "text": "the",
+          "start": 34.04,
+          "end": 34.16
+        },
+        {
+          "text": "frozen",
+          "start": 34.16,
+          "end": 34.38
+        },
+        {
+          "text": "Ashtabula",
+          "start": 34.38,
+          "end": 34.92
+        },
+        {
+          "text": "gorge",
+          "start": 34.92,
+          "end": 35.16
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Survivors crawled from splintered timber just as overturned coal stoves and oil lamps set the wooden cars roaring in flames, killing ninety-two people.",
+      "start_sec": 35.64,
+      "speech_end_sec": 42.32,
+      "end_sec": 42.8,
+      "words": [
+        {
+          "text": "Survivors",
+          "start": 35.7,
+          "end": 36.04
+        },
+        {
+          "text": "crawled",
+          "start": 36.04,
+          "end": 36.42
+        },
+        {
+          "text": "from",
+          "start": 36.42,
+          "end": 36.72
+        },
+        {
+          "text": "splintered",
+          "start": 36.72,
+          "end": 37.08
+        },
+        {
+          "text": "timber",
+          "start": 37.08,
+          "end": 37.28
+        },
+        {
+          "text": "just",
+          "start": 37.28,
+          "end": 37.6
+        },
+        {
+          "text": "as",
+          "start": 37.6,
+          "end": 37.74
+        },
+        {
+          "text": "overturned",
+          "start": 37.74,
+          "end": 38.02
+        },
+        {
+          "text": "coal",
+          "start": 38.02,
+          "end": 38.38
+        },
+        {
+          "text": "stoves",
+          "start": 38.38,
+          "end": 38.72
+        },
+        {
+          "text": "and",
+          "start": 38.72,
+          "end": 38.92
+        },
+        {
+          "text": "oil",
+          "start": 38.92,
+          "end": 39.08
+        },
+        {
+          "text": "lamps",
+          "start": 39.08,
+          "end": 39.36
+        },
+        {
+          "text": "set",
+          "start": 39.36,
+          "end": 39.58
+        },
+        {
+          "text": "the",
+          "start": 39.58,
+          "end": 39.7
+        },
+        {
+          "text": "wooden",
+          "start": 39.7,
+          "end": 39.84
+        },
+        {
+          "text": "cars",
+          "start": 39.84,
+          "end": 40.1
+        },
+        {
+          "text": "roaring",
+          "start": 40.1,
+          "end": 40.4
+        },
+        {
+          "text": "in",
+          "start": 40.4,
+          "end": 40.6
+        },
+        {
+          "text": "flames",
+          "start": 40.6,
+          "end": 40.84
+        },
+        {
+          "text": "killing",
+          "start": 41.3,
+          "end": 41.46
+        },
+        {
+          "text": "ninety-two",
+          "start": 41.46,
+          "end": 41.76
+        },
+        {
+          "text": "people",
+          "start": 41.76,
+          "end": 42.32
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Shocked nationwide, engineers abandoned experimental iron trusses, demanded certified bridge testing, and replaced deadly car stoves with steam heating.",
+      "start_sec": 42.8,
+      "speech_end_sec": 50.0,
+      "end_sec": 50.76,
+      "words": [
+        {
+          "text": "Shocked",
+          "start": 42.86,
+          "end": 43.08
+        },
+        {
+          "text": "nationwide",
+          "start": 43.08,
+          "end": 43.46
+        },
+        {
+          "text": "engineers",
+          "start": 44.32,
+          "end": 44.35
+        },
+        {
+          "text": "abandoned",
+          "start": 44.34,
+          "end": 44.84
+        },
+        {
+          "text": "experimental",
+          "start": 44.84,
+          "end": 45.2
+        },
+        {
+          "text": "iron",
+          "start": 45.2,
+          "end": 45.7
+        },
+        {
+          "text": "trusses",
+          "start": 45.7,
+          "end": 46.16
+        },
+        {
+          "text": "demanded",
+          "start": 46.44,
+          "end": 46.66
+        },
+        {
+          "text": "certified",
+          "start": 46.66,
+          "end": 47.04
+        },
+        {
+          "text": "bridge",
+          "start": 47.04,
+          "end": 47.4
+        },
+        {
+          "text": "testing",
+          "start": 47.4,
+          "end": 47.68
+        },
+        {
+          "text": "and",
+          "start": 48.1,
+          "end": 48.22
+        },
+        {
+          "text": "replaced",
+          "start": 48.22,
+          "end": 48.42
+        },
+        {
+          "text": "deadly",
+          "start": 48.42,
+          "end": 48.72
+        },
+        {
+          "text": "car",
+          "start": 48.72,
+          "end": 49.04
+        },
+        {
+          "text": "stoves",
+          "start": 49.04,
+          "end": 49.4
+        },
+        {
+          "text": "with",
+          "start": 49.4,
+          "end": 49.54
+        },
+        {
+          "text": "steam",
+          "start": 49.54,
+          "end": 49.72
+        },
+        {
+          "text": "heating",
+          "start": 49.72,
+          "end": 50.0
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment IRON if you never heard about the 1876 Ashtabula bridge disaster\u2014and now you know...",
+      "start_sec": 50.76,
+      "speech_end_sec": 55.26,
+      "end_sec": 55.502,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 50.82,
+          "end": 51.02
+        },
+        {
+          "text": "IRON",
+          "start": 51.02,
+          "end": 51.42
+        },
+        {
+          "text": "if",
+          "start": 51.42,
+          "end": 51.6
+        },
+        {
+          "text": "you",
+          "start": 51.6,
+          "end": 51.68
+        },
+        {
+          "text": "never",
+          "start": 51.68,
+          "end": 51.8
+        },
+        {
+          "text": "heard",
+          "start": 51.8,
+          "end": 52.02
+        },
+        {
+          "text": "about",
+          "start": 52.02,
+          "end": 52.18
+        },
+        {
+          "text": "the",
+          "start": 52.18,
+          "end": 52.3
+        },
+        {
+          "text": "1876",
+          "start": 52.3,
+          "end": 52.98
+        },
+        {
+          "text": "Ashtabula",
+          "start": 52.98,
+          "end": 53.62
+        },
+        {
+          "text": "bridge",
+          "start": 53.62,
+          "end": 53.86
+        },
+        {
+          "text": "disaster",
+          "start": 53.86,
+          "end": 54.12
+        },
+        {
+          "text": "and",
+          "start": 54.6,
+          "end": 54.82
+        },
+        {
+          "text": "now",
+          "start": 54.82,
+          "end": 54.96
+        },
+        {
+          "text": "you",
+          "start": 54.96,
+          "end": 55.1
+        },
+        {
+          "text": "know",
+          "start": 55.1,
+          "end": 55.26
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1876",
+      "start": 0.08,
+      "end": 0.8
+    },
+    {
+      "text": "an",
+      "start": 1.22,
+      "end": 1.34
+    },
+    {
+      "text": "experimental",
+      "start": 1.34,
+      "end": 1.66
+    },
+    {
+      "text": "all-iron",
+      "start": 1.66,
+      "end": 2.4
+    },
+    {
+      "text": "Ohio",
+      "start": 2.4,
+      "end": 2.5
+    },
+    {
+      "text": "train",
+      "start": 2.5,
+      "end": 2.96
+    },
+    {
+      "text": "bridge",
+      "start": 2.96,
+      "end": 3.2
+    },
+    {
+      "text": "snapped",
+      "start": 3.2,
+      "end": 3.5
+    },
+    {
+      "text": "in",
+      "start": 3.5,
+      "end": 3.72
+    },
+    {
+      "text": "half",
+      "start": 3.72,
+      "end": 3.92
+    },
+    {
+      "text": "during",
+      "start": 3.92,
+      "end": 4.18
+    },
+    {
+      "text": "a",
+      "start": 4.18,
+      "end": 4.28
+    },
+    {
+      "text": "freezing",
+      "start": 4.28,
+      "end": 4.48
+    },
+    {
+      "text": "blizzard",
+      "start": 4.48,
+      "end": 4.92
+    },
+    {
+      "text": "plunging",
+      "start": 5.22,
+      "end": 5.58
+    },
+    {
+      "text": "a",
+      "start": 5.58,
+      "end": 5.66
+    },
+    {
+      "text": "packed",
+      "start": 5.66,
+      "end": 5.84
+    },
+    {
+      "text": "express",
+      "start": 5.84,
+      "end": 6.14
+    },
+    {
+      "text": "train",
+      "start": 6.14,
+      "end": 6.48
+    },
+    {
+      "text": "seventy",
+      "start": 6.48,
+      "end": 6.8
+    },
+    {
+      "text": "feet",
+      "start": 6.8,
+      "end": 7.06
+    },
+    {
+      "text": "down",
+      "start": 7.06,
+      "end": 7.36
+    },
+    {
+      "text": "Built",
+      "start": 7.82,
+      "end": 7.92
+    },
+    {
+      "text": "by",
+      "start": 7.92,
+      "end": 8.16
+    },
+    {
+      "text": "railroad",
+      "start": 8.16,
+      "end": 8.34
+    },
+    {
+      "text": "president",
+      "start": 8.34,
+      "end": 8.76
+    },
+    {
+      "text": "Amasa",
+      "start": 8.76,
+      "end": 9.1
+    },
+    {
+      "text": "Stone",
+      "start": 9.1,
+      "end": 9.44
+    },
+    {
+      "text": "the",
+      "start": 9.82,
+      "end": 9.98
+    },
+    {
+      "text": "150-foot",
+      "start": 9.98,
+      "end": 10.92
+    },
+    {
+      "text": "span",
+      "start": 10.92,
+      "end": 11.16
+    },
+    {
+      "text": "over",
+      "start": 11.16,
+      "end": 11.42
+    },
+    {
+      "text": "the",
+      "start": 11.42,
+      "end": 11.54
+    },
+    {
+      "text": "Ashtabula",
+      "start": 11.54,
+      "end": 11.94
+    },
+    {
+      "text": "River",
+      "start": 11.94,
+      "end": 12.16
+    },
+    {
+      "text": "copied",
+      "start": 12.16,
+      "end": 12.54
+    },
+    {
+      "text": "a",
+      "start": 12.54,
+      "end": 12.64
+    },
+    {
+      "text": "wooden",
+      "start": 12.64,
+      "end": 12.82
+    },
+    {
+      "text": "Howe",
+      "start": 12.82,
+      "end": 13.08
+    },
+    {
+      "text": "truss",
+      "start": 13.08,
+      "end": 13.32
+    },
+    {
+      "text": "design",
+      "start": 13.32,
+      "end": 13.68
+    },
+    {
+      "text": "straight",
+      "start": 13.68,
+      "end": 13.98
+    },
+    {
+      "text": "into",
+      "start": 13.98,
+      "end": 14.22
+    },
+    {
+      "text": "cast",
+      "start": 14.22,
+      "end": 14.46
+    },
+    {
+      "text": "and",
+      "start": 14.46,
+      "end": 14.68
+    },
+    {
+      "text": "wrought",
+      "start": 14.68,
+      "end": 14.82
+    },
+    {
+      "text": "iron",
+      "start": 14.82,
+      "end": 15.08
+    },
+    {
+      "text": "His",
+      "start": 15.52,
+      "end": 15.74
+    },
+    {
+      "text": "own",
+      "start": 15.74,
+      "end": 15.86
+    },
+    {
+      "text": "chief",
+      "start": 15.86,
+      "end": 16.02
+    },
+    {
+      "text": "engineer",
+      "start": 16.02,
+      "end": 16.34
+    },
+    {
+      "text": "warned",
+      "start": 16.34,
+      "end": 16.66
+    },
+    {
+      "text": "the",
+      "start": 16.66,
+      "end": 16.88
+    },
+    {
+      "text": "iron",
+      "start": 16.88,
+      "end": 17.04
+    },
+    {
+      "text": "castings",
+      "start": 17.04,
+      "end": 17.46
+    },
+    {
+      "text": "were",
+      "start": 17.46,
+      "end": 17.6
+    },
+    {
+      "text": "dangerously",
+      "start": 17.6,
+      "end": 17.96
+    },
+    {
+      "text": "flawed",
+      "start": 17.96,
+      "end": 18.32
+    },
+    {
+      "text": "yet",
+      "start": 18.74,
+      "end": 18.84
+    },
+    {
+      "text": "the",
+      "start": 18.84,
+      "end": 18.96
+    },
+    {
+      "text": "bridge",
+      "start": 18.96,
+      "end": 19.12
+    },
+    {
+      "text": "stayed",
+      "start": 19.12,
+      "end": 19.36
+    },
+    {
+      "text": "open",
+      "start": 19.36,
+      "end": 19.66
+    },
+    {
+      "text": "for",
+      "start": 19.66,
+      "end": 19.84
+    },
+    {
+      "text": "eleven",
+      "start": 19.84,
+      "end": 20.02
+    },
+    {
+      "text": "harsh",
+      "start": 20.02,
+      "end": 20.28
+    },
+    {
+      "text": "winters",
+      "start": 20.28,
+      "end": 20.5
+    },
+    {
+      "text": "On",
+      "start": 21.06,
+      "end": 21.26
+    },
+    {
+      "text": "the",
+      "start": 21.26,
+      "end": 21.36
+    },
+    {
+      "text": "howling",
+      "start": 21.36,
+      "end": 21.64
+    },
+    {
+      "text": "blizzard",
+      "start": 21.64,
+      "end": 21.94
+    },
+    {
+      "text": "night",
+      "start": 21.94,
+      "end": 22.12
+    },
+    {
+      "text": "of",
+      "start": 22.12,
+      "end": 22.26
+    },
+    {
+      "text": "December",
+      "start": 22.26,
+      "end": 22.48
+    },
+    {
+      "text": "29",
+      "start": 22.48,
+      "end": 22.88
+    },
+    {
+      "text": "1876",
+      "start": 23.26,
+      "end": 23.88
+    },
+    {
+      "text": "two",
+      "start": 24.36,
+      "end": 24.56
+    },
+    {
+      "text": "heavy",
+      "start": 24.56,
+      "end": 24.8
+    },
+    {
+      "text": "steam",
+      "start": 24.8,
+      "end": 25.02
+    },
+    {
+      "text": "locomotives",
+      "start": 25.02,
+      "end": 25.56
+    },
+    {
+      "text": "pulled",
+      "start": 25.56,
+      "end": 25.78
+    },
+    {
+      "text": "the",
+      "start": 25.78,
+      "end": 25.96
+    },
+    {
+      "text": "eleven-car",
+      "start": 25.96,
+      "end": 26.4
+    },
+    {
+      "text": "Pacific",
+      "start": 26.4,
+      "end": 26.7
+    },
+    {
+      "text": "Express",
+      "start": 26.7,
+      "end": 27.1
+    },
+    {
+      "text": "onto",
+      "start": 27.1,
+      "end": 27.36
+    },
+    {
+      "text": "the",
+      "start": 27.36,
+      "end": 27.54
+    },
+    {
+      "text": "snow-packed",
+      "start": 27.54,
+      "end": 27.92
+    },
+    {
+      "text": "span",
+      "start": 27.92,
+      "end": 28.22
+    },
+    {
+      "text": "With",
+      "start": 28.88,
+      "end": 28.96
+    },
+    {
+      "text": "an",
+      "start": 28.96,
+      "end": 29.04
+    },
+    {
+      "text": "ear-splitting",
+      "start": 29.04,
+      "end": 29.48
+    },
+    {
+      "text": "crack",
+      "start": 29.48,
+      "end": 29.72
+    },
+    {
+      "text": "brittle",
+      "start": 30.06,
+      "end": 30.24
+    },
+    {
+      "text": "subzero",
+      "start": 30.24,
+      "end": 30.72
+    },
+    {
+      "text": "iron",
+      "start": 30.72,
+      "end": 31.06
+    },
+    {
+      "text": "gave",
+      "start": 31.06,
+      "end": 31.22
+    },
+    {
+      "text": "way",
+      "start": 31.22,
+      "end": 31.5
+    },
+    {
+      "text": "dropping",
+      "start": 31.78,
+      "end": 32.04
+    },
+    {
+      "text": "every",
+      "start": 32.04,
+      "end": 32.36
+    },
+    {
+      "text": "passenger",
+      "start": 32.36,
+      "end": 32.64
+    },
+    {
+      "text": "coach",
+      "start": 32.64,
+      "end": 32.98
+    },
+    {
+      "text": "seventy",
+      "start": 32.98,
+      "end": 33.28
+    },
+    {
+      "text": "feet",
+      "start": 33.28,
+      "end": 33.58
+    },
+    {
+      "text": "straight",
+      "start": 33.58,
+      "end": 33.8
+    },
+    {
+      "text": "into",
+      "start": 33.8,
+      "end": 34.04
+    },
+    {
+      "text": "the",
+      "start": 34.04,
+      "end": 34.16
+    },
+    {
+      "text": "frozen",
+      "start": 34.16,
+      "end": 34.38
+    },
+    {
+      "text": "Ashtabula",
+      "start": 34.38,
+      "end": 34.92
+    },
+    {
+      "text": "gorge",
+      "start": 34.92,
+      "end": 35.16
+    },
+    {
+      "text": "Survivors",
+      "start": 35.7,
+      "end": 36.04
+    },
+    {
+      "text": "crawled",
+      "start": 36.04,
+      "end": 36.42
+    },
+    {
+      "text": "from",
+      "start": 36.42,
+      "end": 36.72
+    },
+    {
+      "text": "splintered",
+      "start": 36.72,
+      "end": 37.08
+    },
+    {
+      "text": "timber",
+      "start": 37.08,
+      "end": 37.28
+    },
+    {
+      "text": "just",
+      "start": 37.28,
+      "end": 37.6
+    },
+    {
+      "text": "as",
+      "start": 37.6,
+      "end": 37.74
+    },
+    {
+      "text": "overturned",
+      "start": 37.74,
+      "end": 38.02
+    },
+    {
+      "text": "coal",
+      "start": 38.02,
+      "end": 38.38
+    },
+    {
+      "text": "stoves",
+      "start": 38.38,
+      "end": 38.72
+    },
+    {
+      "text": "and",
+      "start": 38.72,
+      "end": 38.92
+    },
+    {
+      "text": "oil",
+      "start": 38.92,
+      "end": 39.08
+    },
+    {
+      "text": "lamps",
+      "start": 39.08,
+      "end": 39.36
+    },
+    {
+      "text": "set",
+      "start": 39.36,
+      "end": 39.58
+    },
+    {
+      "text": "the",
+      "start": 39.58,
+      "end": 39.7
+    },
+    {
+      "text": "wooden",
+      "start": 39.7,
+      "end": 39.84
+    },
+    {
+      "text": "cars",
+      "start": 39.84,
+      "end": 40.1
+    },
+    {
+      "text": "roaring",
+      "start": 40.1,
+      "end": 40.4
+    },
+    {
+      "text": "in",
+      "start": 40.4,
+      "end": 40.6
+    },
+    {
+      "text": "flames",
+      "start": 40.6,
+      "end": 40.84
+    },
+    {
+      "text": "killing",
+      "start": 41.3,
+      "end": 41.46
+    },
+    {
+      "text": "ninety-two",
+      "start": 41.46,
+      "end": 41.76
+    },
+    {
+      "text": "people",
+      "start": 41.76,
+      "end": 42.32
+    },
+    {
+      "text": "Shocked",
+      "start": 42.86,
+      "end": 43.08
+    },
+    {
+      "text": "nationwide",
+      "start": 43.08,
+      "end": 43.46
+    },
+    {
+      "text": "engineers",
+      "start": 44.32,
+      "end": 44.35
+    },
+    {
+      "text": "abandoned",
+      "start": 44.34,
+      "end": 44.84
+    },
+    {
+      "text": "experimental",
+      "start": 44.84,
+      "end": 45.2
+    },
+    {
+      "text": "iron",
+      "start": 45.2,
+      "end": 45.7
+    },
+    {
+      "text": "trusses",
+      "start": 45.7,
+      "end": 46.16
+    },
+    {
+      "text": "demanded",
+      "start": 46.44,
+      "end": 46.66
+    },
+    {
+      "text": "certified",
+      "start": 46.66,
+      "end": 47.04
+    },
+    {
+      "text": "bridge",
+      "start": 47.04,
+      "end": 47.4
+    },
+    {
+      "text": "testing",
+      "start": 47.4,
+      "end": 47.68
+    },
+    {
+      "text": "and",
+      "start": 48.1,
+      "end": 48.22
+    },
+    {
+      "text": "replaced",
+      "start": 48.22,
+      "end": 48.42
+    },
+    {
+      "text": "deadly",
+      "start": 48.42,
+      "end": 48.72
+    },
+    {
+      "text": "car",
+      "start": 48.72,
+      "end": 49.04
+    },
+    {
+      "text": "stoves",
+      "start": 49.04,
+      "end": 49.4
+    },
+    {
+      "text": "with",
+      "start": 49.4,
+      "end": 49.54
+    },
+    {
+      "text": "steam",
+      "start": 49.54,
+      "end": 49.72
+    },
+    {
+      "text": "heating",
+      "start": 49.72,
+      "end": 50.0
+    },
+    {
+      "text": "Comment",
+      "start": 50.82,
+      "end": 51.02
+    },
+    {
+      "text": "IRON",
+      "start": 51.02,
+      "end": 51.42
+    },
+    {
+      "text": "if",
+      "start": 51.42,
+      "end": 51.6
+    },
+    {
+      "text": "you",
+      "start": 51.6,
+      "end": 51.68
+    },
+    {
+      "text": "never",
+      "start": 51.68,
+      "end": 51.8
+    },
+    {
+      "text": "heard",
+      "start": 51.8,
+      "end": 52.02
+    },
+    {
+      "text": "about",
+      "start": 52.02,
+      "end": 52.18
+    },
+    {
+      "text": "the",
+      "start": 52.18,
+      "end": 52.3
+    },
+    {
+      "text": "1876",
+      "start": 52.3,
+      "end": 52.98
+    },
+    {
+      "text": "Ashtabula",
+      "start": 52.98,
+      "end": 53.62
+    },
+    {
+      "text": "bridge",
+      "start": 53.62,
+      "end": 53.86
+    },
+    {
+      "text": "disaster",
+      "start": 53.86,
+      "end": 54.12
+    },
+    {
+      "text": "and",
+      "start": 54.6,
+      "end": 54.82
+    },
+    {
+      "text": "now",
+      "start": 54.82,
+      "end": 54.96
+    },
+    {
+      "text": "you",
+      "start": 54.96,
+      "end": 55.1
+    },
+    {
+      "text": "know",
+      "start": 55.1,
+      "end": 55.26
+    }
+  ]
+}

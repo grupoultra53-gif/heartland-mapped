@@ -1,0 +1,118 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf15_1974_super_outbreak)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_xenia_tornado_1974] (ARCHIVE) — archive/arc_01_xenia_tornado_1974.jpg (2364x1764)
+  Descricao : File:1974 Xenia, Ohio tornado.jpg
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:1974_Xenia,_Ohio_tornado.jpg
+
+[arc_02_xenia_fred_stewart] (ARCHIVE) — archive/arc_02_xenia_fred_stewart.jpg (2600x2185)
+  Descricao : File:Xenia tornado (Fred Stewart).jpg
+  Autor     : Fred Stewart
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia_tornado_(Fred_Stewart).jpg
+
+[arc_03_xenia_centerville_1974] (ARCHIVE) — archive/arc_03_xenia_centerville_1974.jpg (1861x1303)
+  Descricao : File:Xenia tornado from Centerville 1974.jpg
+  Autor     : Dale Hudson
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia_tornado_from_Centerville_1974.jpg
+
+[arc_04_xenia_csu_damage] (ARCHIVE) — archive/arc_04_xenia_csu_damage.jpg (2600x1559)
+  Descricao : File:Xenia tornado CSU campus damage.jpg
+  Autor     : Bill Shepherd
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia_tornado_CSU_campus_damage.jpg
+
+[arc_05_xenia_wilberforce_aerial] (ARCHIVE) — archive/arc_05_xenia_wilberforce_aerial.jpg (2600x997)
+  Descricao : File:Xenia–Wilberforce aerial after 1974 tornado.jpg
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia%E2%80%93Wilberforce_aerial_after_1974_tornado.jpg
+
+[arc_06_xenia_wright_patterson_radar] (ARCHIVE) — archive/arc_06_xenia_wright_patterson_radar.jpg (1890x1498)
+  Descricao : File:The 1974 Xenia, Ohio tornado storm seen from Wright-Pattern Air Force Base Radar.jpg
+  Autor     : 15th Weather Squadron at Wright-Patterson Air Force Base
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:The_1974_Xenia,_Ohio_tornado_storm_seen_from_Wright-Pattern_Air_Force_Base_Radar.jpg
+
+[arc_07_xenia_hook_echo] (ARCHIVE) — archive/arc_07_xenia_hook_echo.jpg (2337x2228)
+  Descricao : File:Xenia tornado reflectivity hook echo.jpg
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia_tornado_reflectivity_hook_echo.jpg
+
+[arc_08_brandenburg_bus_garage] (ARCHIVE) — archive/arc_08_brandenburg_bus_garage.jpg (1329x748)
+  Descricao : File:1974 Super Outbreak school bus garage Brandenburg Kentucky 3 April 1974.png
+  Autor     : Unidentified NOAA photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:1974_Super_Outbreak_school_bus_garage_Brandenburg_Kentucky_3_April_1974.png
+
+[arc_09_brandenburg_devastation] (ARCHIVE) — archive/arc_09_brandenburg_devastation.jpg (1132x726)
+  Descricao : File:Brandenburg Kentucky devestation.png
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Brandenburg_Kentucky_devestation.png
+
+[arc_10_surface_analysis_21gmt] (ARCHIVE) — archive/arc_10_surface_analysis_21gmt.jpg (1119x839)
+  Descricao : File:Super Outbreak 1974-04-03 21GMT Analyse.PNG
+  Autor     : Own work modified from Stephen Corfidi from Storm Prediction Center presentation
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Super_Outbreak_1974-04-03_21GMT_Analyse.PNG
+
+[arc_11_fujita_color_map_monticello] (ARCHIVE) — archive/arc_11_fujita_color_map_monticello.jpg (1251x886)
+  Descricao : File:1974 Super Outbreak Fujita color map Monticello crop.jpg
+  Autor     : Tetsuya Theodore "Ted" Fujita (1920-1998)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:1974_Super_Outbreak_Fujita_color_map_Monticello_crop.jpg
+
+[arc_12_fujita_portrait_1972] (ARCHIVE) — archive/arc_12_fujita_portrait_1972.jpg (1500x1660)
+  Descricao : File:Ted Fujita 1972.jpg
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Ted_Fujita_1972.jpg
+
+[arc_13_fujita_1977] (ARCHIVE) — archive/arc_13_fujita_1977.jpg (1164x875)
+  Descricao : File:Fujita in 1977.png
+  Autor     : Jon Anderson
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Fujita_in_1977.png
+
+[arc_14_wsr57_console] (ARCHIVE) — archive/arc_14_wsr57_console.jpg (2600x1462)
+  Descricao : File:WSR-57 Weather Radar Console - 51167475916.jpg
+  Autor     : Eric Friedebach
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:WSR-57_Weather_Radar_Console_-_51167475916.jpg
+
+[arc_15_wsr57_antenna] (ARCHIVE) — archive/arc_15_wsr57_antenna.jpg (1225x1616)
+  Descricao : File:WSR-57 antenna.jpg
+  Autor     : NOAA Photo Library; Archival Photograph by Mr. Steve Nicklas, NOS, NGS
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:WSR-57_antenna.jpg
+
+[today_01_nexrad_dome] (TODAY) — today/today_01_nexrad_dome.jpg (2600x1950)
+  Descricao : File:Mount Umunhum - NEXRAD Weather Radar.jpg
+  Autor     : Unixxx
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Mount_Umunhum_-_NEXRAD_Weather_Radar.jpg
+
+[today_02_xenia_tornado_marker] (TODAY) — today/today_02_xenia_tornado_marker.jpg (2560x1920)
+  Descricao : File:Xenia Tornado Marker.JPG
+  Autor     : Gbauer8946
+  Licenca   : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Xenia_Tornado_Marker.JPG
+
+[today_03_xenia_2010_path] (TODAY) — today/today_03_xenia_2010_path.jpg (2600x2093)
+  Descricao : File:1974 Xenia tornado path with 2010 aerial imagery.jpg
+  Autor     : TheAustinMan
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:1974_Xenia_tornado_path_with_2010_aerial_imagery.jpg
+
+[today_04_noaa_weather_radio_ky] (TODAY) — today/today_04_noaa_weather_radio_ky.jpg (2600x1726)
+  Descricao : File:FEMA - 34352 - A couple posing with a NOAA weather radio in Kentucky.jpg
+  Autor     : George Armstrong
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:FEMA_-_34352_-_A_couple_posing_with_a_NOAA_weather_radio_in_Kentucky.jpg

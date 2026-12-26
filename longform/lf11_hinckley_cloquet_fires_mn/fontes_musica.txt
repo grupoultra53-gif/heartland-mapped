@@ -1,0 +1,10 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE AUDIO / MUSICA
+================================================================================
+- Voz Principal: Fish Audio S2.1 Pro — Ethan (@Fish Official) — licenca comercial paga (My Team Plus).
+- Trilha Sonora (beds internos CC0 / Royalty-Free local assets/music/):
+  * mood_steady_akesa_a.wav — Heartland Mapped Curated Documentary Bed (Royalty-Free / CC0)
+  * mood_warm_akesa_b.wav — Heartland Mapped Curated Documentary Bed (Royalty-Free / CC0)
+  * mood_tension_drone.mp3 — Heartland Mapped Curated Documentary Tension Bed (Royalty-Free / CC0)
+  * mood_nostalgia_garden_wisdom.mp3 — Heartland Mapped Curated Documentary Piano Bed (Royalty-Free / CC0)
+- Foley & Efeitos Sonoros: Sintetizados proceduralmente em Python/NumPy (`scripts/render_longform.py`), 100% originais, sem risco de Content ID.

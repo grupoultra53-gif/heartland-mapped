@@ -1,0 +1,6263 @@
+{
+  "duration": 488.116,
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 0.45,
+      "speech_end": 37.693,
+      "block_end": 38.343,
+      "mood": "tension"
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "chapter_card": null,
+      "chapter_card_start": null,
+      "chapter_card_end": null,
+      "speech_start": 38.343,
+      "speech_end": 78.779,
+      "block_end": 79.479,
+      "mood": "curiosity"
+    },
+    {
+      "id": "03_cap1_absolutely_fireproof",
+      "chapter": "Chapter 1: The Palace Advertised as 'Absolutely Fireproof'",
+      "chapter_card": {
+        "number": "1",
+        "year": "NOV - DEC 1903",
+        "title": "ABSOLUTELY FIREPROOF",
+        "subtitle": "Chicago's Gilded Palace Built on Fatal Shortcuts"
+      },
+      "chapter_card_start": 79.479,
+      "chapter_card_end": 81.829,
+      "speech_start": 81.829,
+      "speech_end": 177.015,
+      "block_end": 177.765,
+      "mood": "curiosity"
+    },
+    {
+      "id": "04_cap2_fifteen_minutes_of_terror",
+      "chapter": "Chapter 2: 3:15 PM — Fifteen Minutes of Pure Terror",
+      "chapter_card": {
+        "number": "2",
+        "year": "DEC 30, 1903 · 3:15 PM",
+        "title": "THE BACKDRAFT FIREBALL",
+        "subtitle": "A Single Stage Spark Turns the Hall Into a Furnace"
+      },
+      "chapter_card_start": 177.765,
+      "chapter_card_end": 180.115,
+      "speech_start": 180.115,
+      "speech_end": 267.459,
+      "block_end": 268.209,
+      "mood": "tension"
+    },
+    {
+      "id": "05_cap3_the_deadly_doors",
+      "chapter": "Chapter 3: Locked Gates, Inward Doors & Death Alley",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE TRAPPED BALCONIES",
+        "title": "DEATH ALLEY",
+        "subtitle": "Inward-Swinging Doors & Unfinished Fire Escapes"
+      },
+      "chapter_card_start": 268.209,
+      "chapter_card_end": 270.559,
+      "speech_start": 270.559,
+      "speech_end": 365.582,
+      "block_end": 366.332,
+      "mood": "tension"
+    },
+    {
+      "id": "06_cap4_panic_bars_and_today",
+      "chapter": "Chapter 4: No Justice — Yet the Invention That Saved Millions",
+      "chapter_card": {
+        "number": "4",
+        "year": "1904 - TODAY",
+        "title": "THE PANIC BAR LEGACY",
+        "subtitle": "Outward Doors, Fire Codes & Randolph Street Today"
+      },
+      "chapter_card_start": 366.332,
+      "chapter_card_end": 368.682,
+      "speech_start": 368.682,
+      "speech_end": 483.616,
+      "block_end": 484.116,
+      "mood": "nostalgia"
+    }
+  ],
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.0,
+      "end": 0.62
+    },
+    {
+      "word": "time",
+      "start": 0.62,
+      "end": 0.96
+    },
+    {
+      "word": "you",
+      "start": 0.96,
+      "end": 1.1
+    },
+    {
+      "word": "push",
+      "start": 1.1,
+      "end": 1.32
+    },
+    {
+      "word": "open",
+      "start": 1.32,
+      "end": 1.62
+    },
+    {
+      "word": "a",
+      "start": 1.62,
+      "end": 1.82
+    },
+    {
+      "word": "heavy",
+      "start": 1.82,
+      "end": 2.02
+    },
+    {
+      "word": "steel",
+      "start": 2.02,
+      "end": 2.34
+    },
+    {
+      "word": "panic",
+      "start": 2.34,
+      "end": 2.72
+    },
+    {
+      "word": "bar",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "to",
+      "start": 3.04,
+      "end": 3.26
+    },
+    {
+      "word": "walk",
+      "start": 3.26,
+      "end": 3.48
+    },
+    {
+      "word": "out",
+      "start": 3.48,
+      "end": 3.72
+    },
+    {
+      "word": "of",
+      "start": 3.72,
+      "end": 3.82
+    },
+    {
+      "word": "a",
+      "start": 3.82,
+      "end": 3.88
+    },
+    {
+      "word": "school,",
+      "start": 3.88,
+      "end": 4.12
+    },
+    {
+      "word": "movie",
+      "start": 4.66,
+      "end": 4.88
+    },
+    {
+      "word": "theater",
+      "start": 4.88,
+      "end": 5.24
+    },
+    {
+      "word": "or",
+      "start": 5.24,
+      "end": 5.52
+    },
+    {
+      "word": "stadium,",
+      "start": 5.52,
+      "end": 5.84
+    },
+    {
+      "word": "you",
+      "start": 6.62,
+      "end": 6.76
+    },
+    {
+      "word": "are",
+      "start": 6.76,
+      "end": 6.88
+    },
+    {
+      "word": "touching",
+      "start": 6.88,
+      "end": 7.1
+    },
+    {
+      "word": "a",
+      "start": 7.1,
+      "end": 7.36
+    },
+    {
+      "word": "safety",
+      "start": 7.36,
+      "end": 7.54
+    },
+    {
+      "word": "device",
+      "start": 7.54,
+      "end": 8.08
+    },
+    {
+      "word": "born",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "word": "from",
+      "start": 8.4,
+      "end": 8.7
+    },
+    {
+      "word": "15",
+      "start": 8.7,
+      "end": 9.16
+    },
+    {
+      "word": "minutes",
+      "start": 9.16,
+      "end": 9.5
+    },
+    {
+      "word": "of",
+      "start": 9.5,
+      "end": 9.72
+    },
+    {
+      "word": "pure",
+      "start": 9.72,
+      "end": 9.96
+    },
+    {
+      "word": "terror",
+      "start": 9.96,
+      "end": 10.36
+    },
+    {
+      "word": "in",
+      "start": 10.36,
+      "end": 10.68
+    },
+    {
+      "word": "downtown",
+      "start": 10.68,
+      "end": 10.88
+    },
+    {
+      "word": "Chicago.",
+      "start": 10.88,
+      "end": 11.52
+    },
+    {
+      "word": "On",
+      "start": 12.36,
+      "end": 12.48
+    },
+    {
+      "word": "December",
+      "start": 12.48,
+      "end": 12.62
+    },
+    {
+      "word": "30,",
+      "start": 12.62,
+      "end": 13.16
+    },
+    {
+      "word": "1903,",
+      "start": 13.5,
+      "end": 14.26
+    },
+    {
+      "word": "nearly",
+      "start": 14.76,
+      "end": 15.14
+    },
+    {
+      "word": "2",
+      "start": 15.14,
+      "end": 15.44
+    },
+    {
+      "word": ",000",
+      "start": 15.44,
+      "end": 15.9
+    },
+    {
+      "word": "mothers,",
+      "start": 15.9,
+      "end": 16.2
+    },
+    {
+      "word": "teachers",
+      "start": 16.54,
+      "end": 16.86
+    },
+    {
+      "word": "and",
+      "start": 16.86,
+      "end": 17.12
+    },
+    {
+      "word": "children",
+      "start": 17.12,
+      "end": 17.4
+    },
+    {
+      "word": "on",
+      "start": 17.4,
+      "end": 17.68
+    },
+    {
+      "word": "Christmas",
+      "start": 17.68,
+      "end": 17.96
+    },
+    {
+      "word": "break",
+      "start": 17.96,
+      "end": 18.38
+    },
+    {
+      "word": "packed",
+      "start": 18.38,
+      "end": 18.72
+    },
+    {
+      "word": "into",
+      "start": 18.72,
+      "end": 19.04
+    },
+    {
+      "word": "the",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "word": "gleaming",
+      "start": 19.2,
+      "end": 19.6
+    },
+    {
+      "word": "brand",
+      "start": 19.6,
+      "end": 19.82
+    },
+    {
+      "word": "new",
+      "start": 19.82,
+      "end": 20.16
+    },
+    {
+      "word": "Iroquois",
+      "start": 20.16,
+      "end": 20.66
+    },
+    {
+      "word": "Theater,",
+      "start": 20.66,
+      "end": 20.94
+    },
+    {
+      "word": "build",
+      "start": 21.4,
+      "end": 21.64
+    },
+    {
+      "word": "on",
+      "start": 21.64,
+      "end": 21.94
+    },
+    {
+      "word": "every",
+      "start": 21.94,
+      "end": 22.22
+    },
+    {
+      "word": "billboard",
+      "start": 22.22,
+      "end": 22.58
+    },
+    {
+      "word": "as",
+      "start": 22.58,
+      "end": 23.02
+    },
+    {
+      "word": "absolutely",
+      "start": 23.02,
+      "end": 23.76
+    },
+    {
+      "word": "fireproof.",
+      "start": 23.76,
+      "end": 24.38
+    },
+    {
+      "word": "15",
+      "start": 25.02,
+      "end": 25.52
+    },
+    {
+      "word": "minutes",
+      "start": 25.52,
+      "end": 25.76
+    },
+    {
+      "word": "later,",
+      "start": 25.76,
+      "end": 26.16
+    },
+    {
+      "word": "602",
+      "start": 26.66,
+      "end": 27.18
+    },
+    {
+      "word": "people",
+      "start": 27.18,
+      "end": 27.9
+    },
+    {
+      "word": "were",
+      "start": 27.9,
+      "end": 28.08
+    },
+    {
+      "word": "dead,",
+      "start": 28.08,
+      "end": 28.32
+    },
+    {
+      "word": "twice",
+      "start": 28.84,
+      "end": 29.0
+    },
+    {
+      "word": "the",
+      "start": 29.0,
+      "end": 29.34
+    },
+    {
+      "word": "death",
+      "start": 29.34,
+      "end": 29.52
+    },
+    {
+      "word": "toll",
+      "start": 29.52,
+      "end": 29.84
+    },
+    {
+      "word": "of",
+      "start": 29.84,
+      "end": 30.02
+    },
+    {
+      "word": "the",
+      "start": 30.02,
+      "end": 30.12
+    },
+    {
+      "word": "great",
+      "start": 30.12,
+      "end": 30.36
+    },
+    {
+      "word": "Chicago",
+      "start": 30.36,
+      "end": 30.62
+    },
+    {
+      "word": "fire",
+      "start": 30.62,
+      "end": 31.18
+    },
+    {
+      "word": "itself,",
+      "start": 31.18,
+      "end": 31.46
+    },
+    {
+      "word": "not",
+      "start": 32.28,
+      "end": 32.56
+    },
+    {
+      "word": "because",
+      "start": 32.56,
+      "end": 32.88
+    },
+    {
+      "word": "the",
+      "start": 32.88,
+      "end": 33.06
+    },
+    {
+      "word": "building",
+      "start": 33.06,
+      "end": 33.34
+    },
+    {
+      "word": "burned",
+      "start": 33.34,
+      "end": 33.6
+    },
+    {
+      "word": "down,",
+      "start": 33.6,
+      "end": 34.0
+    },
+    {
+      "word": "but",
+      "start": 34.48,
+      "end": 34.62
+    },
+    {
+      "word": "because",
+      "start": 34.62,
+      "end": 34.88
+    },
+    {
+      "word": "almost",
+      "start": 34.88,
+      "end": 35.22
+    },
+    {
+      "word": "every",
+      "start": 35.22,
+      "end": 35.56
+    },
+    {
+      "word": "escape",
+      "start": 35.56,
+      "end": 35.96
+    },
+    {
+      "word": "route",
+      "start": 35.96,
+      "end": 36.24
+    },
+    {
+      "word": "had",
+      "start": 36.24,
+      "end": 36.42
+    },
+    {
+      "word": "been",
+      "start": 36.42,
+      "end": 36.56
+    },
+    {
+      "word": "built",
+      "start": 36.56,
+      "end": 36.8
+    },
+    {
+      "word": "like",
+      "start": 36.8,
+      "end": 37.02
+    },
+    {
+      "word": "a",
+      "start": 37.02,
+      "end": 37.12
+    },
+    {
+      "word": "trap.",
+      "start": 37.12,
+      "end": 37.38
+    },
+    {
+      "word": "It",
+      "start": 38.24,
+      "end": 38.46
+    },
+    {
+      "word": "remains",
+      "start": 38.46,
+      "end": 38.7
+    },
+    {
+      "word": "to",
+      "start": 38.7,
+      "end": 39.02
+    },
+    {
+      "word": "this",
+      "start": 39.02,
+      "end": 39.16
+    },
+    {
+      "word": "very",
+      "start": 39.16,
+      "end": 39.38
+    },
+    {
+      "word": "day",
+      "start": 39.38,
+      "end": 39.72
+    },
+    {
+      "word": "the",
+      "start": 39.72,
+      "end": 39.98
+    },
+    {
+      "word": "deadliest",
+      "start": 39.98,
+      "end": 40.32
+    },
+    {
+      "word": "single",
+      "start": 40.32,
+      "end": 40.84
+    },
+    {
+      "word": "building",
+      "start": 40.84,
+      "end": 41.32
+    },
+    {
+      "word": "fire",
+      "start": 41.32,
+      "end": 41.7
+    },
+    {
+      "word": "in",
+      "start": 41.7,
+      "end": 42.02
+    },
+    {
+      "word": "American",
+      "start": 42.02,
+      "end": 42.24
+    },
+    {
+      "word": "history,",
+      "start": 42.24,
+      "end": 42.78
+    },
+    {
+      "word": "yet",
+      "start": 43.32,
+      "end": 43.56
+    },
+    {
+      "word": "barely",
+      "start": 43.56,
+      "end": 43.86
+    },
+    {
+      "word": "anyone",
+      "start": 43.86,
+      "end": 44.24
+    },
+    {
+      "word": "outside",
+      "start": 44.24,
+      "end": 44.58
+    },
+    {
+      "word": "Chicago",
+      "start": 44.58,
+      "end": 45.22
+    },
+    {
+      "word": "knows",
+      "start": 45.22,
+      "end": 45.58
+    },
+    {
+      "word": "its",
+      "start": 45.58,
+      "end": 45.8
+    },
+    {
+      "word": "name.",
+      "start": 45.8,
+      "end": 46.1
+    },
+    {
+      "word": "Even",
+      "start": 46.74,
+      "end": 47.38
+    },
+    {
+      "word": "more",
+      "start": 47.38,
+      "end": 47.62
+    },
+    {
+      "word": "shocking,",
+      "start": 47.62,
+      "end": 47.98
+    },
+    {
+      "word": "almost",
+      "start": 48.6,
+      "end": 48.86
+    },
+    {
+      "word": "nobody",
+      "start": 48.86,
+      "end": 49.52
+    },
+    {
+      "word": "went",
+      "start": 49.52,
+      "end": 49.68
+    },
+    {
+      "word": "to",
+      "start": 49.68,
+      "end": 49.86
+    },
+    {
+      "word": "prison",
+      "start": 49.86,
+      "end": 50.12
+    },
+    {
+      "word": "for",
+      "start": 50.12,
+      "end": 50.38
+    },
+    {
+      "word": "the",
+      "start": 50.38,
+      "end": 50.48
+    },
+    {
+      "word": "shortcuts",
+      "start": 50.48,
+      "end": 50.74
+    },
+    {
+      "word": "that",
+      "start": 50.74,
+      "end": 51.24
+    },
+    {
+      "word": "turned",
+      "start": 51.24,
+      "end": 51.5
+    },
+    {
+      "word": "a",
+      "start": 51.5,
+      "end": 51.62
+    },
+    {
+      "word": "holiday",
+      "start": 51.62,
+      "end": 51.9
+    },
+    {
+      "word": "matinee",
+      "start": 51.9,
+      "end": 52.58
+    },
+    {
+      "word": "into",
+      "start": 52.58,
+      "end": 52.78
+    },
+    {
+      "word": "a",
+      "start": 52.78,
+      "end": 52.9
+    },
+    {
+      "word": "death",
+      "start": 52.9,
+      "end": 53.06
+    },
+    {
+      "word": "chamber.",
+      "start": 53.06,
+      "end": 53.44
+    },
+    {
+      "word": "Over",
+      "start": 54.54,
+      "end": 54.86
+    },
+    {
+      "word": "the",
+      "start": 54.86,
+      "end": 55.0
+    },
+    {
+      "word": "next",
+      "start": 55.0,
+      "end": 55.18
+    },
+    {
+      "word": "eight",
+      "start": 55.18,
+      "end": 55.46
+    },
+    {
+      "word": "minutes,",
+      "start": 55.46,
+      "end": 55.74
+    },
+    {
+      "word": "we",
+      "start": 56.14,
+      "end": 56.22
+    },
+    {
+      "word": "step",
+      "start": 56.22,
+      "end": 56.48
+    },
+    {
+      "word": "inside",
+      "start": 56.48,
+      "end": 56.98
+    },
+    {
+      "word": "Randolph",
+      "start": 56.98,
+      "end": 57.24
+    },
+    {
+      "word": "Street's",
+      "start": 57.24,
+      "end": 57.94
+    },
+    {
+      "word": "Gilded",
+      "start": 57.94,
+      "end": 58.24
+    },
+    {
+      "word": "Palace",
+      "start": 58.24,
+      "end": 58.62
+    },
+    {
+      "word": "to",
+      "start": 58.62,
+      "end": 59.26
+    },
+    {
+      "word": "uncover",
+      "start": 59.26,
+      "end": 59.48
+    },
+    {
+      "word": "how",
+      "start": 59.48,
+      "end": 59.9
+    },
+    {
+      "word": "a",
+      "start": 59.9,
+      "end": 60.02
+    },
+    {
+      "word": "single",
+      "start": 60.02,
+      "end": 60.26
+    },
+    {
+      "word": "spark",
+      "start": 60.26,
+      "end": 60.6
+    },
+    {
+      "word": "from",
+      "start": 60.6,
+      "end": 60.94
+    },
+    {
+      "word": "a",
+      "start": 60.94,
+      "end": 61.04
+    },
+    {
+      "word": "stage",
+      "start": 61.04,
+      "end": 61.26
+    },
+    {
+      "word": "spotlight",
+      "start": 61.26,
+      "end": 61.74
+    },
+    {
+      "word": "triggered",
+      "start": 61.74,
+      "end": 62.52
+    },
+    {
+      "word": "a",
+      "start": 62.52,
+      "end": 62.8
+    },
+    {
+      "word": "monstrous",
+      "start": 62.8,
+      "end": 63.14
+    },
+    {
+      "word": "back",
+      "start": 63.14,
+      "end": 63.66
+    },
+    {
+      "word": "-draft",
+      "start": 63.66,
+      "end": 63.8
+    },
+    {
+      "word": "fireball.",
+      "start": 63.8,
+      "end": 64.54
+    },
+    {
+      "word": "Why",
+      "start": 65.4,
+      "end": 65.56
+    },
+    {
+      "word": "inward",
+      "start": 65.56,
+      "end": 65.86
+    },
+    {
+      "word": "swinging",
+      "start": 65.86,
+      "end": 66.22
+    },
+    {
+      "word": "doors",
+      "start": 66.22,
+      "end": 66.7
+    },
+    {
+      "word": "and",
+      "start": 66.7,
+      "end": 66.98
+    },
+    {
+      "word": "locked",
+      "start": 66.98,
+      "end": 67.24
+    },
+    {
+      "word": "alligates",
+      "start": 67.24,
+      "end": 67.9
+    },
+    {
+      "word": "trapped",
+      "start": 67.9,
+      "end": 68.14
+    },
+    {
+      "word": "hundreds",
+      "start": 68.14,
+      "end": 68.52
+    },
+    {
+      "word": "in",
+      "start": 68.52,
+      "end": 68.88
+    },
+    {
+      "word": "the",
+      "start": 68.88,
+      "end": 68.98
+    },
+    {
+      "word": "dark?",
+      "start": 68.98,
+      "end": 69.22
+    },
+    {
+      "word": "How",
+      "start": 69.94,
+      "end": 70.04
+    },
+    {
+      "word": "comedian",
+      "start": 70.04,
+      "end": 70.34
+    },
+    {
+      "word": "Eddie",
+      "start": 70.34,
+      "end": 70.76
+    },
+    {
+      "word": "Foy",
+      "start": 70.76,
+      "end": 71.18
+    },
+    {
+      "word": "risked",
+      "start": 71.18,
+      "end": 71.44
+    },
+    {
+      "word": "his",
+      "start": 71.44,
+      "end": 71.72
+    },
+    {
+      "word": "life",
+      "start": 71.72,
+      "end": 71.94
+    },
+    {
+      "word": "on",
+      "start": 71.94,
+      "end": 72.16
+    },
+    {
+      "word": "stage",
+      "start": 72.16,
+      "end": 72.5
+    },
+    {
+      "word": "to",
+      "start": 72.5,
+      "end": 72.8
+    },
+    {
+      "word": "buy",
+      "start": 72.8,
+      "end": 72.98
+    },
+    {
+      "word": "precious",
+      "start": 72.98,
+      "end": 73.32
+    },
+    {
+      "word": "seconds",
+      "start": 73.32,
+      "end": 73.82
+    },
+    {
+      "word": "and",
+      "start": 73.82,
+      "end": 74.3
+    },
+    {
+      "word": "how",
+      "start": 74.3,
+      "end": 74.46
+    },
+    {
+      "word": "one",
+      "start": 74.46,
+      "end": 74.68
+    },
+    {
+      "word": "afternoon",
+      "start": 74.68,
+      "end": 74.98
+    },
+    {
+      "word": "of",
+      "start": 74.98,
+      "end": 75.3
+    },
+    {
+      "word": "grief",
+      "start": 75.3,
+      "end": 75.54
+    },
+    {
+      "word": "rewrote",
+      "start": 75.54,
+      "end": 76.1
+    },
+    {
+      "word": "fire",
+      "start": 76.1,
+      "end": 76.4
+    },
+    {
+      "word": "safety",
+      "start": 76.4,
+      "end": 76.74
+    },
+    {
+      "word": "codes",
+      "start": 76.74,
+      "end": 77.14
+    },
+    {
+      "word": "across",
+      "start": 77.14,
+      "end": 77.46
+    },
+    {
+      "word": "the",
+      "start": 77.46,
+      "end": 77.76
+    },
+    {
+      "word": "entire",
+      "start": 77.76,
+      "end": 77.9
+    },
+    {
+      "word": "world.",
+      "start": 77.9,
+      "end": 78.54
+    },
+    {
+      "word": "When",
+      "start": 81.44,
+      "end": 81.96
+    },
+    {
+      "word": "the",
+      "start": 81.96,
+      "end": 82.1
+    },
+    {
+      "word": "Iroquois",
+      "start": 82.1,
+      "end": 82.62
+    },
+    {
+      "word": "Theater",
+      "start": 82.62,
+      "end": 82.88
+    },
+    {
+      "word": "opened",
+      "start": 82.88,
+      "end": 83.3
+    },
+    {
+      "word": "on",
+      "start": 83.3,
+      "end": 83.52
+    },
+    {
+      "word": "West",
+      "start": 83.52,
+      "end": 83.74
+    },
+    {
+      "word": "Randolph",
+      "start": 83.74,
+      "end": 84.06
+    },
+    {
+      "word": "Street",
+      "start": 84.06,
+      "end": 84.58
+    },
+    {
+      "word": "just",
+      "start": 84.58,
+      "end": 84.96
+    },
+    {
+      "word": "five",
+      "start": 84.96,
+      "end": 85.28
+    },
+    {
+      "word": "weeks",
+      "start": 85.28,
+      "end": 85.6
+    },
+    {
+      "word": "before",
+      "start": 85.6,
+      "end": 85.98
+    },
+    {
+      "word": "Christmas",
+      "start": 85.98,
+      "end": 86.38
+    },
+    {
+      "word": "1903,",
+      "start": 86.38,
+      "end": 87.32
+    },
+    {
+      "word": "Chicago",
+      "start": 87.94,
+      "end": 88.36
+    },
+    {
+      "word": "newspapers",
+      "start": 88.36,
+      "end": 88.86
+    },
+    {
+      "word": "hailed",
+      "start": 88.86,
+      "end": 89.38
+    },
+    {
+      "word": "it",
+      "start": 89.38,
+      "end": 89.64
+    },
+    {
+      "word": "as",
+      "start": 89.64,
+      "end": 89.8
+    },
+    {
+      "word": "the",
+      "start": 89.8,
+      "end": 89.94
+    },
+    {
+      "word": "most",
+      "start": 89.94,
+      "end": 90.14
+    },
+    {
+      "word": "dazzling",
+      "start": 90.14,
+      "end": 90.58
+    },
+    {
+      "word": "playhouse",
+      "start": 90.58,
+      "end": 91.2
+    },
+    {
+      "word": "in",
+      "start": 91.2,
+      "end": 91.4
+    },
+    {
+      "word": "America,",
+      "start": 91.4,
+      "end": 91.78
+    },
+    {
+      "word": "designed",
+      "start": 92.4,
+      "end": 92.74
+    },
+    {
+      "word": "with",
+      "start": 92.74,
+      "end": 93.04
+    },
+    {
+      "word": "soaring",
+      "start": 93.04,
+      "end": 93.34
+    },
+    {
+      "word": "marble",
+      "start": 93.34,
+      "end": 93.8
+    },
+    {
+      "word": "staircases,",
+      "start": 93.8,
+      "end": 94.64
+    },
+    {
+      "word": "mahogany",
+      "start": 95.16,
+      "end": 95.62
+    },
+    {
+      "word": "trim,",
+      "start": 95.62,
+      "end": 95.9
+    },
+    {
+      "word": "and",
+      "start": 96.48,
+      "end": 96.58
+    },
+    {
+      "word": "plush",
+      "start": 96.58,
+      "end": 96.88
+    },
+    {
+      "word": "velvet",
+      "start": 96.88,
+      "end": 97.26
+    },
+    {
+      "word": "balconies.",
+      "start": 97.26,
+      "end": 98.04
+    },
+    {
+      "word": "Its",
+      "start": 98.44,
+      "end": 98.62
+    },
+    {
+      "word": "owners",
+      "start": 98.62,
+      "end": 98.86
+    },
+    {
+      "word": "plastered",
+      "start": 98.86,
+      "end": 99.5
+    },
+    {
+      "word": "the",
+      "start": 99.5,
+      "end": 99.7
+    },
+    {
+      "word": "slogan",
+      "start": 99.7,
+      "end": 99.88
+    },
+    {
+      "word": "absolutely",
+      "start": 99.88,
+      "end": 100.62
+    },
+    {
+      "word": "fireproof",
+      "start": 100.62,
+      "end": 101.46
+    },
+    {
+      "word": "across",
+      "start": 101.46,
+      "end": 101.7
+    },
+    {
+      "word": "every",
+      "start": 101.7,
+      "end": 102.24
+    },
+    {
+      "word": "program",
+      "start": 102.24,
+      "end": 102.7
+    },
+    {
+      "word": "and",
+      "start": 102.7,
+      "end": 102.96
+    },
+    {
+      "word": "advertisement.",
+      "start": 102.96,
+      "end": 103.54
+    },
+    {
+      "word": "Families",
+      "start": 104.26,
+      "end": 104.94
+    },
+    {
+      "word": "felt",
+      "start": 104.94,
+      "end": 105.28
+    },
+    {
+      "word": "completely",
+      "start": 105.28,
+      "end": 105.6
+    },
+    {
+      "word": "safe",
+      "start": 105.6,
+      "end": 106.28
+    },
+    {
+      "word": "buying",
+      "start": 106.28,
+      "end": 106.64
+    },
+    {
+      "word": "tickets",
+      "start": 106.64,
+      "end": 106.88
+    },
+    {
+      "word": "for",
+      "start": 106.88,
+      "end": 107.22
+    },
+    {
+      "word": "the",
+      "start": 107.22,
+      "end": 107.32
+    },
+    {
+      "word": "Wednesday",
+      "start": 107.32,
+      "end": 107.66
+    },
+    {
+      "word": "afternoon",
+      "start": 107.66,
+      "end": 108.0
+    },
+    {
+      "word": "matinee",
+      "start": 108.0,
+      "end": 108.9
+    },
+    {
+      "word": "of",
+      "start": 108.9,
+      "end": 108.96
+    },
+    {
+      "word": "Mr.",
+      "start": 108.96,
+      "end": 109.16
+    },
+    {
+      "word": "Bluebeard,",
+      "start": 109.96,
+      "end": 110.28
+    },
+    {
+      "word": "a",
+      "start": 110.92,
+      "end": 111.0
+    },
+    {
+      "word": "glittering",
+      "start": 111.0,
+      "end": 111.48
+    },
+    {
+      "word": "musical",
+      "start": 111.48,
+      "end": 111.76
+    },
+    {
+      "word": "fairy",
+      "start": 111.76,
+      "end": 112.16
+    },
+    {
+      "word": "tale",
+      "start": 112.16,
+      "end": 112.54
+    },
+    {
+      "word": "starring",
+      "start": 112.54,
+      "end": 112.98
+    },
+    {
+      "word": "beloved",
+      "start": 112.98,
+      "end": 113.16
+    },
+    {
+      "word": "vaudeville",
+      "start": 113.16,
+      "end": 114.02
+    },
+    {
+      "word": "comedian",
+      "start": 114.02,
+      "end": 114.22
+    },
+    {
+      "word": "Eddie",
+      "start": 114.22,
+      "end": 114.74
+    },
+    {
+      "word": "Foy,",
+      "start": 114.74,
+      "end": 115.14
+    },
+    {
+      "word": "nearly",
+      "start": 115.64,
+      "end": 115.96
+    },
+    {
+      "word": "2",
+      "start": 115.96,
+      "end": 116.32
+    },
+    {
+      "word": ",000",
+      "start": 116.32,
+      "end": 116.76
+    },
+    {
+      "word": "people,",
+      "start": 116.76,
+      "end": 117.18
+    },
+    {
+      "word": "overwhelmingly",
+      "start": 117.52,
+      "end": 118.02
+    },
+    {
+      "word": "women,",
+      "start": 118.02,
+      "end": 118.6
+    },
+    {
+      "word": "school",
+      "start": 118.94,
+      "end": 119.24
+    },
+    {
+      "word": "teachers,",
+      "start": 119.24,
+      "end": 119.68
+    },
+    {
+      "word": "and",
+      "start": 120.3,
+      "end": 120.38
+    },
+    {
+      "word": "excited",
+      "start": 120.38,
+      "end": 120.6
+    },
+    {
+      "word": "children",
+      "start": 120.6,
+      "end": 121.1
+    },
+    {
+      "word": "home",
+      "start": 121.1,
+      "end": 121.56
+    },
+    {
+      "word": "for",
+      "start": 121.56,
+      "end": 121.8
+    },
+    {
+      "word": "winter",
+      "start": 121.8,
+      "end": 121.98
+    },
+    {
+      "word": "vacation",
+      "start": 121.98,
+      "end": 122.48
+    },
+    {
+      "word": "filled",
+      "start": 122.48,
+      "end": 123.3
+    },
+    {
+      "word": "every",
+      "start": 123.3,
+      "end": 123.68
+    },
+    {
+      "word": "seat",
+      "start": 123.68,
+      "end": 124.12
+    },
+    {
+      "word": "and",
+      "start": 124.12,
+      "end": 124.28
+    },
+    {
+      "word": "packed",
+      "start": 124.28,
+      "end": 124.48
+    },
+    {
+      "word": "the",
+      "start": 124.48,
+      "end": 124.78
+    },
+    {
+      "word": "standing",
+      "start": 124.78,
+      "end": 125.08
+    },
+    {
+      "word": "room",
+      "start": 125.08,
+      "end": 125.34
+    },
+    {
+      "word": "aisles",
+      "start": 125.34,
+      "end": 125.78
+    },
+    {
+      "word": "well",
+      "start": 125.78,
+      "end": 126.0
+    },
+    {
+      "word": "past",
+      "start": 126.0,
+      "end": 126.34
+    },
+    {
+      "word": "the",
+      "start": 126.34,
+      "end": 126.56
+    },
+    {
+      "word": "theater's",
+      "start": 126.56,
+      "end": 127.02
+    },
+    {
+      "word": "legal",
+      "start": 127.02,
+      "end": 127.18
+    },
+    {
+      "word": "capacity",
+      "start": 127.18,
+      "end": 127.7
+    },
+    {
+      "word": "of",
+      "start": 127.7,
+      "end": 128.06
+    },
+    {
+      "word": "1600.",
+      "start": 128.06,
+      "end": 128.38
+    },
+    {
+      "word": "Behind",
+      "start": 129.3,
+      "end": 129.74
+    },
+    {
+      "word": "the",
+      "start": 129.74,
+      "end": 129.96
+    },
+    {
+      "word": "velvet",
+      "start": 129.96,
+      "end": 130.2
+    },
+    {
+      "word": "curtains",
+      "start": 130.2,
+      "end": 130.5
+    },
+    {
+      "word": "however,",
+      "start": 130.5,
+      "end": 131.0
+    },
+    {
+      "word": "the",
+      "start": 131.54,
+      "end": 131.7
+    },
+    {
+      "word": "theater",
+      "start": 131.7,
+      "end": 131.98
+    },
+    {
+      "word": "had",
+      "start": 131.98,
+      "end": 132.22
+    },
+    {
+      "word": "been",
+      "start": 132.22,
+      "end": 132.36
+    },
+    {
+      "word": "rushed",
+      "start": 132.36,
+      "end": 132.56
+    },
+    {
+      "word": "open",
+      "start": 132.56,
+      "end": 132.86
+    },
+    {
+      "word": "before",
+      "start": 132.86,
+      "end": 133.36
+    },
+    {
+      "word": "Christmas",
+      "start": 133.36,
+      "end": 133.68
+    },
+    {
+      "word": "with",
+      "start": 133.68,
+      "end": 134.36
+    },
+    {
+      "word": "lethal",
+      "start": 134.36,
+      "end": 134.56
+    },
+    {
+      "word": "corners",
+      "start": 134.56,
+      "end": 135.08
+    },
+    {
+      "word": "cut",
+      "start": 135.08,
+      "end": 135.44
+    },
+    {
+      "word": "everywhere.",
+      "start": 135.44,
+      "end": 135.76
+    },
+    {
+      "word": "There",
+      "start": 136.7,
+      "end": 136.84
+    },
+    {
+      "word": "were",
+      "start": 136.84,
+      "end": 136.94
+    },
+    {
+      "word": "no",
+      "start": 136.94,
+      "end": 137.14
+    },
+    {
+      "word": "fire",
+      "start": 137.14,
+      "end": 137.4
+    },
+    {
+      "word": "alarms",
+      "start": 137.4,
+      "end": 137.72
+    },
+    {
+      "word": "connected",
+      "start": 137.72,
+      "end": 138.16
+    },
+    {
+      "word": "to",
+      "start": 138.16,
+      "end": 138.46
+    },
+    {
+      "word": "the",
+      "start": 138.46,
+      "end": 138.54
+    },
+    {
+      "word": "fire",
+      "start": 138.54,
+      "end": 138.76
+    },
+    {
+      "word": "department,",
+      "start": 138.76,
+      "end": 139.18
+    },
+    {
+      "word": "no",
+      "start": 139.64,
+      "end": 139.92
+    },
+    {
+      "word": "overhead",
+      "start": 139.92,
+      "end": 140.34
+    },
+    {
+      "word": "sprinkler",
+      "start": 140.34,
+      "end": 140.88
+    },
+    {
+      "word": "system",
+      "start": 140.88,
+      "end": 141.2
+    },
+    {
+      "word": "above",
+      "start": 141.2,
+      "end": 141.5
+    },
+    {
+      "word": "the",
+      "start": 141.5,
+      "end": 141.7
+    },
+    {
+      "word": "stage,",
+      "start": 141.7,
+      "end": 142.04
+    },
+    {
+      "word": "and",
+      "start": 142.44,
+      "end": 142.66
+    },
+    {
+      "word": "no",
+      "start": 142.66,
+      "end": 142.86
+    },
+    {
+      "word": "water",
+      "start": 142.86,
+      "end": 143.14
+    },
+    {
+      "word": "hoses,",
+      "start": 143.14,
+      "end": 143.5
+    },
+    {
+      "word": "only",
+      "start": 143.98,
+      "end": 144.28
+    },
+    {
+      "word": "six",
+      "start": 144.28,
+      "end": 144.54
+    },
+    {
+      "word": "small",
+      "start": 144.54,
+      "end": 144.9
+    },
+    {
+      "word": "tubes",
+      "start": 144.9,
+      "end": 145.24
+    },
+    {
+      "word": "of",
+      "start": 145.24,
+      "end": 145.54
+    },
+    {
+      "word": "dry",
+      "start": 145.54,
+      "end": 145.76
+    },
+    {
+      "word": "chemical",
+      "start": 145.76,
+      "end": 146.14
+    },
+    {
+      "word": "powder.",
+      "start": 146.14,
+      "end": 146.58
+    },
+    {
+      "word": "Worse",
+      "start": 147.2,
+      "end": 147.48
+    },
+    {
+      "word": "still,",
+      "start": 147.48,
+      "end": 147.9
+    },
+    {
+      "word": "city",
+      "start": 148.44,
+      "end": 148.72
+    },
+    {
+      "word": "inspectors",
+      "start": 148.72,
+      "end": 149.0
+    },
+    {
+      "word": "had",
+      "start": 149.0,
+      "end": 149.56
+    },
+    {
+      "word": "looked",
+      "start": 149.56,
+      "end": 149.76
+    },
+    {
+      "word": "the",
+      "start": 149.76,
+      "end": 150.0
+    },
+    {
+      "word": "other",
+      "start": 150.0,
+      "end": 150.24
+    },
+    {
+      "word": "way",
+      "start": 150.24,
+      "end": 150.52
+    },
+    {
+      "word": "while",
+      "start": 150.52,
+      "end": 150.92
+    },
+    {
+      "word": "builders",
+      "start": 150.92,
+      "end": 151.28
+    },
+    {
+      "word": "left",
+      "start": 151.28,
+      "end": 151.62
+    },
+    {
+      "word": "the",
+      "start": 151.62,
+      "end": 151.84
+    },
+    {
+      "word": "roof",
+      "start": 151.84,
+      "end": 152.02
+    },
+    {
+      "word": "smoke",
+      "start": 152.02,
+      "end": 152.34
+    },
+    {
+      "word": "vents",
+      "start": 152.34,
+      "end": 152.66
+    },
+    {
+      "word": "over",
+      "start": 152.66,
+      "end": 153.04
+    },
+    {
+      "word": "the",
+      "start": 153.04,
+      "end": 153.18
+    },
+    {
+      "word": "stage",
+      "start": 153.18,
+      "end": 153.54
+    },
+    {
+      "word": "nailed",
+      "start": 153.54,
+      "end": 153.86
+    },
+    {
+      "word": "shut,",
+      "start": 153.86,
+      "end": 154.28
+    },
+    {
+      "word": "hid",
+      "start": 154.94,
+      "end": 155.02
+    },
+    {
+      "word": "exit",
+      "start": 155.02,
+      "end": 155.3
+    },
+    {
+      "word": "doors",
+      "start": 155.3,
+      "end": 155.6
+    },
+    {
+      "word": "behind",
+      "start": 155.6,
+      "end": 156.0
+    },
+    {
+      "word": "heavy",
+      "start": 156.0,
+      "end": 156.4
+    },
+    {
+      "word": "decorative",
+      "start": 156.4,
+      "end": 156.68
+    },
+    {
+      "word": "draperies",
+      "start": 156.68,
+      "end": 157.5
+    },
+    {
+      "word": "so",
+      "start": 157.5,
+      "end": 157.96
+    },
+    {
+      "word": "they",
+      "start": 157.96,
+      "end": 158.06
+    },
+    {
+      "word": "wouldn't",
+      "start": 158.06,
+      "end": 158.4
+    },
+    {
+      "word": "spoil",
+      "start": 158.4,
+      "end": 158.64
+    },
+    {
+      "word": "the",
+      "start": 158.64,
+      "end": 158.94
+    },
+    {
+      "word": "decor,",
+      "start": 158.94,
+      "end": 159.06
+    },
+    {
+      "word": "installed",
+      "start": 159.84,
+      "end": 160.3
+    },
+    {
+      "word": "unfamiliar",
+      "start": 160.3,
+      "end": 161.02
+    },
+    {
+      "word": "European",
+      "start": 161.02,
+      "end": 161.64
+    },
+    {
+      "word": "door",
+      "start": 161.64,
+      "end": 161.96
+    },
+    {
+      "word": "latches,",
+      "start": 161.96,
+      "end": 162.42
+    },
+    {
+      "word": "and",
+      "start": 162.42,
+      "end": 162.86
+    },
+    {
+      "word": "swung",
+      "start": 162.86,
+      "end": 163.1
+    },
+    {
+      "word": "critical",
+      "start": 163.1,
+      "end": 163.54
+    },
+    {
+      "word": "exits",
+      "start": 163.54,
+      "end": 163.92
+    },
+    {
+      "word": "inward",
+      "start": 163.92,
+      "end": 164.32
+    },
+    {
+      "word": "against",
+      "start": 164.32,
+      "end": 164.74
+    },
+    {
+      "word": "the",
+      "start": 164.74,
+      "end": 164.94
+    },
+    {
+      "word": "path",
+      "start": 164.94,
+      "end": 165.18
+    },
+    {
+      "word": "of",
+      "start": 165.18,
+      "end": 165.38
+    },
+    {
+      "word": "fleeing",
+      "start": 165.38,
+      "end": 165.66
+    },
+    {
+      "word": "crowds.",
+      "start": 165.66,
+      "end": 166.02
+    },
+    {
+      "word": "A",
+      "start": 167.1,
+      "end": 167.2
+    },
+    {
+      "word": "Chicago",
+      "start": 167.2,
+      "end": 167.4
+    },
+    {
+      "word": "fire",
+      "start": 167.4,
+      "end": 167.84
+    },
+    {
+      "word": "captain",
+      "start": 167.84,
+      "end": 168.3
+    },
+    {
+      "word": "who",
+      "start": 168.3,
+      "end": 168.64
+    },
+    {
+      "word": "inspected",
+      "start": 168.64,
+      "end": 168.96
+    },
+    {
+      "word": "the",
+      "start": 168.96,
+      "end": 169.26
+    },
+    {
+      "word": "unfinished",
+      "start": 169.26,
+      "end": 169.52
+    },
+    {
+      "word": "building",
+      "start": 169.52,
+      "end": 170.14
+    },
+    {
+      "word": "privately",
+      "start": 170.14,
+      "end": 170.4
+    },
+    {
+      "word": "warned",
+      "start": 170.4,
+      "end": 171.06
+    },
+    {
+      "word": "it",
+      "start": 171.06,
+      "end": 171.24
+    },
+    {
+      "word": "was",
+      "start": 171.24,
+      "end": 171.34
+    },
+    {
+      "word": "a",
+      "start": 171.34,
+      "end": 171.44
+    },
+    {
+      "word": "death",
+      "start": 171.44,
+      "end": 171.6
+    },
+    {
+      "word": "trap,",
+      "start": 171.6,
+      "end": 171.94
+    },
+    {
+      "word": "yet",
+      "start": 172.42,
+      "end": 172.66
+    },
+    {
+      "word": "nobody",
+      "start": 172.66,
+      "end": 172.94
+    },
+    {
+      "word": "forced",
+      "start": 172.94,
+      "end": 173.32
+    },
+    {
+      "word": "the",
+      "start": 173.32,
+      "end": 173.54
+    },
+    {
+      "word": "owners",
+      "start": 173.54,
+      "end": 173.8
+    },
+    {
+      "word": "to",
+      "start": 173.8,
+      "end": 174.04
+    },
+    {
+      "word": "delay",
+      "start": 174.04,
+      "end": 174.3
+    },
+    {
+      "word": "opening",
+      "start": 174.3,
+      "end": 174.68
+    },
+    {
+      "word": "night",
+      "start": 174.68,
+      "end": 175.02
+    },
+    {
+      "word": "before",
+      "start": 175.02,
+      "end": 175.34
+    },
+    {
+      "word": "the",
+      "start": 175.34,
+      "end": 175.54
+    },
+    {
+      "word": "lucrative",
+      "start": 175.54,
+      "end": 175.9
+    },
+    {
+      "word": "Christmas",
+      "start": 175.9,
+      "end": 176.28
+    },
+    {
+      "word": "rush.",
+      "start": 176.28,
+      "end": 176.7
+    },
+    {
+      "word": "At",
+      "start": 179.64,
+      "end": 180.24
+    },
+    {
+      "word": "3",
+      "start": 180.24,
+      "end": 180.44
+    },
+    {
+      "word": ".15",
+      "start": 180.44,
+      "end": 180.88
+    },
+    {
+      "word": "in",
+      "start": 180.88,
+      "end": 181.06
+    },
+    {
+      "word": "the",
+      "start": 181.06,
+      "end": 181.16
+    },
+    {
+      "word": "afternoon,",
+      "start": 181.16,
+      "end": 181.46
+    },
+    {
+      "word": "during",
+      "start": 182.26,
+      "end": 182.42
+    },
+    {
+      "word": "the",
+      "start": 182.42,
+      "end": 182.62
+    },
+    {
+      "word": "second",
+      "start": 182.62,
+      "end": 182.92
+    },
+    {
+      "word": "axe",
+      "start": 182.92,
+      "end": 183.18
+    },
+    {
+      "word": "moonlit",
+      "start": 183.18,
+      "end": 183.72
+    },
+    {
+      "word": "dance",
+      "start": 183.72,
+      "end": 183.94
+    },
+    {
+      "word": "number,",
+      "start": 183.94,
+      "end": 184.44
+    },
+    {
+      "word": "an",
+      "start": 184.94,
+      "end": 185.02
+    },
+    {
+      "word": "overheated",
+      "start": 185.02,
+      "end": 185.66
+    },
+    {
+      "word": "electric",
+      "start": 185.66,
+      "end": 185.9
+    },
+    {
+      "word": "arc",
+      "start": 185.9,
+      "end": 186.28
+    },
+    {
+      "word": "light",
+      "start": 186.28,
+      "end": 186.58
+    },
+    {
+      "word": "brushed",
+      "start": 186.58,
+      "end": 186.86
+    },
+    {
+      "word": "against",
+      "start": 186.86,
+      "end": 187.26
+    },
+    {
+      "word": "a",
+      "start": 187.26,
+      "end": 187.5
+    },
+    {
+      "word": "muslin",
+      "start": 187.5,
+      "end": 187.88
+    },
+    {
+      "word": "stage",
+      "start": 187.88,
+      "end": 188.24
+    },
+    {
+      "word": "curtain",
+      "start": 188.24,
+      "end": 188.54
+    },
+    {
+      "word": "12",
+      "start": 188.54,
+      "end": 189.06
+    },
+    {
+      "word": "feet",
+      "start": 189.06,
+      "end": 189.34
+    },
+    {
+      "word": "above",
+      "start": 189.34,
+      "end": 189.62
+    },
+    {
+      "word": "the",
+      "start": 189.62,
+      "end": 189.78
+    },
+    {
+      "word": "floor,",
+      "start": 189.78,
+      "end": 190.02
+    },
+    {
+      "word": "a",
+      "start": 190.02,
+      "end": 190.44
+    },
+    {
+      "word": "tiny",
+      "start": 190.44,
+      "end": 191.02
+    },
+    {
+      "word": "orange",
+      "start": 191.02,
+      "end": 191.46
+    },
+    {
+      "word": "tongue",
+      "start": 191.46,
+      "end": 191.76
+    },
+    {
+      "word": "of",
+      "start": 191.76,
+      "end": 191.96
+    },
+    {
+      "word": "flame",
+      "start": 191.96,
+      "end": 192.24
+    },
+    {
+      "word": "flickered",
+      "start": 192.24,
+      "end": 192.84
+    },
+    {
+      "word": "upward.",
+      "start": 192.84,
+      "end": 193.06
+    },
+    {
+      "word": "Stage",
+      "start": 193.68,
+      "end": 194.0
+    },
+    {
+      "word": "hands",
+      "start": 194.0,
+      "end": 194.38
+    },
+    {
+      "word": "frantically",
+      "start": 194.38,
+      "end": 194.98
+    },
+    {
+      "word": "tried",
+      "start": 194.98,
+      "end": 195.32
+    },
+    {
+      "word": "beating",
+      "start": 195.32,
+      "end": 195.64
+    },
+    {
+      "word": "it",
+      "start": 195.64,
+      "end": 195.88
+    },
+    {
+      "word": "out",
+      "start": 195.88,
+      "end": 196.04
+    },
+    {
+      "word": "with",
+      "start": 196.04,
+      "end": 196.24
+    },
+    {
+      "word": "bare",
+      "start": 196.24,
+      "end": 196.44
+    },
+    {
+      "word": "hands",
+      "start": 196.44,
+      "end": 196.86
+    },
+    {
+      "word": "and",
+      "start": 196.86,
+      "end": 197.08
+    },
+    {
+      "word": "chemical",
+      "start": 197.08,
+      "end": 197.32
+    },
+    {
+      "word": "powder,",
+      "start": 197.32,
+      "end": 197.72
+    },
+    {
+      "word": "but",
+      "start": 198.28,
+      "end": 198.44
+    },
+    {
+      "word": "dry",
+      "start": 198.44,
+      "end": 198.68
+    },
+    {
+      "word": "painted",
+      "start": 198.68,
+      "end": 199.06
+    },
+    {
+      "word": "canvas",
+      "start": 199.06,
+      "end": 199.34
+    },
+    {
+      "word": "backdrops",
+      "start": 199.34,
+      "end": 200.02
+    },
+    {
+      "word": "hung",
+      "start": 200.02,
+      "end": 200.44
+    },
+    {
+      "word": "packed",
+      "start": 200.44,
+      "end": 200.66
+    },
+    {
+      "word": "tight",
+      "start": 200.66,
+      "end": 201.08
+    },
+    {
+      "word": "overhead",
+      "start": 201.08,
+      "end": 201.42
+    },
+    {
+      "word": "like",
+      "start": 201.42,
+      "end": 201.88
+    },
+    {
+      "word": "giant",
+      "start": 201.88,
+      "end": 202.16
+    },
+    {
+      "word": "sheets",
+      "start": 202.16,
+      "end": 202.46
+    },
+    {
+      "word": "of",
+      "start": 202.46,
+      "end": 202.7
+    },
+    {
+      "word": "kindling.",
+      "start": 202.7,
+      "end": 203.24
+    },
+    {
+      "word": "Within",
+      "start": 203.7,
+      "end": 203.98
+    },
+    {
+      "word": "seconds,",
+      "start": 203.98,
+      "end": 204.5
+    },
+    {
+      "word": "fire",
+      "start": 204.88,
+      "end": 205.34
+    },
+    {
+      "word": "raced",
+      "start": 205.34,
+      "end": 205.64
+    },
+    {
+      "word": "across",
+      "start": 205.64,
+      "end": 205.96
+    },
+    {
+      "word": "the",
+      "start": 205.96,
+      "end": 206.26
+    },
+    {
+      "word": "rigging",
+      "start": 206.26,
+      "end": 206.44
+    },
+    {
+      "word": "loft.",
+      "start": 206.44,
+      "end": 206.8
+    },
+    {
+      "word": "Eddie",
+      "start": 207.42,
+      "end": 207.7
+    },
+    {
+      "word": "Foy,",
+      "start": 207.7,
+      "end": 208.08
+    },
+    {
+      "word": "half",
+      "start": 208.58,
+      "end": 208.82
+    },
+    {
+      "word": "dressed",
+      "start": 208.82,
+      "end": 209.06
+    },
+    {
+      "word": "in",
+      "start": 209.06,
+      "end": 209.36
+    },
+    {
+      "word": "stage",
+      "start": 209.36,
+      "end": 209.62
+    },
+    {
+      "word": "makeup,",
+      "start": 209.62,
+      "end": 209.94
+    },
+    {
+      "word": "ran",
+      "start": 210.48,
+      "end": 210.68
+    },
+    {
+      "word": "out",
+      "start": 210.68,
+      "end": 210.94
+    },
+    {
+      "word": "to",
+      "start": 210.94,
+      "end": 211.06
+    },
+    {
+      "word": "the",
+      "start": 211.06,
+      "end": 211.16
+    },
+    {
+      "word": "footlights",
+      "start": 211.16,
+      "end": 211.58
+    },
+    {
+      "word": "as",
+      "start": 211.58,
+      "end": 211.86
+    },
+    {
+      "word": "burning",
+      "start": 211.86,
+      "end": 212.12
+    },
+    {
+      "word": "embers",
+      "start": 212.12,
+      "end": 212.58
+    },
+    {
+      "word": "began",
+      "start": 212.58,
+      "end": 212.88
+    },
+    {
+      "word": "drifting",
+      "start": 212.88,
+      "end": 213.22
+    },
+    {
+      "word": "toward",
+      "start": 213.22,
+      "end": 213.62
+    },
+    {
+      "word": "the",
+      "start": 213.62,
+      "end": 213.8
+    },
+    {
+      "word": "orchestra",
+      "start": 213.8,
+      "end": 214.04
+    },
+    {
+      "word": "pit.",
+      "start": 214.04,
+      "end": 214.52
+    },
+    {
+      "word": "Shouting",
+      "start": 215.18,
+      "end": 215.46
+    },
+    {
+      "word": "over",
+      "start": 215.46,
+      "end": 215.82
+    },
+    {
+      "word": "rising",
+      "start": 215.82,
+      "end": 216.14
+    },
+    {
+      "word": "screams,",
+      "start": 216.14,
+      "end": 216.6
+    },
+    {
+      "word": "he",
+      "start": 217.28,
+      "end": 217.38
+    },
+    {
+      "word": "begged",
+      "start": 217.38,
+      "end": 217.58
+    },
+    {
+      "word": "the",
+      "start": 217.58,
+      "end": 217.8
+    },
+    {
+      "word": "crowd",
+      "start": 217.8,
+      "end": 217.98
+    },
+    {
+      "word": "not",
+      "start": 217.98,
+      "end": 218.34
+    },
+    {
+      "word": "to",
+      "start": 218.34,
+      "end": 218.52
+    },
+    {
+      "word": "stampede,",
+      "start": 218.52,
+      "end": 219.26
+    },
+    {
+      "word": "and",
+      "start": 219.26,
+      "end": 219.66
+    },
+    {
+      "word": "yelled",
+      "start": 219.66,
+      "end": 219.9
+    },
+    {
+      "word": "at",
+      "start": 219.9,
+      "end": 220.12
+    },
+    {
+      "word": "the",
+      "start": 220.12,
+      "end": 220.18
+    },
+    {
+      "word": "conductor",
+      "start": 220.18,
+      "end": 220.48
+    },
+    {
+      "word": "to",
+      "start": 220.48,
+      "end": 220.82
+    },
+    {
+      "word": "keep",
+      "start": 220.82,
+      "end": 220.98
+    },
+    {
+      "word": "playing,",
+      "start": 220.98,
+      "end": 221.32
+    },
+    {
+      "word": "buying",
+      "start": 221.76,
+      "end": 222.14
+    },
+    {
+      "word": "precious",
+      "start": 222.14,
+      "end": 222.4
+    },
+    {
+      "word": "moments",
+      "start": 222.4,
+      "end": 222.82
+    },
+    {
+      "word": "that",
+      "start": 222.82,
+      "end": 223.24
+    },
+    {
+      "word": "let",
+      "start": 223.24,
+      "end": 223.4
+    },
+    {
+      "word": "hundreds",
+      "start": 223.4,
+      "end": 223.72
+    },
+    {
+      "word": "on",
+      "start": 223.72,
+      "end": 224.02
+    },
+    {
+      "word": "the",
+      "start": 224.02,
+      "end": 224.1
+    },
+    {
+      "word": "ground",
+      "start": 224.1,
+      "end": 224.3
+    },
+    {
+      "word": "floor",
+      "start": 224.3,
+      "end": 224.62
+    },
+    {
+      "word": "reach",
+      "start": 224.62,
+      "end": 224.96
+    },
+    {
+      "word": "the",
+      "start": 224.96,
+      "end": 225.18
+    },
+    {
+      "word": "street.",
+      "start": 225.18,
+      "end": 225.46
+    },
+    {
+      "word": "Up",
+      "start": 226.12,
+      "end": 226.3
+    },
+    {
+      "word": "on",
+      "start": 226.3,
+      "end": 226.44
+    },
+    {
+      "word": "the",
+      "start": 226.44,
+      "end": 226.52
+    },
+    {
+      "word": "fly",
+      "start": 226.52,
+      "end": 226.7
+    },
+    {
+      "word": "gallery,",
+      "start": 226.7,
+      "end": 227.04
+    },
+    {
+      "word": "crewmen",
+      "start": 227.62,
+      "end": 228.06
+    },
+    {
+      "word": "tried",
+      "start": 228.06,
+      "end": 228.32
+    },
+    {
+      "word": "dropping",
+      "start": 228.32,
+      "end": 228.66
+    },
+    {
+      "word": "the",
+      "start": 228.66,
+      "end": 228.94
+    },
+    {
+      "word": "heavy",
+      "start": 228.94,
+      "end": 229.16
+    },
+    {
+      "word": "fire",
+      "start": 229.16,
+      "end": 229.48
+    },
+    {
+      "word": "proof",
+      "start": 229.48,
+      "end": 229.8
+    },
+    {
+      "word": "asbestos",
+      "start": 229.8,
+      "end": 230.02
+    },
+    {
+      "word": "safety",
+      "start": 230.02,
+      "end": 230.64
+    },
+    {
+      "word": "curtain,",
+      "start": 230.64,
+      "end": 231.02
+    },
+    {
+      "word": "but",
+      "start": 231.5,
+      "end": 231.64
+    },
+    {
+      "word": "it",
+      "start": 231.64,
+      "end": 231.74
+    },
+    {
+      "word": "snagged",
+      "start": 231.74,
+      "end": 232.16
+    },
+    {
+      "word": "partway",
+      "start": 232.16,
+      "end": 232.6
+    },
+    {
+      "word": "down",
+      "start": 232.6,
+      "end": 232.84
+    },
+    {
+      "word": "on",
+      "start": 232.84,
+      "end": 233.04
+    },
+    {
+      "word": "a",
+      "start": 233.04,
+      "end": 233.12
+    },
+    {
+      "word": "light",
+      "start": 233.12,
+      "end": 233.3
+    },
+    {
+      "word": "reflector,",
+      "start": 233.3,
+      "end": 233.96
+    },
+    {
+      "word": "leaving",
+      "start": 234.2,
+      "end": 234.46
+    },
+    {
+      "word": "a",
+      "start": 234.46,
+      "end": 234.7
+    },
+    {
+      "word": "huge",
+      "start": 234.7,
+      "end": 235.04
+    },
+    {
+      "word": "open",
+      "start": 235.04,
+      "end": 235.46
+    },
+    {
+      "word": "gap.",
+      "start": 235.46,
+      "end": 235.72
+    },
+    {
+      "word": "Worse",
+      "start": 236.36,
+      "end": 236.72
+    },
+    {
+      "word": "still,",
+      "start": 236.72,
+      "end": 237.1
+    },
+    {
+      "word": "panicked",
+      "start": 237.6,
+      "end": 237.88
+    },
+    {
+      "word": "actors",
+      "start": 237.88,
+      "end": 238.38
+    },
+    {
+      "word": "threw",
+      "start": 238.38,
+      "end": 238.68
+    },
+    {
+      "word": "open",
+      "start": 238.68,
+      "end": 239.02
+    },
+    {
+      "word": "the",
+      "start": 239.02,
+      "end": 239.16
+    },
+    {
+      "word": "huge",
+      "start": 239.16,
+      "end": 239.44
+    },
+    {
+      "word": "double",
+      "start": 239.44,
+      "end": 239.82
+    },
+    {
+      "word": "freight",
+      "start": 239.82,
+      "end": 240.14
+    },
+    {
+      "word": "doors",
+      "start": 240.14,
+      "end": 240.4
+    },
+    {
+      "word": "at",
+      "start": 240.4,
+      "end": 240.68
+    },
+    {
+      "word": "the",
+      "start": 240.68,
+      "end": 240.76
+    },
+    {
+      "word": "rear",
+      "start": 240.76,
+      "end": 240.98
+    },
+    {
+      "word": "of",
+      "start": 240.98,
+      "end": 241.14
+    },
+    {
+      "word": "the",
+      "start": 241.14,
+      "end": 241.24
+    },
+    {
+      "word": "stage",
+      "start": 241.24,
+      "end": 241.52
+    },
+    {
+      "word": "to",
+      "start": 241.52,
+      "end": 241.8
+    },
+    {
+      "word": "flee",
+      "start": 241.8,
+      "end": 242.04
+    },
+    {
+      "word": "into",
+      "start": 242.04,
+      "end": 242.3
+    },
+    {
+      "word": "the",
+      "start": 242.3,
+      "end": 242.44
+    },
+    {
+      "word": "freezing",
+      "start": 242.44,
+      "end": 242.68
+    },
+    {
+      "word": "alley.",
+      "start": 242.68,
+      "end": 243.1
+    },
+    {
+      "word": "Because",
+      "start": 243.7,
+      "end": 244.02
+    },
+    {
+      "word": "the",
+      "start": 244.02,
+      "end": 244.2
+    },
+    {
+      "word": "roof",
+      "start": 244.2,
+      "end": 244.38
+    },
+    {
+      "word": "fence",
+      "start": 244.38,
+      "end": 244.66
+    },
+    {
+      "word": "above",
+      "start": 244.66,
+      "end": 244.94
+    },
+    {
+      "word": "the",
+      "start": 244.94,
+      "end": 245.18
+    },
+    {
+      "word": "stage",
+      "start": 245.18,
+      "end": 245.52
+    },
+    {
+      "word": "had",
+      "start": 245.52,
+      "end": 245.74
+    },
+    {
+      "word": "been",
+      "start": 245.74,
+      "end": 245.88
+    },
+    {
+      "word": "nailed",
+      "start": 245.88,
+      "end": 246.14
+    },
+    {
+      "word": "shut,",
+      "start": 246.14,
+      "end": 246.5
+    },
+    {
+      "word": "an",
+      "start": 246.5,
+      "end": 246.92
+    },
+    {
+      "word": "icy",
+      "start": 246.92,
+      "end": 247.52
+    },
+    {
+      "word": "blast",
+      "start": 247.52,
+      "end": 247.82
+    },
+    {
+      "word": "of",
+      "start": 247.82,
+      "end": 248.12
+    },
+    {
+      "word": "outside",
+      "start": 248.12,
+      "end": 248.32
+    },
+    {
+      "word": "air",
+      "start": 248.32,
+      "end": 248.84
+    },
+    {
+      "word": "roared",
+      "start": 248.84,
+      "end": 249.14
+    },
+    {
+      "word": "straight",
+      "start": 249.14,
+      "end": 249.54
+    },
+    {
+      "word": "under",
+      "start": 249.54,
+      "end": 249.92
+    },
+    {
+      "word": "the",
+      "start": 249.92,
+      "end": 250.04
+    },
+    {
+      "word": "jammed",
+      "start": 250.04,
+      "end": 250.3
+    },
+    {
+      "word": "curtain",
+      "start": 250.3,
+      "end": 250.58
+    },
+    {
+      "word": "and",
+      "start": 250.58,
+      "end": 251.32
+    },
+    {
+      "word": "hurled",
+      "start": 251.32,
+      "end": 251.6
+    },
+    {
+      "word": "a",
+      "start": 251.6,
+      "end": 251.76
+    },
+    {
+      "word": "blinding,",
+      "start": 251.76,
+      "end": 252.04
+    },
+    {
+      "word": "superheated",
+      "start": 252.04,
+      "end": 253.0
+    },
+    {
+      "word": "fireball",
+      "start": 253.0,
+      "end": 253.3
+    },
+    {
+      "word": "straight",
+      "start": 253.3,
+      "end": 253.9
+    },
+    {
+      "word": "into",
+      "start": 253.9,
+      "end": 254.28
+    },
+    {
+      "word": "the",
+      "start": 254.28,
+      "end": 254.44
+    },
+    {
+      "word": "upper",
+      "start": 254.44,
+      "end": 254.6
+    },
+    {
+      "word": "balconies,",
+      "start": 254.6,
+      "end": 255.28
+    },
+    {
+      "word": "killing",
+      "start": 255.54,
+      "end": 255.86
+    },
+    {
+      "word": "hundreds",
+      "start": 255.86,
+      "end": 256.18
+    },
+    {
+      "word": "instantly",
+      "start": 256.18,
+      "end": 256.78
+    },
+    {
+      "word": "where",
+      "start": 256.78,
+      "end": 257.1
+    },
+    {
+      "word": "they",
+      "start": 257.1,
+      "end": 257.22
+    },
+    {
+      "word": "sat.",
+      "start": 257.22,
+      "end": 257.5
+    },
+    {
+      "word": "Later",
+      "start": 258.22,
+      "end": 258.38
+    },
+    {
+      "word": "investigators",
+      "start": 258.38,
+      "end": 258.94
+    },
+    {
+      "word": "discovered",
+      "start": 258.94,
+      "end": 259.64
+    },
+    {
+      "word": "the",
+      "start": 259.64,
+      "end": 259.84
+    },
+    {
+      "word": "supposedly",
+      "start": 259.84,
+      "end": 260.22
+    },
+    {
+      "word": "fireproof",
+      "start": 260.22,
+      "end": 261.04
+    },
+    {
+      "word": "asbestos",
+      "start": 261.04,
+      "end": 261.28
+    },
+    {
+      "word": "curtain",
+      "start": 261.28,
+      "end": 261.88
+    },
+    {
+      "word": "was",
+      "start": 261.88,
+      "end": 262.2
+    },
+    {
+      "word": "actually",
+      "start": 262.2,
+      "end": 262.56
+    },
+    {
+      "word": "mostly",
+      "start": 262.56,
+      "end": 262.9
+    },
+    {
+      "word": "cheap",
+      "start": 262.9,
+      "end": 263.34
+    },
+    {
+      "word": "wood",
+      "start": 263.34,
+      "end": 263.66
+    },
+    {
+      "word": "pulp",
+      "start": 263.66,
+      "end": 263.92
+    },
+    {
+      "word": "that",
+      "start": 263.92,
+      "end": 264.38
+    },
+    {
+      "word": "burned",
+      "start": 264.38,
+      "end": 264.58
+    },
+    {
+      "word": "like",
+      "start": 264.58,
+      "end": 264.86
+    },
+    {
+      "word": "paper",
+      "start": 264.86,
+      "end": 265.12
+    },
+    {
+      "word": "as",
+      "start": 265.12,
+      "end": 265.46
+    },
+    {
+      "word": "soon",
+      "start": 265.46,
+      "end": 265.62
+    },
+    {
+      "word": "as",
+      "start": 265.62,
+      "end": 265.76
+    },
+    {
+      "word": "flames",
+      "start": 265.76,
+      "end": 266.0
+    },
+    {
+      "word": "licked",
+      "start": 266.0,
+      "end": 266.44
+    },
+    {
+      "word": "up",
+      "start": 266.44,
+      "end": 266.6
+    },
+    {
+      "word": "from",
+      "start": 266.6,
+      "end": 266.8
+    },
+    {
+      "word": "the",
+      "start": 266.8,
+      "end": 266.92
+    },
+    {
+      "word": "rigging.",
+      "start": 266.92,
+      "end": 267.1
+    },
+    {
+      "word": "In",
+      "start": 270.06,
+      "end": 270.66
+    },
+    {
+      "word": "the",
+      "start": 270.66,
+      "end": 270.78
+    },
+    {
+      "word": "pitch",
+      "start": 270.78,
+      "end": 271.02
+    },
+    {
+      "word": "blackness",
+      "start": 271.02,
+      "end": 271.52
+    },
+    {
+      "word": "after",
+      "start": 271.52,
+      "end": 271.74
+    },
+    {
+      "word": "the",
+      "start": 271.74,
+      "end": 271.96
+    },
+    {
+      "word": "house",
+      "start": 271.96,
+      "end": 272.16
+    },
+    {
+      "word": "lights",
+      "start": 272.16,
+      "end": 272.36
+    },
+    {
+      "word": "failed,",
+      "start": 272.36,
+      "end": 272.78
+    },
+    {
+      "word": "the",
+      "start": 273.34,
+      "end": 273.4
+    },
+    {
+      "word": "building's",
+      "start": 273.4,
+      "end": 273.88
+    },
+    {
+      "word": "hidden",
+      "start": 273.88,
+      "end": 274.12
+    },
+    {
+      "word": "design",
+      "start": 274.12,
+      "end": 274.44
+    },
+    {
+      "word": "flaws",
+      "start": 274.44,
+      "end": 274.72
+    },
+    {
+      "word": "turned",
+      "start": 274.72,
+      "end": 275.16
+    },
+    {
+      "word": "fatal.",
+      "start": 275.16,
+      "end": 275.64
+    },
+    {
+      "word": "Ushers",
+      "start": 276.28,
+      "end": 276.68
+    },
+    {
+      "word": "had",
+      "start": 276.68,
+      "end": 276.84
+    },
+    {
+      "word": "earlier",
+      "start": 276.84,
+      "end": 277.14
+    },
+    {
+      "word": "locked",
+      "start": 277.14,
+      "end": 277.52
+    },
+    {
+      "word": "iron",
+      "start": 277.52,
+      "end": 277.96
+    },
+    {
+      "word": "accordion",
+      "start": 277.96,
+      "end": 278.5
+    },
+    {
+      "word": "gates",
+      "start": 278.5,
+      "end": 278.72
+    },
+    {
+      "word": "between",
+      "start": 278.72,
+      "end": 279.18
+    },
+    {
+      "word": "the",
+      "start": 279.18,
+      "end": 279.32
+    },
+    {
+      "word": "upper",
+      "start": 279.32,
+      "end": 279.48
+    },
+    {
+      "word": "balcony",
+      "start": 279.48,
+      "end": 279.92
+    },
+    {
+      "word": "stairways",
+      "start": 279.92,
+      "end": 280.5
+    },
+    {
+      "word": "and",
+      "start": 280.5,
+      "end": 280.9
+    },
+    {
+      "word": "the",
+      "start": 280.9,
+      "end": 281.0
+    },
+    {
+      "word": "main",
+      "start": 281.0,
+      "end": 281.16
+    },
+    {
+      "word": "lobby",
+      "start": 281.16,
+      "end": 281.46
+    },
+    {
+      "word": "to",
+      "start": 281.46,
+      "end": 281.82
+    },
+    {
+      "word": "keep",
+      "start": 281.82,
+      "end": 282.0
+    },
+    {
+      "word": "cheaper",
+      "start": 282.0,
+      "end": 282.34
+    },
+    {
+      "word": "ticket",
+      "start": 282.34,
+      "end": 282.58
+    },
+    {
+      "word": "holders",
+      "start": 282.58,
+      "end": 282.84
+    },
+    {
+      "word": "from",
+      "start": 282.84,
+      "end": 283.18
+    },
+    {
+      "word": "sneaking",
+      "start": 283.18,
+      "end": 283.48
+    },
+    {
+      "word": "down",
+      "start": 283.48,
+      "end": 283.92
+    },
+    {
+      "word": "into",
+      "start": 283.92,
+      "end": 284.1
+    },
+    {
+      "word": "expensive",
+      "start": 284.1,
+      "end": 284.52
+    },
+    {
+      "word": "seats,",
+      "start": 284.52,
+      "end": 285.08
+    },
+    {
+      "word": "locking",
+      "start": 285.08,
+      "end": 285.8
+    },
+    {
+      "word": "hundreds",
+      "start": 285.8,
+      "end": 286.28
+    },
+    {
+      "word": "of",
+      "start": 286.28,
+      "end": 286.46
+    },
+    {
+      "word": "families",
+      "start": 286.46,
+      "end": 286.8
+    },
+    {
+      "word": "directly",
+      "start": 286.8,
+      "end": 287.12
+    },
+    {
+      "word": "inside",
+      "start": 287.12,
+      "end": 287.58
+    },
+    {
+      "word": "the",
+      "start": 287.58,
+      "end": 287.88
+    },
+    {
+      "word": "path",
+      "start": 287.88,
+      "end": 288.1
+    },
+    {
+      "word": "of",
+      "start": 288.1,
+      "end": 288.28
+    },
+    {
+      "word": "the",
+      "start": 288.28,
+      "end": 288.4
+    },
+    {
+      "word": "smoke.",
+      "start": 288.4,
+      "end": 288.62
+    },
+    {
+      "word": "Other",
+      "start": 289.3,
+      "end": 289.52
+    },
+    {
+      "word": "terrified",
+      "start": 289.52,
+      "end": 289.78
+    },
+    {
+      "word": "theatergoers",
+      "start": 289.78,
+      "end": 290.68
+    },
+    {
+      "word": "slammed",
+      "start": 290.68,
+      "end": 291.08
+    },
+    {
+      "word": "into",
+      "start": 291.08,
+      "end": 291.42
+    },
+    {
+      "word": "ornate",
+      "start": 291.42,
+      "end": 291.9
+    },
+    {
+      "word": "doorways",
+      "start": 291.9,
+      "end": 292.46
+    },
+    {
+      "word": "that",
+      "start": 292.46,
+      "end": 292.76
+    },
+    {
+      "word": "looked",
+      "start": 292.76,
+      "end": 292.94
+    },
+    {
+      "word": "like",
+      "start": 292.94,
+      "end": 293.18
+    },
+    {
+      "word": "exits",
+      "start": 293.18,
+      "end": 293.5
+    },
+    {
+      "word": "but",
+      "start": 293.5,
+      "end": 293.92
+    },
+    {
+      "word": "opened",
+      "start": 293.92,
+      "end": 294.14
+    },
+    {
+      "word": "onto",
+      "start": 294.14,
+      "end": 294.46
+    },
+    {
+      "word": "blank",
+      "start": 294.46,
+      "end": 294.78
+    },
+    {
+      "word": "masonry",
+      "start": 294.78,
+      "end": 295.16
+    },
+    {
+      "word": "walls",
+      "start": 295.16,
+      "end": 295.72
+    },
+    {
+      "word": "or",
+      "start": 295.72,
+      "end": 296.32
+    },
+    {
+      "word": "locked",
+      "start": 296.32,
+      "end": 296.54
+    },
+    {
+      "word": "closets.",
+      "start": 296.54,
+      "end": 297.26
+    },
+    {
+      "word": "Where",
+      "start": 297.94,
+      "end": 298.24
+    },
+    {
+      "word": "real",
+      "start": 298.24,
+      "end": 298.42
+    },
+    {
+      "word": "exits",
+      "start": 298.42,
+      "end": 298.82
+    },
+    {
+      "word": "existed,",
+      "start": 298.82,
+      "end": 299.5
+    },
+    {
+      "word": "many",
+      "start": 299.92,
+      "end": 300.06
+    },
+    {
+      "word": "doors",
+      "start": 300.06,
+      "end": 300.38
+    },
+    {
+      "word": "swung",
+      "start": 300.38,
+      "end": 300.76
+    },
+    {
+      "word": "inward.",
+      "start": 300.76,
+      "end": 301.08
+    },
+    {
+      "word": "Once",
+      "start": 301.88,
+      "end": 302.02
+    },
+    {
+      "word": "a",
+      "start": 302.02,
+      "end": 302.2
+    },
+    {
+      "word": "wave",
+      "start": 302.2,
+      "end": 302.48
+    },
+    {
+      "word": "of",
+      "start": 302.48,
+      "end": 302.64
+    },
+    {
+      "word": "panicked",
+      "start": 302.64,
+      "end": 302.96
+    },
+    {
+      "word": "bodies",
+      "start": 302.96,
+      "end": 303.38
+    },
+    {
+      "word": "pressed",
+      "start": 303.38,
+      "end": 303.7
+    },
+    {
+      "word": "forward",
+      "start": 303.7,
+      "end": 304.28
+    },
+    {
+      "word": "against",
+      "start": 304.28,
+      "end": 304.5
+    },
+    {
+      "word": "the",
+      "start": 304.5,
+      "end": 304.72
+    },
+    {
+      "word": "wood,",
+      "start": 304.72,
+      "end": 304.94
+    },
+    {
+      "word": "nobody",
+      "start": 305.42,
+      "end": 305.82
+    },
+    {
+      "word": "in",
+      "start": 305.82,
+      "end": 306.04
+    },
+    {
+      "word": "front",
+      "start": 306.04,
+      "end": 306.26
+    },
+    {
+      "word": "could",
+      "start": 306.26,
+      "end": 306.5
+    },
+    {
+      "word": "pull",
+      "start": 306.5,
+      "end": 306.74
+    },
+    {
+      "word": "the",
+      "start": 306.74,
+      "end": 306.9
+    },
+    {
+      "word": "door",
+      "start": 306.9,
+      "end": 307.1
+    },
+    {
+      "word": "back",
+      "start": 307.1,
+      "end": 307.36
+    },
+    {
+      "word": "toward",
+      "start": 307.36,
+      "end": 307.7
+    },
+    {
+      "word": "themselves.",
+      "start": 307.7,
+      "end": 307.92
+    },
+    {
+      "word": "Outside",
+      "start": 308.9,
+      "end": 309.2
+    },
+    {
+      "word": "along",
+      "start": 309.2,
+      "end": 309.74
+    },
+    {
+      "word": "the",
+      "start": 309.74,
+      "end": 309.96
+    },
+    {
+      "word": "narrow",
+      "start": 309.96,
+      "end": 310.24
+    },
+    {
+      "word": "north",
+      "start": 310.24,
+      "end": 310.44
+    },
+    {
+      "word": "passage,",
+      "start": 310.44,
+      "end": 310.9
+    },
+    {
+      "word": "known",
+      "start": 311.48,
+      "end": 311.68
+    },
+    {
+      "word": "ever",
+      "start": 311.68,
+      "end": 312.04
+    },
+    {
+      "word": "since",
+      "start": 312.04,
+      "end": 312.3
+    },
+    {
+      "word": "in",
+      "start": 312.3,
+      "end": 312.48
+    },
+    {
+      "word": "Chicago",
+      "start": 312.48,
+      "end": 312.82
+    },
+    {
+      "word": "as",
+      "start": 312.82,
+      "end": 313.22
+    },
+    {
+      "word": "Death",
+      "start": 313.22,
+      "end": 313.38
+    },
+    {
+      "word": "Alley,",
+      "start": 313.38,
+      "end": 313.72
+    },
+    {
+      "word": "survivors",
+      "start": 314.18,
+      "end": 314.62
+    },
+    {
+      "word": "who",
+      "start": 314.62,
+      "end": 315.02
+    },
+    {
+      "word": "finally",
+      "start": 315.02,
+      "end": 315.38
+    },
+    {
+      "word": "forced",
+      "start": 315.38,
+      "end": 315.76
+    },
+    {
+      "word": "open",
+      "start": 315.76,
+      "end": 316.06
+    },
+    {
+      "word": "balcony",
+      "start": 316.06,
+      "end": 316.64
+    },
+    {
+      "word": "fire",
+      "start": 316.64,
+      "end": 316.94
+    },
+    {
+      "word": "doors",
+      "start": 316.94,
+      "end": 317.46
+    },
+    {
+      "word": "stepped",
+      "start": 317.46,
+      "end": 317.7
+    },
+    {
+      "word": "onto",
+      "start": 317.7,
+      "end": 318.02
+    },
+    {
+      "word": "incomplete",
+      "start": 318.02,
+      "end": 318.6
+    },
+    {
+      "word": "iron",
+      "start": 318.6,
+      "end": 319.04
+    },
+    {
+      "word": "fire",
+      "start": 319.04,
+      "end": 319.3
+    },
+    {
+      "word": "escapes",
+      "start": 319.3,
+      "end": 319.72
+    },
+    {
+      "word": "whose",
+      "start": 319.72,
+      "end": 320.3
+    },
+    {
+      "word": "ladders",
+      "start": 320.3,
+      "end": 320.74
+    },
+    {
+      "word": "did",
+      "start": 320.74,
+      "end": 320.96
+    },
+    {
+      "word": "not",
+      "start": 320.96,
+      "end": 321.16
+    },
+    {
+      "word": "even",
+      "start": 321.16,
+      "end": 321.38
+    },
+    {
+      "word": "reach",
+      "start": 321.38,
+      "end": 321.64
+    },
+    {
+      "word": "the",
+      "start": 321.64,
+      "end": 321.84
+    },
+    {
+      "word": "icy",
+      "start": 321.84,
+      "end": 322.06
+    },
+    {
+      "word": "pavement",
+      "start": 322.06,
+      "end": 322.52
+    },
+    {
+      "word": "below.",
+      "start": 322.52,
+      "end": 322.9
+    },
+    {
+      "word": "Painters",
+      "start": 323.64,
+      "end": 324.02
+    },
+    {
+      "word": "working",
+      "start": 324.02,
+      "end": 324.32
+    },
+    {
+      "word": "in",
+      "start": 324.32,
+      "end": 324.56
+    },
+    {
+      "word": "northwestern",
+      "start": 324.56,
+      "end": 324.8
+    },
+    {
+      "word": "universities",
+      "start": 324.8,
+      "end": 325.84
+    },
+    {
+      "word": "building",
+      "start": 325.84,
+      "end": 326.1
+    },
+    {
+      "word": "across",
+      "start": 326.1,
+      "end": 326.5
+    },
+    {
+      "word": "the",
+      "start": 326.5,
+      "end": 326.82
+    },
+    {
+      "word": "narrow",
+      "start": 326.82,
+      "end": 327.04
+    },
+    {
+      "word": "alley,",
+      "start": 327.04,
+      "end": 327.58
+    },
+    {
+      "word": "shoved",
+      "start": 327.96,
+      "end": 328.1
+    },
+    {
+      "word": "wooden",
+      "start": 328.1,
+      "end": 328.4
+    },
+    {
+      "word": "planks",
+      "start": 328.4,
+      "end": 328.96
+    },
+    {
+      "word": "out",
+      "start": 328.96,
+      "end": 329.1
+    },
+    {
+      "word": "their",
+      "start": 329.1,
+      "end": 329.28
+    },
+    {
+      "word": "windows,",
+      "start": 329.28,
+      "end": 329.62
+    },
+    {
+      "word": "forming",
+      "start": 330.06,
+      "end": 330.42
+    },
+    {
+      "word": "a",
+      "start": 330.42,
+      "end": 330.58
+    },
+    {
+      "word": "makeshift",
+      "start": 330.58,
+      "end": 330.84
+    },
+    {
+      "word": "bridge",
+      "start": 330.84,
+      "end": 331.34
+    },
+    {
+      "word": "over",
+      "start": 331.34,
+      "end": 331.66
+    },
+    {
+      "word": "the",
+      "start": 331.66,
+      "end": 331.84
+    },
+    {
+      "word": "abyss",
+      "start": 331.84,
+      "end": 332.14
+    },
+    {
+      "word": "that",
+      "start": 332.14,
+      "end": 332.38
+    },
+    {
+      "word": "saved",
+      "start": 332.38,
+      "end": 332.66
+    },
+    {
+      "word": "a",
+      "start": 332.66,
+      "end": 332.84
+    },
+    {
+      "word": "dozen",
+      "start": 332.84,
+      "end": 333.14
+    },
+    {
+      "word": "lives",
+      "start": 333.14,
+      "end": 333.38
+    },
+    {
+      "word": "before",
+      "start": 333.38,
+      "end": 333.88
+    },
+    {
+      "word": "flames",
+      "start": 333.88,
+      "end": 334.32
+    },
+    {
+      "word": "drove",
+      "start": 334.32,
+      "end": 334.58
+    },
+    {
+      "word": "them",
+      "start": 334.58,
+      "end": 334.82
+    },
+    {
+      "word": "back.",
+      "start": 334.82,
+      "end": 335.06
+    },
+    {
+      "word": "By",
+      "start": 335.66,
+      "end": 335.78
+    },
+    {
+      "word": "3",
+      "start": 335.78,
+      "end": 336.04
+    },
+    {
+      "word": ".30",
+      "start": 336.04,
+      "end": 336.4
+    },
+    {
+      "word": "pm,",
+      "start": 336.4,
+      "end": 336.82
+    },
+    {
+      "word": "barely",
+      "start": 337.16,
+      "end": 337.4
+    },
+    {
+      "word": "15",
+      "start": 337.4,
+      "end": 337.82
+    },
+    {
+      "word": "minutes",
+      "start": 337.82,
+      "end": 338.22
+    },
+    {
+      "word": "after",
+      "start": 338.22,
+      "end": 338.52
+    },
+    {
+      "word": "the",
+      "start": 338.52,
+      "end": 338.72
+    },
+    {
+      "word": "first",
+      "start": 338.72,
+      "end": 338.96
+    },
+    {
+      "word": "spark,",
+      "start": 338.96,
+      "end": 339.34
+    },
+    {
+      "word": "Chicago",
+      "start": 339.84,
+      "end": 340.14
+    },
+    {
+      "word": "firefighters",
+      "start": 340.14,
+      "end": 340.76
+    },
+    {
+      "word": "walked",
+      "start": 340.76,
+      "end": 341.3
+    },
+    {
+      "word": "into",
+      "start": 341.3,
+      "end": 341.7
+    },
+    {
+      "word": "an",
+      "start": 341.7,
+      "end": 341.82
+    },
+    {
+      "word": "eerily",
+      "start": 341.82,
+      "end": 342.24
+    },
+    {
+      "word": "intact",
+      "start": 342.24,
+      "end": 342.6
+    },
+    {
+      "word": "marble",
+      "start": 342.6,
+      "end": 342.96
+    },
+    {
+      "word": "auditorium",
+      "start": 342.96,
+      "end": 343.86
+    },
+    {
+      "word": "and",
+      "start": 343.86,
+      "end": 344.36
+    },
+    {
+      "word": "found",
+      "start": 344.36,
+      "end": 344.58
+    },
+    {
+      "word": "575",
+      "start": 344.58,
+      "end": 345.74
+    },
+    {
+      "word": "bodies",
+      "start": 345.74,
+      "end": 346.48
+    },
+    {
+      "word": "stacked",
+      "start": 346.48,
+      "end": 347.04
+    },
+    {
+      "word": "10",
+      "start": 347.04,
+      "end": 347.52
+    },
+    {
+      "word": "feet",
+      "start": 347.52,
+      "end": 347.76
+    },
+    {
+      "word": "deep",
+      "start": 347.76,
+      "end": 348.02
+    },
+    {
+      "word": "behind",
+      "start": 348.02,
+      "end": 348.42
+    },
+    {
+      "word": "locked",
+      "start": 348.42,
+      "end": 348.7
+    },
+    {
+      "word": "doors",
+      "start": 348.7,
+      "end": 349.12
+    },
+    {
+      "word": "and",
+      "start": 349.12,
+      "end": 349.36
+    },
+    {
+      "word": "collapsed",
+      "start": 349.36,
+      "end": 349.66
+    },
+    {
+      "word": "stairs,",
+      "start": 349.66,
+      "end": 350.28
+    },
+    {
+      "word": "with",
+      "start": 350.72,
+      "end": 350.9
+    },
+    {
+      "word": "27",
+      "start": 350.9,
+      "end": 351.3
+    },
+    {
+      "word": "more",
+      "start": 351.3,
+      "end": 351.88
+    },
+    {
+      "word": "dying",
+      "start": 351.88,
+      "end": 352.26
+    },
+    {
+      "word": "in",
+      "start": 352.26,
+      "end": 352.4
+    },
+    {
+      "word": "hospitals",
+      "start": 352.4,
+      "end": 352.66
+    },
+    {
+      "word": "over",
+      "start": 352.66,
+      "end": 353.2
+    },
+    {
+      "word": "the",
+      "start": 353.2,
+      "end": 353.3
+    },
+    {
+      "word": "coming",
+      "start": 353.3,
+      "end": 353.48
+    },
+    {
+      "word": "days.",
+      "start": 353.48,
+      "end": 353.88
+    },
+    {
+      "word": "Below",
+      "start": 354.54,
+      "end": 354.8
+    },
+    {
+      "word": "in",
+      "start": 354.8,
+      "end": 355.04
+    },
+    {
+      "word": "the",
+      "start": 355.04,
+      "end": 355.12
+    },
+    {
+      "word": "frozen",
+      "start": 355.12,
+      "end": 355.34
+    },
+    {
+      "word": "street,",
+      "start": 355.34,
+      "end": 355.92
+    },
+    {
+      "word": "shopkeepers",
+      "start": 356.22,
+      "end": 356.86
+    },
+    {
+      "word": "and",
+      "start": 356.86,
+      "end": 357.8
+    },
+    {
+      "word": "bystanders",
+      "start": 357.8,
+      "end": 357.8
+    },
+    {
+      "word": "dragged",
+      "start": 357.8,
+      "end": 358.12
+    },
+    {
+      "word": "winter",
+      "start": 358.12,
+      "end": 358.46
+    },
+    {
+      "word": "coats",
+      "start": 358.46,
+      "end": 358.86
+    },
+    {
+      "word": "and",
+      "start": 358.86,
+      "end": 359.14
+    },
+    {
+      "word": "mattresses",
+      "start": 359.14,
+      "end": 359.58
+    },
+    {
+      "word": "into",
+      "start": 359.58,
+      "end": 359.88
+    },
+    {
+      "word": "the",
+      "start": 359.88,
+      "end": 360.06
+    },
+    {
+      "word": "alley,",
+      "start": 360.06,
+      "end": 360.34
+    },
+    {
+      "word": "trying",
+      "start": 360.76,
+      "end": 361.08
+    },
+    {
+      "word": "desperately",
+      "start": 361.08,
+      "end": 361.48
+    },
+    {
+      "word": "to",
+      "start": 361.48,
+      "end": 361.84
+    },
+    {
+      "word": "break",
+      "start": 361.84,
+      "end": 362.08
+    },
+    {
+      "word": "the",
+      "start": 362.08,
+      "end": 362.28
+    },
+    {
+      "word": "fall",
+      "start": 362.28,
+      "end": 362.54
+    },
+    {
+      "word": "of",
+      "start": 362.54,
+      "end": 362.76
+    },
+    {
+      "word": "terrified",
+      "start": 362.76,
+      "end": 362.98
+    },
+    {
+      "word": "theatergoers",
+      "start": 362.98,
+      "end": 363.9
+    },
+    {
+      "word": "clinging",
+      "start": 363.9,
+      "end": 364.26
+    },
+    {
+      "word": "to",
+      "start": 364.26,
+      "end": 364.58
+    },
+    {
+      "word": "upper",
+      "start": 364.58,
+      "end": 364.78
+    },
+    {
+      "word": "railings.",
+      "start": 364.78,
+      "end": 365.44
+    },
+    {
+      "word": "New",
+      "start": 368.18,
+      "end": 368.86
+    },
+    {
+      "word": "Year's",
+      "start": 368.86,
+      "end": 369.18
+    },
+    {
+      "word": "Eve",
+      "start": 369.18,
+      "end": 369.3
+    },
+    {
+      "word": "1903",
+      "start": 369.3,
+      "end": 370.02
+    },
+    {
+      "word": "turned",
+      "start": 370.02,
+      "end": 370.54
+    },
+    {
+      "word": "into",
+      "start": 370.54,
+      "end": 370.78
+    },
+    {
+      "word": "the",
+      "start": 370.78,
+      "end": 370.94
+    },
+    {
+      "word": "darkest",
+      "start": 370.94,
+      "end": 371.28
+    },
+    {
+      "word": "week",
+      "start": 371.28,
+      "end": 371.66
+    },
+    {
+      "word": "in",
+      "start": 371.66,
+      "end": 371.86
+    },
+    {
+      "word": "Chicago's",
+      "start": 371.86,
+      "end": 372.44
+    },
+    {
+      "word": "history,",
+      "start": 372.44,
+      "end": 372.78
+    },
+    {
+      "word": "as",
+      "start": 373.32,
+      "end": 373.44
+    },
+    {
+      "word": "morning",
+      "start": 373.44,
+      "end": 373.68
+    },
+    {
+      "word": "bells",
+      "start": 373.68,
+      "end": 374.06
+    },
+    {
+      "word": "told",
+      "start": 374.06,
+      "end": 374.5
+    },
+    {
+      "word": "across",
+      "start": 374.5,
+      "end": 374.88
+    },
+    {
+      "word": "the",
+      "start": 374.88,
+      "end": 375.18
+    },
+    {
+      "word": "Midwest",
+      "start": 375.18,
+      "end": 375.54
+    },
+    {
+      "word": "and",
+      "start": 375.54,
+      "end": 375.88
+    },
+    {
+      "word": "hundreds",
+      "start": 375.88,
+      "end": 376.16
+    },
+    {
+      "word": "of",
+      "start": 376.16,
+      "end": 376.46
+    },
+    {
+      "word": "small",
+      "start": 376.46,
+      "end": 376.74
+    },
+    {
+      "word": "coffins",
+      "start": 376.74,
+      "end": 377.3
+    },
+    {
+      "word": "filled",
+      "start": 377.3,
+      "end": 377.56
+    },
+    {
+      "word": "neighborhood",
+      "start": 377.56,
+      "end": 377.98
+    },
+    {
+      "word": "churches.",
+      "start": 377.98,
+      "end": 378.54
+    },
+    {
+      "word": "Public",
+      "start": 379.18,
+      "end": 379.44
+    },
+    {
+      "word": "outrage",
+      "start": 379.44,
+      "end": 379.78
+    },
+    {
+      "word": "burned",
+      "start": 379.78,
+      "end": 380.26
+    },
+    {
+      "word": "hot",
+      "start": 380.26,
+      "end": 380.64
+    },
+    {
+      "word": "when",
+      "start": 380.64,
+      "end": 380.96
+    },
+    {
+      "word": "a",
+      "start": 380.96,
+      "end": 381.04
+    },
+    {
+      "word": "grand",
+      "start": 381.04,
+      "end": 381.3
+    },
+    {
+      "word": "jury",
+      "start": 381.3,
+      "end": 381.66
+    },
+    {
+      "word": "indicted",
+      "start": 381.66,
+      "end": 381.9
+    },
+    {
+      "word": "theater",
+      "start": 381.9,
+      "end": 382.38
+    },
+    {
+      "word": "owners",
+      "start": 382.38,
+      "end": 382.84
+    },
+    {
+      "word": "and",
+      "start": 382.84,
+      "end": 383.06
+    },
+    {
+      "word": "city",
+      "start": 383.06,
+      "end": 383.28
+    },
+    {
+      "word": "officials,",
+      "start": 383.28,
+      "end": 383.76
+    },
+    {
+      "word": "yet",
+      "start": 384.3,
+      "end": 384.58
+    },
+    {
+      "word": "legal",
+      "start": 384.58,
+      "end": 384.76
+    },
+    {
+      "word": "maneuvering,",
+      "start": 384.76,
+      "end": 385.54
+    },
+    {
+      "word": "missing",
+      "start": 385.72,
+      "end": 385.96
+    },
+    {
+      "word": "records",
+      "start": 385.96,
+      "end": 386.42
+    },
+    {
+      "word": "and",
+      "start": 386.42,
+      "end": 386.7
+    },
+    {
+      "word": "corrupt",
+      "start": 386.7,
+      "end": 386.98
+    },
+    {
+      "word": "political",
+      "start": 386.98,
+      "end": 387.54
+    },
+    {
+      "word": "pressure",
+      "start": 387.54,
+      "end": 387.86
+    },
+    {
+      "word": "dragged",
+      "start": 387.86,
+      "end": 388.2
+    },
+    {
+      "word": "every",
+      "start": 388.2,
+      "end": 388.76
+    },
+    {
+      "word": "case",
+      "start": 388.76,
+      "end": 389.04
+    },
+    {
+      "word": "out",
+      "start": 389.04,
+      "end": 389.3
+    },
+    {
+      "word": "for",
+      "start": 389.3,
+      "end": 389.5
+    },
+    {
+      "word": "years",
+      "start": 389.5,
+      "end": 389.72
+    },
+    {
+      "word": "until",
+      "start": 389.72,
+      "end": 390.48
+    },
+    {
+      "word": "not",
+      "start": 390.48,
+      "end": 390.78
+    },
+    {
+      "word": "a",
+      "start": 390.78,
+      "end": 390.9
+    },
+    {
+      "word": "single",
+      "start": 390.9,
+      "end": 391.16
+    },
+    {
+      "word": "executive",
+      "start": 391.16,
+      "end": 391.72
+    },
+    {
+      "word": "served",
+      "start": 391.72,
+      "end": 392.08
+    },
+    {
+      "word": "a",
+      "start": 392.08,
+      "end": 392.34
+    },
+    {
+      "word": "day",
+      "start": 392.34,
+      "end": 392.54
+    },
+    {
+      "word": "in",
+      "start": 392.54,
+      "end": 392.68
+    },
+    {
+      "word": "prison.",
+      "start": 392.68,
+      "end": 392.98
+    },
+    {
+      "word": "Out",
+      "start": 393.6,
+      "end": 393.8
+    },
+    {
+      "word": "of",
+      "start": 393.8,
+      "end": 393.9
+    },
+    {
+      "word": "that",
+      "start": 393.9,
+      "end": 394.06
+    },
+    {
+      "word": "bitter",
+      "start": 394.06,
+      "end": 394.36
+    },
+    {
+      "word": "injustice,",
+      "start": 394.36,
+      "end": 394.62
+    },
+    {
+      "word": "however,",
+      "start": 394.8,
+      "end": 395.3
+    },
+    {
+      "word": "rose",
+      "start": 395.76,
+      "end": 396.14
+    },
+    {
+      "word": "one",
+      "start": 396.14,
+      "end": 396.4
+    },
+    {
+      "word": "of",
+      "start": 396.4,
+      "end": 396.5
+    },
+    {
+      "word": "the",
+      "start": 396.5,
+      "end": 396.58
+    },
+    {
+      "word": "greatest",
+      "start": 396.58,
+      "end": 396.88
+    },
+    {
+      "word": "lifesaving",
+      "start": 396.88,
+      "end": 397.62
+    },
+    {
+      "word": "revolutions",
+      "start": 397.62,
+      "end": 398.04
+    },
+    {
+      "word": "in",
+      "start": 398.04,
+      "end": 398.42
+    },
+    {
+      "word": "modern",
+      "start": 398.42,
+      "end": 398.64
+    },
+    {
+      "word": "architecture.",
+      "start": 398.64,
+      "end": 399.24
+    },
+    {
+      "word": "Cities",
+      "start": 400.32,
+      "end": 400.62
+    },
+    {
+      "word": "across",
+      "start": 400.62,
+      "end": 400.94
+    },
+    {
+      "word": "America",
+      "start": 400.94,
+      "end": 401.36
+    },
+    {
+      "word": "and",
+      "start": 401.36,
+      "end": 401.74
+    },
+    {
+      "word": "Europe",
+      "start": 401.74,
+      "end": 402.02
+    },
+    {
+      "word": "immediately",
+      "start": 402.02,
+      "end": 402.32
+    },
+    {
+      "word": "closed",
+      "start": 402.32,
+      "end": 403.06
+    },
+    {
+      "word": "theaters",
+      "start": 403.06,
+      "end": 403.5
+    },
+    {
+      "word": "for",
+      "start": 403.5,
+      "end": 403.78
+    },
+    {
+      "word": "emergency",
+      "start": 403.78,
+      "end": 404.12
+    },
+    {
+      "word": "inspections",
+      "start": 404.12,
+      "end": 404.82
+    },
+    {
+      "word": "and",
+      "start": 404.82,
+      "end": 405.54
+    },
+    {
+      "word": "rewrote",
+      "start": 405.54,
+      "end": 405.94
+    },
+    {
+      "word": "building",
+      "start": 405.94,
+      "end": 406.32
+    },
+    {
+      "word": "laws",
+      "start": 406.32,
+      "end": 406.62
+    },
+    {
+      "word": "overnight,",
+      "start": 406.62,
+      "end": 407.08
+    },
+    {
+      "word": "exit",
+      "start": 407.84,
+      "end": 408.02
+    },
+    {
+      "word": "doors",
+      "start": 408.02,
+      "end": 408.38
+    },
+    {
+      "word": "and",
+      "start": 408.38,
+      "end": 408.64
+    },
+    {
+      "word": "every",
+      "start": 408.64,
+      "end": 408.92
+    },
+    {
+      "word": "public",
+      "start": 408.92,
+      "end": 409.18
+    },
+    {
+      "word": "hall",
+      "start": 409.18,
+      "end": 409.56
+    },
+    {
+      "word": "had",
+      "start": 409.56,
+      "end": 409.8
+    },
+    {
+      "word": "to",
+      "start": 409.8,
+      "end": 409.92
+    },
+    {
+      "word": "swing",
+      "start": 409.92,
+      "end": 410.16
+    },
+    {
+      "word": "outward,",
+      "start": 410.16,
+      "end": 410.48
+    },
+    {
+      "word": "stay",
+      "start": 410.9,
+      "end": 411.1
+    },
+    {
+      "word": "unlocked",
+      "start": 411.1,
+      "end": 411.4
+    },
+    {
+      "word": "whenever",
+      "start": 411.4,
+      "end": 411.86
+    },
+    {
+      "word": "a",
+      "start": 411.86,
+      "end": 412.14
+    },
+    {
+      "word": "crowd",
+      "start": 412.14,
+      "end": 412.32
+    },
+    {
+      "word": "was",
+      "start": 412.32,
+      "end": 412.6
+    },
+    {
+      "word": "inside,",
+      "start": 412.6,
+      "end": 413.06
+    },
+    {
+      "word": "remain",
+      "start": 413.76,
+      "end": 414.0
+    },
+    {
+      "word": "clearly",
+      "start": 414.0,
+      "end": 414.46
+    },
+    {
+      "word": "lit",
+      "start": 414.46,
+      "end": 414.86
+    },
+    {
+      "word": "by",
+      "start": 414.86,
+      "end": 415.1
+    },
+    {
+      "word": "glowing",
+      "start": 415.1,
+      "end": 415.32
+    },
+    {
+      "word": "red",
+      "start": 415.32,
+      "end": 415.78
+    },
+    {
+      "word": "exit",
+      "start": 415.78,
+      "end": 416.1
+    },
+    {
+      "word": "signs",
+      "start": 416.1,
+      "end": 416.4
+    },
+    {
+      "word": "and",
+      "start": 416.4,
+      "end": 417.32
+    },
+    {
+      "word": "sit",
+      "start": 417.32,
+      "end": 417.54
+    },
+    {
+      "word": "beneath",
+      "start": 417.54,
+      "end": 417.82
+    },
+    {
+      "word": "working",
+      "start": 417.82,
+      "end": 418.24
+    },
+    {
+      "word": "sprinklers",
+      "start": 418.24,
+      "end": 418.94
+    },
+    {
+      "word": "and",
+      "start": 418.94,
+      "end": 419.08
+    },
+    {
+      "word": "automatic",
+      "start": 419.08,
+      "end": 419.38
+    },
+    {
+      "word": "roof",
+      "start": 419.38,
+      "end": 419.82
+    },
+    {
+      "word": "smoke",
+      "start": 419.82,
+      "end": 420.1
+    },
+    {
+      "word": "vents.",
+      "start": 420.1,
+      "end": 420.42
+    },
+    {
+      "word": "Even",
+      "start": 421.4,
+      "end": 421.74
+    },
+    {
+      "word": "more",
+      "start": 421.74,
+      "end": 421.98
+    },
+    {
+      "word": "enduring,",
+      "start": 421.98,
+      "end": 422.48
+    },
+    {
+      "word": "an",
+      "start": 422.9,
+      "end": 423.02
+    },
+    {
+      "word": "Indianapolis",
+      "start": 423.02,
+      "end": 423.36
+    },
+    {
+      "word": "hardware",
+      "start": 423.36,
+      "end": 423.96
+    },
+    {
+      "word": "salesman",
+      "start": 423.96,
+      "end": 424.52
+    },
+    {
+      "word": "named",
+      "start": 424.52,
+      "end": 424.92
+    },
+    {
+      "word": "Carl",
+      "start": 424.92,
+      "end": 425.22
+    },
+    {
+      "word": "Prinsler,",
+      "start": 425.22,
+      "end": 425.82
+    },
+    {
+      "word": "who",
+      "start": 426.2,
+      "end": 426.38
+    },
+    {
+      "word": "had",
+      "start": 426.38,
+      "end": 426.48
+    },
+    {
+      "word": "narrowly",
+      "start": 426.48,
+      "end": 426.8
+    },
+    {
+      "word": "skipped",
+      "start": 426.8,
+      "end": 427.18
+    },
+    {
+      "word": "attending",
+      "start": 427.18,
+      "end": 427.62
+    },
+    {
+      "word": "the",
+      "start": 427.62,
+      "end": 427.88
+    },
+    {
+      "word": "Iroquois",
+      "start": 427.88,
+      "end": 428.38
+    },
+    {
+      "word": "matinee",
+      "start": 428.38,
+      "end": 428.86
+    },
+    {
+      "word": "himself,",
+      "start": 428.86,
+      "end": 429.28
+    },
+    {
+      "word": "teamed",
+      "start": 429.64,
+      "end": 429.72
+    },
+    {
+      "word": "up",
+      "start": 429.72,
+      "end": 430.04
+    },
+    {
+      "word": "with",
+      "start": 430.04,
+      "end": 430.2
+    },
+    {
+      "word": "an",
+      "start": 430.2,
+      "end": 430.34
+    },
+    {
+      "word": "engineer",
+      "start": 430.34,
+      "end": 430.68
+    },
+    {
+      "word": "to",
+      "start": 430.68,
+      "end": 431.06
+    },
+    {
+      "word": "invent",
+      "start": 431.06,
+      "end": 431.34
+    },
+    {
+      "word": "the",
+      "start": 431.34,
+      "end": 431.56
+    },
+    {
+      "word": "spring",
+      "start": 431.56,
+      "end": 431.84
+    },
+    {
+      "word": "-loaded",
+      "start": 431.84,
+      "end": 432.22
+    },
+    {
+      "word": "horizontal",
+      "start": 432.22,
+      "end": 432.7
+    },
+    {
+      "word": "crash",
+      "start": 432.7,
+      "end": 433.1
+    },
+    {
+      "word": "bar",
+      "start": 433.1,
+      "end": 433.44
+    },
+    {
+      "word": "in",
+      "start": 433.44,
+      "end": 433.66
+    },
+    {
+      "word": "1908,",
+      "start": 433.66,
+      "end": 434.22
+    },
+    {
+      "word": "letting",
+      "start": 434.92,
+      "end": 435.24
+    },
+    {
+      "word": "any",
+      "start": 435.24,
+      "end": 435.52
+    },
+    {
+      "word": "crowded",
+      "start": 435.52,
+      "end": 435.88
+    },
+    {
+      "word": "rush",
+      "start": 435.88,
+      "end": 436.24
+    },
+    {
+      "word": "pop",
+      "start": 436.24,
+      "end": 436.5
+    },
+    {
+      "word": "a",
+      "start": 436.5,
+      "end": 436.5
+    },
+    {
+      "word": "door",
+      "start": 436.5,
+      "end": 436.9
+    },
+    {
+      "word": "straight",
+      "start": 436.9,
+      "end": 437.3
+    },
+    {
+      "word": "open",
+      "start": 437.3,
+      "end": 437.5
+    },
+    {
+      "word": "with",
+      "start": 437.5,
+      "end": 438.1
+    },
+    {
+      "word": "simple",
+      "start": 438.1,
+      "end": 438.34
+    },
+    {
+      "word": "body",
+      "start": 438.34,
+      "end": 438.74
+    },
+    {
+      "word": "pressure.",
+      "start": 438.74,
+      "end": 439.18
+    },
+    {
+      "word": "Within",
+      "start": 439.86,
+      "end": 440.12
+    },
+    {
+      "word": "weeks,",
+      "start": 440.12,
+      "end": 440.44
+    },
+    {
+      "word": "major",
+      "start": 440.92,
+      "end": 441.24
+    },
+    {
+      "word": "theaters",
+      "start": 441.24,
+      "end": 441.6
+    },
+    {
+      "word": "from",
+      "start": 441.6,
+      "end": 441.98
+    },
+    {
+      "word": "New",
+      "start": 441.98,
+      "end": 442.18
+    },
+    {
+      "word": "York",
+      "start": 442.18,
+      "end": 442.46
+    },
+    {
+      "word": "to",
+      "start": 442.46,
+      "end": 442.66
+    },
+    {
+      "word": "London",
+      "start": 442.66,
+      "end": 442.94
+    },
+    {
+      "word": "tore",
+      "start": 442.94,
+      "end": 443.34
+    },
+    {
+      "word": "out",
+      "start": 443.34,
+      "end": 443.62
+    },
+    {
+      "word": "inward",
+      "start": 443.62,
+      "end": 443.82
+    },
+    {
+      "word": "doors",
+      "start": 443.82,
+      "end": 444.22
+    },
+    {
+      "word": "and",
+      "start": 444.22,
+      "end": 444.58
+    },
+    {
+      "word": "installed",
+      "start": 444.58,
+      "end": 444.94
+    },
+    {
+      "word": "automatic",
+      "start": 444.94,
+      "end": 445.46
+    },
+    {
+      "word": "roof",
+      "start": 445.46,
+      "end": 445.9
+    },
+    {
+      "word": "vents",
+      "start": 445.9,
+      "end": 446.2
+    },
+    {
+      "word": "so",
+      "start": 446.2,
+      "end": 446.92
+    },
+    {
+      "word": "no",
+      "start": 446.92,
+      "end": 447.12
+    },
+    {
+      "word": "audience",
+      "start": 447.12,
+      "end": 447.5
+    },
+    {
+      "word": "could",
+      "start": 447.5,
+      "end": 447.8
+    },
+    {
+      "word": "ever",
+      "start": 447.8,
+      "end": 448.06
+    },
+    {
+      "word": "be",
+      "start": 448.06,
+      "end": 448.26
+    },
+    {
+      "word": "baked",
+      "start": 448.26,
+      "end": 448.56
+    },
+    {
+      "word": "by",
+      "start": 448.56,
+      "end": 448.8
+    },
+    {
+      "word": "a",
+      "start": 448.8,
+      "end": 448.88
+    },
+    {
+      "word": "trapped",
+      "start": 448.88,
+      "end": 449.1
+    },
+    {
+      "word": "stage",
+      "start": 449.1,
+      "end": 449.54
+    },
+    {
+      "word": "back",
+      "start": 449.54,
+      "end": 449.8
+    },
+    {
+      "word": "draft",
+      "start": 449.8,
+      "end": 450.0
+    },
+    {
+      "word": "again.",
+      "start": 450.0,
+      "end": 450.48
+    },
+    {
+      "word": "Today,",
+      "start": 451.16,
+      "end": 451.44
+    },
+    {
+      "word": "the",
+      "start": 452.0,
+      "end": 452.1
+    },
+    {
+      "word": "Grand",
+      "start": 452.1,
+      "end": 452.38
+    },
+    {
+      "word": "Nederlander",
+      "start": 452.38,
+      "end": 453.06
+    },
+    {
+      "word": "Theater",
+      "start": 453.06,
+      "end": 453.48
+    },
+    {
+      "word": "stands",
+      "start": 453.48,
+      "end": 453.88
+    },
+    {
+      "word": "on",
+      "start": 453.88,
+      "end": 454.18
+    },
+    {
+      "word": "that",
+      "start": 454.18,
+      "end": 454.34
+    },
+    {
+      "word": "exact",
+      "start": 454.34,
+      "end": 454.48
+    },
+    {
+      "word": "West",
+      "start": 454.48,
+      "end": 455.02
+    },
+    {
+      "word": "Randolph",
+      "start": 455.02,
+      "end": 455.36
+    },
+    {
+      "word": "Street",
+      "start": 455.36,
+      "end": 455.88
+    },
+    {
+      "word": "lot,",
+      "start": 455.88,
+      "end": 456.18
+    },
+    {
+      "word": "and",
+      "start": 456.6,
+      "end": 456.96
+    },
+    {
+      "word": "behind",
+      "start": 456.96,
+      "end": 457.22
+    },
+    {
+      "word": "it",
+      "start": 457.22,
+      "end": 457.46
+    },
+    {
+      "word": "still",
+      "start": 457.46,
+      "end": 457.76
+    },
+    {
+      "word": "runs",
+      "start": 457.76,
+      "end": 458.18
+    },
+    {
+      "word": "the",
+      "start": 458.18,
+      "end": 458.34
+    },
+    {
+      "word": "quiet",
+      "start": 458.34,
+      "end": 458.7
+    },
+    {
+      "word": "brick",
+      "start": 458.7,
+      "end": 458.98
+    },
+    {
+      "word": "alleyway",
+      "start": 458.98,
+      "end": 459.6
+    },
+    {
+      "word": "Chicagoans",
+      "start": 459.6,
+      "end": 460.3
+    },
+    {
+      "word": "called",
+      "start": 460.3,
+      "end": 460.48
+    },
+    {
+      "word": "Death",
+      "start": 460.48,
+      "end": 460.84
+    },
+    {
+      "word": "Alley.",
+      "start": 460.84,
+      "end": 461.1
+    },
+    {
+      "word": "Every",
+      "start": 461.76,
+      "end": 462.06
+    },
+    {
+      "word": "time",
+      "start": 462.06,
+      "end": 462.36
+    },
+    {
+      "word": "you",
+      "start": 462.36,
+      "end": 462.54
+    },
+    {
+      "word": "lean",
+      "start": 462.54,
+      "end": 462.68
+    },
+    {
+      "word": "against",
+      "start": 462.68,
+      "end": 463.02
+    },
+    {
+      "word": "a",
+      "start": 463.02,
+      "end": 463.22
+    },
+    {
+      "word": "metal",
+      "start": 463.22,
+      "end": 463.44
+    },
+    {
+      "word": "crash",
+      "start": 463.44,
+      "end": 463.72
+    },
+    {
+      "word": "bar",
+      "start": 463.72,
+      "end": 464.08
+    },
+    {
+      "word": "to",
+      "start": 464.08,
+      "end": 464.32
+    },
+    {
+      "word": "exit",
+      "start": 464.32,
+      "end": 464.56
+    },
+    {
+      "word": "a",
+      "start": 464.56,
+      "end": 464.74
+    },
+    {
+      "word": "crowded",
+      "start": 464.74,
+      "end": 465.0
+    },
+    {
+      "word": "hall,",
+      "start": 465.0,
+      "end": 465.38
+    },
+    {
+      "word": "you",
+      "start": 465.84,
+      "end": 465.92
+    },
+    {
+      "word": "are",
+      "start": 465.92,
+      "end": 466.04
+    },
+    {
+      "word": "walking",
+      "start": 466.04,
+      "end": 466.36
+    },
+    {
+      "word": "through",
+      "start": 466.36,
+      "end": 466.64
+    },
+    {
+      "word": "the",
+      "start": 466.64,
+      "end": 466.8
+    },
+    {
+      "word": "living",
+      "start": 466.8,
+      "end": 467.08
+    },
+    {
+      "word": "legacy",
+      "start": 467.08,
+      "end": 467.56
+    },
+    {
+      "word": "of",
+      "start": 467.56,
+      "end": 467.74
+    },
+    {
+      "word": "602",
+      "start": 467.74,
+      "end": 468.36
+    },
+    {
+      "word": "lives",
+      "start": 468.36,
+      "end": 468.92
+    },
+    {
+      "word": "lost",
+      "start": 468.92,
+      "end": 469.34
+    },
+    {
+      "word": "in",
+      "start": 469.34,
+      "end": 469.64
+    },
+    {
+      "word": "15",
+      "start": 469.64,
+      "end": 469.9
+    },
+    {
+      "word": "minutes.",
+      "start": 469.9,
+      "end": 470.42
+    },
+    {
+      "word": "Had",
+      "start": 471.44,
+      "end": 471.6
+    },
+    {
+      "word": "you",
+      "start": 471.6,
+      "end": 471.74
+    },
+    {
+      "word": "ever",
+      "start": 471.74,
+      "end": 471.88
+    },
+    {
+      "word": "heard",
+      "start": 471.88,
+      "end": 472.1
+    },
+    {
+      "word": "the",
+      "start": 472.1,
+      "end": 472.22
+    },
+    {
+      "word": "story",
+      "start": 472.22,
+      "end": 472.56
+    },
+    {
+      "word": "of",
+      "start": 472.56,
+      "end": 472.72
+    },
+    {
+      "word": "Chicago's",
+      "start": 472.72,
+      "end": 473.28
+    },
+    {
+      "word": "1903",
+      "start": 473.28,
+      "end": 474.04
+    },
+    {
+      "word": "Iroquois",
+      "start": 474.04,
+      "end": 474.66
+    },
+    {
+      "word": "Theater",
+      "start": 474.66,
+      "end": 474.94
+    },
+    {
+      "word": "fire?",
+      "start": 474.94,
+      "end": 475.3
+    },
+    {
+      "word": "Tell",
+      "start": 476.02,
+      "end": 476.14
+    },
+    {
+      "word": "us",
+      "start": 476.14,
+      "end": 476.3
+    },
+    {
+      "word": "which",
+      "start": 476.3,
+      "end": 476.5
+    },
+    {
+      "word": "state",
+      "start": 476.5,
+      "end": 476.86
+    },
+    {
+      "word": "you're",
+      "start": 476.86,
+      "end": 477.04
+    },
+    {
+      "word": "watching",
+      "start": 477.04,
+      "end": 477.4
+    },
+    {
+      "word": "from",
+      "start": 477.4,
+      "end": 477.68
+    },
+    {
+      "word": "down",
+      "start": 477.68,
+      "end": 477.86
+    },
+    {
+      "word": "in",
+      "start": 477.86,
+      "end": 478.06
+    },
+    {
+      "word": "the",
+      "start": 478.06,
+      "end": 478.14
+    },
+    {
+      "word": "comments,",
+      "start": 478.14,
+      "end": 478.46
+    },
+    {
+      "word": "and",
+      "start": 479.16,
+      "end": 479.28
+    },
+    {
+      "word": "subscribe",
+      "start": 479.28,
+      "end": 479.6
+    },
+    {
+      "word": "to",
+      "start": 479.6,
+      "end": 480.0
+    },
+    {
+      "word": "Heartland",
+      "start": 480.0,
+      "end": 480.44
+    },
+    {
+      "word": "Mapped",
+      "start": 480.44,
+      "end": 480.8
+    },
+    {
+      "word": "for",
+      "start": 480.8,
+      "end": 481.06
+    },
+    {
+      "word": "more",
+      "start": 481.06,
+      "end": 481.3
+    },
+    {
+      "word": "forgotten",
+      "start": 481.3,
+      "end": 481.66
+    },
+    {
+      "word": "chapters",
+      "start": 481.66,
+      "end": 482.08
+    },
+    {
+      "word": "of",
+      "start": 482.08,
+      "end": 482.46
+    },
+    {
+      "word": "American",
+      "start": 482.46,
+      "end": 482.82
+    },
+    {
+      "word": "history.",
+      "start": 482.82,
+      "end": 483.26
+    }
+  ]
+}

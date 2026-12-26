@@ -1,0 +1,1760 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 53.08,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1860, one brave college student swam into violent Lake Michigan waves seventeen straight times\u2014saving seventeen lives from a forgotten disaster.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.96,
+      "end_sec": 7.82,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1860",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "text": "one",
+          "start": 0.98,
+          "end": 1.18
+        },
+        {
+          "text": "brave",
+          "start": 1.18,
+          "end": 1.42
+        },
+        {
+          "text": "college",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "text": "student",
+          "start": 1.66,
+          "end": 2.0
+        },
+        {
+          "text": "swam",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "text": "into",
+          "start": 2.38,
+          "end": 2.5
+        },
+        {
+          "text": "violent",
+          "start": 2.5,
+          "end": 2.78
+        },
+        {
+          "text": "Lake",
+          "start": 2.78,
+          "end": 3.06
+        },
+        {
+          "text": "Michigan",
+          "start": 3.06,
+          "end": 3.34
+        },
+        {
+          "text": "waves",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "text": "seventeen",
+          "start": 3.6,
+          "end": 4.12
+        },
+        {
+          "text": "straight",
+          "start": 4.12,
+          "end": 4.52
+        },
+        {
+          "text": "times",
+          "start": 4.52,
+          "end": 4.94
+        },
+        {
+          "text": "saving",
+          "start": 5.16,
+          "end": 5.44
+        },
+        {
+          "text": "seventeen",
+          "start": 5.44,
+          "end": 5.78
+        },
+        {
+          "text": "lives",
+          "start": 5.78,
+          "end": 6.1
+        },
+        {
+          "text": "from",
+          "start": 6.1,
+          "end": 6.34
+        },
+        {
+          "text": "a",
+          "start": 6.34,
+          "end": 6.4
+        },
+        {
+          "text": "forgotten",
+          "start": 6.4,
+          "end": 6.62
+        },
+        {
+          "text": "disaster",
+          "start": 6.62,
+          "end": 6.96
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On the stormy night of September 8, the packed sidewheel steamer Lady Elgin carried nearly four hundred Milwaukee excursionists home from Chicago.",
+      "start_sec": 7.82,
+      "speech_end_sec": 13.98,
+      "end_sec": 14.52,
+      "words": [
+        {
+          "text": "On",
+          "start": 7.88,
+          "end": 7.98
+        },
+        {
+          "text": "the",
+          "start": 7.98,
+          "end": 8.08
+        },
+        {
+          "text": "stormy",
+          "start": 8.08,
+          "end": 8.38
+        },
+        {
+          "text": "night",
+          "start": 8.38,
+          "end": 8.52
+        },
+        {
+          "text": "of",
+          "start": 8.52,
+          "end": 8.64
+        },
+        {
+          "text": "September",
+          "start": 8.64,
+          "end": 8.84
+        },
+        {
+          "text": "8",
+          "start": 8.84,
+          "end": 9.5
+        },
+        {
+          "text": "the",
+          "start": 9.5,
+          "end": 9.6
+        },
+        {
+          "text": "packed",
+          "start": 9.6,
+          "end": 9.74
+        },
+        {
+          "text": "sidewheel",
+          "start": 9.74,
+          "end": 10.18
+        },
+        {
+          "text": "steamer",
+          "start": 10.18,
+          "end": 10.54
+        },
+        {
+          "text": "Lady",
+          "start": 10.54,
+          "end": 10.72
+        },
+        {
+          "text": "Elgin",
+          "start": 10.72,
+          "end": 11.12
+        },
+        {
+          "text": "carried",
+          "start": 11.12,
+          "end": 11.56
+        },
+        {
+          "text": "nearly",
+          "start": 11.56,
+          "end": 11.78
+        },
+        {
+          "text": "four",
+          "start": 11.78,
+          "end": 11.97
+        },
+        {
+          "text": "hundred",
+          "start": 11.97,
+          "end": 12.16
+        },
+        {
+          "text": "Milwaukee",
+          "start": 12.16,
+          "end": 12.58
+        },
+        {
+          "text": "excursionists",
+          "start": 12.58,
+          "end": 13.4
+        },
+        {
+          "text": "home",
+          "start": 13.4,
+          "end": 13.56
+        },
+        {
+          "text": "from",
+          "start": 13.56,
+          "end": 13.74
+        },
+        {
+          "text": "Chicago",
+          "start": 13.74,
+          "end": 13.98
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Off Winnetka, Illinois, the heavy lumber schooner Augusta sailed dark through howling rain and rammed straight into the steamer's wooden side.",
+      "start_sec": 14.52,
+      "speech_end_sec": 20.42,
+      "end_sec": 21.0,
+      "words": [
+        {
+          "text": "Off",
+          "start": 14.58,
+          "end": 14.72
+        },
+        {
+          "text": "Winnetka",
+          "start": 14.72,
+          "end": 15.0
+        },
+        {
+          "text": "Illinois",
+          "start": 15.28,
+          "end": 15.4
+        },
+        {
+          "text": "the",
+          "start": 15.8,
+          "end": 15.9
+        },
+        {
+          "text": "heavy",
+          "start": 15.9,
+          "end": 16.06
+        },
+        {
+          "text": "lumber",
+          "start": 16.06,
+          "end": 16.26
+        },
+        {
+          "text": "schooner",
+          "start": 16.26,
+          "end": 16.68
+        },
+        {
+          "text": "Augusta",
+          "start": 16.68,
+          "end": 16.86
+        },
+        {
+          "text": "sailed",
+          "start": 16.86,
+          "end": 17.28
+        },
+        {
+          "text": "dark",
+          "start": 17.28,
+          "end": 17.56
+        },
+        {
+          "text": "through",
+          "start": 17.56,
+          "end": 17.8
+        },
+        {
+          "text": "howling",
+          "start": 17.8,
+          "end": 18.08
+        },
+        {
+          "text": "rain",
+          "start": 18.08,
+          "end": 18.26
+        },
+        {
+          "text": "and",
+          "start": 18.26,
+          "end": 18.76
+        },
+        {
+          "text": "rammed",
+          "start": 18.76,
+          "end": 18.96
+        },
+        {
+          "text": "straight",
+          "start": 18.96,
+          "end": 19.26
+        },
+        {
+          "text": "into",
+          "start": 19.26,
+          "end": 19.42
+        },
+        {
+          "text": "the",
+          "start": 19.42,
+          "end": 19.56
+        },
+        {
+          "text": "steamer's",
+          "start": 19.56,
+          "end": 19.94
+        },
+        {
+          "text": "wooden",
+          "start": 19.94,
+          "end": 20.06
+        },
+        {
+          "text": "side",
+          "start": 20.06,
+          "end": 20.42
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Within thirty minutes, the Lady Elgin broke apart in freezing water, turning floating decks into desperate makeshift rafts for hundreds of families.",
+      "start_sec": 21.0,
+      "speech_end_sec": 27.16,
+      "end_sec": 27.62,
+      "words": [
+        {
+          "text": "Within",
+          "start": 21.06,
+          "end": 21.24
+        },
+        {
+          "text": "thirty",
+          "start": 21.24,
+          "end": 21.52
+        },
+        {
+          "text": "minutes",
+          "start": 21.52,
+          "end": 21.78
+        },
+        {
+          "text": "the",
+          "start": 22.08,
+          "end": 22.22
+        },
+        {
+          "text": "Lady",
+          "start": 22.22,
+          "end": 22.38
+        },
+        {
+          "text": "Elgin",
+          "start": 22.38,
+          "end": 22.7
+        },
+        {
+          "text": "broke",
+          "start": 22.7,
+          "end": 22.9
+        },
+        {
+          "text": "apart",
+          "start": 22.9,
+          "end": 23.16
+        },
+        {
+          "text": "in",
+          "start": 23.16,
+          "end": 23.38
+        },
+        {
+          "text": "freezing",
+          "start": 23.38,
+          "end": 23.58
+        },
+        {
+          "text": "water",
+          "start": 23.58,
+          "end": 23.96
+        },
+        {
+          "text": "turning",
+          "start": 24.28,
+          "end": 24.54
+        },
+        {
+          "text": "floating",
+          "start": 24.54,
+          "end": 24.76
+        },
+        {
+          "text": "decks",
+          "start": 24.76,
+          "end": 25.08
+        },
+        {
+          "text": "into",
+          "start": 25.08,
+          "end": 25.32
+        },
+        {
+          "text": "desperate",
+          "start": 25.32,
+          "end": 25.58
+        },
+        {
+          "text": "makeshift",
+          "start": 25.58,
+          "end": 25.88
+        },
+        {
+          "text": "rafts",
+          "start": 25.88,
+          "end": 26.54
+        },
+        {
+          "text": "for",
+          "start": 26.54,
+          "end": 26.62
+        },
+        {
+          "text": "hundreds",
+          "start": 26.62,
+          "end": 26.76
+        },
+        {
+          "text": "of",
+          "start": 26.76,
+          "end": 26.98
+        },
+        {
+          "text": "families",
+          "start": 26.98,
+          "end": 27.16
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Nearly three hundred people perished\u2014still the deadliest open-water shipwreck in Great Lakes history\u2014while survivors drifted toward jagged bluffs near Evanston.",
+      "start_sec": 27.62,
+      "speech_end_sec": 34.46,
+      "end_sec": 34.78,
+      "words": [
+        {
+          "text": "Nearly",
+          "start": 27.68,
+          "end": 27.94
+        },
+        {
+          "text": "three",
+          "start": 27.94,
+          "end": 28.13
+        },
+        {
+          "text": "hundred",
+          "start": 28.13,
+          "end": 28.32
+        },
+        {
+          "text": "people",
+          "start": 28.32,
+          "end": 28.8
+        },
+        {
+          "text": "perished",
+          "start": 28.8,
+          "end": 29.06
+        },
+        {
+          "text": "still",
+          "start": 29.42,
+          "end": 29.64
+        },
+        {
+          "text": "the",
+          "start": 29.64,
+          "end": 29.78
+        },
+        {
+          "text": "deadliest",
+          "start": 29.78,
+          "end": 30.02
+        },
+        {
+          "text": "open-water",
+          "start": 30.02,
+          "end": 30.64
+        },
+        {
+          "text": "shipwreck",
+          "start": 30.64,
+          "end": 31.04
+        },
+        {
+          "text": "in",
+          "start": 31.04,
+          "end": 31.18
+        },
+        {
+          "text": "Great",
+          "start": 31.18,
+          "end": 31.32
+        },
+        {
+          "text": "Lakes",
+          "start": 31.32,
+          "end": 31.52
+        },
+        {
+          "text": "history",
+          "start": 31.52,
+          "end": 31.86
+        },
+        {
+          "text": "while",
+          "start": 32.24,
+          "end": 32.34
+        },
+        {
+          "text": "survivors",
+          "start": 32.34,
+          "end": 32.72
+        },
+        {
+          "text": "drifted",
+          "start": 32.72,
+          "end": 32.96
+        },
+        {
+          "text": "toward",
+          "start": 32.96,
+          "end": 33.3
+        },
+        {
+          "text": "jagged",
+          "start": 33.3,
+          "end": 33.62
+        },
+        {
+          "text": "bluffs",
+          "start": 33.62,
+          "end": 33.92
+        },
+        {
+          "text": "near",
+          "start": 33.92,
+          "end": 34.08
+        },
+        {
+          "text": "Evanston",
+          "start": 34.08,
+          "end": 34.46
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Watching terrified swimmers get dragged under by lethal undertow, Northwestern student Edward Spencer tied a rope around his waist and dove in.",
+      "start_sec": 34.78,
+      "speech_end_sec": 41.12,
+      "end_sec": 41.46,
+      "words": [
+        {
+          "text": "Watching",
+          "start": 34.84,
+          "end": 35.14
+        },
+        {
+          "text": "terrified",
+          "start": 35.14,
+          "end": 35.38
+        },
+        {
+          "text": "swimmers",
+          "start": 35.38,
+          "end": 35.9
+        },
+        {
+          "text": "get",
+          "start": 35.9,
+          "end": 36.08
+        },
+        {
+          "text": "dragged",
+          "start": 36.08,
+          "end": 36.24
+        },
+        {
+          "text": "under",
+          "start": 36.24,
+          "end": 36.48
+        },
+        {
+          "text": "by",
+          "start": 36.48,
+          "end": 36.7
+        },
+        {
+          "text": "lethal",
+          "start": 36.7,
+          "end": 36.88
+        },
+        {
+          "text": "undertow",
+          "start": 36.88,
+          "end": 37.42
+        },
+        {
+          "text": "Northwestern",
+          "start": 37.78,
+          "end": 37.98
+        },
+        {
+          "text": "student",
+          "start": 37.98,
+          "end": 38.54
+        },
+        {
+          "text": "Edward",
+          "start": 38.54,
+          "end": 38.74
+        },
+        {
+          "text": "Spencer",
+          "start": 38.74,
+          "end": 39.04
+        },
+        {
+          "text": "tied",
+          "start": 39.04,
+          "end": 39.46
+        },
+        {
+          "text": "a",
+          "start": 39.46,
+          "end": 39.54
+        },
+        {
+          "text": "rope",
+          "start": 39.54,
+          "end": 39.7
+        },
+        {
+          "text": "around",
+          "start": 39.7,
+          "end": 39.92
+        },
+        {
+          "text": "his",
+          "start": 39.92,
+          "end": 40.06
+        },
+        {
+          "text": "waist",
+          "start": 40.06,
+          "end": 40.24
+        },
+        {
+          "text": "and",
+          "start": 40.24,
+          "end": 40.7
+        },
+        {
+          "text": "dove",
+          "start": 40.7,
+          "end": 40.86
+        },
+        {
+          "text": "in",
+          "start": 40.86,
+          "end": 41.12
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Time after time, bruised by floating timber and numb from cold, he hauled seventeen strangers ashore before collapsing\u2014permanently sacrificing his own health.",
+      "start_sec": 41.46,
+      "speech_end_sec": 48.66,
+      "end_sec": 49.22,
+      "words": [
+        {
+          "text": "Time",
+          "start": 41.52,
+          "end": 41.7
+        },
+        {
+          "text": "after",
+          "start": 41.7,
+          "end": 41.92
+        },
+        {
+          "text": "time",
+          "start": 41.92,
+          "end": 42.26
+        },
+        {
+          "text": "bruised",
+          "start": 42.64,
+          "end": 42.74
+        },
+        {
+          "text": "by",
+          "start": 42.74,
+          "end": 43.04
+        },
+        {
+          "text": "floating",
+          "start": 43.04,
+          "end": 43.26
+        },
+        {
+          "text": "timber",
+          "start": 43.26,
+          "end": 43.6
+        },
+        {
+          "text": "and",
+          "start": 43.6,
+          "end": 43.78
+        },
+        {
+          "text": "numb",
+          "start": 43.78,
+          "end": 43.94
+        },
+        {
+          "text": "from",
+          "start": 43.94,
+          "end": 44.14
+        },
+        {
+          "text": "cold",
+          "start": 44.14,
+          "end": 44.34
+        },
+        {
+          "text": "he",
+          "start": 44.8,
+          "end": 44.88
+        },
+        {
+          "text": "hauled",
+          "start": 44.88,
+          "end": 45.0
+        },
+        {
+          "text": "seventeen",
+          "start": 45.0,
+          "end": 45.38
+        },
+        {
+          "text": "strangers",
+          "start": 45.38,
+          "end": 45.72
+        },
+        {
+          "text": "ashore",
+          "start": 45.72,
+          "end": 46.02
+        },
+        {
+          "text": "before",
+          "start": 46.02,
+          "end": 46.4
+        },
+        {
+          "text": "collapsing",
+          "start": 46.4,
+          "end": 46.78
+        },
+        {
+          "text": "permanently",
+          "start": 47.62,
+          "end": 47.65
+        },
+        {
+          "text": "sacrificing",
+          "start": 47.62,
+          "end": 47.88
+        },
+        {
+          "text": "his",
+          "start": 47.88,
+          "end": 48.36
+        },
+        {
+          "text": "own",
+          "start": 48.36,
+          "end": 48.46
+        },
+        {
+          "text": "health",
+          "start": 48.46,
+          "end": 48.66
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment SWIM if Edward Spencer's heroism deserves to be remembered\u2014and now you know...",
+      "start_sec": 49.22,
+      "speech_end_sec": 52.84,
+      "end_sec": 53.08,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 49.28,
+          "end": 49.44
+        },
+        {
+          "text": "SWIM",
+          "start": 49.44,
+          "end": 49.74
+        },
+        {
+          "text": "if",
+          "start": 49.74,
+          "end": 50.1
+        },
+        {
+          "text": "Edward",
+          "start": 50.1,
+          "end": 50.24
+        },
+        {
+          "text": "Spencer's",
+          "start": 50.24,
+          "end": 50.78
+        },
+        {
+          "text": "heroism",
+          "start": 50.78,
+          "end": 50.98
+        },
+        {
+          "text": "deserves",
+          "start": 50.98,
+          "end": 51.32
+        },
+        {
+          "text": "to",
+          "start": 51.32,
+          "end": 51.6
+        },
+        {
+          "text": "be",
+          "start": 51.6,
+          "end": 51.68
+        },
+        {
+          "text": "remembered",
+          "start": 51.68,
+          "end": 51.94
+        },
+        {
+          "text": "and",
+          "start": 52.36,
+          "end": 52.42
+        },
+        {
+          "text": "now",
+          "start": 52.42,
+          "end": 52.56
+        },
+        {
+          "text": "you",
+          "start": 52.56,
+          "end": 52.68
+        },
+        {
+          "text": "know",
+          "start": 52.68,
+          "end": 52.84
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1860",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "text": "one",
+      "start": 0.98,
+      "end": 1.18
+    },
+    {
+      "text": "brave",
+      "start": 1.18,
+      "end": 1.42
+    },
+    {
+      "text": "college",
+      "start": 1.42,
+      "end": 1.66
+    },
+    {
+      "text": "student",
+      "start": 1.66,
+      "end": 2.0
+    },
+    {
+      "text": "swam",
+      "start": 2.0,
+      "end": 2.38
+    },
+    {
+      "text": "into",
+      "start": 2.38,
+      "end": 2.5
+    },
+    {
+      "text": "violent",
+      "start": 2.5,
+      "end": 2.78
+    },
+    {
+      "text": "Lake",
+      "start": 2.78,
+      "end": 3.06
+    },
+    {
+      "text": "Michigan",
+      "start": 3.06,
+      "end": 3.34
+    },
+    {
+      "text": "waves",
+      "start": 3.34,
+      "end": 3.6
+    },
+    {
+      "text": "seventeen",
+      "start": 3.6,
+      "end": 4.12
+    },
+    {
+      "text": "straight",
+      "start": 4.12,
+      "end": 4.52
+    },
+    {
+      "text": "times",
+      "start": 4.52,
+      "end": 4.94
+    },
+    {
+      "text": "saving",
+      "start": 5.16,
+      "end": 5.44
+    },
+    {
+      "text": "seventeen",
+      "start": 5.44,
+      "end": 5.78
+    },
+    {
+      "text": "lives",
+      "start": 5.78,
+      "end": 6.1
+    },
+    {
+      "text": "from",
+      "start": 6.1,
+      "end": 6.34
+    },
+    {
+      "text": "a",
+      "start": 6.34,
+      "end": 6.4
+    },
+    {
+      "text": "forgotten",
+      "start": 6.4,
+      "end": 6.62
+    },
+    {
+      "text": "disaster",
+      "start": 6.62,
+      "end": 6.96
+    },
+    {
+      "text": "On",
+      "start": 7.88,
+      "end": 7.98
+    },
+    {
+      "text": "the",
+      "start": 7.98,
+      "end": 8.08
+    },
+    {
+      "text": "stormy",
+      "start": 8.08,
+      "end": 8.38
+    },
+    {
+      "text": "night",
+      "start": 8.38,
+      "end": 8.52
+    },
+    {
+      "text": "of",
+      "start": 8.52,
+      "end": 8.64
+    },
+    {
+      "text": "September",
+      "start": 8.64,
+      "end": 8.84
+    },
+    {
+      "text": "8",
+      "start": 8.84,
+      "end": 9.5
+    },
+    {
+      "text": "the",
+      "start": 9.5,
+      "end": 9.6
+    },
+    {
+      "text": "packed",
+      "start": 9.6,
+      "end": 9.74
+    },
+    {
+      "text": "sidewheel",
+      "start": 9.74,
+      "end": 10.18
+    },
+    {
+      "text": "steamer",
+      "start": 10.18,
+      "end": 10.54
+    },
+    {
+      "text": "Lady",
+      "start": 10.54,
+      "end": 10.72
+    },
+    {
+      "text": "Elgin",
+      "start": 10.72,
+      "end": 11.12
+    },
+    {
+      "text": "carried",
+      "start": 11.12,
+      "end": 11.56
+    },
+    {
+      "text": "nearly",
+      "start": 11.56,
+      "end": 11.78
+    },
+    {
+      "text": "four",
+      "start": 11.78,
+      "end": 11.97
+    },
+    {
+      "text": "hundred",
+      "start": 11.97,
+      "end": 12.16
+    },
+    {
+      "text": "Milwaukee",
+      "start": 12.16,
+      "end": 12.58
+    },
+    {
+      "text": "excursionists",
+      "start": 12.58,
+      "end": 13.4
+    },
+    {
+      "text": "home",
+      "start": 13.4,
+      "end": 13.56
+    },
+    {
+      "text": "from",
+      "start": 13.56,
+      "end": 13.74
+    },
+    {
+      "text": "Chicago",
+      "start": 13.74,
+      "end": 13.98
+    },
+    {
+      "text": "Off",
+      "start": 14.58,
+      "end": 14.72
+    },
+    {
+      "text": "Winnetka",
+      "start": 14.72,
+      "end": 15.0
+    },
+    {
+      "text": "Illinois",
+      "start": 15.28,
+      "end": 15.4
+    },
+    {
+      "text": "the",
+      "start": 15.8,
+      "end": 15.9
+    },
+    {
+      "text": "heavy",
+      "start": 15.9,
+      "end": 16.06
+    },
+    {
+      "text": "lumber",
+      "start": 16.06,
+      "end": 16.26
+    },
+    {
+      "text": "schooner",
+      "start": 16.26,
+      "end": 16.68
+    },
+    {
+      "text": "Augusta",
+      "start": 16.68,
+      "end": 16.86
+    },
+    {
+      "text": "sailed",
+      "start": 16.86,
+      "end": 17.28
+    },
+    {
+      "text": "dark",
+      "start": 17.28,
+      "end": 17.56
+    },
+    {
+      "text": "through",
+      "start": 17.56,
+      "end": 17.8
+    },
+    {
+      "text": "howling",
+      "start": 17.8,
+      "end": 18.08
+    },
+    {
+      "text": "rain",
+      "start": 18.08,
+      "end": 18.26
+    },
+    {
+      "text": "and",
+      "start": 18.26,
+      "end": 18.76
+    },
+    {
+      "text": "rammed",
+      "start": 18.76,
+      "end": 18.96
+    },
+    {
+      "text": "straight",
+      "start": 18.96,
+      "end": 19.26
+    },
+    {
+      "text": "into",
+      "start": 19.26,
+      "end": 19.42
+    },
+    {
+      "text": "the",
+      "start": 19.42,
+      "end": 19.56
+    },
+    {
+      "text": "steamer's",
+      "start": 19.56,
+      "end": 19.94
+    },
+    {
+      "text": "wooden",
+      "start": 19.94,
+      "end": 20.06
+    },
+    {
+      "text": "side",
+      "start": 20.06,
+      "end": 20.42
+    },
+    {
+      "text": "Within",
+      "start": 21.06,
+      "end": 21.24
+    },
+    {
+      "text": "thirty",
+      "start": 21.24,
+      "end": 21.52
+    },
+    {
+      "text": "minutes",
+      "start": 21.52,
+      "end": 21.78
+    },
+    {
+      "text": "the",
+      "start": 22.08,
+      "end": 22.22
+    },
+    {
+      "text": "Lady",
+      "start": 22.22,
+      "end": 22.38
+    },
+    {
+      "text": "Elgin",
+      "start": 22.38,
+      "end": 22.7
+    },
+    {
+      "text": "broke",
+      "start": 22.7,
+      "end": 22.9
+    },
+    {
+      "text": "apart",
+      "start": 22.9,
+      "end": 23.16
+    },
+    {
+      "text": "in",
+      "start": 23.16,
+      "end": 23.38
+    },
+    {
+      "text": "freezing",
+      "start": 23.38,
+      "end": 23.58
+    },
+    {
+      "text": "water",
+      "start": 23.58,
+      "end": 23.96
+    },
+    {
+      "text": "turning",
+      "start": 24.28,
+      "end": 24.54
+    },
+    {
+      "text": "floating",
+      "start": 24.54,
+      "end": 24.76
+    },
+    {
+      "text": "decks",
+      "start": 24.76,
+      "end": 25.08
+    },
+    {
+      "text": "into",
+      "start": 25.08,
+      "end": 25.32
+    },
+    {
+      "text": "desperate",
+      "start": 25.32,
+      "end": 25.58
+    },
+    {
+      "text": "makeshift",
+      "start": 25.58,
+      "end": 25.88
+    },
+    {
+      "text": "rafts",
+      "start": 25.88,
+      "end": 26.54
+    },
+    {
+      "text": "for",
+      "start": 26.54,
+      "end": 26.62
+    },
+    {
+      "text": "hundreds",
+      "start": 26.62,
+      "end": 26.76
+    },
+    {
+      "text": "of",
+      "start": 26.76,
+      "end": 26.98
+    },
+    {
+      "text": "families",
+      "start": 26.98,
+      "end": 27.16
+    },
+    {
+      "text": "Nearly",
+      "start": 27.68,
+      "end": 27.94
+    },
+    {
+      "text": "three",
+      "start": 27.94,
+      "end": 28.13
+    },
+    {
+      "text": "hundred",
+      "start": 28.13,
+      "end": 28.32
+    },
+    {
+      "text": "people",
+      "start": 28.32,
+      "end": 28.8
+    },
+    {
+      "text": "perished",
+      "start": 28.8,
+      "end": 29.06
+    },
+    {
+      "text": "still",
+      "start": 29.42,
+      "end": 29.64
+    },
+    {
+      "text": "the",
+      "start": 29.64,
+      "end": 29.78
+    },
+    {
+      "text": "deadliest",
+      "start": 29.78,
+      "end": 30.02
+    },
+    {
+      "text": "open-water",
+      "start": 30.02,
+      "end": 30.64
+    },
+    {
+      "text": "shipwreck",
+      "start": 30.64,
+      "end": 31.04
+    },
+    {
+      "text": "in",
+      "start": 31.04,
+      "end": 31.18
+    },
+    {
+      "text": "Great",
+      "start": 31.18,
+      "end": 31.32
+    },
+    {
+      "text": "Lakes",
+      "start": 31.32,
+      "end": 31.52
+    },
+    {
+      "text": "history",
+      "start": 31.52,
+      "end": 31.86
+    },
+    {
+      "text": "while",
+      "start": 32.24,
+      "end": 32.34
+    },
+    {
+      "text": "survivors",
+      "start": 32.34,
+      "end": 32.72
+    },
+    {
+      "text": "drifted",
+      "start": 32.72,
+      "end": 32.96
+    },
+    {
+      "text": "toward",
+      "start": 32.96,
+      "end": 33.3
+    },
+    {
+      "text": "jagged",
+      "start": 33.3,
+      "end": 33.62
+    },
+    {
+      "text": "bluffs",
+      "start": 33.62,
+      "end": 33.92
+    },
+    {
+      "text": "near",
+      "start": 33.92,
+      "end": 34.08
+    },
+    {
+      "text": "Evanston",
+      "start": 34.08,
+      "end": 34.46
+    },
+    {
+      "text": "Watching",
+      "start": 34.84,
+      "end": 35.14
+    },
+    {
+      "text": "terrified",
+      "start": 35.14,
+      "end": 35.38
+    },
+    {
+      "text": "swimmers",
+      "start": 35.38,
+      "end": 35.9
+    },
+    {
+      "text": "get",
+      "start": 35.9,
+      "end": 36.08
+    },
+    {
+      "text": "dragged",
+      "start": 36.08,
+      "end": 36.24
+    },
+    {
+      "text": "under",
+      "start": 36.24,
+      "end": 36.48
+    },
+    {
+      "text": "by",
+      "start": 36.48,
+      "end": 36.7
+    },
+    {
+      "text": "lethal",
+      "start": 36.7,
+      "end": 36.88
+    },
+    {
+      "text": "undertow",
+      "start": 36.88,
+      "end": 37.42
+    },
+    {
+      "text": "Northwestern",
+      "start": 37.78,
+      "end": 37.98
+    },
+    {
+      "text": "student",
+      "start": 37.98,
+      "end": 38.54
+    },
+    {
+      "text": "Edward",
+      "start": 38.54,
+      "end": 38.74
+    },
+    {
+      "text": "Spencer",
+      "start": 38.74,
+      "end": 39.04
+    },
+    {
+      "text": "tied",
+      "start": 39.04,
+      "end": 39.46
+    },
+    {
+      "text": "a",
+      "start": 39.46,
+      "end": 39.54
+    },
+    {
+      "text": "rope",
+      "start": 39.54,
+      "end": 39.7
+    },
+    {
+      "text": "around",
+      "start": 39.7,
+      "end": 39.92
+    },
+    {
+      "text": "his",
+      "start": 39.92,
+      "end": 40.06
+    },
+    {
+      "text": "waist",
+      "start": 40.06,
+      "end": 40.24
+    },
+    {
+      "text": "and",
+      "start": 40.24,
+      "end": 40.7
+    },
+    {
+      "text": "dove",
+      "start": 40.7,
+      "end": 40.86
+    },
+    {
+      "text": "in",
+      "start": 40.86,
+      "end": 41.12
+    },
+    {
+      "text": "Time",
+      "start": 41.52,
+      "end": 41.7
+    },
+    {
+      "text": "after",
+      "start": 41.7,
+      "end": 41.92
+    },
+    {
+      "text": "time",
+      "start": 41.92,
+      "end": 42.26
+    },
+    {
+      "text": "bruised",
+      "start": 42.64,
+      "end": 42.74
+    },
+    {
+      "text": "by",
+      "start": 42.74,
+      "end": 43.04
+    },
+    {
+      "text": "floating",
+      "start": 43.04,
+      "end": 43.26
+    },
+    {
+      "text": "timber",
+      "start": 43.26,
+      "end": 43.6
+    },
+    {
+      "text": "and",
+      "start": 43.6,
+      "end": 43.78
+    },
+    {
+      "text": "numb",
+      "start": 43.78,
+      "end": 43.94
+    },
+    {
+      "text": "from",
+      "start": 43.94,
+      "end": 44.14
+    },
+    {
+      "text": "cold",
+      "start": 44.14,
+      "end": 44.34
+    },
+    {
+      "text": "he",
+      "start": 44.8,
+      "end": 44.88
+    },
+    {
+      "text": "hauled",
+      "start": 44.88,
+      "end": 45.0
+    },
+    {
+      "text": "seventeen",
+      "start": 45.0,
+      "end": 45.38
+    },
+    {
+      "text": "strangers",
+      "start": 45.38,
+      "end": 45.72
+    },
+    {
+      "text": "ashore",
+      "start": 45.72,
+      "end": 46.02
+    },
+    {
+      "text": "before",
+      "start": 46.02,
+      "end": 46.4
+    },
+    {
+      "text": "collapsing",
+      "start": 46.4,
+      "end": 46.78
+    },
+    {
+      "text": "permanently",
+      "start": 47.62,
+      "end": 47.65
+    },
+    {
+      "text": "sacrificing",
+      "start": 47.62,
+      "end": 47.88
+    },
+    {
+      "text": "his",
+      "start": 47.88,
+      "end": 48.36
+    },
+    {
+      "text": "own",
+      "start": 48.36,
+      "end": 48.46
+    },
+    {
+      "text": "health",
+      "start": 48.46,
+      "end": 48.66
+    },
+    {
+      "text": "Comment",
+      "start": 49.28,
+      "end": 49.44
+    },
+    {
+      "text": "SWIM",
+      "start": 49.44,
+      "end": 49.74
+    },
+    {
+      "text": "if",
+      "start": 49.74,
+      "end": 50.1
+    },
+    {
+      "text": "Edward",
+      "start": 50.1,
+      "end": 50.24
+    },
+    {
+      "text": "Spencer's",
+      "start": 50.24,
+      "end": 50.78
+    },
+    {
+      "text": "heroism",
+      "start": 50.78,
+      "end": 50.98
+    },
+    {
+      "text": "deserves",
+      "start": 50.98,
+      "end": 51.32
+    },
+    {
+      "text": "to",
+      "start": 51.32,
+      "end": 51.6
+    },
+    {
+      "text": "be",
+      "start": 51.6,
+      "end": 51.68
+    },
+    {
+      "text": "remembered",
+      "start": 51.68,
+      "end": 51.94
+    },
+    {
+      "text": "and",
+      "start": 52.36,
+      "end": 52.42
+    },
+    {
+      "text": "now",
+      "start": 52.42,
+      "end": 52.56
+    },
+    {
+      "text": "you",
+      "start": 52.56,
+      "end": 52.68
+    },
+    {
+      "text": "know",
+      "start": 52.68,
+      "end": 52.84
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 50.365,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": -0.06,
+          "pan_y": 0.1,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.1,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 1.94,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.88,
+          "zoom": 2.04,
+          "pan_x": 0.02,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 1.99,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 5.88,
+      "narration": "Every single school fire drill in America was born from one heartbreaking morning near Cleveland, Ohio in 1908."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.1,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.2,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "fire_roar",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.15,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 5.88,
+      "end_sec": 12.06,
+      "narration": "On March 4, an overheated basement steam pipe ignited exposed wooden joists right under the front stairs of Lake View School."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.39,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.79,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "fire_roar",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.44,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 12.06,
+      "end_sec": 19.1,
+      "narration": "Built like a brick shell with an all-wood interior, the school's open stairways instantly acted like a giant chimney sucking flames upward."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.54,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.07,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.59,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 19.1,
+      "end_sec": 23.62,
+      "narration": "Cut off from the front entrance, over three hundred terrified children rushed toward the back exit."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.6,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.2,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.65,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 23.62,
+      "end_sec": 31.26,
+      "narration": "For decades a myth blamed inward outer doors\u2014yet investigators proved the outer doors opened outward, while a narrow inner vestibule created a fatal bottleneck."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.33,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.65,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "somber_bell",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.38,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 31.26,
+      "end_sec": 38.1,
+      "narration": "Children tripped on the steps and piled behind the cramped inner doorway, killing 172 students, two teachers, and one rescuer."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.89,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.78,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "celesta_chime",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.94,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 38.1,
+      "end_sec": 46.6,
+      "narration": "Out of Ohio's grief, states nationwide mandated regular school fire drills, fireproof enclosed stairwells, and wide unobstructed crash-bar exits."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.51,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "SCHOOL",
+        "comments": [
+          {
+            "handle": "@ClevelandPast",
+            "text": "SCHOOL! Every fire drill honors those 172 kids!",
+            "likes": "5.6K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@OhioTeacher",
+            "text": "SCHOOL \u2014 Never knew about the inner vestibule!",
+            "likes": "3.8K \u2665",
+            "color": [
+              24,
+              128,
+              66
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.6,
+      "end_sec": 50.365,
+      "narration": "Comment SCHOOL if you never knew where school fire drills began\u2014and now you know..."
+    }
+  ]
+}

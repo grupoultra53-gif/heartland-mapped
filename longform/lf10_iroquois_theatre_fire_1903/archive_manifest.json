@@ -1,0 +1,125 @@
+{
+  "episode": "lf10_iroquois_theatre_fire_1903",
+  "items": [
+    {
+      "id": "arc_01_iroquois_exterior",
+      "caption": "Iroquois Theatre exterior on West Randolph Street, Chicago (1903)",
+      "category": "archive",
+      "commons_file": "File:IroquoisTheater.jpg"
+    },
+    {
+      "id": "arc_02_cutaway_diagram",
+      "caption": "Contemporary architectural cutaway diagram of the 1903 Iroquois Theatre fire",
+      "category": "archive",
+      "commons_file": "File:Cutaway diagram of the Iroquois Theatre Fire.jpg"
+    },
+    {
+      "id": "arc_03_stage_scene",
+      "caption": "Iroquois Theatre stage rigging after the December 30, 1903 fire",
+      "category": "archive",
+      "commons_file": "File:Chicago-iroquois-theater-fire-02-scene-on-the-stage-when-the-fire-started.jpg"
+    },
+    {
+      "id": "arc_04_measuring_exit",
+      "caption": "Investigators measuring blocked balcony exit doorway after the 1903 fire",
+      "category": "archive",
+      "commons_file": "File:Chicago-iroquois-theater-fire-04-measuring-the-exit-where-hundreds-were-killed-and-burned.jpg"
+    },
+    {
+      "id": "arc_05_balcony_exit",
+      "caption": "First balcony exit corridor of the Iroquois Theatre after the disaster",
+      "category": "archive",
+      "commons_file": "File:Chicago-iroquois-theater-fire-05-main-exit-from-first-balcony-where-occurred-the-greatest-loss-of-life.jpg"
+    },
+    {
+      "id": "arc_06_bluebeard_after",
+      "caption": "Interior of the Iroquois Theatre auditorium after the December 30, 1903 fire",
+      "category": "archive",
+      "commons_file": "File:Cast of Mr Bluebeard in the Iroquois Theatre, after the fire.jpg"
+    },
+    {
+      "id": "arc_07_escapees_planks",
+      "caption": "Contemporary illustration of survivors crossing planks over Death Alley (1903)",
+      "category": "archive",
+      "commons_file": "File:Escapees from the Iroquois Theatre fire.jpg"
+    },
+    {
+      "id": "arc_08_french_press_1904",
+      "caption": "1904 newspaper illustration of the Iroquois Theatre panic in Chicago",
+      "category": "archive",
+      "commons_file": "File:Incendie du théatre Iroquois (Chicago, 1904).jpg"
+    },
+    {
+      "id": "arc_09_eddie_foy_portrait",
+      "caption": "Vaudeville star Eddie Foy Sr., who stayed onstage to calm the crowd",
+      "category": "archive",
+      "commons_file": "File:Eddie Foy (SAYRE 11855).jpg"
+    },
+    {
+      "id": "arc_10_eddie_foy_family",
+      "caption": "Eddie Foy Sr. and his family (historic photograph)",
+      "category": "archive",
+      "commons_file": "File:Eddie Foy and family.jpg"
+    },
+    {
+      "id": "arc_11_mayor_harrison",
+      "caption": "Chicago Mayor Carter Harrison Jr. during the 1904 fire investigation",
+      "category": "archive",
+      "commons_file": "File:Chicago-mayor-carter-harrison-jr Iroquois Theatre fire.jpg"
+    },
+    {
+      "id": "arc_12_grim_teacher_1912",
+      "caption": "1912 editorial cartoon linking safety lessons from Iroquois, Slocum & Titanic",
+      "category": "archive",
+      "commons_file": "File:A grim teacher (re, Iroquois, Slocum, and Titanic disasters), April 20, 1912 (NBY 5757).jpg"
+    },
+    {
+      "id": "arc_13_police_1904",
+      "caption": "Chicago police standing guard outside the Iroquois Theatre (1904)",
+      "category": "archive",
+      "commons_file": "File:Chicago police officers guarding the dead (1904).jpg"
+    },
+    {
+      "id": "today_01_death_alley",
+      "caption": "Couch Place ('Death Alley') behind the former Iroquois Theatre site today",
+      "category": "today",
+      "commons_file": "File:Death Alley (20019323799).jpg"
+    },
+    {
+      "id": "today_02_oriental_nederlander",
+      "caption": "The Nederlander (formerly Oriental) Theatre standing on the West Randolph Street site",
+      "category": "today",
+      "commons_file": "File:Oriental Theatre (8495594223).jpg"
+    },
+    {
+      "id": "today_03_crash_bar_doors",
+      "caption": "Modern outward-opening exit doors fitted with horizontal panic crash bars",
+      "category": "today",
+      "commons_file": "File:Set of Crash Bar Doors.jpg"
+    },
+    {
+      "id": "today_04_automatic_bar_doors",
+      "caption": "Spring-loaded horizontal panic bars born directly from the 1903 Chicago tragedy",
+      "category": "today",
+      "commons_file": "File:Automatic Door with Bars.jpg"
+    },
+    {
+      "id": "today_05_montrose_memorial",
+      "caption": "Iroquois Theatre Fire Memorial at Montrose Cemetery in Chicago",
+      "category": "today",
+      "commons_file": "File:Iroquois Theatre Fire Memorial at Montrose Cemetery, Chicago.jpg"
+    },
+    {
+      "id": "today_06_chicago_theatre_ext",
+      "caption": "Chicago's historic Loop theatre district today",
+      "category": "today",
+      "commons_file": "File:Chicago Theater.jpg"
+    },
+    {
+      "id": "today_07_chicago_theatre_int",
+      "caption": "Modern grand Chicago auditorium built under post-1903 fire safety codes",
+      "category": "today",
+      "commons_file": "File:Chicago Theater Interior.JPG"
+    }
+  ]
+}

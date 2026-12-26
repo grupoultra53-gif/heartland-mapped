@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 50.34,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": -0.03,
+          "pan_y": -0.01,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": -0.03,
+          "end_pan_y": -0.01,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.05,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.1,
+          "zoom": 2.04,
+          "pan_x": 0.14,
+          "pan_y": 0.02,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.14,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.365,
+            0.41,
+            0.57,
+            0.565
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.1,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.48,
+      "narration": "For 58 straight years, the deadliest single tornado in modern America didn't hit Kansas or Oklahoma\u2014it hit Flint, Michigan."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.06,
+          "pan_x": 0.06,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.06,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.5
+        },
+        {
+          "rel": 2.45,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 6.48,
+      "end_sec": 13.44,
+      "narration": "At 8:30 PM on June 8, 1953, a half-mile-wide F5 monster dropped straight onto the working-class Beecher neighborhood north of Flint."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.12,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.06,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.25,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.5,
+          "zoom": 2.06,
+          "pan_x": 0.1,
+          "pan_y": -0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.1,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.58
+        },
+        {
+          "rel": 2.3,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 13.44,
+      "end_sec": 19.5,
+      "narration": "Remember, the Weather Bureau had only ended its ban on the word 'tornado' three years earlier\u2014and Michigan had almost no warning sirens."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.1,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.12,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.12,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.6
+        },
+        {
+          "rel": 2.35,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 19.5,
+      "end_sec": 25.24,
+      "narration": "Families were eating dinner or getting children ready for bed when 260-mile-per-hour winds erased entire rows of homes down to bare foundations."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.1,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.35,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.7,
+          "zoom": 2.08,
+          "pan_x": 0.12,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.12,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.4,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 25.24,
+      "end_sec": 33.7,
+      "narration": "Cars were hurled hundreds of yards like toys, and in minutes 116 neighbors were dead and 844 injured\u2014including entire families wiped out together."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.18,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.14,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.18,
+          "pan_y": -0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.18,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.35,
+          "type": "map_crack",
+          "gain": 0.54
+        }
+      ],
+      "start_sec": 33.7,
+      "end_sec": 39.42,
+      "narration": "Worse still, the exact same weather system raced east the very next day, killing 94 more people in Worcester, Massachusetts."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.16,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.16,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.08,
+          "pan_x": 0.04,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.45,
+          "type": "celesta_chime",
+          "gain": 0.62
+        }
+      ],
+      "start_sec": 39.42,
+      "end_sec": 46.14,
+      "narration": "Shocked by back-to-back blind tragedies, Congress rushed funding for nationwide weather radar and modern tornado warning networks across the Midwest."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.35,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.095,
+            0.315,
+            0.235,
+            0.495
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.755,
+            0.26,
+            0.92,
+            0.425
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "SIREN",
+        "comments": [
+          {
+            "handle": "@FlintMichigan",
+            "text": "SIREN! My grandparents remember June 8!",
+            "likes": "4.3K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@StormHistory",
+            "text": "SIREN \u2014 58 years as the deadliest F5!",
+            "likes": "2.9K \u2665",
+            "color": [
+              24,
+              128,
+              66
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.14,
+      "end_sec": 50.34,
+      "narration": "Comment SIREN if you never knew Michigan held that 58-year tornado record\u2014and now you know..."
+    }
+  ]
+}

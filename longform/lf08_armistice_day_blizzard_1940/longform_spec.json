@@ -1,0 +1,1457 @@
+{
+  "episode": "lf08_armistice_day_blizzard_1940",
+  "title": "The 1940 Armistice Day Blizzard: From a 60°F Morning to 154 Dead",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: From a 60°F Morning to 154 Dead (Nov 11, 1940)"
+    },
+    {
+      "start": 74.15,
+      "title": "1. A False Spring & A Blind Weather Bureau"
+    },
+    {
+      "start": 151.31,
+      "title": "2. The 50-Degree Plunge: Trapped on the Mississippi"
+    },
+    {
+      "start": 233.81,
+      "title": "3. Three Freighters Lost on Lake Michigan (59 Sailors)"
+    },
+    {
+      "start": 320.0,
+      "title": "4. Heroic Rescues & a Frozen Heartland (Nov 12)"
+    },
+    {
+      "start": 391.37,
+      "title": "5. How 1940 Built 24-Hour Midwest Forecasting & Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 37.55,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 74.3,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 151.46,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 183.66,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 233.96,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 264.16,
+      "type": "bell",
+      "gain": 0.48
+    },
+    {
+      "t": 320.15,
+      "type": "parchment",
+      "gain": 0.56
+    },
+    {
+      "t": 391.51,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      31.9,
+      33.4
+    ],
+    [
+      228.06,
+      229.56
+    ],
+    [
+      314.25,
+      315.75
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_panhandle_map",
+      "type": "map",
+      "duration": 12.991,
+      "image": "maps/map_01_panhandle_hook_1940.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 7.65,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "154 DEAD",
+          "label": "60°F MORNING TO 80 MPH WHITEOUT · NOV 11, 1940",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_st_peter",
+      "type": "archive",
+      "duration": 11.547,
+      "image": "archive/arc_02_st_peter_blizzard_1.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.77,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "November 11, 1940 · Upper Midwest",
+          "subtitle": "Sixteen hours separated shirt-sleeve weather from blinding drifts",
+          "start": 0.6,
+          "end": 11.05
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_weather_map",
+      "type": "archive",
+      "duration": 12.509,
+      "image": "archive/arc_01_armistice_weather_map_1940.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.25,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Turning colder with snow flurries.\""
+          ],
+          "attribution": "Regional Chicago Weather Forecast — Nov 11, 1940",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 12.01
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_lake_storm",
+      "type": "archive",
+      "duration": 18.553,
+      "image": "archive/arc_08_lake_michigan_storm_nara.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.64,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.28,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.91,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "50° DROP",
+          "label": "THE DAY THE DUCK HUNTERS DIED",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 18.05
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_forecast_map",
+      "type": "map",
+      "duration": 18.552,
+      "image": "maps/map_02_forecast_vs_reality.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.64,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.28,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.91,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How One Forgotten Blizzard Forced 24-Hour Midwest Storm Warnings",
+          "start": 0.6,
+          "end": 18.05
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "NOV 11, 1940 · 7:00 AM",
+        "title": "THE FALSE SPRING",
+        "subtitle": "Shirt-Sleeve Weather & a Part-Time Forecast Desk"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_duck_marsh",
+      "type": "archive",
+      "duration": 17.982,
+      "image": "archive/arc_10_duck_hunting_marsh_1920.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.99,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.99,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Armistice Day Holiday · 50°F to 60°F",
+          "subtitle": "Hunters launched light wooden skiffs wearing thin canvas coats",
+          "start": 0.6,
+          "end": 17.48
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Steve Shook from Moscow (CC BY 2.0)",
+          "start": 0.4,
+          "end": 17.68
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_winona_river",
+      "type": "archive",
+      "duration": 17.982,
+      "image": "archive/arc_13_winona_river_dpla.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.99,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.99,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Winona, Red Wing & La Crosse Backwaters",
+          "subtitle": "Huge flocks of migrating ducks drew hundreds onto open islands",
+          "start": 0.6,
+          "end": 17.48
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_mississippi_map",
+      "type": "map",
+      "duration": 19.421,
+      "image": "maps/map_03_mississippi_backwaters.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.86,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.71,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.57,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Local Weather Offices Were Not Allowed to Warn",
+          "subtitle": "Every major alert for Minnesota had to come from Chicago",
+          "start": 0.6,
+          "end": 18.92
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_weather_kiosk_pair",
+      "type": "composite_pair",
+      "duration": 19.422,
+      "image": "archive/arc_11_weather_bureau_kiosk_nara.jpg",
+      "image_b": "archive/arc_12_weather_balloon_nara.jpg",
+      "label_a": "1940 Weather Bureau Desk",
+      "label_b": "Limited Upper-Air Data",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.86,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.71,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.57,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "No Radar · No Satellites · Part-Time Shifts",
+          "subtitle": "A violent cyclone exploded over Kansas while the forecast sat silent",
+          "start": 0.6,
+          "end": 18.92
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "11:00 AM - MIDNIGHT",
+        "title": "THE 50-DEGREE PLUNGE",
+        "subtitle": "Hunters Stranded in the Mississippi Backwaters"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s12_ch2_st_peter_pair",
+      "type": "composite_pair",
+      "duration": 21.64,
+      "image": "archive/arc_03_st_peter_blizzard_2.jpg",
+      "image_b": "archive/arc_04_st_peter_blizzard_3.jpg",
+      "label_a": "St. Peter, Minnesota (Nov 1940)",
+      "label_b": "Wind-Packed Drifts Overnight",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.41,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.82,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.23,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "60 to 80 MPH Gales & Single-Digit Cold",
+          "subtitle": "Rain flipped to sleet and horizontal snow in minutes",
+          "start": 0.6,
+          "end": 21.14
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_panhandle_callback",
+      "type": "map",
+      "duration": 20.037,
+      "image": "maps/map_01_panhandle_hook_1940.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.01,
+          "zoom": 1.2,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.02,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.03,
+          "zoom": 1.2,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.52,
+          "cy": 0.44,
+          "radius": 0.13,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Five-Foot Whitecaps Swamped Wooden Boats",
+          "subtitle": "Stranded hunters burned wooden duck decoys on bare mud sandbars",
+          "start": 0.6,
+          "end": 19.54
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_scale_graphic",
+      "type": "graphic",
+      "duration": 18.434,
+      "graphic_type": "scale_compare",
+      "headline": "NOVEMBER 11, 1940 — THE SUDDEN FREEZE",
+      "left": {
+        "title": "ARMISTICE MORNING",
+        "value": "60°F",
+        "subtitle": "Clear skies · Shirt-sleeve holiday"
+      },
+      "right": {
+        "title": "BY NIGHTFALL",
+        "value": "5°F",
+        "subtitle": "80 mph gales · 27 in. of snow"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 6.14,
+          "zoom": 1.02
+        },
+        {
+          "t": 12.29,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_drifts_today",
+      "type": "today",
+      "duration": 20.038,
+      "image": "today/today_06_downtown_drifts_today.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.01,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.02,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.03,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "49 Lives Lost in Minnesota Alone",
+          "subtitle": "20 hunters froze on Mississippi islands; 27 inches buried the Twin Cities",
+          "start": 0.6,
+          "end": 19.54
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Sharon Mollerus (CC BY 2.0)",
+          "start": 0.4,
+          "end": 19.74
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "LAKE MICHIGAN · NIGHT",
+        "title": "THE INLAND HURRICANE",
+        "subtitle": "59 Sailors Lost Off Ludington & Pentwater"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s17_ch3_beverly_shores",
+      "type": "archive",
+      "duration": 15.184,
+      "image": "archive/arc_09_beverly_shores_storm_nara.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.06,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.12,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "30-to-40-Foot Waves on Lake Michigan",
+          "subtitle": "Near-hurricane barometric pressure turned the lake into a death trap",
+          "start": 0.6,
+          "end": 14.68
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_wrecks_map",
+      "type": "map",
+      "duration": 17.824,
+      "image": "maps/map_04_lake_michigan_wrecks.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.94,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.88,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Three Steel Freighters Off Ludington & Pentwater",
+          "subtitle": "William B. Davock (33 lost) · Anna C. Minch (24) · Novadoc (2)",
+          "start": 0.6,
+          "end": 17.32
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_davock_minch_pair",
+      "type": "composite_pair",
+      "duration": 17.824,
+      "image": "archive/arc_05_william_b_davock.jpg",
+      "image_b": "archive/arc_06_anna_c_minch.jpg",
+      "label_a": "SS William B. Davock (33 Lost)",
+      "label_b": "SS Anna C. Minch (24 Lost)",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.94,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.88,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "57 Sailors Vanished Without a Single Survivor",
+          "subtitle": "Davock sank whole with coal; Anna C. Minch snapped in two",
+          "start": 0.6,
+          "end": 17.32
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_ice_freighter_pair",
+      "type": "composite_pair",
+      "duration": 16.504,
+      "image": "archive/arc_07_ice_encrusted_freighter.jpg",
+      "image_b": "archive/arc_14_ishpeming_freighter.jpg",
+      "label_a": "Ice-Encrusted Hull in Gale",
+      "label_b": "Great Lakes Bulk Carrier",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.5,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Novadoc: 36 Hours Clinging to Ice-Coated Steel",
+          "subtitle": "A local fishing tug rescued 17 sailors off Pentwater shoals",
+          "start": 0.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "id": "s21_ch3_storms_chart_map",
+      "type": "map",
+      "duration": 16.505,
+      "image": "maps/map_05_deadliest_storms_chart.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.02,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.5,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.0,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.02,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "59 Mariners Lost in One November Night",
+          "subtitle": "Deadliest Great Lakes storm between 1913 and the Edmund Fitzgerald",
+          "start": 0.6,
+          "end": 16.0
+        }
+      ]
+    },
+    {
+      "id": "s21b_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "NOV 12, 1940 · DAWN",
+        "title": "THE RESCUE FLIGHT",
+        "subtitle": "Max Conrad's Piper Cub & a Paralyzed Midwest"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s21c_ch4_inland_drifts",
+      "type": "archive",
+      "duration": 21.795,
+      "image": "archive/arc_02_st_peter_blizzard_1.jpg",
+      "intentional_callback": true,
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.45,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.9,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.35,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1 Million+ Turkeys Lost Before Thanksgiving",
+          "subtitle": "Ten-foot drifts paralyzed highways & passenger trains across three states",
+          "start": 0.6,
+          "end": 21.3
+        }
+      ]
+    },
+    {
+      "id": "s21d_ch4_winona_callback",
+      "type": "archive",
+      "duration": 23.611,
+      "image": "archive/arc_13_winona_river_dpla.jpg",
+      "intentional_callback": true,
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.72,
+          "zoom": 1.18,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.44,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.17,
+          "zoom": 1.18,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 18.89,
+          "zoom": 1.04,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Winona Aviator Max Conrad Flew Straight Into the Gale",
+          "subtitle": "Men held the wings of his Piper Cub so the wind wouldn't flip it",
+          "start": 0.6,
+          "end": 23.11
+        }
+      ]
+    },
+    {
+      "id": "s21e_ch4_backwaters_rescue_map",
+      "type": "map",
+      "duration": 23.61,
+      "image": "maps/map_03_mississippi_backwaters.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.72,
+          "zoom": 1.18,
+          "pan_x": -0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.44,
+          "zoom": 1.04,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.17,
+          "zoom": 1.18,
+          "pan_x": -0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 18.89,
+          "zoom": 1.04,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": -0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.5,
+          "cy": 0.52,
+          "radius": 0.14,
+          "color": "gold",
+          "start": 0.8,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Sandwiches, Matches & Guided Rescue Boats",
+          "subtitle": "Low-altitude flights saved dozens from a fatal second night on ice",
+          "start": 0.6,
+          "end": 23.11
+        }
+      ]
+    },
+    {
+      "id": "s22_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "5",
+        "year": "LEGACY & TODAY",
+        "title": "NEVER CAUGHT BLIND AGAIN",
+        "subtitle": "24-Hour Forecasting & Remembering 1940 Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s23_ch4_historic_marker",
+      "type": "archive",
+      "duration": 13.413,
+      "image": "archive/arc_15_armistice_marker.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.47,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.94,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Public Outrage Overhaul of U.S. Weather Warnings",
+          "subtitle": "Newspapers demanded answers after 154 lives ended without warning",
+          "start": 0.6,
+          "end": 12.91
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_forecasting_map",
+      "type": "map",
+      "duration": 14.53,
+      "image": "maps/map_06_24h_forecasting_legacy.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.84,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "24-Hour Minneapolis Forecast Center Created",
+          "subtitle": "Local meteorologists gained power to issue urgent storm warnings",
+          "start": 0.6,
+          "end": 14.03
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_winona_lacrosse_pair",
+      "type": "composite_pair",
+      "duration": 14.53,
+      "image": "today/today_01_winona_bridge_today.jpg",
+      "image_b": "today/today_02_lacrosse_river_today.jpg",
+      "label_a": "Winona, Minnesota Today",
+      "label_b": "La Crosse, Wisconsin Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.84,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Along the Upper Mississippi Bluffs",
+          "subtitle": "River towns still preserve family memories of November 11, 1940",
+          "start": 0.6,
+          "end": 14.03
+        }
+      ]
+    },
+    {
+      "id": "s26_ch4_ludington_waves_then_now",
+      "type": "then_now",
+      "duration": 14.53,
+      "image": "today/today_03_ludington_light_today.jpg",
+      "image_b": "today/today_04_lake_michigan_waves_today.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 6.97,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.84,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.69,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Lake Michigan's Eastern Shore",
+          "subtitle": "Honoring the 59 sailors lost off Ludington and Pentwater",
+          "start": 0.6,
+          "end": 14.03
+        }
+      ]
+    },
+    {
+      "id": "s27_ch4_minneapolis_freighter_pair",
+      "type": "composite_pair",
+      "duration": 13.972,
+      "image": "today/today_05_minneapolis_snow_today.jpg",
+      "image_b": "today/today_07_freighter_today.jpg",
+      "label_a": "Twin Cities Winter Today",
+      "label_b": "Modern Great Lakes Carrier",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.66,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.31,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Every Storm Alert Today Traces Back to 1940",
+          "subtitle": "Never again would a thousand-mile blizzard catch the Heartland blind",
+          "start": 0.6,
+          "end": 13.47
+        }
+      ]
+    },
+    {
+      "id": "s28_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Did anyone in your family live through the 1940 blizzard? Tell us below!",
+      "left_label": "WATCH NEXT: EDMUND FITZGERALD (1975)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

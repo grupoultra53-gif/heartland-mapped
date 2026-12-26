@@ -1,0 +1,1284 @@
+{
+  "episode": "lf12_great_dayton_flood_1913",
+  "title": "The 1913 Great Dayton Flood: 20 Feet of Water, Burning Roofs & the Dry Dams That Saved Ohio",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: 20 Feet of Water & Burning Roofs (Dayton, 1913)"
+    },
+    {
+      "start": 79.82,
+      "title": "1. Four Rivers, Frozen Ground & Easter Weekend 1913"
+    },
+    {
+      "start": 171.41,
+      "title": "2. Water, Fire & John Patterson's Overnight Rescue Shipyard"
+    },
+    {
+      "start": 272.0,
+      "title": "3. $2 Million in 10 Days & Arthur Morgan's Five Dry Dams"
+    },
+    {
+      "start": 373.93,
+      "title": "4. A Century Dry — How the Five Dams Still Guard Ohio"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 38.49,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 79.97,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 171.56,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 203.76,
+      "type": "bell",
+      "gain": 0.45
+    },
+    {
+      "t": 272.15,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 374.07,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      32.84,
+      34.34
+    ],
+    [
+      266.25,
+      267.75
+    ],
+    [
+      368.18,
+      369.68
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_funnel_map",
+      "type": "map",
+      "duration": 12.995,
+      "image": "maps/map_01_dayton_four_rivers_funnel.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 7.65,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "20 FEET DEEP",
+          "label": "GREAT DAYTON FLOOD · MARCH 1913",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_fifth_st",
+      "type": "archive",
+      "duration": 12.995,
+      "image": "archive/arc_01_fifth_st_crest.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.5,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Main Street Submerged Under Rushing Rapids",
+          "subtitle": "360+ dead across the Miami Valley — Ohio's greatest natural disaster",
+          "start": 0.6,
+          "end": 12.49
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_ludlow_st",
+      "type": "archive",
+      "duration": 11.996,
+      "image": "archive/arc_02_ludlow_st_1913.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.0,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Remember the promises\"",
+            "\"you made in the attic.\""
+          ],
+          "attribution": "Dayton Citizens' Flood Prevention Rally — 1913",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_streetcar",
+      "type": "archive",
+      "duration": 20.917,
+      "image": "archive/arc_03_streetcar_capsized.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.23,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.46,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "4 RIVERS",
+          "label": "CONVERGING DIRECTLY INSIDE DOWNTOWN DAYTON",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 20.42
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_easter_storm",
+      "type": "map",
+      "duration": 20.916,
+      "image": "maps/map_02_easter_1913_storm_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.23,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.46,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "Four Rivers, 250 Rescue Boats & the Five Dry Dams That Saved Ohio",
+          "start": 0.6,
+          "end": 20.42
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "MARCH 23 - 25, 1913",
+        "title": "THE FOUR-RIVER FUNNEL",
+        "subtitle": "Eleven Inches of Rain Slam Into Frozen Ohio Soil"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_funnel_callback",
+      "type": "map",
+      "duration": 26.394,
+      "image": "maps/map_01_dayton_four_rivers_funnel.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.04,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.28,
+          "zoom": 1.18,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.56,
+          "zoom": 1.04,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.84,
+          "zoom": 1.18,
+          "pan_x": 0.015,
+          "pan_y": 0.0,
+          "end_zoom": 1.3,
+          "end_pan_x": 0.03,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.12,
+          "zoom": 1.04,
+          "pan_x": -0.03,
+          "pan_y": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.018,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.5,
+          "cy": 0.52,
+          "radius": 0.12,
+          "color": "red",
+          "start": 0.8,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Stillwater, Mad River & Wolf Creek Meet the Great Miami",
+          "subtitle": "Runoff from 2,000+ square miles of farmland funnelled straight into town",
+          "start": 0.6,
+          "end": 25.89
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_flood_scenes_loc",
+      "type": "archive",
+      "duration": 30.165,
+      "image": "archive/arc_07_flood_scenes_loc.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.03,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.05,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.08,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.11,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.14,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Easter Weekend 1913 · 9 to 11 Inches on Frozen Soil",
+          "subtitle": "Four solid days of torrential rain poured off the valley like a tin roof",
+          "start": 0.6,
+          "end": 29.66
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_emmanuel_church",
+      "type": "archive",
+      "duration": 32.679,
+      "image": "archive/arc_06_emmanuel_church_damage.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.45,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.89,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.34,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.79,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 27.23,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Tuesday Dawn, March 25 · Levees Snapped in Two Hours",
+          "subtitle": "A 20-foot wall of icy river water slammed into a city of 120,000 people",
+          "start": 0.6,
+          "end": 32.18
+        }
+      ]
+    },
+    {
+      "id": "s10_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "MARCH 25 - 27, 1913",
+        "title": "TWENTY FEET UNDER",
+        "subtitle": "Burning Rooftops & 250 Boats Built Overnight"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s11_ch2_inundation_map",
+      "type": "map",
+      "duration": 33.156,
+      "image": "maps/map_03_dayton_20ft_inundation_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.53,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.05,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.58,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 22.1,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 27.63,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "70,000 Stranded in Attics · Burning Gas Mains Overhead",
+          "subtitle": "Fire engines stood trapped behind roaring rapids as snow began falling",
+          "start": 0.6,
+          "end": 32.66
+        }
+      ]
+    },
+    {
+      "id": "s12_ch2_patterson_ncr_pair",
+      "type": "composite_pair",
+      "duration": 34.384,
+      "image": "archive/arc_08_jh_patterson_portrait.jpg",
+      "image_b": "archive/arc_04_flood_rescue_boat.jpg",
+      "label_a": "John H. Patterson (NCR)",
+      "label_b": "NCR Flat-Bottom Rescue Skiff",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.91,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.82,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.74,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.65,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.56,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 29.47,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "One Wooden Rescue Boat Every 7 Minutes",
+          "subtitle": "NCR factory workers built 250+ skiffs overnight and saved thousands",
+          "start": 0.6,
+          "end": 33.88
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_motor_boat",
+      "type": "archive",
+      "duration": 30.699,
+      "image": "archive/arc_05_motor_boat_rescue.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.12,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.23,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.35,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.47,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.58,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The NCR Hills Became Dayton's Sanctuary",
+          "subtitle": "Factory halls turned overnight into hospital, soup kitchen & city hall",
+          "start": 0.6,
+          "end": 30.2
+        }
+      ]
+    },
+    {
+      "id": "s14_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "1913 - 1922",
+        "title": "THE FIVE DRY DAMS",
+        "subtitle": "2 Million Dollars in 10 Days & Genius Flood Engineering"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s15_ch3_scale_graphic",
+      "type": "graphic",
+      "duration": 23.857,
+      "graphic_type": "scale_compare",
+      "headline": "DAYTON'S 1913 FLOOD & CITIZEN RESPONSE",
+      "left": {
+        "title": "1913 CATASTROPHE",
+        "value": "20 FT",
+        "subtitle": "360+ dead · 20,000 homes ruined"
+      },
+      "right": {
+        "title": "10-DAY PLEDGE DRIVE",
+        "value": "$2M",
+        "subtitle": "23,000 citizens funded their own plan"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 4.77,
+          "zoom": 1.015
+        },
+        {
+          "t": 9.54,
+          "zoom": 1.03
+        },
+        {
+          "t": 14.31,
+          "zoom": 1.0
+        },
+        {
+          "t": 19.09,
+          "zoom": 1.015
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_morgan_pair",
+      "type": "composite_pair",
+      "duration": 28.007,
+      "image": "archive/arc_10_arthur_morgan_1921.jpg",
+      "image_b": "archive/arc_12_ohio_fairfield_dam_nara.jpg",
+      "label_a": "Arthur E. Morgan (Chief Engineer)",
+      "label_b": "Retarding Basin Construction (NARA)",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.6,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.2,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.8,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 22.41,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Don't Fight Four Rivers Downtown — Slow Them Upstream",
+          "subtitle": "Arthur Morgan pioneered Ohio's landmark 1914 Conservancy Act",
+          "start": 0.6,
+          "end": 27.51
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_five_dams_map",
+      "type": "map",
+      "duration": 23.857,
+      "image": "maps/map_04_five_dry_dams_basin_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.77,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.54,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.31,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.09,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1918–1922 · Five Giant Upstream Earthen Dry Dams",
+          "subtitle": "Germantown, Englewood, Lockington, Taylorsville & Huffman (+40% margin)",
+          "start": 0.6,
+          "end": 23.36
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_mcd_hq",
+      "type": "today",
+      "duration": 23.858,
+      "image": "today/today_02_mcd_building.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.77,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.54,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.31,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.09,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Miami Conservancy District (Est. 1915)",
+          "subtitle": "Upstream bottomland stays farmable nearly every month of the year",
+          "start": 0.6,
+          "end": 23.36
+        },
+        {
+          "type": "credit",
+          "text": "Photo: HistoricBuildingFan (CC BY-SA 4.0)",
+          "start": 0.4,
+          "end": 23.56
+        }
+      ]
+    },
+    {
+      "id": "s19_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "1922 - TODAY",
+        "title": "ONE CENTURY DRY",
+        "subtitle": "Zero Floodgates, Zero Failure & Visiting Dayton Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s20_ch4_dry_dam_cutaway",
+      "type": "map",
+      "duration": 20.282,
+      "image": "maps/map_05_dry_dam_cross_section.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "end_zoom": 1.04
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.04,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Zero Movable Gates · Zero Valves · Zero Blackout Risk",
+          "subtitle": "Fixed concrete conduits meter storm surges automatically by gravity alone",
+          "start": 0.6,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_huffman_and_trail",
+      "type": "composite_pair",
+      "duration": 19.53,
+      "image": "today/today_01_huffman_dam.jpg",
+      "image_b": "today/today_06_miami_river_trail.jpg",
+      "label_a": "Huffman Dam Concrete Conduit",
+      "label_b": "Dry Basin MetroParks Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.88,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.77,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.65,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2,000+ Flood Storage Events Since 1922 — Zero Failures",
+          "subtitle": "Dry grassy basins double as beloved hiking parks and farmland",
+          "start": 0.6,
+          "end": 19.03
+        }
+      ]
+    },
+    {
+      "id": "s22_ch4_morgan_tva",
+      "type": "archive",
+      "duration": 16.526,
+      "image": "archive/arc_11_arthur_morgan_tva.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.51,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.02,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Arthur Morgan Later Became First Chairman of the TVA",
+          "subtitle": "Dayton's engineering triumph reshaped river control across America",
+          "start": 0.6,
+          "end": 16.03
+        }
+      ]
+    },
+    {
+      "id": "s23_ch4_century_map",
+      "type": "map",
+      "duration": 15.775,
+      "image": "maps/map_06_dayton_century_dry_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.26,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.52,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2005 & 2011 Extreme Storms Stopped Cold Upstream",
+          "subtitle": "Billions of gallons pooled harmlessly behind the grassy embankments",
+          "start": 0.6,
+          "end": 15.28
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_dayton_today_pair",
+      "type": "then_now",
+      "duration": 20.281,
+      "image": "today/today_03_great_miami_river_02.jpg",
+      "image_b": "today/today_05_carillon_wright_hall.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 9.73,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.07,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.14,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.21,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Dayton Riverwalk & Carillon Historical Park",
+          "subtitle": "One of the proudest civic engineering triumphs in American history",
+          "start": 0.6,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "id": "s25_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Have you ever visited Dayton or driven across one of Ohio's dry dams?",
+      "left_label": "WATCH NEXT: CHICAGO LIFTED & REVERSED",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

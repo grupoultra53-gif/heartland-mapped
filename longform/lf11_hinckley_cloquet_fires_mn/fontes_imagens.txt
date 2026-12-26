@@ -1,0 +1,130 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf11_hinckley_cloquet_fires_mn)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_hinckley_monument] (ARCHIVE) — archive/arc_01_hinckley_monument.jpg (1470x1961)
+  Descricao : Great Hinckley Fire memorial monument in Hinckley, Minnesota
+  Autor     : Forest Service Photography
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Great_Hinckley_Fire_monument_for_the_September_1894_forest_fire_around_Hinckley,_Minnesota_(cropped).png
+
+[arc_02_hinckley_memorial_1920s] (ARCHIVE) — archive/arc_02_hinckley_memorial_1920s.jpg (801x1098)
+  Descricao : Hinckley Fire Memorial honoring the 1894 victims (circa 1920s)
+  Autor     : Arthur T. Adams (1872–1955)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Hinckley_Fire_Memorial,_circa_1920s.jpg
+
+[arc_03_usfs_minnesota_fire] (ARCHIVE) — archive/arc_03_usfs_minnesota_fire.jpg (2034x2048)
+  Descricao : U.S. Forest Service historical Minnesota wildfire archive photograph
+  Autor     : Forest Service Photography
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Historical_Forest_Service_Photos_(19690815-FS-Minnesota-DAH-519548).png
+
+[arc_04_banner_logging_mn] (ARCHIVE) — archive/arc_04_banner_logging_mn.jpg (2600x1942)
+  Descricao : Massive northern Minnesota pine logging load (Library of Congress)
+  Autor     : Halverson, L. H., photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Banner_load,_Pine_Island,_Minn._Largest_load_of_logs_ever_hauled_on_sleighs_by_horses_-_L.H._Halverson,_photographer,_Blackduck,_Minn._LCCN90706237.jpg
+
+[arc_05_loading_logs_rail] (ARCHIVE) — archive/arc_05_loading_logs_rail.jpg (2600x2046)
+  Descricao : Loading northern Minnesota white pine onto logging railroad cars
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Loading_Logs_Onto_a_Railroad_Car_for_Shipment_to_the_Sawmill_-_DPLA_-_b1325779af7bdc774b93e7c40f9b8655.jpg
+
+[arc_06_logging_train_walker] (ARCHIVE) — archive/arc_06_logging_train_walker.jpg (2600x2042)
+  Descricao : Steam logging train running through dry northern Minnesota timberlands
+  Autor     : Bromley, Edward A
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Logging_Train_at_Walker_-_DPLA_-_1d1fc91d0f45f45f3e4e1933da569b33.jpg
+
+[arc_07_logging_slash_nara] (ARCHIVE) — archive/arc_07_logging_slash_nara.jpg (2600x1521)
+  Descricao : Cutover pine woods and timber slash piles in northern Minnesota (NARA)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Logging_activities_-_NARA_-_285749.jpg
+
+[arc_08_decking_logs_1918] (ARCHIVE) — archive/arc_08_decking_logs_1918.jpg (2600x1487)
+  Descricao : Minnesota logging operations during the bone-dry year of 1918
+  Autor     : Superior National Forest
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Decking_logs_on_Virginia_Rainy_Lake_Sale,_1918_(5187481853).jpg
+
+[arc_09_cloquet_fire_map_1918] (ARCHIVE) — archive/arc_09_cloquet_fire_map_1918.jpg (1000x654)
+  Descricao : Official historical perimeter map of the October 12, 1918 Cloquet-Moose Lake Fire
+  Autor     : Walter I. Fisher
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:1918_Cloquet_fire_map.webp
+
+[arc_10_cloquet_damaged_dpla] (ARCHIVE) — archive/arc_10_cloquet_damaged_dpla.jpg (2600x2143)
+  Descricao : Burned ruins after the October 1918 Minnesota firestorm (DPLA)
+  Autor     : Department of Agriculture. Forest Service. 7/1/1905
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Damaged_Properties_-_Minnesota_-_DPLA_-_f63fb2e68f4fc69025b7383ec64b717a.jpg
+
+[arc_11_fires_autumn_marker] (ARCHIVE) — archive/arc_11_fires_autumn_marker.jpg (1001x1117)
+  Descricao : Historic marker commemorating the Fires of Autumn 1918 in Minnesota
+  Autor     : Minnesota Historical Society Heritage Preservation Department
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Fires_of_Autumn_1918_side_1-Historic_Marker.jpg
+
+[arc_12_duluth_bluffs_1898] (ARCHIVE) — archive/arc_12_duluth_bluffs_1898.jpg (2600x730)
+  Descricao : Panoramic view of Duluth and Lake Superior from the bluffs (c. 1898)
+  Autor     : Detroit Publishing Co.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:General_view_from_bluffs,_Duluth,_Minn._c1898.jpg
+
+[arc_13_duluth_aerial_1920] (ARCHIVE) — archive/arc_13_duluth_aerial_1920.jpg (2600x1867)
+  Descricao : Duluth Aerial Bridge and harbor on Lake Superior (c. 1920)
+  Autor     : C. C. Pierce
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Aerial_transfer_bridge_(ferry),_Duluth,_Minnesota,_ca.1920_(CHS-5034).jpg
+
+[arc_14_mn_lookout_nara] (ARCHIVE) — archive/arc_14_mn_lookout_nara.jpg (924x1508)
+  Descricao : Early Minnesota State Forest Service steel fire lookout tower (NARA)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Photograph_of_Minnesota_State_Forest_Service_Lookout_Tower_-_NARA_-_2127418.jpg
+
+[arc_15_skibo_tower_1966] (ARCHIVE) — archive/arc_15_skibo_tower_1966.jpg (2600x1776)
+  Descricao : Northwoods fire lookout tower guarding regrown Minnesota forests
+  Autor     : Superior National Forest
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Skibo_Lookout_Tower,_1966_(5188110874).jpg
+
+[today_01_hinckley_museum] (TODAY) — today/today_01_hinckley_museum.jpg (2600x1733)
+  Descricao : Hinckley Fire Museum inside the historic rebuilt Northern Pacific Depot today
+  Autor     : Myotus
+  Licenca   : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Hinckley_Fire_Museum,_Hinckley,_Minnesota-01.jpg
+
+[today_02_hinckley_exhibits] (TODAY) — today/today_02_hinckley_exhibits.jpg (2600x1733)
+  Descricao : Railroad and 1894 firestorm exhibits inside the Hinckley Fire Museum
+  Autor     : Myotus
+  Licenca   : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Exhibits,_Hinckley_Fire_Museum,_Hinckley,_Minnesota-03.jpg
+
+[today_03_munger_trail_1] (TODAY) — today/today_03_munger_trail_1.jpg (2048x1356)
+  Descricao : Willard Munger State Trail following James Root's historic 1894 railroad grade
+  Autor     : Jacob Norlund
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Over_the_Willard_Munger_State_Trail.jpg
+
+[today_04_munger_trail_2] (TODAY) — today/today_04_munger_trail_2.jpg (1470x827)
+  Descricao : Regrown birch and pine forests lining the Willard Munger Trail today
+  Autor     : Eschwanitz
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Willard_Munger_State_Trail,_Thomson,_MN.jpg
+
+[today_05_duluth_today] (TODAY) — today/today_05_duluth_today.jpg (2600x1079)
+  Descricao : Duluth harbor and Lake Superior shoreline today — spared in October 1918
+  Autor     : Bspor.88
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Duluth,_MN_-_Aerial_Lift_Bridge_and_harbor,_aerial,_August_2024_(cropped).jpg
+
+[today_06_cloquet_today] (TODAY) — today/today_06_cloquet_today.jpg (2600x1733)
+  Descricao : Rebuilt Cloquet, Minnesota along the St. Louis River today
+  Autor     : Chad Davis from Minneapolis, United States
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Cloquet,_Minnesota_(51967360473).jpg

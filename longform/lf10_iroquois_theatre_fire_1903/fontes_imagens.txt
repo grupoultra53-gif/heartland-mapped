@@ -1,0 +1,124 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf10_iroquois_theatre_fire_1903)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_iroquois_exterior] (ARCHIVE) — archive/arc_01_iroquois_exterior.jpg (1157x771)
+  Descricao : Iroquois Theatre exterior on West Randolph Street, Chicago (1903)
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:IroquoisTheater.jpg
+
+[arc_02_cutaway_diagram] (ARCHIVE) — archive/arc_02_cutaway_diagram.jpg (1292x1068)
+  Descricao : Contemporary architectural cutaway diagram of the 1903 Iroquois Theatre fire
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Cutaway_diagram_of_the_Iroquois_Theatre_Fire.jpg
+
+[arc_03_stage_scene] (ARCHIVE) — archive/arc_03_stage_scene.jpg (1365x717)
+  Descricao : Iroquois Theatre stage rigging after the December 30, 1903 fire
+  Autor     : http://fire-truck.ru/encyclopedia/pozharyi-v-teatrah.html/nggallery/slideshow
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago-iroquois-theater-fire-02-scene-on-the-stage-when-the-fire-started.jpg
+
+[arc_04_measuring_exit] (ARCHIVE) — archive/arc_04_measuring_exit.jpg (1373x909)
+  Descricao : Investigators measuring blocked balcony exit doorway after the 1903 fire
+  Autor     : http://fire-truck.ru/encyclopedia/pozharyi-v-teatrah.html/nggallery/slideshow
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago-iroquois-theater-fire-04-measuring-the-exit-where-hundreds-were-killed-and-burned.jpg
+
+[arc_05_balcony_exit] (ARCHIVE) — archive/arc_05_balcony_exit.jpg (1181x888)
+  Descricao : First balcony exit corridor of the Iroquois Theatre after the disaster
+  Autor     : http://fire-truck.ru/encyclopedia/pozharyi-v-teatrah.html/nggallery/thumbnails
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago-iroquois-theater-fire-05-main-exit-from-first-balcony-where-occurred-the-greatest-loss-of-life.jpg
+
+[arc_06_bluebeard_after] (ARCHIVE) — archive/arc_06_bluebeard_after.jpg (2048x1536)
+  Descricao : Interior of the Iroquois Theatre auditorium after the December 30, 1903 fire
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Cast_of_Mr_Bluebeard_in_the_Iroquois_Theatre,_after_the_fire.jpg
+
+[arc_07_escapees_planks] (ARCHIVE) — archive/arc_07_escapees_planks.jpg (1952x1272)
+  Descricao : Contemporary illustration of survivors crossing planks over Death Alley (1903)
+  Autor     : Charles N. Landon
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Escapees_from_the_Iroquois_Theatre_fire.jpg
+
+[arc_08_french_press_1904] (ARCHIVE) — archive/arc_08_french_press_1904.jpg (1169x1355)
+  Descricao : 1904 newspaper illustration of the Iroquois Theatre panic in Chicago
+  Autor     : loki11
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Incendie_du_th%C3%A9atre_Iroquois_(Chicago,_1904).jpg
+
+[arc_09_eddie_foy_portrait] (ARCHIVE) — archive/arc_09_eddie_foy_portrait.jpg (1954x2600)
+  Descricao : Vaudeville star Eddie Foy Sr., who stayed onstage to calm the crowd
+  Autor     : Theatrical Reproductions
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Eddie_Foy_(SAYRE_11855).jpg
+
+[arc_10_eddie_foy_family] (ARCHIVE) — archive/arc_10_eddie_foy_family.jpg (1577x1097)
+  Descricao : Eddie Foy Sr. and his family (historic photograph)
+  Autor     : Unknown photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Eddie_Foy_and_family.jpg
+
+[arc_11_mayor_harrison] (ARCHIVE) — archive/arc_11_mayor_harrison.jpg (906x889)
+  Descricao : Chicago Mayor Carter Harrison Jr. during the 1904 fire investigation
+  Autor     : unknown
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago-mayor-carter-harrison-jr_Iroquois_Theatre_fire.jpg
+
+[arc_12_grim_teacher_1912] (ARCHIVE) — archive/arc_12_grim_teacher_1912.jpg (2361x2600)
+  Descricao : 1912 editorial cartoon linking safety lessons from Iroquois, Slocum & Titanic
+  Autor     : McCutcheon, John T. (John Tinney), 1870-1949
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:A_grim_teacher_(re,_Iroquois,_Slocum,_and_Titanic_disasters),_April_20,_1912_(NBY_5757).jpg
+
+[arc_13_police_1904] (ARCHIVE) — archive/arc_13_police_1904.jpg (1864x1280)
+  Descricao : Chicago police standing guard outside the Iroquois Theatre (1904)
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_police_officers_guarding_the_dead_(1904).jpg
+
+[today_01_death_alley] (TODAY) — today/today_01_death_alley.jpg (2600x1950)
+  Descricao : Couch Place ('Death Alley') behind the former Iroquois Theatre site today
+  Autor     : Marlin Keesler from Streamwood, IL
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Death_Alley_(20019323799).jpg
+
+[today_02_oriental_nederlander] (TODAY) — today/today_02_oriental_nederlander.jpg (1733x2600)
+  Descricao : The Nederlander (formerly Oriental) Theatre standing on the West Randolph Street site
+  Autor     : Matt Lewis
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Oriental_Theatre_(8495594223).jpg
+
+[today_03_crash_bar_doors] (TODAY) — today/today_03_crash_bar_doors.jpg (2600x2600)
+  Descricao : Modern outward-opening exit doors fitted with horizontal panic crash bars
+  Autor     : Scott Brody
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Set_of_Crash_Bar_Doors.jpg
+
+[today_04_automatic_bar_doors] (TODAY) — today/today_04_automatic_bar_doors.jpg (2600x2302)
+  Descricao : Spring-loaded horizontal panic bars born directly from the 1903 Chicago tragedy
+  Autor     : Scott Brody
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Automatic_Door_with_Bars.jpg
+
+[today_05_montrose_memorial] (TODAY) — today/today_05_montrose_memorial.jpg (2140x2600)
+  Descricao : Iroquois Theatre Fire Memorial at Montrose Cemetery in Chicago
+  Autor     : Nick Number
+  Licenca   : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Iroquois_Theatre_Fire_Memorial_at_Montrose_Cemetery,_Chicago.jpg
+
+[today_06_chicago_theatre_ext] (TODAY) — today/today_06_chicago_theatre_ext.jpg (2400x1600)
+  Descricao : Chicago's historic Loop theatre district today
+  Autor     : Raymon Sutedjo-The
+  Licenca   : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Theater.jpg
+
+[today_07_chicago_theatre_int] (TODAY) — today/today_07_chicago_theatre_int.jpg (2424x1818)
+  Descricao : Modern grand Chicago auditorium built under post-1903 fire safety codes
+  Autor     : Jrissman , Murals by Louis Grell (1887-1960).
+  Licenca   : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Chicago_Theater_Interior.JPG

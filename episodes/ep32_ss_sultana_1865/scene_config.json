@@ -1,0 +1,478 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 50.361,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": -0.06,
+          "pan_y": 0.1,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.1,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.13,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.25,
+          "zoom": 2.04,
+          "pan_x": 0.02,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.18,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.44,
+      "narration": "More Americans died on one wooden Mississippi steamboat in 1865 than on the entire Titanic\u2014yet history almost erased it."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.98,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.96,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "ship_horn",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.03,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 6.44,
+      "end_sec": 12.26,
+      "narration": "Built to carry just 376 passengers, the paddlewheeler SS Sultana docked at Vicksburg as the Civil War ended."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.71,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.41,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "river_rush",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.76,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 12.26,
+      "end_sec": 20.22,
+      "narration": "Greedy officers bribed officials to cram over 2,100 newly freed Union prisoners aboard\u2014mostly exhausted Midwest boys from Ohio, Indiana, and Michigan."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.73,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.47,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.78,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 20.22,
+      "end_sec": 25.32,
+      "narration": "Worse still, one of her four iron boilers was cracked, and the captain ordered a rushed metal patch instead of proper repairs."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.42,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.84,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "fire_roar",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.47,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 25.32,
+      "end_sec": 32.44,
+      "narration": "At two in the morning on April 27, 1865, fighting a swollen spring current north of Memphis, three boilers blew sky-high."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.23,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.46,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "somber_bell",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.28,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 32.44,
+      "end_sec": 39.0,
+      "narration": "Flames engulfed the overcrowded decks while scalded survivors leaped into icy black floodwaters\u2014killing between 1,500 and 1,800 people."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.56,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.13,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.61,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 39.0,
+      "end_sec": 46.54,
+      "narration": "Why does nobody remember America's worst maritime disaster? Because John Wilkes Booth had just been shot, and Lincoln's funeral train dominated every front page."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.53,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "SULTANA",
+        "comments": [
+          {
+            "handle": "@OhioHistoryFan",
+            "text": "SULTANA! Deadlier than Titanic and barely taught!",
+            "likes": "5.2K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@MidwestRoots",
+            "text": "SULTANA \u2014 Those boys survived Andersonville!",
+            "likes": "3.4K \u2665",
+            "color": [
+              24,
+              96,
+              152
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.54,
+      "end_sec": 50.361,
+      "narration": "Comment SULTANA if these forgotten soldiers deserve to be remembered\u2014and now you know..."
+    }
+  ]
+}

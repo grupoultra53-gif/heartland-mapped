@@ -1,0 +1,112 @@
+{
+  "id": "lf10_iroquois_theatre_fire_1903",
+  "title": "The 1903 Iroquois Theatre Fire: How 'Fireproof' Doors Killed 602 in 15 Minutes",
+  "scheduled_date": "2027-01-12",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.938,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "1903 Iroquois Theatre Fire Overview & 602 Fatalities (Chicago, Dec 30, 1903)",
+      "label": "Encyclopedia of Chicago (Chicago Historical Society / Newberry Library)",
+      "url": "http://www.encyclopedia.chicagohistory.org/pages/654.html"
+    },
+    {
+      "topic": "Fire Investigation, Locked Doors, Unfinished Fire Escapes & Building Code Failures",
+      "label": "Smithsonian Magazine & National Fire Protection Association (NFPA) Historical Archives",
+      "url": "https://www.smithsonianmag.com/"
+    },
+    {
+      "topic": "Invention & Nationwide Adoption of Panic Bars (Von Duprin / Carl Prinzler 1908)",
+      "label": "National Archives & Fire Engineering Historical Review",
+      "url": "https://www.archives.gov/"
+    },
+    {
+      "topic": "Historic 1903-1904 Photographs & Contemporary Press Illustrations",
+      "label": "Library of Congress Prints and Photographs Division (Public Domain)",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Every time you push open a heavy steel panic bar to walk out of a school, movie theater, or stadium, you are touching a safety device born from fifteen minutes of pure terror in downtown Chicago. On December 30, 1903, nearly two thousand mothers, teachers, and children on Christmas break packed into the gleaming brand-new Iroquois Theatre—billed on every billboard as 'Absolutely Fireproof.' Fifteen minutes later, 602 people were dead—twice the death toll of the Great Chicago Fire itself—not because the building burned down, but because almost every escape route had been built like a trap.",
+      "fish_text": "Every time you push open a heavy steel panic bar to walk out of a school, movie theater, or stadium, you are touching a safety device born from fifteen minutes of pure terror in downtown Chicago. On December 30, 1903, nearly two thousand mothers, teachers, and children on Christmas break packed into the gleaming brand-new Iroquois Theatre, billed on every billboard as Absolutely Fireproof. Fifteen minutes later, 602 people were dead, twice the death toll of the Great Chicago Fire itself, not because the building burned down, but because almost every escape route had been built like a trap."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "It remains to this very day the deadliest single-building fire in American history, yet barely anyone outside Chicago knows its name. Even more shocking, almost nobody went to prison for the shortcuts that turned a holiday matinee into a death chamber. Over the next eight minutes, we step inside Randolph Street's gilded palace to uncover how a single spark from a stage spotlight triggered a monstrous backdraft fireball, why inward-swinging doors and locked alley gates trapped hundreds in the dark, how comedian Eddie Foy risked his life onstage to buy precious seconds, and how one afternoon of grief rewrote fire safety codes across the entire world.",
+      "fish_text": "It remains to this very day the deadliest single-building fire in American history, yet barely anyone outside Chicago knows its name. Even more shocking, almost nobody went to prison for the shortcuts that turned a holiday matinee into a death chamber. Over the next eight minutes, we step inside Randolph Street's gilded palace to uncover how a single spark from a stage spotlight triggered a monstrous backdraft fireball, why inward-swinging doors and locked alley gates trapped hundreds in the dark, how comedian Eddie Foy risked his life onstage to buy precious seconds, and how one afternoon of grief rewrote fire safety codes across the entire world."
+    },
+    {
+      "id": "03_cap1_absolutely_fireproof",
+      "chapter": "Chapter 1: The Palace Advertised as 'Absolutely Fireproof'",
+      "chapter_card": {
+        "number": "1",
+        "year": "NOV - DEC 1903",
+        "title": "ABSOLUTELY FIREPROOF",
+        "subtitle": "Chicago's Gilded Palace Built on Fatal Shortcuts"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "When the Iroquois Theatre opened on West Randolph Street just five weeks before Christmas 1903, Chicago newspapers hailed it as the most dazzling playhouse in America. Designed with soaring marble staircases, mahogany trim, and plush velvet balconies, its owners plastered the slogan 'Absolutely Fireproof' across every program and advertisement. Families felt completely safe buying tickets for the Wednesday afternoon matinee of 'Mr. Blue Beard,' a glittering musical fairy tale starring beloved vaudeville comedian Eddie Foy. Nearly two thousand people—overwhelmingly women, schoolteachers, and excited children home for winter vacation—filled every seat and packed the standing-room aisles well past the theater's legal capacity of sixteen hundred. Behind the velvet curtains, however, the theater had been rushed open before Christmas with lethal corners cut everywhere. There were no fire alarms connected to the fire department, no overhead sprinkler system above the stage, and no water hoses—only six small tubes of dry chemical powder. Worse still, city inspectors had looked the other way while builders left the roof smoke vents over the stage nailed shut, hid exit doors behind heavy decorative draperies so they wouldn't spoil the decor, installed unfamiliar European door latches, and swung critical exits inward against the path of fleeing crowds. A Chicago fire captain who inspected the unfinished building privately warned it was a deathtrap, yet nobody forced the owners to delay opening night before the lucrative Christmas rush.",
+      "fish_text": "When the Iroquois Theatre opened on West Randolph Street just five weeks before Christmas 1903, Chicago newspapers hailed it as the most dazzling playhouse in America. Designed with soaring marble staircases, mahogany trim, and plush velvet balconies, its owners plastered the slogan Absolutely Fireproof across every program and advertisement. Families felt completely safe buying tickets for the Wednesday afternoon matinee of Mr. Blue Beard, a glittering musical fairy tale starring beloved vaudeville comedian Eddie Foy. Nearly two thousand people, overwhelmingly women, schoolteachers, and excited children home for winter vacation, filled every seat and packed the standing-room aisles well past the theater's legal capacity of sixteen hundred. Behind the velvet curtains, however, the theater had been rushed open before Christmas with lethal corners cut everywhere. There were no fire alarms connected to the fire department, no overhead sprinkler system above the stage, and no water hoses, only six small tubes of dry chemical powder. Worse still, city inspectors had looked the other way while builders left the roof smoke vents over the stage nailed shut, hid exit doors behind heavy decorative draperies so they wouldn't spoil the decor, installed unfamiliar European door latches, and swung critical exits inward against the path of fleeing crowds. A Chicago fire captain who inspected the unfinished building privately warned it was a deathtrap, yet nobody forced the owners to delay opening night before the lucrative Christmas rush."
+    },
+    {
+      "id": "04_cap2_fifteen_minutes_of_terror",
+      "chapter": "Chapter 2: 3:15 PM — Fifteen Minutes of Pure Terror",
+      "chapter_card": {
+        "number": "2",
+        "year": "DEC 30, 1903 · 3:15 PM",
+        "title": "THE BACKDRAFT FIREBALL",
+        "subtitle": "A Single Stage Spark Turns the Hall Into a Furnace"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "At 3:15 in the afternoon, during the second act's moonlit dance number, an overheated electric arc light brushed against a muslin stage curtain twelve feet above the floor. A tiny orange tongue of flame flickered upward. Stagehands frantically tried beating it out with bare hands and chemical powder, but dry painted canvas backdrops hung packed tight overhead like giant sheets of kindling. Within seconds, fire raced across the rigging loft. Eddie Foy, half-dressed in stage makeup, ran out to the footlights as burning embers began drifting toward the orchestra pit. Shouting over rising screams, he begged the crowd not to stampede and yelled at the conductor to keep playing—buying precious moments that let hundreds on the ground floor reach the street. Up on the fly gallery, crewmen tried dropping the heavy fireproof asbestos safety curtain—but it snagged partway down on a light reflector, leaving a huge open gap. Worse still, panicked actors threw open the huge double freight doors at the rear of the stage to flee into the freezing alley. Because the roof vents above the stage had been nailed shut, an icy blast of outside air roared straight under the jammed curtain and hurled a blinding, superheated fireball straight into the upper balconies—killing hundreds instantly where they sat. Later investigators discovered the supposedly fireproof asbestos curtain was actually mostly cheap wood pulp that burned like paper as soon as flames licked up from the rigging.",
+      "fish_text": "At 3:15 in the afternoon, during the second act's moonlit dance number, an overheated electric arc light brushed against a muslin stage curtain twelve feet above the floor. A tiny orange tongue of flame flickered upward. Stagehands frantically tried beating it out with bare hands and chemical powder, but dry painted canvas backdrops hung packed tight overhead like giant sheets of kindling. Within seconds, fire raced across the rigging loft. Eddie Foy, half-dressed in stage makeup, ran out to the footlights as burning embers began drifting toward the orchestra pit. Shouting over rising screams, he begged the crowd not to stampede and yelled at the conductor to keep playing, buying precious moments that let hundreds on the ground floor reach the street. Up on the fly gallery, crewmen tried dropping the heavy fireproof asbestos safety curtain, but it snagged partway down on a light reflector, leaving a huge open gap. Worse still, panicked actors threw open the huge double freight doors at the rear of the stage to flee into the freezing alley. Because the roof vents above the stage had been nailed shut, an icy blast of outside air roared straight under the jammed curtain and hurled a blinding, superheated fireball straight into the upper balconies, killing hundreds instantly where they sat. Later investigators discovered the supposedly fireproof asbestos curtain was actually mostly cheap wood pulp that burned like paper as soon as flames licked up from the rigging."
+    },
+    {
+      "id": "05_cap3_the_deadly_doors",
+      "chapter": "Chapter 3: Locked Gates, Inward Doors & Death Alley",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE TRAPPED BALCONIES",
+        "title": "DEATH ALLEY",
+        "subtitle": "Inward-Swinging Doors & Unfinished Fire Escapes"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "In the pitch blackness after the house lights failed, the building's hidden design flaws turned fatal. Ushers had earlier locked iron accordion gates between the upper balcony stairways and the main lobby to keep cheaper ticket holders from sneaking down into expensive seats—locking hundreds of families directly inside the path of the smoke. Other terrified theatergoers slammed into ornate doorways that looked like exits but opened onto blank masonry walls or locked closets. Where real exits existed, many doors swung inward; once a wave of panicked bodies pressed forward against the wood, nobody in front could pull the door back toward themselves. Outside along the narrow north passage—known ever since in Chicago as 'Death Alley'—survivors who finally forced open balcony fire doors stepped onto incomplete iron fire escapes whose ladders did not even reach the icy pavement below. Painters working in Northwestern University's building across the narrow alley shoved wooden planks out their windows, forming a makeshift bridge over the abyss that saved a dozen lives before flames drove them back. By 3:30 PM—barely fifteen minutes after the first spark—Chicago firefighters walked into an eerily intact marble auditorium and found 575 bodies stacked ten feet deep behind locked doors and collapsed stairs, with twenty-seven more dying in hospitals over the coming days. Below in the frozen street, shopkeepers and bystanders dragged winter coats and mattresses into the alley trying desperately to break the fall of terrified theatergoers clinging to upper railings.",
+      "fish_text": "In the pitch blackness after the house lights failed, the building's hidden design flaws turned fatal. Ushers had earlier locked iron accordion gates between the upper balcony stairways and the main lobby to keep cheaper ticket holders from sneaking down into expensive seats, locking hundreds of families directly inside the path of the smoke. Other terrified theatergoers slammed into ornate doorways that looked like exits but opened onto blank masonry walls or locked closets. Where real exits existed, many doors swung inward; once a wave of panicked bodies pressed forward against the wood, nobody in front could pull the door back toward themselves. Outside along the narrow north passage, known ever since in Chicago as Death Alley, survivors who finally forced open balcony fire doors stepped onto incomplete iron fire escapes whose ladders did not even reach the icy pavement below. Painters working in Northwestern University's building across the narrow alley shoved wooden planks out their windows, forming a makeshift bridge over the abyss that saved a dozen lives before flames drove them back. By 3:30 PM, barely fifteen minutes after the first spark, Chicago firefighters walked into an eerily intact marble auditorium and found 575 bodies stacked ten feet deep behind locked doors and collapsed stairs, with twenty-seven more dying in hospitals over the coming days. Below in the frozen street, shopkeepers and bystanders dragged winter coats and mattresses into the alley trying desperately to break the fall of terrified theatergoers clinging to upper railings."
+    },
+    {
+      "id": "06_cap4_panic_bars_and_today",
+      "chapter": "Chapter 4: No Justice — Yet the Invention That Saved Millions",
+      "chapter_card": {
+        "number": "4",
+        "year": "1904 - TODAY",
+        "title": "THE PANIC BAR LEGACY",
+        "subtitle": "Outward Doors, Fire Codes & Randolph Street Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "New Year's Eve 1903 turned into the darkest week in Chicago's history as mourning bells tolled across the Midwest and hundreds of small coffins filled neighborhood churches. Public outrage burned hot when a grand jury indicted theater owners and city officials—yet legal maneuvering, missing records, and corrupt political pressure dragged every case out for years until not a single executive served a day in prison. Out of that bitter injustice, however, rose one of the greatest lifesaving revolutions in modern architecture. Cities across America and Europe immediately closed theaters for emergency inspections and rewrote building laws overnight: exit doors in every public hall had to swing outward, stay unlocked whenever a crowd was inside, remain clearly lit by glowing red exit signs, and sit beneath working sprinklers and automatic roof smoke vents. Even more enduring, an Indianapolis hardware salesman named Carl Prinzler—who had narrowly skipped attending the Iroquois matinee himself—teamed up with an engineer to invent the spring-loaded horizontal crash bar in 1908, letting any crowded rush pop a door straight open with simple body pressure. Within weeks, major theaters from New York to London tore out inward doors and installed automatic roof vents so no audience could ever be baked by a trapped stage backdraft again. Today, the grand Nederlander Theatre stands on that exact West Randolph Street lot—and behind it still runs the quiet brick alleyway Chicagoans call Death Alley. Every time you lean against a metal crash bar to exit a crowded hall, you are walking through the living legacy of 602 lives lost in fifteen minutes. Had you ever heard the story of Chicago's 1903 Iroquois Theatre Fire? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of American history.",
+      "fish_text": "New Year's Eve 1903 turned into the darkest week in Chicago's history as mourning bells tolled across the Midwest and hundreds of small coffins filled neighborhood churches. Public outrage burned hot when a grand jury indicted theater owners and city officials, yet legal maneuvering, missing records, and corrupt political pressure dragged every case out for years until not a single executive served a day in prison. Out of that bitter injustice, however, rose one of the greatest lifesaving revolutions in modern architecture. Cities across America and Europe immediately closed theaters for emergency inspections and rewrote building laws overnight: exit doors in every public hall had to swing outward, stay unlocked whenever a crowd was inside, remain clearly lit by glowing red exit signs, and sit beneath working sprinklers and automatic roof smoke vents. Even more enduring, an Indianapolis hardware salesman named Carl Prinzler, who had narrowly skipped attending the Iroquois matinee himself, teamed up with an engineer to invent the spring-loaded horizontal crash bar in 1908, letting any crowded rush pop a door straight open with simple body pressure. Within weeks, major theaters from New York to London tore out inward doors and installed automatic roof vents so no audience could ever be baked by a trapped stage backdraft again. Today, the grand Nederlander Theatre stands on that exact West Randolph Street lot, and behind it still runs the quiet brick alleyway Chicagoans call Death Alley. Every time you lean against a metal crash bar to exit a crowded hall, you are walking through the living legacy of 602 lives lost in fifteen minutes. Had you ever heard the story of Chicago's 1903 Iroquois Theatre Fire? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of American history."
+    }
+  ]
+}

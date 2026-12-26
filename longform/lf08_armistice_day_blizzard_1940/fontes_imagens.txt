@@ -1,0 +1,136 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf08_armistice_day_blizzard_1940)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_armistice_weather_map_1940] (ARCHIVE) — archive/arc_01_armistice_weather_map_1940.jpg (2358x1539)
+  Descricao : Official November 11, 1940 Surface Weather Analysis of the Armistice Day Panhandle Hook
+  Autor     : NOAA Library
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Armistice_Day_Blizzard_weather_analysis,_November_11,_1940.jpg
+
+[arc_02_st_peter_blizzard_1] (ARCHIVE) — archive/arc_02_st_peter_blizzard_1.jpg (2003x2600)
+  Descricao : Deep Drifts in St. Peter, Minnesota After the November 11, 1940 Armistice Day Blizzard (DPLA)
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Armistice_Day_blizzard,_St._Peter,_Minnesota_-_DPLA_-_301acd52fe5f60f6c88ec027dde43345.jpg
+
+[arc_03_st_peter_blizzard_2] (ARCHIVE) — archive/arc_03_st_peter_blizzard_2.jpg (2040x2600)
+  Descricao : Buried Streets in Minnesota Following the Sudden 50-Degree Plunge of November 1940 (DPLA)
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Armistice_Day_blizzard,_St._Peter,_Minnesota_-_DPLA_-_63f7233b1a3408d2ad47f3100e3b6531.jpg
+
+[arc_04_st_peter_blizzard_3] (ARCHIVE) — archive/arc_04_st_peter_blizzard_3.jpg (1967x2600)
+  Descricao : Digging Out From Wind-Packed Snowdrifts After Armistice Day 1940 in Minnesota (DPLA)
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Armistice_Day_blizzard,_St._Peter,_Minnesota_-_DPLA_-_bef84a5e0cf02def4e75c83b3fd74f07.jpg
+
+[arc_05_william_b_davock] (ARCHIVE) — archive/arc_05_william_b_davock.jpg (2600x1547)
+  Descricao : SS William B. Davock — Lost With All 33 Crewmen on Lake Michigan, November 11, 1940
+  Autor     : Louis James Pesha (1868-1912)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:William_B._Davock.jpg
+
+[arc_06_anna_c_minch] (ARCHIVE) — archive/arc_06_anna_c_minch.jpg (1491x930)
+  Descricao : SS Anna C. Minch — Broke in Two Off Pentwater, Michigan With 24 Sailors Lost (1940)
+  Autor     : Louis J. Pesha (1868-1912)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Anna_C._Minch.jpg
+
+[arc_07_ice_encrusted_freighter] (ARCHIVE) — archive/arc_07_ice_encrusted_freighter.jpg (1280x800)
+  Descricao : An Ice-Encrusted Great Lakes Bulk Carrier Battling Freezing November Gales
+  Autor     : Unknown author Unknown author
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:An_ice-encrusted_Lake_Freighter,_from_Curwood%27s_1909_The_Great_Lakes_-at.png
+
+[arc_08_lake_michigan_storm_nara] (ARCHIVE) — archive/arc_08_lake_michigan_storm_nara.jpg (2600x1755)
+  Descricao : Fierce Winter Gale Waves Pounding the Lake Michigan Shoreline (National Archives)
+  Autor     : Paul Sequeira
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:WINTER_STORM_ON_LAKE_MICHIGAN._HERE_WAVES_ARE_POURING_OVER_STEPS_THAT_LEAD_TO_THE_BEACH_-_NARA_-_547162.jpg
+
+[arc_09_beverly_shores_storm_nara] (ARCHIVE) — archive/arc_09_beverly_shores_storm_nara.jpg (2600x1755)
+  Descricao : Storm-Tossed Lake Michigan Breakers Hammering the Frozen Coastline (National Archives)
+  Autor     : Paul Sequeira
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:STORM_TOSSED_WAVES_POUND_LAKE_SIDE_HOME_AT_BEVERLY_SHORES_-_NARA_-_551953.jpg
+
+[arc_10_duck_hunting_marsh_1920] (ARCHIVE) — archive/arc_10_duck_hunting_marsh_1920.jpg (2600x2265)
+  Descricao : Midwest Waterfowl Hunters in Wooden Skiffs Along Autumn River Marshes
+  Autor     : Steve Shook from Moscow, Idaho, USA
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Duck_Hunting_on_Kankakee_Marsh,_1920_-_Kankakee_River,_Porter_County,_Indiana_(50664378162).jpg
+
+[arc_11_weather_bureau_kiosk_nara] (ARCHIVE) — archive/arc_11_weather_bureau_kiosk_nara.jpg (2010x2600)
+  Descricao : Early 20th-Century U.S. Weather Bureau Reporting Instruments (National Archives)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:U.S._Weather_Bureau_kiosk_on_Pennsylvania_Avenue,_Washington,_D.C._-_NARA_-_513272.jpg
+
+[arc_12_weather_balloon_nara] (ARCHIVE) — archive/arc_12_weather_balloon_nara.jpg (2600x1531)
+  Descricao : Upper-Air Meteorological Balloon Research Expanded Across the Plains After 1940 (NARA)
+  Autor     : Unknown author Unknown author or not provided
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Historic_weather_balloon_%22Explorer_II.%22_Lake_Andes_NWR,_South_Dakota._-_NARA_-_283833.jpg
+
+[arc_13_winona_river_dpla] (ARCHIVE) — archive/arc_13_winona_river_dpla.jpg (2600x1375)
+  Descricao : Historic View of the Braided Mississippi River Backwaters at Winona, Minnesota (DPLA)
+  Autor     : War Department. Office of the Chief of Engineers. 1818-9/18/1947
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Mississippi_River_at_Winona,_Minnesota_-_DPLA_-_48ca927664b98c98ed5e4e92206034b5.jpg
+
+[arc_14_ishpeming_freighter] (ARCHIVE) — archive/arc_14_ishpeming_freighter.jpg (1182x588)
+  Descricao : Early 20th-Century Great Lakes Steel Freighter Hauling Bulk Cargo Across the Inland Seas
+  Autor     : Mensing, Charles F., 1880-1950
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Ishpemig_(lake_freighter),_Detroit,_Michigan,_1908_-_DPLA_-_5f6ec50ffaca14248b5daf931f634fd1.jpg
+
+[arc_15_armistice_marker] (ARCHIVE) — archive/arc_15_armistice_marker.jpg (2600x1733)
+  Descricao : Michigan State Historic Marker Remembering the 1940 Armistice Day Storm
+  Autor     : Notorious4life ( talk ) ( Uploads )
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Armistice_Day_Storm_state_historic_marker.jpg
+
+[today_01_winona_bridge_today] (TODAY) — today/today_01_winona_bridge_today.jpg (2600x1733)
+  Descricao : The Upper Mississippi River at Winona, Minnesota Today — Quiet Bluffs Above the 1940 Marshes
+  Autor     : Tony Webster from Minneapolis, Minnesota, United States
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Main_Channel_Cantilever_Bridge,_Winona,_Minnesota_(36431685634).jpg
+
+[today_02_lacrosse_river_today] (TODAY) — today/today_02_lacrosse_river_today.jpg (2600x1457)
+  Descricao : La Crosse, Wisconsin and the Mississippi River Valley Today
+  Autor     : Wikideas1
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:La_Crosse,_Wisconsin_4th.jpg
+
+[today_03_ludington_light_today] (TODAY) — today/today_03_ludington_light_today.jpg (2600x1950)
+  Descricao : Ludington Breakwater Light Along Lake Michigan's Eastern Shore Today
+  Autor     : NOAA Great Lakes Environmental Research Laboratory
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Ludington_light_(20469225594).jpg
+
+[today_04_lake_michigan_waves_today] (TODAY) — today/today_04_lake_michigan_waves_today.jpg (2600x1949)
+  Descricao : November Gale Waves Surging Across Lake Michigan Today
+  Autor     : NOAA Great Lakes Environmental Research Laboratory
+  Licenca   : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:High_waves_in_Lake_Michigan_along_the_Chicago_shoreline_(16807304806).jpg
+
+[today_05_minneapolis_snow_today] (TODAY) — today/today_05_minneapolis_snow_today.jpg (2431x1547)
+  Descricao : Minneapolis, Minnesota in Heavy Winter Snow — Now Protected by 24-Hour NWS Forecasting
+  Autor     : Tony Webster from Portland, Oregon, United States
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Minneapolis_Snowstorm_(16896674919).jpg
+
+[today_06_downtown_drifts_today] (TODAY) — today/today_06_downtown_drifts_today.jpg (2600x1897)
+  Descricao : Modern Midwest Winter Snowdrifts Forecast Days in Advance
+  Autor     : Sharon Mollerus
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Downtown_Drifts_(2080830494).jpg
+
+[today_07_freighter_today] (TODAY) — today/today_07_freighter_today.jpg (2600x1733)
+  Descricao : Modern Great Lakes Bulk Carrier Protected by Real-Time Marine Storm Warnings
+  Autor     : p.Gordon
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Lake_freighter_Herbert_C._Jackson_at_the_upper_harbor_ore_dock_in_Marquette,_Michigan_-_Sept._2009.jpg

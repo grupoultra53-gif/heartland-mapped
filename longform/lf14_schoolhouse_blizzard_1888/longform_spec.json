@@ -1,0 +1,1253 @@
+{
+  "episode": "lf14_schoolhouse_blizzard_1888",
+  "title": "The 1888 Schoolhouse Blizzard: From a Mild Winter Morning to 235+ Dead on the Plains",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: The Mild Morning That Killed 235+ (Jan 12, 1888)"
+    },
+    {
+      "start": 87.02,
+      "title": "1. A Deceptive Thaw & a Blind Army Signal Service"
+    },
+    {
+      "start": 186.36,
+      "title": "2. The White Wall Hits at School Dismissal"
+    },
+    {
+      "start": 283.2,
+      "title": "3. Minnie Freeman & the Courage of Prairie Teachers"
+    },
+    {
+      "start": 381.62,
+      "title": "4. From Signal Service Failure to the U.S. Weather Bureau"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 41.33,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 87.17,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 186.51,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 216.71,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 283.35,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 381.76,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      35.67,
+      37.17
+    ],
+    [
+      277.45,
+      278.95
+    ],
+    [
+      375.87,
+      377.37
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_plains_map",
+      "type": "map",
+      "duration": 13.966,
+      "image": "maps/map_01_1888_plains_arctic_wall.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.13,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "235+ DEAD",
+          "label": "THE CHILDREN'S BLIZZARD · JAN 12, 1888",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_dakota_engraving",
+      "type": "archive",
+      "duration": 13.429,
+      "image": "archive/arc_01_dakota_blizzard_engraving.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.48,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.95,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Sent to Prairie Schoolhouses Without Heavy Coats",
+          "subtitle": "A warm morning thaw turned into a 40-degree Arctic plunge in minutes",
+          "start": 0.6,
+          "end": 12.93
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_sod_house",
+      "type": "archive",
+      "duration": 13.43,
+      "image": "archive/arc_04_cram_sod_house_nebraska.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.48,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.95,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"A solid, roaring white cliff\"",
+            "\"racing across the flat horizon.\""
+          ],
+          "attribution": "Great Plains Eyewitnesses — January 12, 1888",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 12.93
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_nyc_march_pair",
+      "type": "composite_pair",
+      "duration": 23.551,
+      "image": "archive/arc_12_march_1888_nyc_blizzard.jpg",
+      "image_b": "archive/arc_13_march_1888_brooklyn.jpg",
+      "label_a": "Wall Street · March 1888",
+      "label_b": "East Coast Blizzard (2 Months Later)",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.71,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.42,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.13,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 18.84,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "FORGOTTEN",
+          "label": "NEW YORK'S MARCH STORM STOLE THE TEXTBOOKS",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 23.05
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_false_thaw_map",
+      "type": "map",
+      "duration": 22.645,
+      "image": "maps/map_02_false_thaw_clipper_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.66,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.32,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.98,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "Zero Warning, Minnie Freeman's Rope Rescue & the Birth of Modern Weather",
+          "start": 0.6,
+          "end": 22.14
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "JAN 12, 1888 · MORNING",
+        "title": "THE FALSE THAW",
+        "subtitle": "Melting Snow, Light Coats & Zero Weather Warning"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_butcher_homesteads_pair",
+      "type": "composite_pair",
+      "duration": 33.624,
+      "image": "archive/arc_05_reyner_sod_house_butcher.jpg",
+      "image_b": "archive/arc_06_schreyer_house_butcher.jpg",
+      "label_a": "1880s Nebraska Sod Homestead",
+      "label_b": "Open Treeless Prairie Farms",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.6,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.21,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.81,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 22.42,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 28.02,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Families Scattered Miles Apart Across Treeless Plains",
+          "subtitle": "Children walked 2–3 miles to school wearing light sweaters & shawls",
+          "start": 0.6,
+          "end": 33.12
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_dakota_1886_map",
+      "type": "archive",
+      "duration": 29.744,
+      "image": "archive/arc_09_dakota_territory_1886_map.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.96,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.91,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.87,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.83,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.79,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1886 War Dept Map · Vast Frontier With Sparse Telegraphs",
+          "subtitle": "Rural homesteaders had zero direct connection to distant forecast desks",
+          "start": 0.6,
+          "end": 29.24
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_signal_service_pair",
+      "type": "composite_pair",
+      "duration": 33.624,
+      "image": "archive/arc_10_gen_greely_signal_service.jpg",
+      "image_b": "archive/arc_03_carleton_weather_jan1888.jpg",
+      "label_a": "Gen. A.W. Greely (Signal Service)",
+      "label_b": "Jan 1888 Minnesota Weather Log",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.6,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.21,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.81,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 22.42,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 28.02,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "U.S. Army Signal Service Issued Zero Blizzard Warning",
+          "subtitle": "An Arctic front raced southeast out of Canada at 40 mph timed for dismissal",
+          "start": 0.6,
+          "end": 33.12
+        }
+      ]
+    },
+    {
+      "id": "s10_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "11:00 AM - 4:00 PM",
+        "title": "THE WHITE WALL",
+        "subtitle": "40-Degree Plunge & Three Feet of Visibility"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s11_ch2_weather_chart_1888",
+      "type": "archive",
+      "duration": 28.223,
+      "image": "archive/arc_02_schoolhouse_blizzard_1888.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.64,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.29,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.93,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 22.58,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "40-Degree Plunge in Minutes · -20°F to -30°F by Nightfall",
+          "subtitle": "60 mph gales blasted razor-fine ice dust that cut visibility to 3 feet",
+          "start": 0.6,
+          "end": 27.72
+        }
+      ]
+    },
+    {
+      "id": "s12_ch2_whiteout_cutaway",
+      "type": "map",
+      "duration": 34.358,
+      "image": "maps/map_03_schoolhouse_whiteout_dilemma.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.91,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.82,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.72,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.63,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.54,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 29.45,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Teenage Teachers Faced an Impossible Life-or-Death Choice",
+          "subtitle": "Stay in a freezing room out of coal — or send pupils into zero visibility?",
+          "start": 0.6,
+          "end": 33.86
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_ord_snow_and_train",
+      "type": "composite_pair",
+      "duration": 31.904,
+      "image": "archive/arc_08_ord_nebraska_snow_1907.jpg",
+      "image_b": "archive/arc_07_broken_bow_train_butcher.jpg",
+      "label_a": "Deep Winter Snow in Ord, Nebraska",
+      "label_b": "Broken Bow, Nebraska Frontier Rail",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.32,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.63,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.95,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.27,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 26.59,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Children Lost Just Yards From Warm Kitchen Windows",
+          "subtitle": "Over 235 people froze across the Plains — up to 100 in Nebraska alone",
+          "start": 0.6,
+          "end": 31.4
+        }
+      ]
+    },
+    {
+      "id": "s14_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "ORD, NEBRASKA",
+        "title": "THIRTEEN WERE SAVED",
+        "subtitle": "Minnie Freeman's Legendary Twine Rescue Through the Gale"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s15_ch3_minnie_freeman_map",
+      "type": "map",
+      "duration": 35.717,
+      "image": "maps/map_04_minnie_freeman_ord_rescue.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.1,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.2,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.31,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.41,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.51,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 30.61,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.5,
+          "cy": 0.5,
+          "radius": 0.12,
+          "color": "gold",
+          "start": 0.8,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Ord, Nebraska · 19-Year-Old Teacher Minnie Freeman",
+          "subtitle": "Tied all 13 students together with twine and led every one half a mile to safety",
+          "start": 0.6,
+          "end": 35.22
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_scale_graphic",
+      "type": "graphic",
+      "duration": 28.327,
+      "graphic_type": "scale_compare",
+      "headline": "JANUARY 12, 1888 · PRAIRIE TRAGEDY & HEROISM",
+      "left": {
+        "title": "PLAINS DEATH TOLL",
+        "value": "235+",
+        "subtitle": "Dakota, Nebraska, Minnesota & Iowa"
+      },
+      "right": {
+        "title": "MINNIE FREEMAN",
+        "value": "13 / 13",
+        "subtitle": "Every pupil saved through the whiteout"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.67,
+          "zoom": 1.015
+        },
+        {
+          "t": 11.33,
+          "zoom": 1.03
+        },
+        {
+          "t": 17.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 22.66,
+          "zoom": 1.015
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_ord_aerial_and_sod",
+      "type": "composite_pair",
+      "duration": 32.023,
+      "image": "today/today_03_ord_valley_county_aerial.jpg",
+      "image_b": "today/today_02_dowse_sod_house_nebraska.jpg",
+      "label_a": "Valley County & Ord, Nebraska",
+      "label_b": "Historic Nebraska Sod Building",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.34,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.67,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.01,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.35,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 26.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Lois Royce, Etta Shattuck & Teachers Who Burned Desks",
+          "subtitle": "Newspapers nationwide hailed Minnie Freeman as 'Nebraska's Fearless Maid'",
+          "start": 0.6,
+          "end": 31.52
+        }
+      ]
+    },
+    {
+      "id": "s18_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "1888 - TODAY",
+        "title": "REMEMBERING 1888",
+        "subtitle": "Civilian Weather Forecasting & Prairie Schoolhouses Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s19_ch4_weather_bureau_reform",
+      "type": "map",
+      "duration": 17.756,
+      "image": "maps/map_05_1890_weather_bureau_chart.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "end_zoom": 1.04
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.04,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Organic Act of 1890 · Birth of the Civilian Weather Bureau",
+          "subtitle": "Direct ancestor of today's National Weather Service protecting Heartland towns",
+          "start": 0.6,
+          "end": 17.26
+        }
+      ]
+    },
+    {
+      "id": "s20_ch4_willis_moore",
+      "type": "archive",
+      "duration": 15.025,
+      "image": "archive/arc_11_willis_moore_weather_bureau.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.01,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.02,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "New Prairie Rules · Coal Stockpiles & Barn Guide Ropes",
+          "subtitle": "Rural school boards ordered teachers never to dismiss into a whiteout",
+          "start": 0.6,
+          "end": 14.53
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_legacy_map",
+      "type": "map",
+      "duration": 17.073,
+      "image": "maps/map_06_plains_legacy_today_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.38,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Every Modern Snow Day Echoes January 12, 1888",
+          "subtitle": "Markers across Nebraska & South Dakota preserve the memory of 1888",
+          "start": 0.6,
+          "end": 16.57
+        }
+      ]
+    },
+    {
+      "id": "s22_ch4_school_and_ord_pair",
+      "type": "composite_pair",
+      "duration": 17.756,
+      "image": "today/today_01_harmony_school_nebraska.jpg",
+      "image_b": "today/today_04_ord_nebraska_street.jpg",
+      "label_a": "Preserved Nebraska Schoolhouse",
+      "label_b": "Downtown Ord, Nebraska Today",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.92,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.84,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Restored One-Room Schoolhouses Across the Plains",
+          "subtitle": "Standing sentinel beside wide Nebraska winter wheat fields",
+          "start": 0.6,
+          "end": 17.26
+        }
+      ]
+    },
+    {
+      "id": "s23_ch4_winter_prairie_today",
+      "type": "today",
+      "duration": 17.074,
+      "image": "today/today_05_bauermeister_prairie_ne.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.69,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.38,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Remembering the Children's Blizzard of January 1888",
+          "subtitle": "A tragedy that forever reshaped how America forecasts winter storms",
+          "start": 0.6,
+          "end": 16.57
+        }
+      ]
+    },
+    {
+      "id": "s24_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Did your family homestead on the Great Plains in the 1880s? Tell us!",
+      "left_label": "WATCH NEXT: 1940 ARMISTICE BLIZZARD",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "episode": "ep29_cloquet_fire_1918",
+  "video_file": "heartland_mapped_ep29_cloquet_fire_1918.mp4",
+  "duration_sec": 50.41,
+  "visual_jumps_per_10s": 25.99,
+  "planned_shots_per_10s": 4.56,
+  "closeup_pct": 60.6,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.21,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 50.339,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": 0.0,
+          "pan_y": -0.04,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.05,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.1,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.26,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.26,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.425,
+            0.37,
+            0.565,
+            0.53
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.1,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 7.82,
+      "narration": "On April 3, 1974, 148 tornadoes ripped across the American Heartland in less than 24 hours\u2014including 30 monster F4 and F5 twisters."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.08,
+          "pan_y": -0.06,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.06,
+          "pan_x": 0.06,
+          "pan_y": -0.14,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.06,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.52
+        },
+        {
+          "rel": 2.45,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 7.82,
+      "end_sec": 13.34,
+      "narration": "Warm Gulf air slammed into an explosive jet stream across thirteen states from Illinois and Indiana to Ohio, Kentucky, and Michigan."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.04,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.25,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.5,
+          "zoom": 2.06,
+          "pan_x": 0.08,
+          "pan_y": 0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.08,
+          "end_pan_y": 0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.6
+        },
+        {
+          "rel": 2.3,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 13.34,
+      "end_sec": 20.52,
+      "narration": "In Xenia, Ohio, a half-mile-wide F5 tornado roared straight through town, erasing half the city, killing 32 people, and wrecking thousands of homes."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.06,
+          "pan_y": -0.16,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.06,
+          "end_pan_y": -0.1,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.06,
+          "pan_y": 0.08,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.06,
+          "end_pan_y": 0.08,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.5
+        },
+        {
+          "rel": 2.35,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 20.52,
+      "end_sec": 25.84,
+      "narration": "Minutes away, entire towns like Brandenburg, Kentucky and Monticello, Indiana watched multiple funnels touch down one right after another."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.1,
+          "pan_y": -0.02,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.35,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.7,
+          "zoom": 2.08,
+          "pan_x": 0.1,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.1,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.4,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 25.84,
+      "end_sec": 32.92,
+      "narration": "Weather offices relied on grainy 1950s radar screens that couldn't detect wind rotation\u2014forcing broadcasters to read warnings from eyewitness phone calls."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.08,
+          "pan_y": -0.1,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.1,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.1,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.1,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.35,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 32.92,
+      "end_sec": 40.58,
+      "narration": "When the sirens finally stopped, over 315 people were dead, 6,000 injured, and meteorologist Dr. Ted Fujita flew thousands of miles mapping the scars."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.08,
+          "pan_x": 0.06,
+          "pan_y": 0.24,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.06,
+          "end_pan_y": 0.24,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.45,
+          "type": "celesta_chime",
+          "gain": 0.62
+        }
+      ],
+      "start_sec": 40.58,
+      "end_sec": 46.86,
+      "narration": "His groundbreaking 1974 study proved how multi-vortex tornadoes work and pushed America to build today's nationwide NEXRAD Doppler radar network."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.35,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.13,
+            0.245,
+            0.305,
+            0.395
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.69,
+            0.26,
+            0.87,
+            0.4
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "RADAR",
+        "comments": [
+          {
+            "handle": "@XeniaOhio",
+            "text": "RADAR! My parents remember April 3, 1974!",
+            "likes": "5.1K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@WeatherHistory",
+            "text": "RADAR \u2014 Dr. Fujita changed storm warnings forever!",
+            "likes": "3.4K \u2665",
+            "color": [
+              24,
+              128,
+              66
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.86,
+      "end_sec": 50.339,
+      "narration": "Comment RADAR if your family remembers April 3, 1974\u2014and now you know..."
+    }
+  ]
+}

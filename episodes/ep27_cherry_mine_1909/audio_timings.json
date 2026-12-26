@@ -1,0 +1,1800 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.318,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1909, an Illinois coal company sealed a burning mine shaft shut to starve the fire\u2014while dozens of miners were still alive below.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.28,
+      "end_sec": 6.94,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1909",
+          "start": 0.08,
+          "end": 0.48
+        },
+        {
+          "text": "an",
+          "start": 0.98,
+          "end": 1.2
+        },
+        {
+          "text": "Illinois",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "text": "coal",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "text": "company",
+          "start": 1.7,
+          "end": 2.02
+        },
+        {
+          "text": "sealed",
+          "start": 2.02,
+          "end": 2.28
+        },
+        {
+          "text": "a",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "text": "burning",
+          "start": 2.44,
+          "end": 2.62
+        },
+        {
+          "text": "mine",
+          "start": 2.62,
+          "end": 2.92
+        },
+        {
+          "text": "shaft",
+          "start": 2.92,
+          "end": 3.22
+        },
+        {
+          "text": "shut",
+          "start": 3.22,
+          "end": 3.38
+        },
+        {
+          "text": "to",
+          "start": 3.38,
+          "end": 3.58
+        },
+        {
+          "text": "starve",
+          "start": 3.58,
+          "end": 3.78
+        },
+        {
+          "text": "the",
+          "start": 3.78,
+          "end": 3.98
+        },
+        {
+          "text": "fire",
+          "start": 3.98,
+          "end": 4.2
+        },
+        {
+          "text": "while",
+          "start": 4.62,
+          "end": 4.74
+        },
+        {
+          "text": "dozens",
+          "start": 4.74,
+          "end": 4.96
+        },
+        {
+          "text": "of",
+          "start": 4.96,
+          "end": 5.2
+        },
+        {
+          "text": "miners",
+          "start": 5.2,
+          "end": 5.34
+        },
+        {
+          "text": "were",
+          "start": 5.34,
+          "end": 5.62
+        },
+        {
+          "text": "still",
+          "start": 5.62,
+          "end": 5.82
+        },
+        {
+          "text": "alive",
+          "start": 5.82,
+          "end": 5.92
+        },
+        {
+          "text": "below",
+          "start": 5.92,
+          "end": 6.28
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On November 13, in the tiny immigrant town of Cherry, Illinois, a car of mule hay brushed an open kerosene torch underground.",
+      "start_sec": 6.94,
+      "speech_end_sec": 12.94,
+      "end_sec": 13.4,
+      "words": [
+        {
+          "text": "On",
+          "start": 7.0,
+          "end": 7.14
+        },
+        {
+          "text": "November",
+          "start": 7.14,
+          "end": 7.32
+        },
+        {
+          "text": "13",
+          "start": 7.32,
+          "end": 7.76
+        },
+        {
+          "text": "in",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "text": "the",
+          "start": 8.32,
+          "end": 8.38
+        },
+        {
+          "text": "tiny",
+          "start": 8.38,
+          "end": 8.56
+        },
+        {
+          "text": "immigrant",
+          "start": 8.56,
+          "end": 8.84
+        },
+        {
+          "text": "town",
+          "start": 8.84,
+          "end": 9.16
+        },
+        {
+          "text": "of",
+          "start": 9.16,
+          "end": 9.3
+        },
+        {
+          "text": "Cherry",
+          "start": 9.3,
+          "end": 9.48
+        },
+        {
+          "text": "Illinois",
+          "start": 9.78,
+          "end": 9.9
+        },
+        {
+          "text": "a",
+          "start": 10.36,
+          "end": 10.48
+        },
+        {
+          "text": "car",
+          "start": 10.48,
+          "end": 10.66
+        },
+        {
+          "text": "of",
+          "start": 10.66,
+          "end": 10.8
+        },
+        {
+          "text": "mule",
+          "start": 10.8,
+          "end": 10.98
+        },
+        {
+          "text": "hay",
+          "start": 10.98,
+          "end": 11.2
+        },
+        {
+          "text": "brushed",
+          "start": 11.2,
+          "end": 11.42
+        },
+        {
+          "text": "an",
+          "start": 11.42,
+          "end": 11.62
+        },
+        {
+          "text": "open",
+          "start": 11.62,
+          "end": 11.76
+        },
+        {
+          "text": "kerosene",
+          "start": 11.76,
+          "end": 12.26
+        },
+        {
+          "text": "torch",
+          "start": 12.26,
+          "end": 12.44
+        },
+        {
+          "text": "underground",
+          "start": 12.44,
+          "end": 12.94
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Flames raced through dry wooden timbers, choking tunnels with deadly black smoke while nearly 500 men and boys fought for air.",
+      "start_sec": 13.4,
+      "speech_end_sec": 19.28,
+      "end_sec": 19.8,
+      "words": [
+        {
+          "text": "Flames",
+          "start": 13.46,
+          "end": 13.7
+        },
+        {
+          "text": "raced",
+          "start": 13.7,
+          "end": 14.0
+        },
+        {
+          "text": "through",
+          "start": 14.0,
+          "end": 14.28
+        },
+        {
+          "text": "dry",
+          "start": 14.28,
+          "end": 14.5
+        },
+        {
+          "text": "wooden",
+          "start": 14.5,
+          "end": 14.7
+        },
+        {
+          "text": "timbers",
+          "start": 14.7,
+          "end": 15.1
+        },
+        {
+          "text": "choking",
+          "start": 15.38,
+          "end": 15.6
+        },
+        {
+          "text": "tunnels",
+          "start": 15.6,
+          "end": 15.88
+        },
+        {
+          "text": "with",
+          "start": 15.88,
+          "end": 16.14
+        },
+        {
+          "text": "deadly",
+          "start": 16.14,
+          "end": 16.32
+        },
+        {
+          "text": "black",
+          "start": 16.32,
+          "end": 16.66
+        },
+        {
+          "text": "smoke",
+          "start": 16.66,
+          "end": 16.92
+        },
+        {
+          "text": "while",
+          "start": 16.92,
+          "end": 17.38
+        },
+        {
+          "text": "nearly",
+          "start": 17.38,
+          "end": 17.56
+        },
+        {
+          "text": "500",
+          "start": 17.56,
+          "end": 17.92
+        },
+        {
+          "text": "men",
+          "start": 17.92,
+          "end": 18.3
+        },
+        {
+          "text": "and",
+          "start": 18.3,
+          "end": 18.44
+        },
+        {
+          "text": "boys",
+          "start": 18.44,
+          "end": 18.58
+        },
+        {
+          "text": "fought",
+          "start": 18.58,
+          "end": 18.9
+        },
+        {
+          "text": "for",
+          "start": 18.9,
+          "end": 19.08
+        },
+        {
+          "text": "air",
+          "start": 19.08,
+          "end": 19.28
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Twelve brave rescuers made six heroic elevator trips up and down into the furnace before a miscommunicated signal killed every man in the cage.",
+      "start_sec": 19.8,
+      "speech_end_sec": 25.92,
+      "end_sec": 25.92,
+      "words": [
+        {
+          "text": "Twelve",
+          "start": 19.86,
+          "end": 20.02
+        },
+        {
+          "text": "brave",
+          "start": 20.02,
+          "end": 20.28
+        },
+        {
+          "text": "rescuers",
+          "start": 20.28,
+          "end": 20.74
+        },
+        {
+          "text": "made",
+          "start": 20.74,
+          "end": 20.96
+        },
+        {
+          "text": "six",
+          "start": 20.96,
+          "end": 21.24
+        },
+        {
+          "text": "heroic",
+          "start": 21.24,
+          "end": 21.56
+        },
+        {
+          "text": "elevator",
+          "start": 21.56,
+          "end": 21.78
+        },
+        {
+          "text": "trips",
+          "start": 21.78,
+          "end": 22.18
+        },
+        {
+          "text": "up",
+          "start": 22.18,
+          "end": 22.42
+        },
+        {
+          "text": "and",
+          "start": 22.42,
+          "end": 22.54
+        },
+        {
+          "text": "down",
+          "start": 22.54,
+          "end": 22.72
+        },
+        {
+          "text": "into",
+          "start": 22.72,
+          "end": 22.88
+        },
+        {
+          "text": "the",
+          "start": 22.88,
+          "end": 23.02
+        },
+        {
+          "text": "furnace",
+          "start": 23.02,
+          "end": 23.22
+        },
+        {
+          "text": "before",
+          "start": 23.22,
+          "end": 23.8
+        },
+        {
+          "text": "a",
+          "start": 23.8,
+          "end": 23.92
+        },
+        {
+          "text": "miscommunicated",
+          "start": 23.92,
+          "end": 24.54
+        },
+        {
+          "text": "signal",
+          "start": 24.54,
+          "end": 24.8
+        },
+        {
+          "text": "killed",
+          "start": 24.8,
+          "end": 25.08
+        },
+        {
+          "text": "every",
+          "start": 25.08,
+          "end": 25.34
+        },
+        {
+          "text": "man",
+          "start": 25.34,
+          "end": 25.56
+        },
+        {
+          "text": "in",
+          "start": 25.56,
+          "end": 25.68
+        },
+        {
+          "text": "the",
+          "start": 25.68,
+          "end": 25.76
+        },
+        {
+          "text": "cage",
+          "start": 25.76,
+          "end": 25.92
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Assuming nobody could survive below, officials capped the main shafts with planks and dirt to smother the fire\u2014trapping 259 victims inside.",
+      "start_sec": 25.92,
+      "speech_end_sec": 33.06,
+      "end_sec": 33.64,
+      "words": [
+        {
+          "text": "Assuming",
+          "start": 25.92,
+          "end": 26.36
+        },
+        {
+          "text": "nobody",
+          "start": 26.36,
+          "end": 27.0
+        },
+        {
+          "text": "could",
+          "start": 27.0,
+          "end": 27.26
+        },
+        {
+          "text": "survive",
+          "start": 27.26,
+          "end": 27.46
+        },
+        {
+          "text": "below",
+          "start": 27.46,
+          "end": 27.76
+        },
+        {
+          "text": "officials",
+          "start": 28.52,
+          "end": 28.55
+        },
+        {
+          "text": "capped",
+          "start": 28.52,
+          "end": 28.76
+        },
+        {
+          "text": "the",
+          "start": 28.76,
+          "end": 28.96
+        },
+        {
+          "text": "main",
+          "start": 28.96,
+          "end": 29.1
+        },
+        {
+          "text": "shafts",
+          "start": 29.1,
+          "end": 29.52
+        },
+        {
+          "text": "with",
+          "start": 29.52,
+          "end": 29.6
+        },
+        {
+          "text": "planks",
+          "start": 29.6,
+          "end": 29.94
+        },
+        {
+          "text": "and",
+          "start": 29.94,
+          "end": 30.0
+        },
+        {
+          "text": "dirt",
+          "start": 30.0,
+          "end": 30.18
+        },
+        {
+          "text": "to",
+          "start": 30.18,
+          "end": 30.34
+        },
+        {
+          "text": "smother",
+          "start": 30.34,
+          "end": 30.58
+        },
+        {
+          "text": "the",
+          "start": 30.58,
+          "end": 30.7
+        },
+        {
+          "text": "fire",
+          "start": 30.7,
+          "end": 30.94
+        },
+        {
+          "text": "trapping",
+          "start": 31.24,
+          "end": 31.52
+        },
+        {
+          "text": "259",
+          "start": 31.52,
+          "end": 31.92
+        },
+        {
+          "text": "victims",
+          "start": 31.92,
+          "end": 32.6
+        },
+        {
+          "text": "inside",
+          "start": 32.6,
+          "end": 33.06
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Yet deep in a dark side tunnel, 21 Italian and immigrant miners built a mud-and-timber wall to block the poison gas.",
+      "start_sec": 33.64,
+      "speech_end_sec": 38.82,
+      "end_sec": 39.38,
+      "words": [
+        {
+          "text": "Yet",
+          "start": 33.7,
+          "end": 33.82
+        },
+        {
+          "text": "deep",
+          "start": 33.82,
+          "end": 34.0
+        },
+        {
+          "text": "in",
+          "start": 34.0,
+          "end": 34.16
+        },
+        {
+          "text": "a",
+          "start": 34.16,
+          "end": 34.2
+        },
+        {
+          "text": "dark",
+          "start": 34.2,
+          "end": 34.36
+        },
+        {
+          "text": "side",
+          "start": 34.36,
+          "end": 34.58
+        },
+        {
+          "text": "tunnel",
+          "start": 34.58,
+          "end": 34.78
+        },
+        {
+          "text": "21",
+          "start": 35.1,
+          "end": 35.38
+        },
+        {
+          "text": "Italian",
+          "start": 35.38,
+          "end": 35.78
+        },
+        {
+          "text": "and",
+          "start": 35.78,
+          "end": 36.02
+        },
+        {
+          "text": "immigrant",
+          "start": 36.02,
+          "end": 36.26
+        },
+        {
+          "text": "miners",
+          "start": 36.26,
+          "end": 36.62
+        },
+        {
+          "text": "built",
+          "start": 36.62,
+          "end": 36.9
+        },
+        {
+          "text": "a",
+          "start": 36.9,
+          "end": 37.06
+        },
+        {
+          "text": "mud-and-timber",
+          "start": 37.06,
+          "end": 37.5
+        },
+        {
+          "text": "wall",
+          "start": 37.5,
+          "end": 37.76
+        },
+        {
+          "text": "to",
+          "start": 37.76,
+          "end": 38.0
+        },
+        {
+          "text": "block",
+          "start": 38.0,
+          "end": 38.18
+        },
+        {
+          "text": "the",
+          "start": 38.18,
+          "end": 38.34
+        },
+        {
+          "text": "poison",
+          "start": 38.34,
+          "end": 38.54
+        },
+        {
+          "text": "gas",
+          "start": 38.54,
+          "end": 38.82
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Eight unbelievable days later, rescue crews broke through and pulled them out alive\u2014sparking public outrage that created Illinois's first Workers' Compensation Act.",
+      "start_sec": 39.38,
+      "speech_end_sec": 46.56,
+      "end_sec": 47.08,
+      "words": [
+        {
+          "text": "Eight",
+          "start": 39.44,
+          "end": 39.48
+        },
+        {
+          "text": "unbelievable",
+          "start": 39.48,
+          "end": 39.78
+        },
+        {
+          "text": "days",
+          "start": 39.78,
+          "end": 40.22
+        },
+        {
+          "text": "later",
+          "start": 40.22,
+          "end": 40.62
+        },
+        {
+          "text": "rescue",
+          "start": 40.86,
+          "end": 41.08
+        },
+        {
+          "text": "crews",
+          "start": 41.08,
+          "end": 41.4
+        },
+        {
+          "text": "broke",
+          "start": 41.4,
+          "end": 41.6
+        },
+        {
+          "text": "through",
+          "start": 41.6,
+          "end": 41.88
+        },
+        {
+          "text": "and",
+          "start": 41.88,
+          "end": 42.16
+        },
+        {
+          "text": "pulled",
+          "start": 42.16,
+          "end": 42.34
+        },
+        {
+          "text": "them",
+          "start": 42.34,
+          "end": 42.48
+        },
+        {
+          "text": "out",
+          "start": 42.48,
+          "end": 42.6
+        },
+        {
+          "text": "alive",
+          "start": 42.6,
+          "end": 42.86
+        },
+        {
+          "text": "sparking",
+          "start": 43.24,
+          "end": 43.48
+        },
+        {
+          "text": "public",
+          "start": 43.48,
+          "end": 43.8
+        },
+        {
+          "text": "outrage",
+          "start": 43.8,
+          "end": 44.12
+        },
+        {
+          "text": "that",
+          "start": 44.12,
+          "end": 44.42
+        },
+        {
+          "text": "created",
+          "start": 44.42,
+          "end": 44.62
+        },
+        {
+          "text": "Illinois's",
+          "start": 44.62,
+          "end": 45.26
+        },
+        {
+          "text": "first",
+          "start": 45.26,
+          "end": 45.48
+        },
+        {
+          "text": "Workers",
+          "start": 45.48,
+          "end": 45.7
+        },
+        {
+          "text": "Compensation",
+          "start": 46.14,
+          "end": 46.17
+        },
+        {
+          "text": "Act",
+          "start": 46.14,
+          "end": 46.56
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment MINE if you never learned about the Cherry Mine miracle\u2014and now you know...",
+      "start_sec": 47.08,
+      "speech_end_sec": 50.28,
+      "end_sec": 50.318,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.14,
+          "end": 47.24
+        },
+        {
+          "text": "MINE",
+          "start": 47.24,
+          "end": 47.5
+        },
+        {
+          "text": "if",
+          "start": 47.5,
+          "end": 47.74
+        },
+        {
+          "text": "you",
+          "start": 47.74,
+          "end": 47.82
+        },
+        {
+          "text": "never",
+          "start": 47.82,
+          "end": 47.94
+        },
+        {
+          "text": "learned",
+          "start": 47.94,
+          "end": 48.2
+        },
+        {
+          "text": "about",
+          "start": 48.2,
+          "end": 48.36
+        },
+        {
+          "text": "the",
+          "start": 48.36,
+          "end": 48.5
+        },
+        {
+          "text": "Cherry",
+          "start": 48.5,
+          "end": 48.66
+        },
+        {
+          "text": "Mine",
+          "start": 48.66,
+          "end": 48.86
+        },
+        {
+          "text": "miracle",
+          "start": 48.86,
+          "end": 49.16
+        },
+        {
+          "text": "and",
+          "start": 49.56,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "text": "you",
+          "start": 49.82,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.28
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1909",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "text": "an",
+      "start": 0.98,
+      "end": 1.2
+    },
+    {
+      "text": "Illinois",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "text": "coal",
+      "start": 1.44,
+      "end": 1.7
+    },
+    {
+      "text": "company",
+      "start": 1.7,
+      "end": 2.02
+    },
+    {
+      "text": "sealed",
+      "start": 2.02,
+      "end": 2.28
+    },
+    {
+      "text": "a",
+      "start": 2.28,
+      "end": 2.44
+    },
+    {
+      "text": "burning",
+      "start": 2.44,
+      "end": 2.62
+    },
+    {
+      "text": "mine",
+      "start": 2.62,
+      "end": 2.92
+    },
+    {
+      "text": "shaft",
+      "start": 2.92,
+      "end": 3.22
+    },
+    {
+      "text": "shut",
+      "start": 3.22,
+      "end": 3.38
+    },
+    {
+      "text": "to",
+      "start": 3.38,
+      "end": 3.58
+    },
+    {
+      "text": "starve",
+      "start": 3.58,
+      "end": 3.78
+    },
+    {
+      "text": "the",
+      "start": 3.78,
+      "end": 3.98
+    },
+    {
+      "text": "fire",
+      "start": 3.98,
+      "end": 4.2
+    },
+    {
+      "text": "while",
+      "start": 4.62,
+      "end": 4.74
+    },
+    {
+      "text": "dozens",
+      "start": 4.74,
+      "end": 4.96
+    },
+    {
+      "text": "of",
+      "start": 4.96,
+      "end": 5.2
+    },
+    {
+      "text": "miners",
+      "start": 5.2,
+      "end": 5.34
+    },
+    {
+      "text": "were",
+      "start": 5.34,
+      "end": 5.62
+    },
+    {
+      "text": "still",
+      "start": 5.62,
+      "end": 5.82
+    },
+    {
+      "text": "alive",
+      "start": 5.82,
+      "end": 5.92
+    },
+    {
+      "text": "below",
+      "start": 5.92,
+      "end": 6.28
+    },
+    {
+      "text": "On",
+      "start": 7.0,
+      "end": 7.14
+    },
+    {
+      "text": "November",
+      "start": 7.14,
+      "end": 7.32
+    },
+    {
+      "text": "13",
+      "start": 7.32,
+      "end": 7.76
+    },
+    {
+      "text": "in",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "text": "the",
+      "start": 8.32,
+      "end": 8.38
+    },
+    {
+      "text": "tiny",
+      "start": 8.38,
+      "end": 8.56
+    },
+    {
+      "text": "immigrant",
+      "start": 8.56,
+      "end": 8.84
+    },
+    {
+      "text": "town",
+      "start": 8.84,
+      "end": 9.16
+    },
+    {
+      "text": "of",
+      "start": 9.16,
+      "end": 9.3
+    },
+    {
+      "text": "Cherry",
+      "start": 9.3,
+      "end": 9.48
+    },
+    {
+      "text": "Illinois",
+      "start": 9.78,
+      "end": 9.9
+    },
+    {
+      "text": "a",
+      "start": 10.36,
+      "end": 10.48
+    },
+    {
+      "text": "car",
+      "start": 10.48,
+      "end": 10.66
+    },
+    {
+      "text": "of",
+      "start": 10.66,
+      "end": 10.8
+    },
+    {
+      "text": "mule",
+      "start": 10.8,
+      "end": 10.98
+    },
+    {
+      "text": "hay",
+      "start": 10.98,
+      "end": 11.2
+    },
+    {
+      "text": "brushed",
+      "start": 11.2,
+      "end": 11.42
+    },
+    {
+      "text": "an",
+      "start": 11.42,
+      "end": 11.62
+    },
+    {
+      "text": "open",
+      "start": 11.62,
+      "end": 11.76
+    },
+    {
+      "text": "kerosene",
+      "start": 11.76,
+      "end": 12.26
+    },
+    {
+      "text": "torch",
+      "start": 12.26,
+      "end": 12.44
+    },
+    {
+      "text": "underground",
+      "start": 12.44,
+      "end": 12.94
+    },
+    {
+      "text": "Flames",
+      "start": 13.46,
+      "end": 13.7
+    },
+    {
+      "text": "raced",
+      "start": 13.7,
+      "end": 14.0
+    },
+    {
+      "text": "through",
+      "start": 14.0,
+      "end": 14.28
+    },
+    {
+      "text": "dry",
+      "start": 14.28,
+      "end": 14.5
+    },
+    {
+      "text": "wooden",
+      "start": 14.5,
+      "end": 14.7
+    },
+    {
+      "text": "timbers",
+      "start": 14.7,
+      "end": 15.1
+    },
+    {
+      "text": "choking",
+      "start": 15.38,
+      "end": 15.6
+    },
+    {
+      "text": "tunnels",
+      "start": 15.6,
+      "end": 15.88
+    },
+    {
+      "text": "with",
+      "start": 15.88,
+      "end": 16.14
+    },
+    {
+      "text": "deadly",
+      "start": 16.14,
+      "end": 16.32
+    },
+    {
+      "text": "black",
+      "start": 16.32,
+      "end": 16.66
+    },
+    {
+      "text": "smoke",
+      "start": 16.66,
+      "end": 16.92
+    },
+    {
+      "text": "while",
+      "start": 16.92,
+      "end": 17.38
+    },
+    {
+      "text": "nearly",
+      "start": 17.38,
+      "end": 17.56
+    },
+    {
+      "text": "500",
+      "start": 17.56,
+      "end": 17.92
+    },
+    {
+      "text": "men",
+      "start": 17.92,
+      "end": 18.3
+    },
+    {
+      "text": "and",
+      "start": 18.3,
+      "end": 18.44
+    },
+    {
+      "text": "boys",
+      "start": 18.44,
+      "end": 18.58
+    },
+    {
+      "text": "fought",
+      "start": 18.58,
+      "end": 18.9
+    },
+    {
+      "text": "for",
+      "start": 18.9,
+      "end": 19.08
+    },
+    {
+      "text": "air",
+      "start": 19.08,
+      "end": 19.28
+    },
+    {
+      "text": "Twelve",
+      "start": 19.86,
+      "end": 20.02
+    },
+    {
+      "text": "brave",
+      "start": 20.02,
+      "end": 20.28
+    },
+    {
+      "text": "rescuers",
+      "start": 20.28,
+      "end": 20.74
+    },
+    {
+      "text": "made",
+      "start": 20.74,
+      "end": 20.96
+    },
+    {
+      "text": "six",
+      "start": 20.96,
+      "end": 21.24
+    },
+    {
+      "text": "heroic",
+      "start": 21.24,
+      "end": 21.56
+    },
+    {
+      "text": "elevator",
+      "start": 21.56,
+      "end": 21.78
+    },
+    {
+      "text": "trips",
+      "start": 21.78,
+      "end": 22.18
+    },
+    {
+      "text": "up",
+      "start": 22.18,
+      "end": 22.42
+    },
+    {
+      "text": "and",
+      "start": 22.42,
+      "end": 22.54
+    },
+    {
+      "text": "down",
+      "start": 22.54,
+      "end": 22.72
+    },
+    {
+      "text": "into",
+      "start": 22.72,
+      "end": 22.88
+    },
+    {
+      "text": "the",
+      "start": 22.88,
+      "end": 23.02
+    },
+    {
+      "text": "furnace",
+      "start": 23.02,
+      "end": 23.22
+    },
+    {
+      "text": "before",
+      "start": 23.22,
+      "end": 23.8
+    },
+    {
+      "text": "a",
+      "start": 23.8,
+      "end": 23.92
+    },
+    {
+      "text": "miscommunicated",
+      "start": 23.92,
+      "end": 24.54
+    },
+    {
+      "text": "signal",
+      "start": 24.54,
+      "end": 24.8
+    },
+    {
+      "text": "killed",
+      "start": 24.8,
+      "end": 25.08
+    },
+    {
+      "text": "every",
+      "start": 25.08,
+      "end": 25.34
+    },
+    {
+      "text": "man",
+      "start": 25.34,
+      "end": 25.56
+    },
+    {
+      "text": "in",
+      "start": 25.56,
+      "end": 25.68
+    },
+    {
+      "text": "the",
+      "start": 25.68,
+      "end": 25.76
+    },
+    {
+      "text": "cage",
+      "start": 25.76,
+      "end": 25.92
+    },
+    {
+      "text": "Assuming",
+      "start": 25.92,
+      "end": 26.36
+    },
+    {
+      "text": "nobody",
+      "start": 26.36,
+      "end": 27.0
+    },
+    {
+      "text": "could",
+      "start": 27.0,
+      "end": 27.26
+    },
+    {
+      "text": "survive",
+      "start": 27.26,
+      "end": 27.46
+    },
+    {
+      "text": "below",
+      "start": 27.46,
+      "end": 27.76
+    },
+    {
+      "text": "officials",
+      "start": 28.52,
+      "end": 28.55
+    },
+    {
+      "text": "capped",
+      "start": 28.52,
+      "end": 28.76
+    },
+    {
+      "text": "the",
+      "start": 28.76,
+      "end": 28.96
+    },
+    {
+      "text": "main",
+      "start": 28.96,
+      "end": 29.1
+    },
+    {
+      "text": "shafts",
+      "start": 29.1,
+      "end": 29.52
+    },
+    {
+      "text": "with",
+      "start": 29.52,
+      "end": 29.6
+    },
+    {
+      "text": "planks",
+      "start": 29.6,
+      "end": 29.94
+    },
+    {
+      "text": "and",
+      "start": 29.94,
+      "end": 30.0
+    },
+    {
+      "text": "dirt",
+      "start": 30.0,
+      "end": 30.18
+    },
+    {
+      "text": "to",
+      "start": 30.18,
+      "end": 30.34
+    },
+    {
+      "text": "smother",
+      "start": 30.34,
+      "end": 30.58
+    },
+    {
+      "text": "the",
+      "start": 30.58,
+      "end": 30.7
+    },
+    {
+      "text": "fire",
+      "start": 30.7,
+      "end": 30.94
+    },
+    {
+      "text": "trapping",
+      "start": 31.24,
+      "end": 31.52
+    },
+    {
+      "text": "259",
+      "start": 31.52,
+      "end": 31.92
+    },
+    {
+      "text": "victims",
+      "start": 31.92,
+      "end": 32.6
+    },
+    {
+      "text": "inside",
+      "start": 32.6,
+      "end": 33.06
+    },
+    {
+      "text": "Yet",
+      "start": 33.7,
+      "end": 33.82
+    },
+    {
+      "text": "deep",
+      "start": 33.82,
+      "end": 34.0
+    },
+    {
+      "text": "in",
+      "start": 34.0,
+      "end": 34.16
+    },
+    {
+      "text": "a",
+      "start": 34.16,
+      "end": 34.2
+    },
+    {
+      "text": "dark",
+      "start": 34.2,
+      "end": 34.36
+    },
+    {
+      "text": "side",
+      "start": 34.36,
+      "end": 34.58
+    },
+    {
+      "text": "tunnel",
+      "start": 34.58,
+      "end": 34.78
+    },
+    {
+      "text": "21",
+      "start": 35.1,
+      "end": 35.38
+    },
+    {
+      "text": "Italian",
+      "start": 35.38,
+      "end": 35.78
+    },
+    {
+      "text": "and",
+      "start": 35.78,
+      "end": 36.02
+    },
+    {
+      "text": "immigrant",
+      "start": 36.02,
+      "end": 36.26
+    },
+    {
+      "text": "miners",
+      "start": 36.26,
+      "end": 36.62
+    },
+    {
+      "text": "built",
+      "start": 36.62,
+      "end": 36.9
+    },
+    {
+      "text": "a",
+      "start": 36.9,
+      "end": 37.06
+    },
+    {
+      "text": "mud-and-timber",
+      "start": 37.06,
+      "end": 37.5
+    },
+    {
+      "text": "wall",
+      "start": 37.5,
+      "end": 37.76
+    },
+    {
+      "text": "to",
+      "start": 37.76,
+      "end": 38.0
+    },
+    {
+      "text": "block",
+      "start": 38.0,
+      "end": 38.18
+    },
+    {
+      "text": "the",
+      "start": 38.18,
+      "end": 38.34
+    },
+    {
+      "text": "poison",
+      "start": 38.34,
+      "end": 38.54
+    },
+    {
+      "text": "gas",
+      "start": 38.54,
+      "end": 38.82
+    },
+    {
+      "text": "Eight",
+      "start": 39.44,
+      "end": 39.48
+    },
+    {
+      "text": "unbelievable",
+      "start": 39.48,
+      "end": 39.78
+    },
+    {
+      "text": "days",
+      "start": 39.78,
+      "end": 40.22
+    },
+    {
+      "text": "later",
+      "start": 40.22,
+      "end": 40.62
+    },
+    {
+      "text": "rescue",
+      "start": 40.86,
+      "end": 41.08
+    },
+    {
+      "text": "crews",
+      "start": 41.08,
+      "end": 41.4
+    },
+    {
+      "text": "broke",
+      "start": 41.4,
+      "end": 41.6
+    },
+    {
+      "text": "through",
+      "start": 41.6,
+      "end": 41.88
+    },
+    {
+      "text": "and",
+      "start": 41.88,
+      "end": 42.16
+    },
+    {
+      "text": "pulled",
+      "start": 42.16,
+      "end": 42.34
+    },
+    {
+      "text": "them",
+      "start": 42.34,
+      "end": 42.48
+    },
+    {
+      "text": "out",
+      "start": 42.48,
+      "end": 42.6
+    },
+    {
+      "text": "alive",
+      "start": 42.6,
+      "end": 42.86
+    },
+    {
+      "text": "sparking",
+      "start": 43.24,
+      "end": 43.48
+    },
+    {
+      "text": "public",
+      "start": 43.48,
+      "end": 43.8
+    },
+    {
+      "text": "outrage",
+      "start": 43.8,
+      "end": 44.12
+    },
+    {
+      "text": "that",
+      "start": 44.12,
+      "end": 44.42
+    },
+    {
+      "text": "created",
+      "start": 44.42,
+      "end": 44.62
+    },
+    {
+      "text": "Illinois's",
+      "start": 44.62,
+      "end": 45.26
+    },
+    {
+      "text": "first",
+      "start": 45.26,
+      "end": 45.48
+    },
+    {
+      "text": "Workers",
+      "start": 45.48,
+      "end": 45.7
+    },
+    {
+      "text": "Compensation",
+      "start": 46.14,
+      "end": 46.17
+    },
+    {
+      "text": "Act",
+      "start": 46.14,
+      "end": 46.56
+    },
+    {
+      "text": "Comment",
+      "start": 47.14,
+      "end": 47.24
+    },
+    {
+      "text": "MINE",
+      "start": 47.24,
+      "end": 47.5
+    },
+    {
+      "text": "if",
+      "start": 47.5,
+      "end": 47.74
+    },
+    {
+      "text": "you",
+      "start": 47.74,
+      "end": 47.82
+    },
+    {
+      "text": "never",
+      "start": 47.82,
+      "end": 47.94
+    },
+    {
+      "text": "learned",
+      "start": 47.94,
+      "end": 48.2
+    },
+    {
+      "text": "about",
+      "start": 48.2,
+      "end": 48.36
+    },
+    {
+      "text": "the",
+      "start": 48.36,
+      "end": 48.5
+    },
+    {
+      "text": "Cherry",
+      "start": 48.5,
+      "end": 48.66
+    },
+    {
+      "text": "Mine",
+      "start": 48.66,
+      "end": 48.86
+    },
+    {
+      "text": "miracle",
+      "start": 48.86,
+      "end": 49.16
+    },
+    {
+      "text": "and",
+      "start": 49.56,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.82
+    },
+    {
+      "text": "you",
+      "start": 49.82,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.28
+    }
+  ]
+}

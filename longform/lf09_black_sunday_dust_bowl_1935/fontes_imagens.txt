@@ -1,0 +1,136 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf09_black_sunday_dust_bowl_1935)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_stratford_wall_1935] (ARCHIVE) — archive/arc_01_stratford_wall_1935.jpg (2600x1623)
+  Descricao : Towering Black Blizzard Approaching Stratford, Texas — April 18, 1935 (NOAA)
+  Autor     : George Everett Marsh Jr.
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_storm_approaching_Stratford,_Texas.jpg
+
+[arc_02_spearman_black_sunday] (ARCHIVE) — archive/arc_02_spearman_black_sunday.jpg (2048x1152)
+  Descricao : Black Sunday Wall of Dirt Engulfing Spearman, Texas on April 14, 1935 (Public Domain)
+  Autor     : Unknown photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_storm_in_Spearman,Texas,_1935-04-14.jpg
+
+[arc_03_weather_map_april_15_1935] (ARCHIVE) — archive/arc_03_weather_map_april_15_1935.jpg (1888x1057)
+  Descricao : U.S. Weather Bureau Surface Analysis Following the Black Sunday Cold Front (April 1935)
+  Autor     : U.S. Weather Bureau
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:U.S._Weather_Bureau_Surface_Analysis_at_7-00_am_CST_on_April_15,_1935.jpg
+
+[arc_04_beaver_ok_april_1935] (ARCHIVE) — archive/arc_04_beaver_ok_april_1935.jpg (960x818)
+  Descricao : Weather Bureau Log in Beaver, Oklahoma Documenting Black Sunday Darkness (April 1935)
+  Autor     : US Department of Agriculture, Weather Bureau
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:US_weather_bureau,_Beaver,_OK,_April_1935.png
+
+[arc_05_rothstein_cimarron_walk] (ARCHIVE) — archive/arc_05_rothstein_cimarron_walk.jpg (2600x2541)
+  Descricao : Arthur Coble and His Sons Walking Into a Dust Storm in Cimarron County, Oklahoma (Arthur Rothstein, FSA)
+  Autor     : Arthur Rothstein
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg
+
+[arc_06_cimarron_abandoned_farm] (ARCHIVE) — archive/arc_06_cimarron_abandoned_farm.jpg (2600x2566)
+  Descricao : Abandoned Farmstead Buried Beneath Drifted Topsoil in Cimarron County, Oklahoma (FSA)
+  Autor     : Arthur Rothstein
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:An_abandoned_farm,_Cimarron_County,_Oklahoma,_8b38302a.jpg
+
+[arc_07_dalhart_farm_1938] (ARCHIVE) — archive/arc_07_dalhart_farm_1938.jpg (2600x1996)
+  Descricao : Buried Machinery and Dune-Choked Fence Lines North of Dalhart, Texas (Dorothea Lange, FSA)
+  Autor     : Dorothea Lange
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_Bowl_farm._Coldwater_District,_north_of_Dalhart,_Texas.jpg
+
+[arc_08_texas_panhandle_fsa] (ARCHIVE) — archive/arc_08_texas_panhandle_fsa.jpg (2600x1935)
+  Descricao : Pulverized Soil Drifting Across the Texas Panhandle During the 1930s Drought (FSA)
+  Autor     : Arthur Rothstein
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_bowl,_Texas_Panhandle,_TX_fsa.8b27276_edit.jpg
+
+[arc_09_dallas_sd_1936] (ARCHIVE) — archive/arc_09_dallas_sd_1936.jpg (2400x1800)
+  Descricao : Buried Machinery and Barn in Dallas, South Dakota Amid the 1936 Drought (USDA)
+  Autor     : Sloan (?)
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_Bowl_-_Dallas,_South_Dakota_1936.jpg
+
+[arc_10_texas_county_ok] (ARCHIVE) — archive/arc_10_texas_county_ok.jpg (1600x1265)
+  Descricao : Desolate Farmland in Texas County in the Oklahoma Panhandle During the Dust Bowl
+  Autor     : USDA
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dust_Bowl_in_Texas_County,_Oklahoma.jpg
+
+[arc_11_kansas_wheat_harvester] (ARCHIVE) — archive/arc_11_kansas_wheat_harvester.jpg (1536x1203)
+  Descricao : Mechanized Wheat Harvesting Across the Great Plains During the Great Plow-Up (LOC)
+  Autor     : Miscellaneous Items in High Demand, PPOC, Library of Congress
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:A_Kansas_wheat_field,_Harvester_Combine_in_action_LCCN2012646392.jpg
+
+[arc_12_lange_abandoned_home] (ARCHIVE) — archive/arc_12_lange_abandoned_home.jpg (2600x2000)
+  Descricao : Abandoned Homestead Surrounded by Furrowed Dry Soil on the Southern Plains (Dorothea Lange)
+  Autor     : Dorothea Lange
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Abandoned_Dust_Bowl_Home_-_Dorothea_Lange.jpg
+
+[arc_13_lange_refugees_roadside] (ARCHIVE) — archive/arc_13_lange_refugees_roadside.jpg (2600x2536)
+  Descricao : Oklahoma Drought Refugees Heading West With Loaded Cars Along the Highway (Dorothea Lange, 1936)
+  Autor     : Dorothea Lange
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Drought_refugees_from_Oklahoma_camping_by_the_roadside,_Blythe,_California,_1936.jpg
+
+[arc_14_lange_missouri_family] (ARCHIVE) — archive/arc_14_lange_missouri_family.jpg (2468x2600)
+  Descricao : Midwest Family Displaced by the Dust Bowl Stranded Along the Road West (Dorothea Lange)
+  Autor     : Dorothea Lange / Adam Cuerden
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Broke,_baby_sick,_and_car_trouble!_-_Dorothea_Langes_photo_of_a_Missouri_family_of_five_in_the_vicinity_of_Tracy,_California.jpg
+
+[arc_15_bennett_senate_1935] (ARCHIVE) — archive/arc_15_bennett_senate_1935.jpg (2600x2094)
+  Descricao : Hugh Hammond Bennett Presenting Soil Erosion Evidence Before U.S. Senators in Washington (LOC)
+  Autor     : Harris & Ewing, photographer
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Senators_see_damage_done_by_soil_erosion._Washington,_D.C.,_March_9._H.H._Bennett,_Chief_of_the_U.S._Soil_Conservation_Service,_is_shown_describing_to_members_of_the_Senate_Unemployment_and_LCCN2016873137.jpg
+
+[arc_16_bennett_south_dakota] (ARCHIVE) — archive/arc_16_bennett_south_dakota.jpg (2600x1733)
+  Descricao : Soil Conservation Service Chief Hugh Hammond Bennett Inspecting Eroded Plains Soil (USDA)
+  Autor     : USDA NRCS South Dakota
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:SCS_Chief_Hugh_Hammond_Bennett_in_SD_(8119997207).jpg
+
+[arc_17_shelterbelt_nebraska_1938] (ARCHIVE) — archive/arc_17_shelterbelt_nebraska_1938.jpg (2048x1387)
+  Descricao : Crews Planting the 1,000-Mile Great Plains Shelterbelt Windbreak in Nebraska (1938, USFS)
+  Autor     : Forest Service Photography
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Historical_Forest_Service_Photos_(19380815-FS-Nebraska-CAT-367587).png
+
+[arc_18_shelterbelt_windbreak_dpla] (ARCHIVE) — archive/arc_18_shelterbelt_windbreak_dpla.jpg (2600x2102)
+  Descricao : Newly Planted Tree Windbreaks Anchoring Vulnerable Plains Farmland (DPLA)
+  Autor     : Department of Agriculture. Forest Service. 7/1/1905
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Shelterbelts-_Windbreaks_-_Nebraska_-_DPLA_-_7386269e798b66547766ab5b41a81bac.jpg
+
+[today_01_contour_plowing_usda] (TODAY) — today/today_01_contour_plowing_usda.jpg (2100x1500)
+  Descricao : Modern Contour Strip Cropping & Conservation Agriculture Protecting Heartland Topsoil (USDA)
+  Autor     : U.S. Department of Agriculture
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:NRCSIA01004_-_Flickr_-_USDAgov.jpg
+
+[today_02_cimarron_grassland] (TODAY) — today/today_02_cimarron_grassland.jpg (2600x1950)
+  Descricao : Cimarron National Grassland Today — Restored Native Prairie in Southwestern Kansas
+  Autor     : Zorin09
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Cimarron_grassland.jpg
+
+[today_03_kansas_wheat_panorama] (TODAY) — today/today_03_kansas_wheat_panorama.jpg (2600x1312)
+  Descricao : Modern Kansas Wheat Country Under Vast Plains Skies Today
+  Autor     : James Watkins
+  Licenca   : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Kansas_Summer_Wheat_and_Storm_Panorama.jpg
+
+[today_04_kansas_fields_fema] (TODAY) — today/today_04_kansas_fields_fema.jpg (2600x1727)
+  Descricao : Fertile Plains Fields Preserved by Conservation Laws Born After Black Sunday (FEMA)
+  Autor     : John Shea
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:FEMA_-_35029_-_Kansas_wheat_field.jpg

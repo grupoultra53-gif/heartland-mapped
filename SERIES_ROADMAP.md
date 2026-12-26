@@ -67,9 +67,37 @@
 
 ---
 
-## Próxima Fila Editorial (Janeiro 2027 — Fórmula Vencedora de Desastres & Injustiça)
-- **Longo #08 (Ter 05/01):** *The 1940 Armistice Day Blizzard: 60°F Morning to 154 Dead Across the Midwest*
-- **Longo #09 (Sex 08/01):** *Black Sunday (1935) & The Dust Bowl: When Daylight Vanished Across the Plains*
-- **Longo #10 (Ter 12/01):** *The 1903 Iroquois Theatre Fire: "Absolutely Fireproof" — 602 Dead in 15 Minutes*
-- **Longo #11 (Sex 15/01):** *The 1894 Great Hinckley Firestorm & The Train That Saved 300 Lives (Minnesota)*
-- **Shorts #24–#30 (Seg/Qua/Qui/Sáb/Dom):** Hinckley Rescue Train (1894), Great Dayton Flood (1913), Flint-Beecher F5 Tornado (1953), Cherry Mine Disaster (1909), 1974 Super Outbreak, Valmeyer Town That Moved (1993), Ohio's Non-Rectangular Flag.
+## Produção Completa — Janeiro 2027 (30 Vídeos: 22 Shorts + 8 Longos · Todos às 09:00 RR YT + FB)
+
+| # | Data | Dia | Formato | Episódio / Título | Status | Drive |
+| :-: | :--- | :---: | :---: | :--- | :--- | :--- |
+| **01** | **02/01** | Sáb | **Short #24** | *The 1894 Hinckley Firestorm & Heroic Rescue Train* (`TRAIN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep24](https://drive.google.com/file/d/1idMy6aSjARGQF2AoI0Fuxx29Zrt6mcke/view) |
+| **02** | **03/01** | Dom | **Short #25** | *The 1913 Great Dayton Flood (20 Feet of Water)* (`FLOOD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep25](https://drive.google.com/file/d/1YOE0XNChr0V3qZuHjF2VkFhGItBnpVs9/view) |
+| **03** | **04/01** | Seg | **Short #26** | *The 1953 Flint-Beecher F5 Tornado* (`SIREN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep26](https://drive.google.com/file/d/1CdHKeCtI6K8H1Wf_DIrZGdKnE10E-GGI/view) |
+| **04** | **05/01** | **Ter** | **Longo #08** (`8:04`) | ***The 1940 Armistice Day Blizzard: From a 60°F Morning to 154 Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF08](https://drive.google.com/drive/folders/1q7HL_iD6cVVAnlWXg7JaeEBIULe8ZplE) |
+| **05** | **06/01** | Qua | **Short #27** | *The 1909 Cherry Mine Disaster (Illinois)* (`MINE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep27](https://drive.google.com/file/d/1LYPp2GOOijWYcDpasVbAxLeqyq0bDw6U/view) |
+| **06** | **07/01** | Qui | **Short #28** | *The 1974 Super Outbreak: 148 Tornadoes in 24 Hours* (`RADAR`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep28](https://drive.google.com/file/d/1qQJUevsGrkvXQf3Jc8stbvIOPhtLwZLC/view) |
+| **07** | **08/01** | **Sex** | **Longo #09** (`8:07`) | ***Black Sunday 1935: The Day a 1,000-Mile Wall of Dirt Erased Daylight*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF09](https://drive.google.com/drive/folders/1p2cNnBuGWWkvS9FJeqMPpKVlU0BmYQh-) |
+| **08** | **09/01** | Sáb | **Short #29** | *The 1918 Cloquet Firestorm (38 Towns Erased)* (`FIRE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep29](https://drive.google.com/file/d/1q7wjensbbH_lCf1wdJ_oNrwjhswZSjZv/view) |
+| **09** | **10/01** | Dom | **Short #30** | *The 1888 Schoolhouse Blizzard & Minnie Freeman* (`BLIZZARD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep30](https://drive.google.com/file/d/1Ip3Uhw_qeyZ8LMSE-4YG6agxI3vEoTV_/view) |
+| **10** | **11/01** | Seg | **Short #31** | *The 1965 Palm Sunday Twin Tornadoes* (`WATCH`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep31](https://drive.google.com/file/d/1-cZRJ9rilIoPhjzNd7Atohi5rrer7OqD/view) |
+| **11** | **12/01** | **Ter** | **Longo #10** (`8:08`) | ***The 1903 Iroquois Theatre Fire: How "Fireproof" Doors Killed 602*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF10](https://drive.google.com/drive/folders/1eK71snuPv-hteRRrajzR2LwnjsBxIL_H) |
+| **12** | **13/01** | Qua | **Short #32** | *The 1865 SS Sultana Disaster (Deadlier Than Titanic)* (`SULTANA`) | Áudio + 7/8 artes prontos | Pendente arte `08` |
+| **13** | **14/01** | Qui | **Short #33** | *The 1958 SS Carl D. Bradley Shipwreck (Rogers City, MI)* (`LAKES`) | Áudio + 2/8 artes prontos | Pendente 6 artes |
+| **14** | **15/01** | **Sex** | **Longo #11** (`8:08`) | ***Minnesota's Forgotten Firestorms: Hinckley 1894 & Cloquet 1918*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF11](https://drive.google.com/drive/folders/13jo-xYMF9z0zAD_cLtSqUwFgM897hV5J) |
+| **15** | **16/01** | Sáb | **Short #34** | *The 1908 Collinwood School Fire (Ohio)* (`SCHOOL`) | Áudio + SRT prontos | Pendente artes |
+| **16** | **17/01** | Dom | **Short #35** | *The 1896 St. Louis Cyclone & Eads Bridge* (`BRIDGE`) | Áudio + SRT prontos | Pendente artes |
+| **17** | **18/01** | Seg | **Short #36** | *The Great Flood of 1993: Valmeyer Moved Up a Bluff* (`BLUFF`) | Áudio + SRT prontos | Pendente artes |
+| **18** | **19/01** | **Ter** | **Longo #12** (`8:08`) | ***The 1913 Great Dayton Flood & the Five Dry Dams That Saved Ohio*** | Áudio + 18 arquivos PD/CC + Spec prontos | Pendente 7 mapas |
+| **19** | **20/01** | Qua | **Short #37** | *The 1966 SS Daniel J. Morrell (One Sole Survivor)* (`SURVIVOR`) | Áudio + SRT prontos | Pendente artes |
+| **20** | **21/01** | Qui | **Short #38** | *The 1881 Thumb Fire (Birth of the American Red Cross)* (`CROSS`) | Áudio + SRT prontos | Pendente artes |
+| **21** | **22/01** | **Sex** | **Longo #13** (`8:08`) | ***The 1865 SS Sultana Disaster: Deadlier Than Titanic on the Mississippi*** | Áudio + 18 arquivos PD/CC + Spec prontos | Pendente 7 mapas |
+| **22** | **23/01** | Sáb | **Short #39** | *The 1967 Silver Bridge Collapse (Eyebar 330)* (`INSPECT`) | Áudio + SRT prontos | Pendente artes |
+| **23** | **24/01** | Dom | **Short #40** | *The 1913 White Hurricane (Great Lakes)* (`HURRICANE`) | Áudio + SRT prontos | Pendente artes |
+| **24** | **25/01** | Seg | **Short #41** | *The Great Ohio River Flood of 1937* (`WALL`) | Áudio + SRT prontos | Pendente artes |
+| **25** | **26/01** | **Ter** | **Longo #14** (`~8:08`) | ***The 1888 Schoolhouse Blizzard: From a Mild Morning to 235+ Dead*** | Áudio + 18 arquivos PD/CC + Spec prontos | Pendente 7 mapas |
+| **26** | **27/01** | Qua | **Short #42** | *The Great Chicago Underground Tunnel Flood (1992)* (`TUNNEL`) | Áudio + SRT prontos | Pendente artes |
+| **27** | **28/01** | Qui | **Short #43** | *The 1876 Ashtabula River Railroad Bridge Collapse* (`IRON`) | Áudio + SRT prontos | Pendente artes |
+| **28** | **29/01** | **Sex** | **Longo #15** (`~8:08`) | ***The 1974 Super Outbreak: 148 Tornadoes & Dr. Ted Fujita's Radar Revolution*** | Áudio + 19 arquivos PD/CC + Spec prontos | Pendente 7 mapas |
+| **29** | **30/01** | Sáb | **Short #44** | *The 1860 PS Lady Elgin Shipwreck & Edward Spencer* (`SWIM`) | Áudio + SRT prontos | Pendente artes |
+| **30** | **31/01** | Dom | **Short #45** | *The 1936 North American Heat Wave (121°F in ND)* (`HEAT`) | Áudio + SRT prontos | Pendente artes |

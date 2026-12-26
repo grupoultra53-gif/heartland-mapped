@@ -1,0 +1,1850 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 57.532,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In July 1936, North Dakota hit an unbelievable 121 degrees\u2014part of a forgotten Midwest heat wave that killed roughly 5,000 Americans.",
+      "start_sec": 0.0,
+      "speech_end_sec": 7.4,
+      "end_sec": 8.1,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "July",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "1936",
+          "start": 0.22,
+          "end": 0.76
+        },
+        {
+          "text": "North",
+          "start": 1.4,
+          "end": 1.68
+        },
+        {
+          "text": "Dakota",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "text": "hit",
+          "start": 1.84,
+          "end": 2.18
+        },
+        {
+          "text": "an",
+          "start": 2.18,
+          "end": 2.26
+        },
+        {
+          "text": "unbelievable",
+          "start": 2.26,
+          "end": 2.62
+        },
+        {
+          "text": "121",
+          "start": 2.62,
+          "end": 3.32
+        },
+        {
+          "text": "degrees",
+          "start": 3.32,
+          "end": 3.86
+        },
+        {
+          "text": "part",
+          "start": 4.34,
+          "end": 4.56
+        },
+        {
+          "text": "of",
+          "start": 4.56,
+          "end": 4.68
+        },
+        {
+          "text": "a",
+          "start": 4.68,
+          "end": 4.74
+        },
+        {
+          "text": "forgotten",
+          "start": 4.74,
+          "end": 4.98
+        },
+        {
+          "text": "Midwest",
+          "start": 4.98,
+          "end": 5.26
+        },
+        {
+          "text": "heat",
+          "start": 5.26,
+          "end": 5.62
+        },
+        {
+          "text": "wave",
+          "start": 5.62,
+          "end": 5.8
+        },
+        {
+          "text": "that",
+          "start": 5.8,
+          "end": 6.04
+        },
+        {
+          "text": "killed",
+          "start": 6.04,
+          "end": 6.24
+        },
+        {
+          "text": "roughly",
+          "start": 6.24,
+          "end": 6.42
+        },
+        {
+          "text": "5,000",
+          "start": 6.42,
+          "end": 7.22
+        },
+        {
+          "text": "Americans",
+          "start": 7.22,
+          "end": 7.4
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Even crazier, just five months earlier in February 1936, North Dakota had plunged to sixty below zero\u2014a 181-degree swing in one single year.",
+      "start_sec": 8.1,
+      "speech_end_sec": 16.24,
+      "end_sec": 16.58,
+      "words": [
+        {
+          "text": "Even",
+          "start": 8.16,
+          "end": 8.42
+        },
+        {
+          "text": "crazier",
+          "start": 8.42,
+          "end": 8.88
+        },
+        {
+          "text": "just",
+          "start": 9.06,
+          "end": 9.34
+        },
+        {
+          "text": "five",
+          "start": 9.34,
+          "end": 9.6
+        },
+        {
+          "text": "months",
+          "start": 9.6,
+          "end": 9.78
+        },
+        {
+          "text": "earlier",
+          "start": 9.78,
+          "end": 10.06
+        },
+        {
+          "text": "in",
+          "start": 10.06,
+          "end": 10.24
+        },
+        {
+          "text": "February",
+          "start": 10.24,
+          "end": 10.44
+        },
+        {
+          "text": "1936",
+          "start": 10.44,
+          "end": 11.34
+        },
+        {
+          "text": "North",
+          "start": 11.68,
+          "end": 11.94
+        },
+        {
+          "text": "Dakota",
+          "start": 11.94,
+          "end": 12.18
+        },
+        {
+          "text": "had",
+          "start": 12.18,
+          "end": 12.4
+        },
+        {
+          "text": "plunged",
+          "start": 12.4,
+          "end": 12.6
+        },
+        {
+          "text": "to",
+          "start": 12.6,
+          "end": 12.86
+        },
+        {
+          "text": "sixty",
+          "start": 12.86,
+          "end": 13.1
+        },
+        {
+          "text": "below",
+          "start": 13.1,
+          "end": 13.3
+        },
+        {
+          "text": "zero",
+          "start": 13.3,
+          "end": 13.68
+        },
+        {
+          "text": "a",
+          "start": 14.1,
+          "end": 14.57
+        },
+        {
+          "text": "181-degree",
+          "start": 14.57,
+          "end": 15.04
+        },
+        {
+          "text": "swing",
+          "start": 15.04,
+          "end": 15.32
+        },
+        {
+          "text": "in",
+          "start": 15.32,
+          "end": 15.5
+        },
+        {
+          "text": "one",
+          "start": 15.5,
+          "end": 15.66
+        },
+        {
+          "text": "single",
+          "start": 15.66,
+          "end": 15.92
+        },
+        {
+          "text": "year",
+          "start": 15.92,
+          "end": 16.24
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Right at the height of the Dust Bowl and Great Depression, a stalled dome of scorching air locked over the entire American Heartland.",
+      "start_sec": 16.58,
+      "speech_end_sec": 21.98,
+      "end_sec": 22.4,
+      "words": [
+        {
+          "text": "Right",
+          "start": 16.64,
+          "end": 16.86
+        },
+        {
+          "text": "at",
+          "start": 16.86,
+          "end": 17.0
+        },
+        {
+          "text": "the",
+          "start": 17.0,
+          "end": 17.04
+        },
+        {
+          "text": "height",
+          "start": 17.04,
+          "end": 17.22
+        },
+        {
+          "text": "of",
+          "start": 17.22,
+          "end": 17.32
+        },
+        {
+          "text": "the",
+          "start": 17.32,
+          "end": 17.42
+        },
+        {
+          "text": "Dust",
+          "start": 17.42,
+          "end": 17.56
+        },
+        {
+          "text": "Bowl",
+          "start": 17.56,
+          "end": 17.78
+        },
+        {
+          "text": "and",
+          "start": 17.78,
+          "end": 17.98
+        },
+        {
+          "text": "Great",
+          "start": 17.98,
+          "end": 18.16
+        },
+        {
+          "text": "Depression",
+          "start": 18.16,
+          "end": 18.46
+        },
+        {
+          "text": "a",
+          "start": 18.94,
+          "end": 19.06
+        },
+        {
+          "text": "stalled",
+          "start": 19.06,
+          "end": 19.22
+        },
+        {
+          "text": "dome",
+          "start": 19.22,
+          "end": 19.58
+        },
+        {
+          "text": "of",
+          "start": 19.58,
+          "end": 19.78
+        },
+        {
+          "text": "scorching",
+          "start": 19.78,
+          "end": 20.16
+        },
+        {
+          "text": "air",
+          "start": 20.16,
+          "end": 20.36
+        },
+        {
+          "text": "locked",
+          "start": 20.36,
+          "end": 20.56
+        },
+        {
+          "text": "over",
+          "start": 20.56,
+          "end": 20.86
+        },
+        {
+          "text": "the",
+          "start": 20.86,
+          "end": 20.96
+        },
+        {
+          "text": "entire",
+          "start": 20.96,
+          "end": 21.18
+        },
+        {
+          "text": "American",
+          "start": 21.18,
+          "end": 21.58
+        },
+        {
+          "text": "Heartland",
+          "start": 21.58,
+          "end": 21.98
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "On July 6, Steele, North Dakota hit 121 degrees, while Kansas, South Dakota, Nebraska, and Iowa shattered all-time heat records that still stand today.",
+      "start_sec": 22.4,
+      "speech_end_sec": 30.44,
+      "end_sec": 30.88,
+      "words": [
+        {
+          "text": "On",
+          "start": 22.46,
+          "end": 22.76
+        },
+        {
+          "text": "July",
+          "start": 22.76,
+          "end": 22.86
+        },
+        {
+          "text": "6",
+          "start": 22.86,
+          "end": 23.24
+        },
+        {
+          "text": "Steele",
+          "start": 23.54,
+          "end": 23.74
+        },
+        {
+          "text": "North",
+          "start": 23.74,
+          "end": 24.1
+        },
+        {
+          "text": "Dakota",
+          "start": 24.1,
+          "end": 24.26
+        },
+        {
+          "text": "hit",
+          "start": 24.26,
+          "end": 24.64
+        },
+        {
+          "text": "121",
+          "start": 24.64,
+          "end": 24.94
+        },
+        {
+          "text": "degrees",
+          "start": 24.94,
+          "end": 25.54
+        },
+        {
+          "text": "while",
+          "start": 25.54,
+          "end": 26.1
+        },
+        {
+          "text": "Kansas",
+          "start": 26.1,
+          "end": 26.42
+        },
+        {
+          "text": "South",
+          "start": 26.62,
+          "end": 26.7
+        },
+        {
+          "text": "Dakota",
+          "start": 26.7,
+          "end": 26.98
+        },
+        {
+          "text": "Nebraska",
+          "start": 27.28,
+          "end": 27.31
+        },
+        {
+          "text": "and",
+          "start": 27.82,
+          "end": 27.85
+        },
+        {
+          "text": "Iowa",
+          "start": 27.82,
+          "end": 28.0
+        },
+        {
+          "text": "shattered",
+          "start": 28.0,
+          "end": 28.62
+        },
+        {
+          "text": "all-time",
+          "start": 28.62,
+          "end": 29.06
+        },
+        {
+          "text": "heat",
+          "start": 29.06,
+          "end": 29.2
+        },
+        {
+          "text": "records",
+          "start": 29.2,
+          "end": 29.44
+        },
+        {
+          "text": "that",
+          "start": 29.44,
+          "end": 29.66
+        },
+        {
+          "text": "still",
+          "start": 29.66,
+          "end": 29.86
+        },
+        {
+          "text": "stand",
+          "start": 29.86,
+          "end": 30.1
+        },
+        {
+          "text": "today",
+          "start": 30.1,
+          "end": 30.44
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "In 1936, virtually zero American homes had air conditioning\u2014forcing sweltering city families to sleep outdoors on lawns, porches, and park grass.",
+      "start_sec": 30.88,
+      "speech_end_sec": 37.86,
+      "end_sec": 38.3,
+      "words": [
+        {
+          "text": "In",
+          "start": 30.94,
+          "end": 31.02
+        },
+        {
+          "text": "1936",
+          "start": 31.02,
+          "end": 31.48
+        },
+        {
+          "text": "virtually",
+          "start": 31.68,
+          "end": 32.24
+        },
+        {
+          "text": "zero",
+          "start": 32.24,
+          "end": 32.58
+        },
+        {
+          "text": "American",
+          "start": 32.58,
+          "end": 33.0
+        },
+        {
+          "text": "homes",
+          "start": 33.0,
+          "end": 33.24
+        },
+        {
+          "text": "had",
+          "start": 33.24,
+          "end": 33.46
+        },
+        {
+          "text": "air",
+          "start": 33.46,
+          "end": 33.56
+        },
+        {
+          "text": "conditioning",
+          "start": 33.56,
+          "end": 33.78
+        },
+        {
+          "text": "forcing",
+          "start": 34.26,
+          "end": 34.56
+        },
+        {
+          "text": "sweltering",
+          "start": 34.56,
+          "end": 34.98
+        },
+        {
+          "text": "city",
+          "start": 34.98,
+          "end": 35.22
+        },
+        {
+          "text": "families",
+          "start": 35.22,
+          "end": 35.54
+        },
+        {
+          "text": "to",
+          "start": 35.54,
+          "end": 35.76
+        },
+        {
+          "text": "sleep",
+          "start": 35.76,
+          "end": 35.94
+        },
+        {
+          "text": "outdoors",
+          "start": 35.94,
+          "end": 36.16
+        },
+        {
+          "text": "on",
+          "start": 36.16,
+          "end": 36.52
+        },
+        {
+          "text": "lawns",
+          "start": 36.52,
+          "end": 36.94
+        },
+        {
+          "text": "porches",
+          "start": 36.94,
+          "end": 37.22
+        },
+        {
+          "text": "and",
+          "start": 37.32,
+          "end": 37.42
+        },
+        {
+          "text": "park",
+          "start": 37.42,
+          "end": 37.58
+        },
+        {
+          "text": "grass",
+          "start": 37.58,
+          "end": 37.86
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Railroad tracks buckled in the afternoon glare, parched crops withered into dry tinder, and hospitals overflowed with heatstroke victims across twelve states.",
+      "start_sec": 38.3,
+      "speech_end_sec": 45.14,
+      "end_sec": 45.68,
+      "words": [
+        {
+          "text": "Railroad",
+          "start": 38.36,
+          "end": 38.52
+        },
+        {
+          "text": "tracks",
+          "start": 38.52,
+          "end": 38.86
+        },
+        {
+          "text": "buckled",
+          "start": 38.86,
+          "end": 39.3
+        },
+        {
+          "text": "in",
+          "start": 39.3,
+          "end": 39.4
+        },
+        {
+          "text": "the",
+          "start": 39.4,
+          "end": 39.46
+        },
+        {
+          "text": "afternoon",
+          "start": 39.46,
+          "end": 39.64
+        },
+        {
+          "text": "glare",
+          "start": 39.64,
+          "end": 40.02
+        },
+        {
+          "text": "parched",
+          "start": 40.58,
+          "end": 40.8
+        },
+        {
+          "text": "crops",
+          "start": 40.8,
+          "end": 41.02
+        },
+        {
+          "text": "withered",
+          "start": 41.02,
+          "end": 41.4
+        },
+        {
+          "text": "into",
+          "start": 41.4,
+          "end": 41.56
+        },
+        {
+          "text": "dry",
+          "start": 41.56,
+          "end": 41.8
+        },
+        {
+          "text": "tinder",
+          "start": 41.8,
+          "end": 42.06
+        },
+        {
+          "text": "and",
+          "start": 42.5,
+          "end": 42.58
+        },
+        {
+          "text": "hospitals",
+          "start": 42.58,
+          "end": 42.78
+        },
+        {
+          "text": "overflowed",
+          "start": 42.78,
+          "end": 43.54
+        },
+        {
+          "text": "with",
+          "start": 43.54,
+          "end": 43.64
+        },
+        {
+          "text": "heatstroke",
+          "start": 43.64,
+          "end": 43.98
+        },
+        {
+          "text": "victims",
+          "start": 43.98,
+          "end": 44.3
+        },
+        {
+          "text": "across",
+          "start": 44.3,
+          "end": 44.54
+        },
+        {
+          "text": "twelve",
+          "start": 44.54,
+          "end": 44.84
+        },
+        {
+          "text": "states",
+          "start": 44.84,
+          "end": 45.14
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "By summer's end, an estimated five thousand people had perished, cementing July 1936 as the deadliest, most extreme weather year in Heartland history.",
+      "start_sec": 45.68,
+      "speech_end_sec": 52.62,
+      "end_sec": 53.2,
+      "words": [
+        {
+          "text": "By",
+          "start": 45.74,
+          "end": 45.82
+        },
+        {
+          "text": "summer's",
+          "start": 45.82,
+          "end": 46.16
+        },
+        {
+          "text": "end",
+          "start": 46.16,
+          "end": 46.34
+        },
+        {
+          "text": "an",
+          "start": 46.6,
+          "end": 46.72
+        },
+        {
+          "text": "estimated",
+          "start": 46.72,
+          "end": 46.96
+        },
+        {
+          "text": "five",
+          "start": 46.96,
+          "end": 47.34
+        },
+        {
+          "text": "thousand",
+          "start": 47.34,
+          "end": 47.72
+        },
+        {
+          "text": "people",
+          "start": 47.72,
+          "end": 48.0
+        },
+        {
+          "text": "had",
+          "start": 48.0,
+          "end": 48.12
+        },
+        {
+          "text": "perished",
+          "start": 48.12,
+          "end": 48.36
+        },
+        {
+          "text": "cementing",
+          "start": 48.8,
+          "end": 49.16
+        },
+        {
+          "text": "July",
+          "start": 49.16,
+          "end": 49.3
+        },
+        {
+          "text": "1936",
+          "start": 49.3,
+          "end": 49.84
+        },
+        {
+          "text": "as",
+          "start": 49.84,
+          "end": 50.34
+        },
+        {
+          "text": "the",
+          "start": 50.34,
+          "end": 50.44
+        },
+        {
+          "text": "deadliest",
+          "start": 50.44,
+          "end": 50.64
+        },
+        {
+          "text": "most",
+          "start": 50.64,
+          "end": 51.04
+        },
+        {
+          "text": "extreme",
+          "start": 51.04,
+          "end": 51.4
+        },
+        {
+          "text": "weather",
+          "start": 51.4,
+          "end": 51.64
+        },
+        {
+          "text": "year",
+          "start": 51.64,
+          "end": 51.88
+        },
+        {
+          "text": "in",
+          "start": 51.88,
+          "end": 52.0
+        },
+        {
+          "text": "Heartland",
+          "start": 52.0,
+          "end": 52.28
+        },
+        {
+          "text": "history",
+          "start": 52.28,
+          "end": 52.62
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment HEAT if your family ever talked about the brutal summer of 1936\u2014and now you know...",
+      "start_sec": 53.2,
+      "speech_end_sec": 57.28,
+      "end_sec": 57.532,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 53.26,
+          "end": 53.44
+        },
+        {
+          "text": "HEAT",
+          "start": 53.44,
+          "end": 53.72
+        },
+        {
+          "text": "if",
+          "start": 53.72,
+          "end": 53.96
+        },
+        {
+          "text": "your",
+          "start": 53.96,
+          "end": 54.06
+        },
+        {
+          "text": "family",
+          "start": 54.06,
+          "end": 54.28
+        },
+        {
+          "text": "ever",
+          "start": 54.28,
+          "end": 54.5
+        },
+        {
+          "text": "talked",
+          "start": 54.5,
+          "end": 54.74
+        },
+        {
+          "text": "about",
+          "start": 54.74,
+          "end": 54.94
+        },
+        {
+          "text": "the",
+          "start": 54.94,
+          "end": 55.04
+        },
+        {
+          "text": "brutal",
+          "start": 55.04,
+          "end": 55.2
+        },
+        {
+          "text": "summer",
+          "start": 55.2,
+          "end": 55.52
+        },
+        {
+          "text": "of",
+          "start": 55.52,
+          "end": 55.68
+        },
+        {
+          "text": "1936",
+          "start": 55.68,
+          "end": 56.16
+        },
+        {
+          "text": "and",
+          "start": 56.54,
+          "end": 56.86
+        },
+        {
+          "text": "now",
+          "start": 56.86,
+          "end": 57.0
+        },
+        {
+          "text": "you",
+          "start": 57.0,
+          "end": 57.12
+        },
+        {
+          "text": "know",
+          "start": 57.12,
+          "end": 57.28
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "July",
+      "start": 0.08,
+      "end": 0.22
+    },
+    {
+      "text": "1936",
+      "start": 0.22,
+      "end": 0.76
+    },
+    {
+      "text": "North",
+      "start": 1.4,
+      "end": 1.68
+    },
+    {
+      "text": "Dakota",
+      "start": 1.68,
+      "end": 1.84
+    },
+    {
+      "text": "hit",
+      "start": 1.84,
+      "end": 2.18
+    },
+    {
+      "text": "an",
+      "start": 2.18,
+      "end": 2.26
+    },
+    {
+      "text": "unbelievable",
+      "start": 2.26,
+      "end": 2.62
+    },
+    {
+      "text": "121",
+      "start": 2.62,
+      "end": 3.32
+    },
+    {
+      "text": "degrees",
+      "start": 3.32,
+      "end": 3.86
+    },
+    {
+      "text": "part",
+      "start": 4.34,
+      "end": 4.56
+    },
+    {
+      "text": "of",
+      "start": 4.56,
+      "end": 4.68
+    },
+    {
+      "text": "a",
+      "start": 4.68,
+      "end": 4.74
+    },
+    {
+      "text": "forgotten",
+      "start": 4.74,
+      "end": 4.98
+    },
+    {
+      "text": "Midwest",
+      "start": 4.98,
+      "end": 5.26
+    },
+    {
+      "text": "heat",
+      "start": 5.26,
+      "end": 5.62
+    },
+    {
+      "text": "wave",
+      "start": 5.62,
+      "end": 5.8
+    },
+    {
+      "text": "that",
+      "start": 5.8,
+      "end": 6.04
+    },
+    {
+      "text": "killed",
+      "start": 6.04,
+      "end": 6.24
+    },
+    {
+      "text": "roughly",
+      "start": 6.24,
+      "end": 6.42
+    },
+    {
+      "text": "5,000",
+      "start": 6.42,
+      "end": 7.22
+    },
+    {
+      "text": "Americans",
+      "start": 7.22,
+      "end": 7.4
+    },
+    {
+      "text": "Even",
+      "start": 8.16,
+      "end": 8.42
+    },
+    {
+      "text": "crazier",
+      "start": 8.42,
+      "end": 8.88
+    },
+    {
+      "text": "just",
+      "start": 9.06,
+      "end": 9.34
+    },
+    {
+      "text": "five",
+      "start": 9.34,
+      "end": 9.6
+    },
+    {
+      "text": "months",
+      "start": 9.6,
+      "end": 9.78
+    },
+    {
+      "text": "earlier",
+      "start": 9.78,
+      "end": 10.06
+    },
+    {
+      "text": "in",
+      "start": 10.06,
+      "end": 10.24
+    },
+    {
+      "text": "February",
+      "start": 10.24,
+      "end": 10.44
+    },
+    {
+      "text": "1936",
+      "start": 10.44,
+      "end": 11.34
+    },
+    {
+      "text": "North",
+      "start": 11.68,
+      "end": 11.94
+    },
+    {
+      "text": "Dakota",
+      "start": 11.94,
+      "end": 12.18
+    },
+    {
+      "text": "had",
+      "start": 12.18,
+      "end": 12.4
+    },
+    {
+      "text": "plunged",
+      "start": 12.4,
+      "end": 12.6
+    },
+    {
+      "text": "to",
+      "start": 12.6,
+      "end": 12.86
+    },
+    {
+      "text": "sixty",
+      "start": 12.86,
+      "end": 13.1
+    },
+    {
+      "text": "below",
+      "start": 13.1,
+      "end": 13.3
+    },
+    {
+      "text": "zero",
+      "start": 13.3,
+      "end": 13.68
+    },
+    {
+      "text": "a",
+      "start": 14.1,
+      "end": 14.57
+    },
+    {
+      "text": "181-degree",
+      "start": 14.57,
+      "end": 15.04
+    },
+    {
+      "text": "swing",
+      "start": 15.04,
+      "end": 15.32
+    },
+    {
+      "text": "in",
+      "start": 15.32,
+      "end": 15.5
+    },
+    {
+      "text": "one",
+      "start": 15.5,
+      "end": 15.66
+    },
+    {
+      "text": "single",
+      "start": 15.66,
+      "end": 15.92
+    },
+    {
+      "text": "year",
+      "start": 15.92,
+      "end": 16.24
+    },
+    {
+      "text": "Right",
+      "start": 16.64,
+      "end": 16.86
+    },
+    {
+      "text": "at",
+      "start": 16.86,
+      "end": 17.0
+    },
+    {
+      "text": "the",
+      "start": 17.0,
+      "end": 17.04
+    },
+    {
+      "text": "height",
+      "start": 17.04,
+      "end": 17.22
+    },
+    {
+      "text": "of",
+      "start": 17.22,
+      "end": 17.32
+    },
+    {
+      "text": "the",
+      "start": 17.32,
+      "end": 17.42
+    },
+    {
+      "text": "Dust",
+      "start": 17.42,
+      "end": 17.56
+    },
+    {
+      "text": "Bowl",
+      "start": 17.56,
+      "end": 17.78
+    },
+    {
+      "text": "and",
+      "start": 17.78,
+      "end": 17.98
+    },
+    {
+      "text": "Great",
+      "start": 17.98,
+      "end": 18.16
+    },
+    {
+      "text": "Depression",
+      "start": 18.16,
+      "end": 18.46
+    },
+    {
+      "text": "a",
+      "start": 18.94,
+      "end": 19.06
+    },
+    {
+      "text": "stalled",
+      "start": 19.06,
+      "end": 19.22
+    },
+    {
+      "text": "dome",
+      "start": 19.22,
+      "end": 19.58
+    },
+    {
+      "text": "of",
+      "start": 19.58,
+      "end": 19.78
+    },
+    {
+      "text": "scorching",
+      "start": 19.78,
+      "end": 20.16
+    },
+    {
+      "text": "air",
+      "start": 20.16,
+      "end": 20.36
+    },
+    {
+      "text": "locked",
+      "start": 20.36,
+      "end": 20.56
+    },
+    {
+      "text": "over",
+      "start": 20.56,
+      "end": 20.86
+    },
+    {
+      "text": "the",
+      "start": 20.86,
+      "end": 20.96
+    },
+    {
+      "text": "entire",
+      "start": 20.96,
+      "end": 21.18
+    },
+    {
+      "text": "American",
+      "start": 21.18,
+      "end": 21.58
+    },
+    {
+      "text": "Heartland",
+      "start": 21.58,
+      "end": 21.98
+    },
+    {
+      "text": "On",
+      "start": 22.46,
+      "end": 22.76
+    },
+    {
+      "text": "July",
+      "start": 22.76,
+      "end": 22.86
+    },
+    {
+      "text": "6",
+      "start": 22.86,
+      "end": 23.24
+    },
+    {
+      "text": "Steele",
+      "start": 23.54,
+      "end": 23.74
+    },
+    {
+      "text": "North",
+      "start": 23.74,
+      "end": 24.1
+    },
+    {
+      "text": "Dakota",
+      "start": 24.1,
+      "end": 24.26
+    },
+    {
+      "text": "hit",
+      "start": 24.26,
+      "end": 24.64
+    },
+    {
+      "text": "121",
+      "start": 24.64,
+      "end": 24.94
+    },
+    {
+      "text": "degrees",
+      "start": 24.94,
+      "end": 25.54
+    },
+    {
+      "text": "while",
+      "start": 25.54,
+      "end": 26.1
+    },
+    {
+      "text": "Kansas",
+      "start": 26.1,
+      "end": 26.42
+    },
+    {
+      "text": "South",
+      "start": 26.62,
+      "end": 26.7
+    },
+    {
+      "text": "Dakota",
+      "start": 26.7,
+      "end": 26.98
+    },
+    {
+      "text": "Nebraska",
+      "start": 27.28,
+      "end": 27.31
+    },
+    {
+      "text": "and",
+      "start": 27.82,
+      "end": 27.85
+    },
+    {
+      "text": "Iowa",
+      "start": 27.82,
+      "end": 28.0
+    },
+    {
+      "text": "shattered",
+      "start": 28.0,
+      "end": 28.62
+    },
+    {
+      "text": "all-time",
+      "start": 28.62,
+      "end": 29.06
+    },
+    {
+      "text": "heat",
+      "start": 29.06,
+      "end": 29.2
+    },
+    {
+      "text": "records",
+      "start": 29.2,
+      "end": 29.44
+    },
+    {
+      "text": "that",
+      "start": 29.44,
+      "end": 29.66
+    },
+    {
+      "text": "still",
+      "start": 29.66,
+      "end": 29.86
+    },
+    {
+      "text": "stand",
+      "start": 29.86,
+      "end": 30.1
+    },
+    {
+      "text": "today",
+      "start": 30.1,
+      "end": 30.44
+    },
+    {
+      "text": "In",
+      "start": 30.94,
+      "end": 31.02
+    },
+    {
+      "text": "1936",
+      "start": 31.02,
+      "end": 31.48
+    },
+    {
+      "text": "virtually",
+      "start": 31.68,
+      "end": 32.24
+    },
+    {
+      "text": "zero",
+      "start": 32.24,
+      "end": 32.58
+    },
+    {
+      "text": "American",
+      "start": 32.58,
+      "end": 33.0
+    },
+    {
+      "text": "homes",
+      "start": 33.0,
+      "end": 33.24
+    },
+    {
+      "text": "had",
+      "start": 33.24,
+      "end": 33.46
+    },
+    {
+      "text": "air",
+      "start": 33.46,
+      "end": 33.56
+    },
+    {
+      "text": "conditioning",
+      "start": 33.56,
+      "end": 33.78
+    },
+    {
+      "text": "forcing",
+      "start": 34.26,
+      "end": 34.56
+    },
+    {
+      "text": "sweltering",
+      "start": 34.56,
+      "end": 34.98
+    },
+    {
+      "text": "city",
+      "start": 34.98,
+      "end": 35.22
+    },
+    {
+      "text": "families",
+      "start": 35.22,
+      "end": 35.54
+    },
+    {
+      "text": "to",
+      "start": 35.54,
+      "end": 35.76
+    },
+    {
+      "text": "sleep",
+      "start": 35.76,
+      "end": 35.94
+    },
+    {
+      "text": "outdoors",
+      "start": 35.94,
+      "end": 36.16
+    },
+    {
+      "text": "on",
+      "start": 36.16,
+      "end": 36.52
+    },
+    {
+      "text": "lawns",
+      "start": 36.52,
+      "end": 36.94
+    },
+    {
+      "text": "porches",
+      "start": 36.94,
+      "end": 37.22
+    },
+    {
+      "text": "and",
+      "start": 37.32,
+      "end": 37.42
+    },
+    {
+      "text": "park",
+      "start": 37.42,
+      "end": 37.58
+    },
+    {
+      "text": "grass",
+      "start": 37.58,
+      "end": 37.86
+    },
+    {
+      "text": "Railroad",
+      "start": 38.36,
+      "end": 38.52
+    },
+    {
+      "text": "tracks",
+      "start": 38.52,
+      "end": 38.86
+    },
+    {
+      "text": "buckled",
+      "start": 38.86,
+      "end": 39.3
+    },
+    {
+      "text": "in",
+      "start": 39.3,
+      "end": 39.4
+    },
+    {
+      "text": "the",
+      "start": 39.4,
+      "end": 39.46
+    },
+    {
+      "text": "afternoon",
+      "start": 39.46,
+      "end": 39.64
+    },
+    {
+      "text": "glare",
+      "start": 39.64,
+      "end": 40.02
+    },
+    {
+      "text": "parched",
+      "start": 40.58,
+      "end": 40.8
+    },
+    {
+      "text": "crops",
+      "start": 40.8,
+      "end": 41.02
+    },
+    {
+      "text": "withered",
+      "start": 41.02,
+      "end": 41.4
+    },
+    {
+      "text": "into",
+      "start": 41.4,
+      "end": 41.56
+    },
+    {
+      "text": "dry",
+      "start": 41.56,
+      "end": 41.8
+    },
+    {
+      "text": "tinder",
+      "start": 41.8,
+      "end": 42.06
+    },
+    {
+      "text": "and",
+      "start": 42.5,
+      "end": 42.58
+    },
+    {
+      "text": "hospitals",
+      "start": 42.58,
+      "end": 42.78
+    },
+    {
+      "text": "overflowed",
+      "start": 42.78,
+      "end": 43.54
+    },
+    {
+      "text": "with",
+      "start": 43.54,
+      "end": 43.64
+    },
+    {
+      "text": "heatstroke",
+      "start": 43.64,
+      "end": 43.98
+    },
+    {
+      "text": "victims",
+      "start": 43.98,
+      "end": 44.3
+    },
+    {
+      "text": "across",
+      "start": 44.3,
+      "end": 44.54
+    },
+    {
+      "text": "twelve",
+      "start": 44.54,
+      "end": 44.84
+    },
+    {
+      "text": "states",
+      "start": 44.84,
+      "end": 45.14
+    },
+    {
+      "text": "By",
+      "start": 45.74,
+      "end": 45.82
+    },
+    {
+      "text": "summer's",
+      "start": 45.82,
+      "end": 46.16
+    },
+    {
+      "text": "end",
+      "start": 46.16,
+      "end": 46.34
+    },
+    {
+      "text": "an",
+      "start": 46.6,
+      "end": 46.72
+    },
+    {
+      "text": "estimated",
+      "start": 46.72,
+      "end": 46.96
+    },
+    {
+      "text": "five",
+      "start": 46.96,
+      "end": 47.34
+    },
+    {
+      "text": "thousand",
+      "start": 47.34,
+      "end": 47.72
+    },
+    {
+      "text": "people",
+      "start": 47.72,
+      "end": 48.0
+    },
+    {
+      "text": "had",
+      "start": 48.0,
+      "end": 48.12
+    },
+    {
+      "text": "perished",
+      "start": 48.12,
+      "end": 48.36
+    },
+    {
+      "text": "cementing",
+      "start": 48.8,
+      "end": 49.16
+    },
+    {
+      "text": "July",
+      "start": 49.16,
+      "end": 49.3
+    },
+    {
+      "text": "1936",
+      "start": 49.3,
+      "end": 49.84
+    },
+    {
+      "text": "as",
+      "start": 49.84,
+      "end": 50.34
+    },
+    {
+      "text": "the",
+      "start": 50.34,
+      "end": 50.44
+    },
+    {
+      "text": "deadliest",
+      "start": 50.44,
+      "end": 50.64
+    },
+    {
+      "text": "most",
+      "start": 50.64,
+      "end": 51.04
+    },
+    {
+      "text": "extreme",
+      "start": 51.04,
+      "end": 51.4
+    },
+    {
+      "text": "weather",
+      "start": 51.4,
+      "end": 51.64
+    },
+    {
+      "text": "year",
+      "start": 51.64,
+      "end": 51.88
+    },
+    {
+      "text": "in",
+      "start": 51.88,
+      "end": 52.0
+    },
+    {
+      "text": "Heartland",
+      "start": 52.0,
+      "end": 52.28
+    },
+    {
+      "text": "history",
+      "start": 52.28,
+      "end": 52.62
+    },
+    {
+      "text": "Comment",
+      "start": 53.26,
+      "end": 53.44
+    },
+    {
+      "text": "HEAT",
+      "start": 53.44,
+      "end": 53.72
+    },
+    {
+      "text": "if",
+      "start": 53.72,
+      "end": 53.96
+    },
+    {
+      "text": "your",
+      "start": 53.96,
+      "end": 54.06
+    },
+    {
+      "text": "family",
+      "start": 54.06,
+      "end": 54.28
+    },
+    {
+      "text": "ever",
+      "start": 54.28,
+      "end": 54.5
+    },
+    {
+      "text": "talked",
+      "start": 54.5,
+      "end": 54.74
+    },
+    {
+      "text": "about",
+      "start": 54.74,
+      "end": 54.94
+    },
+    {
+      "text": "the",
+      "start": 54.94,
+      "end": 55.04
+    },
+    {
+      "text": "brutal",
+      "start": 55.04,
+      "end": 55.2
+    },
+    {
+      "text": "summer",
+      "start": 55.2,
+      "end": 55.52
+    },
+    {
+      "text": "of",
+      "start": 55.52,
+      "end": 55.68
+    },
+    {
+      "text": "1936",
+      "start": 55.68,
+      "end": 56.16
+    },
+    {
+      "text": "and",
+      "start": 56.54,
+      "end": 56.86
+    },
+    {
+      "text": "now",
+      "start": 56.86,
+      "end": 57.0
+    },
+    {
+      "text": "you",
+      "start": 57.0,
+      "end": 57.12
+    },
+    {
+      "text": "know",
+      "start": 57.12,
+      "end": 57.28
+    }
+  ]
+}

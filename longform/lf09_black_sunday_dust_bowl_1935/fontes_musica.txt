@@ -1,0 +1,5 @@
+Heartland Mapped — Music & Foley Attribution (100% Royalty-Free / CC0 / Original Procedural)
+- mood_steady_akesa_a.wav / mood_warm_akesa_b.wav: Licensed royalty-free documentary ambient beds
+- mood_tension_drone.mp3: Procedural documentary tension underscore
+- mood_nostalgia_garden_wisdom.mp3: Licensed royalty-free nostalgic piano/strings documentary bed
+- Foley & chapter transitions: Procedurally synthesized via foley_mixer.py (100% original)

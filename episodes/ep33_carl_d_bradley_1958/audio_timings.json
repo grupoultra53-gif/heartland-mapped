@@ -1,0 +1,1700 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.374,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "Seventeen years before the Edmund Fitzgerald sank, a bigger Great Lakes tragedy broke the heart of one tiny Michigan town.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.5,
+      "end_sec": 6.06,
+      "words": [
+        {
+          "text": "Seventeen",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "text": "years",
+          "start": 0.26,
+          "end": 0.64
+        },
+        {
+          "text": "before",
+          "start": 0.64,
+          "end": 0.92
+        },
+        {
+          "text": "the",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "Edmund",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "Fitzgerald",
+          "start": 1.24,
+          "end": 1.54
+        },
+        {
+          "text": "sank",
+          "start": 1.54,
+          "end": 2.12
+        },
+        {
+          "text": "a",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "text": "bigger",
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "text": "Great",
+          "start": 2.74,
+          "end": 3.0
+        },
+        {
+          "text": "Lakes",
+          "start": 3.0,
+          "end": 3.22
+        },
+        {
+          "text": "tragedy",
+          "start": 3.22,
+          "end": 3.48
+        },
+        {
+          "text": "broke",
+          "start": 3.48,
+          "end": 3.9
+        },
+        {
+          "text": "the",
+          "start": 3.9,
+          "end": 4.06
+        },
+        {
+          "text": "heart",
+          "start": 4.06,
+          "end": 4.24
+        },
+        {
+          "text": "of",
+          "start": 4.24,
+          "end": 4.38
+        },
+        {
+          "text": "one",
+          "start": 4.38,
+          "end": 4.54
+        },
+        {
+          "text": "tiny",
+          "start": 4.54,
+          "end": 4.82
+        },
+        {
+          "text": "Michigan",
+          "start": 4.82,
+          "end": 5.2
+        },
+        {
+          "text": "town",
+          "start": 5.2,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "For twenty-two years, the 639-foot limestone freighter SS Carl D. Bradley reigned as the proud Queen of the Lakes.",
+      "start_sec": 6.06,
+      "speech_end_sec": 11.98,
+      "end_sec": 12.48,
+      "words": [
+        {
+          "text": "For",
+          "start": 6.12,
+          "end": 6.22
+        },
+        {
+          "text": "twenty-two",
+          "start": 6.22,
+          "end": 6.46
+        },
+        {
+          "text": "years",
+          "start": 6.46,
+          "end": 6.92
+        },
+        {
+          "text": "the",
+          "start": 7.32,
+          "end": 7.4
+        },
+        {
+          "text": "639-foot",
+          "start": 7.4,
+          "end": 8.5
+        },
+        {
+          "text": "limestone",
+          "start": 8.5,
+          "end": 8.7
+        },
+        {
+          "text": "freighter",
+          "start": 8.7,
+          "end": 9.34
+        },
+        {
+          "text": "SS",
+          "start": 9.34,
+          "end": 9.58
+        },
+        {
+          "text": "Carl",
+          "start": 9.58,
+          "end": 9.9
+        },
+        {
+          "text": "D",
+          "start": 9.9,
+          "end": 10.14
+        },
+        {
+          "text": "Bradley",
+          "start": 10.28,
+          "end": 10.42
+        },
+        {
+          "text": "reigned",
+          "start": 10.42,
+          "end": 10.84
+        },
+        {
+          "text": "as",
+          "start": 10.84,
+          "end": 10.98
+        },
+        {
+          "text": "the",
+          "start": 10.98,
+          "end": 11.06
+        },
+        {
+          "text": "proud",
+          "start": 11.06,
+          "end": 11.26
+        },
+        {
+          "text": "Queen",
+          "start": 11.26,
+          "end": 11.58
+        },
+        {
+          "text": "of",
+          "start": 11.58,
+          "end": 11.72
+        },
+        {
+          "text": "the",
+          "start": 11.72,
+          "end": 11.8
+        },
+        {
+          "text": "Lakes",
+          "start": 11.8,
+          "end": 11.98
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "On November 18, 1958, she steamed home empty across northern Lake Michigan straight into a howling sixty-five-mile-per-hour gale.",
+      "start_sec": 12.48,
+      "speech_end_sec": 19.1,
+      "end_sec": 19.44,
+      "words": [
+        {
+          "text": "On",
+          "start": 12.54,
+          "end": 12.62
+        },
+        {
+          "text": "November",
+          "start": 12.62,
+          "end": 12.82
+        },
+        {
+          "text": "18",
+          "start": 12.82,
+          "end": 13.16
+        },
+        {
+          "text": "1958",
+          "start": 14.0,
+          "end": 14.03
+        },
+        {
+          "text": "she",
+          "start": 14.5,
+          "end": 14.66
+        },
+        {
+          "text": "steamed",
+          "start": 14.66,
+          "end": 14.98
+        },
+        {
+          "text": "home",
+          "start": 14.98,
+          "end": 15.14
+        },
+        {
+          "text": "empty",
+          "start": 15.14,
+          "end": 15.44
+        },
+        {
+          "text": "across",
+          "start": 15.44,
+          "end": 15.72
+        },
+        {
+          "text": "northern",
+          "start": 15.72,
+          "end": 16.0
+        },
+        {
+          "text": "Lake",
+          "start": 16.0,
+          "end": 16.32
+        },
+        {
+          "text": "Michigan",
+          "start": 16.32,
+          "end": 16.64
+        },
+        {
+          "text": "straight",
+          "start": 16.64,
+          "end": 16.92
+        },
+        {
+          "text": "into",
+          "start": 16.92,
+          "end": 17.22
+        },
+        {
+          "text": "a",
+          "start": 17.22,
+          "end": 17.34
+        },
+        {
+          "text": "howling",
+          "start": 17.34,
+          "end": 17.62
+        },
+        {
+          "text": "sixty-five-mile-per-hour",
+          "start": 17.62,
+          "end": 18.76
+        },
+        {
+          "text": "gale",
+          "start": 18.76,
+          "end": 19.1
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Pounded by twenty-five-foot waves near Gull Island, her aging steel hull groaned with a cannon-like thud\u2014and suddenly snapped clean in two.",
+      "start_sec": 19.44,
+      "speech_end_sec": 26.04,
+      "end_sec": 26.04,
+      "words": [
+        {
+          "text": "Pounded",
+          "start": 19.5,
+          "end": 19.82
+        },
+        {
+          "text": "by",
+          "start": 19.82,
+          "end": 20.08
+        },
+        {
+          "text": "twenty-five-foot",
+          "start": 20.08,
+          "end": 20.76
+        },
+        {
+          "text": "waves",
+          "start": 20.76,
+          "end": 20.92
+        },
+        {
+          "text": "near",
+          "start": 20.92,
+          "end": 21.22
+        },
+        {
+          "text": "Gull",
+          "start": 21.22,
+          "end": 21.44
+        },
+        {
+          "text": "Island",
+          "start": 21.44,
+          "end": 21.74
+        },
+        {
+          "text": "her",
+          "start": 22.14,
+          "end": 22.2
+        },
+        {
+          "text": "aging",
+          "start": 22.2,
+          "end": 22.44
+        },
+        {
+          "text": "steel",
+          "start": 22.44,
+          "end": 22.74
+        },
+        {
+          "text": "hull",
+          "start": 22.74,
+          "end": 23.0
+        },
+        {
+          "text": "groaned",
+          "start": 23.0,
+          "end": 23.4
+        },
+        {
+          "text": "with",
+          "start": 23.4,
+          "end": 23.5
+        },
+        {
+          "text": "a",
+          "start": 23.5,
+          "end": 23.58
+        },
+        {
+          "text": "cannon-like",
+          "start": 23.58,
+          "end": 24.02
+        },
+        {
+          "text": "thud",
+          "start": 24.02,
+          "end": 24.36
+        },
+        {
+          "text": "and",
+          "start": 24.66,
+          "end": 24.84
+        },
+        {
+          "text": "suddenly",
+          "start": 24.84,
+          "end": 25.1
+        },
+        {
+          "text": "snapped",
+          "start": 25.1,
+          "end": 25.44
+        },
+        {
+          "text": "clean",
+          "start": 25.44,
+          "end": 25.72
+        },
+        {
+          "text": "in",
+          "start": 25.72,
+          "end": 25.86
+        },
+        {
+          "text": "two",
+          "start": 25.86,
+          "end": 26.04
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "First Mate Elmer Fleming barely shouted a Mayday into the radio before the stern exploded in steam and both halves plunged beneath icy waves.",
+      "start_sec": 26.04,
+      "speech_end_sec": 32.56,
+      "end_sec": 33.16,
+      "words": [
+        {
+          "text": "First",
+          "start": 26.04,
+          "end": 26.74
+        },
+        {
+          "text": "Mate",
+          "start": 26.74,
+          "end": 26.96
+        },
+        {
+          "text": "Elmer",
+          "start": 26.96,
+          "end": 27.3
+        },
+        {
+          "text": "Fleming",
+          "start": 27.3,
+          "end": 27.46
+        },
+        {
+          "text": "barely",
+          "start": 27.46,
+          "end": 27.88
+        },
+        {
+          "text": "shouted",
+          "start": 27.88,
+          "end": 28.22
+        },
+        {
+          "text": "a",
+          "start": 28.22,
+          "end": 28.4
+        },
+        {
+          "text": "Mayday",
+          "start": 28.4,
+          "end": 28.7
+        },
+        {
+          "text": "into",
+          "start": 28.7,
+          "end": 28.84
+        },
+        {
+          "text": "the",
+          "start": 28.84,
+          "end": 28.98
+        },
+        {
+          "text": "radio",
+          "start": 28.98,
+          "end": 29.24
+        },
+        {
+          "text": "before",
+          "start": 29.24,
+          "end": 29.5
+        },
+        {
+          "text": "the",
+          "start": 29.5,
+          "end": 29.68
+        },
+        {
+          "text": "stern",
+          "start": 29.68,
+          "end": 29.84
+        },
+        {
+          "text": "exploded",
+          "start": 29.84,
+          "end": 30.28
+        },
+        {
+          "text": "in",
+          "start": 30.28,
+          "end": 30.48
+        },
+        {
+          "text": "steam",
+          "start": 30.48,
+          "end": 30.68
+        },
+        {
+          "text": "and",
+          "start": 30.68,
+          "end": 30.94
+        },
+        {
+          "text": "both",
+          "start": 30.94,
+          "end": 31.12
+        },
+        {
+          "text": "halves",
+          "start": 31.12,
+          "end": 31.32
+        },
+        {
+          "text": "plunged",
+          "start": 31.32,
+          "end": 31.68
+        },
+        {
+          "text": "beneath",
+          "start": 31.68,
+          "end": 32.0
+        },
+        {
+          "text": "icy",
+          "start": 32.0,
+          "end": 32.22
+        },
+        {
+          "text": "waves",
+          "start": 32.22,
+          "end": 32.56
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Of thirty-five crewmen aboard, thirty-three perished\u2014including twenty-three fathers, brothers, and sons from the same small port of Rogers City, Michigan.",
+      "start_sec": 33.16,
+      "speech_end_sec": 39.93,
+      "end_sec": 40.42,
+      "words": [
+        {
+          "text": "Of",
+          "start": 33.22,
+          "end": 33.26
+        },
+        {
+          "text": "thirty-five",
+          "start": 33.26,
+          "end": 33.52
+        },
+        {
+          "text": "crewmen",
+          "start": 33.52,
+          "end": 34.04
+        },
+        {
+          "text": "aboard",
+          "start": 34.04,
+          "end": 34.18
+        },
+        {
+          "text": "thirty-three",
+          "start": 34.74,
+          "end": 34.92
+        },
+        {
+          "text": "perished",
+          "start": 34.92,
+          "end": 35.44
+        },
+        {
+          "text": "including",
+          "start": 35.98,
+          "end": 36.12
+        },
+        {
+          "text": "twenty-three",
+          "start": 36.12,
+          "end": 36.5
+        },
+        {
+          "text": "fathers",
+          "start": 36.5,
+          "end": 37.02
+        },
+        {
+          "text": "brothers",
+          "start": 37.28,
+          "end": 37.42
+        },
+        {
+          "text": "and",
+          "start": 37.42,
+          "end": 37.68
+        },
+        {
+          "text": "sons",
+          "start": 37.68,
+          "end": 37.88
+        },
+        {
+          "text": "from",
+          "start": 37.88,
+          "end": 38.12
+        },
+        {
+          "text": "the",
+          "start": 38.12,
+          "end": 38.22
+        },
+        {
+          "text": "same",
+          "start": 38.22,
+          "end": 38.4
+        },
+        {
+          "text": "small",
+          "start": 38.4,
+          "end": 38.66
+        },
+        {
+          "text": "port",
+          "start": 38.66,
+          "end": 38.92
+        },
+        {
+          "text": "of",
+          "start": 38.92,
+          "end": 39.06
+        },
+        {
+          "text": "Rogers",
+          "start": 39.06,
+          "end": 39.24
+        },
+        {
+          "text": "City",
+          "start": 39.24,
+          "end": 39.56
+        },
+        {
+          "text": "Michigan",
+          "start": 39.9,
+          "end": 39.93
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Only Fleming and watchman Frank Mays survived fifteen freezing hours clinging to a tiny raft until a Coast Guard cutter spotted their flare.",
+      "start_sec": 40.42,
+      "speech_end_sec": 46.32,
+      "end_sec": 46.98,
+      "words": [
+        {
+          "text": "Only",
+          "start": 40.48,
+          "end": 40.54
+        },
+        {
+          "text": "Fleming",
+          "start": 40.54,
+          "end": 40.74
+        },
+        {
+          "text": "and",
+          "start": 40.74,
+          "end": 41.02
+        },
+        {
+          "text": "watchman",
+          "start": 41.02,
+          "end": 41.36
+        },
+        {
+          "text": "Frank",
+          "start": 41.36,
+          "end": 41.58
+        },
+        {
+          "text": "Mays",
+          "start": 41.58,
+          "end": 41.9
+        },
+        {
+          "text": "survived",
+          "start": 41.9,
+          "end": 42.16
+        },
+        {
+          "text": "fifteen",
+          "start": 42.16,
+          "end": 42.6
+        },
+        {
+          "text": "freezing",
+          "start": 42.6,
+          "end": 43.02
+        },
+        {
+          "text": "hours",
+          "start": 43.02,
+          "end": 43.4
+        },
+        {
+          "text": "clinging",
+          "start": 43.4,
+          "end": 43.66
+        },
+        {
+          "text": "to",
+          "start": 43.66,
+          "end": 43.92
+        },
+        {
+          "text": "a",
+          "start": 43.92,
+          "end": 44.0
+        },
+        {
+          "text": "tiny",
+          "start": 44.0,
+          "end": 44.18
+        },
+        {
+          "text": "raft",
+          "start": 44.18,
+          "end": 44.46
+        },
+        {
+          "text": "until",
+          "start": 44.46,
+          "end": 44.76
+        },
+        {
+          "text": "a",
+          "start": 44.76,
+          "end": 44.9
+        },
+        {
+          "text": "Coast",
+          "start": 44.9,
+          "end": 45.1
+        },
+        {
+          "text": "Guard",
+          "start": 45.1,
+          "end": 45.34
+        },
+        {
+          "text": "cutter",
+          "start": 45.34,
+          "end": 45.6
+        },
+        {
+          "text": "spotted",
+          "start": 45.6,
+          "end": 45.82
+        },
+        {
+          "text": "their",
+          "start": 45.82,
+          "end": 46.1
+        },
+        {
+          "text": "flare",
+          "start": 46.1,
+          "end": 46.32
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment LAKES if you never knew about the Carl D. Bradley\u2014and now you know...",
+      "start_sec": 46.98,
+      "speech_end_sec": 50.34,
+      "end_sec": 50.374,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.04,
+          "end": 47.18
+        },
+        {
+          "text": "LAKES",
+          "start": 47.18,
+          "end": 47.48
+        },
+        {
+          "text": "if",
+          "start": 47.48,
+          "end": 47.68
+        },
+        {
+          "text": "you",
+          "start": 47.68,
+          "end": 47.76
+        },
+        {
+          "text": "never",
+          "start": 47.76,
+          "end": 47.9
+        },
+        {
+          "text": "knew",
+          "start": 47.9,
+          "end": 48.12
+        },
+        {
+          "text": "about",
+          "start": 48.12,
+          "end": 48.3
+        },
+        {
+          "text": "the",
+          "start": 48.3,
+          "end": 48.42
+        },
+        {
+          "text": "Carl",
+          "start": 48.42,
+          "end": 48.6
+        },
+        {
+          "text": "D",
+          "start": 48.6,
+          "end": 48.8
+        },
+        {
+          "text": "Bradley",
+          "start": 48.92,
+          "end": 48.98
+        },
+        {
+          "text": "and",
+          "start": 49.56,
+          "end": 49.7
+        },
+        {
+          "text": "now",
+          "start": 49.7,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.98
+        },
+        {
+          "text": "know",
+          "start": 49.98,
+          "end": 50.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Seventeen",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "text": "years",
+      "start": 0.26,
+      "end": 0.64
+    },
+    {
+      "text": "before",
+      "start": 0.64,
+      "end": 0.92
+    },
+    {
+      "text": "the",
+      "start": 0.92,
+      "end": 1.08
+    },
+    {
+      "text": "Edmund",
+      "start": 1.08,
+      "end": 1.24
+    },
+    {
+      "text": "Fitzgerald",
+      "start": 1.24,
+      "end": 1.54
+    },
+    {
+      "text": "sank",
+      "start": 1.54,
+      "end": 2.12
+    },
+    {
+      "text": "a",
+      "start": 2.34,
+      "end": 2.56
+    },
+    {
+      "text": "bigger",
+      "start": 2.56,
+      "end": 2.74
+    },
+    {
+      "text": "Great",
+      "start": 2.74,
+      "end": 3.0
+    },
+    {
+      "text": "Lakes",
+      "start": 3.0,
+      "end": 3.22
+    },
+    {
+      "text": "tragedy",
+      "start": 3.22,
+      "end": 3.48
+    },
+    {
+      "text": "broke",
+      "start": 3.48,
+      "end": 3.9
+    },
+    {
+      "text": "the",
+      "start": 3.9,
+      "end": 4.06
+    },
+    {
+      "text": "heart",
+      "start": 4.06,
+      "end": 4.24
+    },
+    {
+      "text": "of",
+      "start": 4.24,
+      "end": 4.38
+    },
+    {
+      "text": "one",
+      "start": 4.38,
+      "end": 4.54
+    },
+    {
+      "text": "tiny",
+      "start": 4.54,
+      "end": 4.82
+    },
+    {
+      "text": "Michigan",
+      "start": 4.82,
+      "end": 5.2
+    },
+    {
+      "text": "town",
+      "start": 5.2,
+      "end": 5.5
+    },
+    {
+      "text": "For",
+      "start": 6.12,
+      "end": 6.22
+    },
+    {
+      "text": "twenty-two",
+      "start": 6.22,
+      "end": 6.46
+    },
+    {
+      "text": "years",
+      "start": 6.46,
+      "end": 6.92
+    },
+    {
+      "text": "the",
+      "start": 7.32,
+      "end": 7.4
+    },
+    {
+      "text": "639-foot",
+      "start": 7.4,
+      "end": 8.5
+    },
+    {
+      "text": "limestone",
+      "start": 8.5,
+      "end": 8.7
+    },
+    {
+      "text": "freighter",
+      "start": 8.7,
+      "end": 9.34
+    },
+    {
+      "text": "SS",
+      "start": 9.34,
+      "end": 9.58
+    },
+    {
+      "text": "Carl",
+      "start": 9.58,
+      "end": 9.9
+    },
+    {
+      "text": "D",
+      "start": 9.9,
+      "end": 10.14
+    },
+    {
+      "text": "Bradley",
+      "start": 10.28,
+      "end": 10.42
+    },
+    {
+      "text": "reigned",
+      "start": 10.42,
+      "end": 10.84
+    },
+    {
+      "text": "as",
+      "start": 10.84,
+      "end": 10.98
+    },
+    {
+      "text": "the",
+      "start": 10.98,
+      "end": 11.06
+    },
+    {
+      "text": "proud",
+      "start": 11.06,
+      "end": 11.26
+    },
+    {
+      "text": "Queen",
+      "start": 11.26,
+      "end": 11.58
+    },
+    {
+      "text": "of",
+      "start": 11.58,
+      "end": 11.72
+    },
+    {
+      "text": "the",
+      "start": 11.72,
+      "end": 11.8
+    },
+    {
+      "text": "Lakes",
+      "start": 11.8,
+      "end": 11.98
+    },
+    {
+      "text": "On",
+      "start": 12.54,
+      "end": 12.62
+    },
+    {
+      "text": "November",
+      "start": 12.62,
+      "end": 12.82
+    },
+    {
+      "text": "18",
+      "start": 12.82,
+      "end": 13.16
+    },
+    {
+      "text": "1958",
+      "start": 14.0,
+      "end": 14.03
+    },
+    {
+      "text": "she",
+      "start": 14.5,
+      "end": 14.66
+    },
+    {
+      "text": "steamed",
+      "start": 14.66,
+      "end": 14.98
+    },
+    {
+      "text": "home",
+      "start": 14.98,
+      "end": 15.14
+    },
+    {
+      "text": "empty",
+      "start": 15.14,
+      "end": 15.44
+    },
+    {
+      "text": "across",
+      "start": 15.44,
+      "end": 15.72
+    },
+    {
+      "text": "northern",
+      "start": 15.72,
+      "end": 16.0
+    },
+    {
+      "text": "Lake",
+      "start": 16.0,
+      "end": 16.32
+    },
+    {
+      "text": "Michigan",
+      "start": 16.32,
+      "end": 16.64
+    },
+    {
+      "text": "straight",
+      "start": 16.64,
+      "end": 16.92
+    },
+    {
+      "text": "into",
+      "start": 16.92,
+      "end": 17.22
+    },
+    {
+      "text": "a",
+      "start": 17.22,
+      "end": 17.34
+    },
+    {
+      "text": "howling",
+      "start": 17.34,
+      "end": 17.62
+    },
+    {
+      "text": "sixty-five-mile-per-hour",
+      "start": 17.62,
+      "end": 18.76
+    },
+    {
+      "text": "gale",
+      "start": 18.76,
+      "end": 19.1
+    },
+    {
+      "text": "Pounded",
+      "start": 19.5,
+      "end": 19.82
+    },
+    {
+      "text": "by",
+      "start": 19.82,
+      "end": 20.08
+    },
+    {
+      "text": "twenty-five-foot",
+      "start": 20.08,
+      "end": 20.76
+    },
+    {
+      "text": "waves",
+      "start": 20.76,
+      "end": 20.92
+    },
+    {
+      "text": "near",
+      "start": 20.92,
+      "end": 21.22
+    },
+    {
+      "text": "Gull",
+      "start": 21.22,
+      "end": 21.44
+    },
+    {
+      "text": "Island",
+      "start": 21.44,
+      "end": 21.74
+    },
+    {
+      "text": "her",
+      "start": 22.14,
+      "end": 22.2
+    },
+    {
+      "text": "aging",
+      "start": 22.2,
+      "end": 22.44
+    },
+    {
+      "text": "steel",
+      "start": 22.44,
+      "end": 22.74
+    },
+    {
+      "text": "hull",
+      "start": 22.74,
+      "end": 23.0
+    },
+    {
+      "text": "groaned",
+      "start": 23.0,
+      "end": 23.4
+    },
+    {
+      "text": "with",
+      "start": 23.4,
+      "end": 23.5
+    },
+    {
+      "text": "a",
+      "start": 23.5,
+      "end": 23.58
+    },
+    {
+      "text": "cannon-like",
+      "start": 23.58,
+      "end": 24.02
+    },
+    {
+      "text": "thud",
+      "start": 24.02,
+      "end": 24.36
+    },
+    {
+      "text": "and",
+      "start": 24.66,
+      "end": 24.84
+    },
+    {
+      "text": "suddenly",
+      "start": 24.84,
+      "end": 25.1
+    },
+    {
+      "text": "snapped",
+      "start": 25.1,
+      "end": 25.44
+    },
+    {
+      "text": "clean",
+      "start": 25.44,
+      "end": 25.72
+    },
+    {
+      "text": "in",
+      "start": 25.72,
+      "end": 25.86
+    },
+    {
+      "text": "two",
+      "start": 25.86,
+      "end": 26.04
+    },
+    {
+      "text": "First",
+      "start": 26.04,
+      "end": 26.74
+    },
+    {
+      "text": "Mate",
+      "start": 26.74,
+      "end": 26.96
+    },
+    {
+      "text": "Elmer",
+      "start": 26.96,
+      "end": 27.3
+    },
+    {
+      "text": "Fleming",
+      "start": 27.3,
+      "end": 27.46
+    },
+    {
+      "text": "barely",
+      "start": 27.46,
+      "end": 27.88
+    },
+    {
+      "text": "shouted",
+      "start": 27.88,
+      "end": 28.22
+    },
+    {
+      "text": "a",
+      "start": 28.22,
+      "end": 28.4
+    },
+    {
+      "text": "Mayday",
+      "start": 28.4,
+      "end": 28.7
+    },
+    {
+      "text": "into",
+      "start": 28.7,
+      "end": 28.84
+    },
+    {
+      "text": "the",
+      "start": 28.84,
+      "end": 28.98
+    },
+    {
+      "text": "radio",
+      "start": 28.98,
+      "end": 29.24
+    },
+    {
+      "text": "before",
+      "start": 29.24,
+      "end": 29.5
+    },
+    {
+      "text": "the",
+      "start": 29.5,
+      "end": 29.68
+    },
+    {
+      "text": "stern",
+      "start": 29.68,
+      "end": 29.84
+    },
+    {
+      "text": "exploded",
+      "start": 29.84,
+      "end": 30.28
+    },
+    {
+      "text": "in",
+      "start": 30.28,
+      "end": 30.48
+    },
+    {
+      "text": "steam",
+      "start": 30.48,
+      "end": 30.68
+    },
+    {
+      "text": "and",
+      "start": 30.68,
+      "end": 30.94
+    },
+    {
+      "text": "both",
+      "start": 30.94,
+      "end": 31.12
+    },
+    {
+      "text": "halves",
+      "start": 31.12,
+      "end": 31.32
+    },
+    {
+      "text": "plunged",
+      "start": 31.32,
+      "end": 31.68
+    },
+    {
+      "text": "beneath",
+      "start": 31.68,
+      "end": 32.0
+    },
+    {
+      "text": "icy",
+      "start": 32.0,
+      "end": 32.22
+    },
+    {
+      "text": "waves",
+      "start": 32.22,
+      "end": 32.56
+    },
+    {
+      "text": "Of",
+      "start": 33.22,
+      "end": 33.26
+    },
+    {
+      "text": "thirty-five",
+      "start": 33.26,
+      "end": 33.52
+    },
+    {
+      "text": "crewmen",
+      "start": 33.52,
+      "end": 34.04
+    },
+    {
+      "text": "aboard",
+      "start": 34.04,
+      "end": 34.18
+    },
+    {
+      "text": "thirty-three",
+      "start": 34.74,
+      "end": 34.92
+    },
+    {
+      "text": "perished",
+      "start": 34.92,
+      "end": 35.44
+    },
+    {
+      "text": "including",
+      "start": 35.98,
+      "end": 36.12
+    },
+    {
+      "text": "twenty-three",
+      "start": 36.12,
+      "end": 36.5
+    },
+    {
+      "text": "fathers",
+      "start": 36.5,
+      "end": 37.02
+    },
+    {
+      "text": "brothers",
+      "start": 37.28,
+      "end": 37.42
+    },
+    {
+      "text": "and",
+      "start": 37.42,
+      "end": 37.68
+    },
+    {
+      "text": "sons",
+      "start": 37.68,
+      "end": 37.88
+    },
+    {
+      "text": "from",
+      "start": 37.88,
+      "end": 38.12
+    },
+    {
+      "text": "the",
+      "start": 38.12,
+      "end": 38.22
+    },
+    {
+      "text": "same",
+      "start": 38.22,
+      "end": 38.4
+    },
+    {
+      "text": "small",
+      "start": 38.4,
+      "end": 38.66
+    },
+    {
+      "text": "port",
+      "start": 38.66,
+      "end": 38.92
+    },
+    {
+      "text": "of",
+      "start": 38.92,
+      "end": 39.06
+    },
+    {
+      "text": "Rogers",
+      "start": 39.06,
+      "end": 39.24
+    },
+    {
+      "text": "City",
+      "start": 39.24,
+      "end": 39.56
+    },
+    {
+      "text": "Michigan",
+      "start": 39.9,
+      "end": 39.93
+    },
+    {
+      "text": "Only",
+      "start": 40.48,
+      "end": 40.54
+    },
+    {
+      "text": "Fleming",
+      "start": 40.54,
+      "end": 40.74
+    },
+    {
+      "text": "and",
+      "start": 40.74,
+      "end": 41.02
+    },
+    {
+      "text": "watchman",
+      "start": 41.02,
+      "end": 41.36
+    },
+    {
+      "text": "Frank",
+      "start": 41.36,
+      "end": 41.58
+    },
+    {
+      "text": "Mays",
+      "start": 41.58,
+      "end": 41.9
+    },
+    {
+      "text": "survived",
+      "start": 41.9,
+      "end": 42.16
+    },
+    {
+      "text": "fifteen",
+      "start": 42.16,
+      "end": 42.6
+    },
+    {
+      "text": "freezing",
+      "start": 42.6,
+      "end": 43.02
+    },
+    {
+      "text": "hours",
+      "start": 43.02,
+      "end": 43.4
+    },
+    {
+      "text": "clinging",
+      "start": 43.4,
+      "end": 43.66
+    },
+    {
+      "text": "to",
+      "start": 43.66,
+      "end": 43.92
+    },
+    {
+      "text": "a",
+      "start": 43.92,
+      "end": 44.0
+    },
+    {
+      "text": "tiny",
+      "start": 44.0,
+      "end": 44.18
+    },
+    {
+      "text": "raft",
+      "start": 44.18,
+      "end": 44.46
+    },
+    {
+      "text": "until",
+      "start": 44.46,
+      "end": 44.76
+    },
+    {
+      "text": "a",
+      "start": 44.76,
+      "end": 44.9
+    },
+    {
+      "text": "Coast",
+      "start": 44.9,
+      "end": 45.1
+    },
+    {
+      "text": "Guard",
+      "start": 45.1,
+      "end": 45.34
+    },
+    {
+      "text": "cutter",
+      "start": 45.34,
+      "end": 45.6
+    },
+    {
+      "text": "spotted",
+      "start": 45.6,
+      "end": 45.82
+    },
+    {
+      "text": "their",
+      "start": 45.82,
+      "end": 46.1
+    },
+    {
+      "text": "flare",
+      "start": 46.1,
+      "end": 46.32
+    },
+    {
+      "text": "Comment",
+      "start": 47.04,
+      "end": 47.18
+    },
+    {
+      "text": "LAKES",
+      "start": 47.18,
+      "end": 47.48
+    },
+    {
+      "text": "if",
+      "start": 47.48,
+      "end": 47.68
+    },
+    {
+      "text": "you",
+      "start": 47.68,
+      "end": 47.76
+    },
+    {
+      "text": "never",
+      "start": 47.76,
+      "end": 47.9
+    },
+    {
+      "text": "knew",
+      "start": 47.9,
+      "end": 48.12
+    },
+    {
+      "text": "about",
+      "start": 48.12,
+      "end": 48.3
+    },
+    {
+      "text": "the",
+      "start": 48.3,
+      "end": 48.42
+    },
+    {
+      "text": "Carl",
+      "start": 48.42,
+      "end": 48.6
+    },
+    {
+      "text": "D",
+      "start": 48.6,
+      "end": 48.8
+    },
+    {
+      "text": "Bradley",
+      "start": 48.92,
+      "end": 48.98
+    },
+    {
+      "text": "and",
+      "start": 49.56,
+      "end": 49.7
+    },
+    {
+      "text": "now",
+      "start": 49.7,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.98
+    },
+    {
+      "text": "know",
+      "start": 49.98,
+      "end": 50.34
+    }
+  ]
+}

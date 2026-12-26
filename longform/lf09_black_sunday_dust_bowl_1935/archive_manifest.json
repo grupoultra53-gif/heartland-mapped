@@ -1,0 +1,137 @@
+{
+  "episode": "lf09_black_sunday_dust_bowl_1935",
+  "items": [
+    {
+      "id": "arc_01_stratford_wall_1935",
+      "category": "archive",
+      "commons_file": "File:Dust storm approaching Stratford, Texas.jpg",
+      "caption": "Towering Black Blizzard Approaching Stratford, Texas — April 18, 1935 (NOAA)"
+    },
+    {
+      "id": "arc_02_spearman_black_sunday",
+      "category": "archive",
+      "commons_file": "File:Dust storm in Spearman,Texas, 1935-04-14.jpg",
+      "caption": "Black Sunday Wall of Dirt Engulfing Spearman, Texas on April 14, 1935 (Public Domain)"
+    },
+    {
+      "id": "arc_03_weather_map_april_15_1935",
+      "category": "archive",
+      "commons_file": "File:U.S. Weather Bureau Surface Analysis at 7-00 am CST on April 15, 1935.jpg",
+      "caption": "U.S. Weather Bureau Surface Analysis Following the Black Sunday Cold Front (April 1935)"
+    },
+    {
+      "id": "arc_04_beaver_ok_april_1935",
+      "category": "archive",
+      "commons_file": "File:US weather bureau, Beaver, OK, April 1935.png",
+      "caption": "Weather Bureau Log in Beaver, Oklahoma Documenting Black Sunday Darkness (April 1935)"
+    },
+    {
+      "id": "arc_05_rothstein_cimarron_walk",
+      "category": "archive",
+      "commons_file": "File:Farmer walking in dust storm Cimarron County Oklahoma2.jpg",
+      "caption": "Arthur Coble and His Sons Walking Into a Dust Storm in Cimarron County, Oklahoma (Arthur Rothstein, FSA)"
+    },
+    {
+      "id": "arc_06_cimarron_abandoned_farm",
+      "category": "archive",
+      "commons_file": "File:An abandoned farm, Cimarron County, Oklahoma, 8b38302a.jpg",
+      "caption": "Abandoned Farmstead Buried Beneath Drifted Topsoil in Cimarron County, Oklahoma (FSA)"
+    },
+    {
+      "id": "arc_07_dalhart_farm_1938",
+      "category": "archive",
+      "commons_file": "File:Dust Bowl farm. Coldwater District, north of Dalhart, Texas.jpg",
+      "caption": "Buried Machinery and Dune-Choked Fence Lines North of Dalhart, Texas (Dorothea Lange, FSA)"
+    },
+    {
+      "id": "arc_08_texas_panhandle_fsa",
+      "category": "archive",
+      "commons_file": "File:Dust bowl, Texas Panhandle, TX fsa.8b27276 edit.jpg",
+      "caption": "Pulverized Soil Drifting Across the Texas Panhandle During the 1930s Drought (FSA)"
+    },
+    {
+      "id": "arc_09_dallas_sd_1936",
+      "category": "archive",
+      "commons_file": "File:Dust Bowl - Dallas, South Dakota 1936.jpg",
+      "caption": "Buried Machinery and Barn in Dallas, South Dakota Amid the 1936 Drought (USDA)"
+    },
+    {
+      "id": "arc_10_texas_county_ok",
+      "category": "archive",
+      "commons_file": "File:Dust Bowl in Texas County, Oklahoma.jpg",
+      "caption": "Desolate Farmland in Texas County in the Oklahoma Panhandle During the Dust Bowl"
+    },
+    {
+      "id": "arc_11_kansas_wheat_harvester",
+      "category": "archive",
+      "commons_file": "File:A Kansas wheat field, Harvester Combine in action LCCN2012646392.jpg",
+      "caption": "Mechanized Wheat Harvesting Across the Great Plains During the Great Plow-Up (LOC)"
+    },
+    {
+      "id": "arc_12_lange_abandoned_home",
+      "category": "archive",
+      "commons_file": "File:Abandoned Dust Bowl Home - Dorothea Lange.jpg",
+      "caption": "Abandoned Homestead Surrounded by Furrowed Dry Soil on the Southern Plains (Dorothea Lange)"
+    },
+    {
+      "id": "arc_13_lange_refugees_roadside",
+      "category": "archive",
+      "commons_file": "File:Dorothea Lange, Drought refugees from Oklahoma camping by the roadside, Blythe, California, 1936.jpg",
+      "caption": "Oklahoma Drought Refugees Heading West With Loaded Cars Along the Highway (Dorothea Lange, 1936)"
+    },
+    {
+      "id": "arc_14_lange_missouri_family",
+      "category": "archive",
+      "commons_file": "File:Broke, baby sick, and car trouble! - Dorothea Langes photo of a Missouri family of five in the vicinity of Tracy, California.jpg",
+      "caption": "Midwest Family Displaced by the Dust Bowl Stranded Along the Road West (Dorothea Lange)"
+    },
+    {
+      "id": "arc_15_bennett_senate_1935",
+      "category": "archive",
+      "commons_file": "File:Senators see damage done by soil erosion. Washington, D.C., March 9. H.H. Bennett, Chief of the U.S. Soil Conservation Service, is shown describing to members of the Senate Unemployment and LCCN2016873137.jpg",
+      "caption": "Hugh Hammond Bennett Presenting Soil Erosion Evidence Before U.S. Senators in Washington (LOC)"
+    },
+    {
+      "id": "arc_16_bennett_south_dakota",
+      "category": "archive",
+      "commons_file": "File:SCS Chief Hugh Hammond Bennett in SD (8119997207).jpg",
+      "caption": "Soil Conservation Service Chief Hugh Hammond Bennett Inspecting Eroded Plains Soil (USDA)"
+    },
+    {
+      "id": "arc_17_shelterbelt_nebraska_1938",
+      "category": "archive",
+      "commons_file": "File:Historical Forest Service Photos (19380815-FS-Nebraska-CAT-367587).png",
+      "caption": "Crews Planting the 1,000-Mile Great Plains Shelterbelt Windbreak in Nebraska (1938, USFS)"
+    },
+    {
+      "id": "arc_18_shelterbelt_windbreak_dpla",
+      "category": "archive",
+      "commons_file": "File:Shelterbelts- Windbreaks - Nebraska - DPLA - 7386269e798b66547766ab5b41a81bac.jpg",
+      "caption": "Newly Planted Tree Windbreaks Anchoring Vulnerable Plains Farmland (DPLA)"
+    },
+    {
+      "id": "today_01_contour_plowing_usda",
+      "category": "today",
+      "commons_file": "File:NRCSIA01004 - Flickr - USDAgov.jpg",
+      "caption": "Modern Contour Strip Cropping & Conservation Agriculture Protecting Heartland Topsoil (USDA)"
+    },
+    {
+      "id": "today_02_cimarron_grassland",
+      "category": "today",
+      "commons_file": "File:Cimarron grassland.jpg",
+      "caption": "Cimarron National Grassland Today — Restored Native Prairie in Southwestern Kansas"
+    },
+    {
+      "id": "today_03_kansas_wheat_panorama",
+      "category": "today",
+      "commons_file": "File:Kansas Summer Wheat and Storm Panorama.jpg",
+      "caption": "Modern Kansas Wheat Country Under Vast Plains Skies Today"
+    },
+    {
+      "id": "today_04_kansas_fields_fema",
+      "category": "today",
+      "commons_file": "File:FEMA - 35029 - Kansas wheat field.jpg",
+      "caption": "Fertile Plains Fields Preserved by Conservation Laws Born After Black Sunday (FEMA)"
+    }
+  ]
+}

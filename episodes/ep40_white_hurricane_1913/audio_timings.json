@@ -1,0 +1,1700 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 54.013,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In November 1913, a freak inland hurricane with ninety-mile-per-hour winds sank at least twelve ships across the Great Lakes.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.06,
+      "end_sec": 6.42,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "November",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "1913",
+          "start": 0.26,
+          "end": 0.74
+        },
+        {
+          "text": "a",
+          "start": 1.42,
+          "end": 1.62
+        },
+        {
+          "text": "freak",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "text": "inland",
+          "start": 1.84,
+          "end": 2.1
+        },
+        {
+          "text": "hurricane",
+          "start": 2.1,
+          "end": 2.4
+        },
+        {
+          "text": "with",
+          "start": 2.4,
+          "end": 2.84
+        },
+        {
+          "text": "ninety-mile-per-hour",
+          "start": 2.84,
+          "end": 3.72
+        },
+        {
+          "text": "winds",
+          "start": 3.72,
+          "end": 3.94
+        },
+        {
+          "text": "sank",
+          "start": 3.94,
+          "end": 4.34
+        },
+        {
+          "text": "at",
+          "start": 4.34,
+          "end": 4.5
+        },
+        {
+          "text": "least",
+          "start": 4.5,
+          "end": 4.64
+        },
+        {
+          "text": "twelve",
+          "start": 4.64,
+          "end": 4.98
+        },
+        {
+          "text": "ships",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "text": "across",
+          "start": 5.16,
+          "end": 5.48
+        },
+        {
+          "text": "the",
+          "start": 5.48,
+          "end": 5.72
+        },
+        {
+          "text": "Great",
+          "start": 5.72,
+          "end": 5.86
+        },
+        {
+          "text": "Lakes",
+          "start": 5.86,
+          "end": 6.06
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Known forever as the White Hurricane, two converging weather fronts collided over warm autumn lakes and exploded into a roaring monster.",
+      "start_sec": 6.42,
+      "speech_end_sec": 12.66,
+      "end_sec": 13.04,
+      "words": [
+        {
+          "text": "Known",
+          "start": 6.48,
+          "end": 6.74
+        },
+        {
+          "text": "forever",
+          "start": 6.74,
+          "end": 7.0
+        },
+        {
+          "text": "as",
+          "start": 7.0,
+          "end": 7.34
+        },
+        {
+          "text": "the",
+          "start": 7.34,
+          "end": 7.42
+        },
+        {
+          "text": "White",
+          "start": 7.42,
+          "end": 7.58
+        },
+        {
+          "text": "Hurricane",
+          "start": 7.58,
+          "end": 7.86
+        },
+        {
+          "text": "two",
+          "start": 8.48,
+          "end": 8.6
+        },
+        {
+          "text": "converging",
+          "start": 8.6,
+          "end": 9.04
+        },
+        {
+          "text": "weather",
+          "start": 9.04,
+          "end": 9.22
+        },
+        {
+          "text": "fronts",
+          "start": 9.22,
+          "end": 9.56
+        },
+        {
+          "text": "collided",
+          "start": 9.56,
+          "end": 9.76
+        },
+        {
+          "text": "over",
+          "start": 9.76,
+          "end": 10.16
+        },
+        {
+          "text": "warm",
+          "start": 10.16,
+          "end": 10.42
+        },
+        {
+          "text": "autumn",
+          "start": 10.42,
+          "end": 10.66
+        },
+        {
+          "text": "lakes",
+          "start": 10.66,
+          "end": 10.92
+        },
+        {
+          "text": "and",
+          "start": 10.92,
+          "end": 11.28
+        },
+        {
+          "text": "exploded",
+          "start": 11.28,
+          "end": 11.6
+        },
+        {
+          "text": "into",
+          "start": 11.6,
+          "end": 11.9
+        },
+        {
+          "text": "a",
+          "start": 11.9,
+          "end": 12.02
+        },
+        {
+          "text": "roaring",
+          "start": 12.02,
+          "end": 12.24
+        },
+        {
+          "text": "monster",
+          "start": 12.24,
+          "end": 12.66
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Blinding blizzards buried Cleveland under twenty-two inches of snow while howling gales whipped Lake Huron into thirty-five-foot walls of freezing water.",
+      "start_sec": 13.04,
+      "speech_end_sec": 19.78,
+      "end_sec": 20.54,
+      "words": [
+        {
+          "text": "Blinding",
+          "start": 13.1,
+          "end": 13.36
+        },
+        {
+          "text": "blizzards",
+          "start": 13.36,
+          "end": 13.92
+        },
+        {
+          "text": "buried",
+          "start": 13.92,
+          "end": 14.1
+        },
+        {
+          "text": "Cleveland",
+          "start": 14.1,
+          "end": 14.38
+        },
+        {
+          "text": "under",
+          "start": 14.38,
+          "end": 14.78
+        },
+        {
+          "text": "twenty-two",
+          "start": 14.78,
+          "end": 14.98
+        },
+        {
+          "text": "inches",
+          "start": 14.98,
+          "end": 15.38
+        },
+        {
+          "text": "of",
+          "start": 15.38,
+          "end": 15.52
+        },
+        {
+          "text": "snow",
+          "start": 15.52,
+          "end": 15.76
+        },
+        {
+          "text": "while",
+          "start": 15.76,
+          "end": 16.3
+        },
+        {
+          "text": "howling",
+          "start": 16.3,
+          "end": 16.64
+        },
+        {
+          "text": "gales",
+          "start": 16.64,
+          "end": 16.94
+        },
+        {
+          "text": "whipped",
+          "start": 16.94,
+          "end": 17.2
+        },
+        {
+          "text": "Lake",
+          "start": 17.2,
+          "end": 17.46
+        },
+        {
+          "text": "Huron",
+          "start": 17.46,
+          "end": 17.76
+        },
+        {
+          "text": "into",
+          "start": 17.76,
+          "end": 18.0
+        },
+        {
+          "text": "thirty-five-foot",
+          "start": 18.0,
+          "end": 18.78
+        },
+        {
+          "text": "walls",
+          "start": 18.78,
+          "end": 18.98
+        },
+        {
+          "text": "of",
+          "start": 18.98,
+          "end": 19.2
+        },
+        {
+          "text": "freezing",
+          "start": 19.2,
+          "end": 19.4
+        },
+        {
+          "text": "water",
+          "start": 19.4,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "In 1913, most lake freighters carried no wireless radios\u2014leaving captains completely blind once they steamed past harbor breakwaters.",
+      "start_sec": 20.54,
+      "speech_end_sec": 27.26,
+      "end_sec": 27.26,
+      "words": [
+        {
+          "text": "In",
+          "start": 20.6,
+          "end": 20.7
+        },
+        {
+          "text": "1913",
+          "start": 20.7,
+          "end": 21.16
+        },
+        {
+          "text": "most",
+          "start": 21.7,
+          "end": 21.94
+        },
+        {
+          "text": "lake",
+          "start": 21.94,
+          "end": 22.16
+        },
+        {
+          "text": "freighters",
+          "start": 22.16,
+          "end": 22.48
+        },
+        {
+          "text": "carried",
+          "start": 22.48,
+          "end": 22.74
+        },
+        {
+          "text": "no",
+          "start": 22.74,
+          "end": 23.02
+        },
+        {
+          "text": "wireless",
+          "start": 23.02,
+          "end": 23.32
+        },
+        {
+          "text": "radios",
+          "start": 23.32,
+          "end": 23.7
+        },
+        {
+          "text": "leaving",
+          "start": 24.3,
+          "end": 24.48
+        },
+        {
+          "text": "captains",
+          "start": 24.48,
+          "end": 24.7
+        },
+        {
+          "text": "completely",
+          "start": 24.7,
+          "end": 25.26
+        },
+        {
+          "text": "blind",
+          "start": 25.26,
+          "end": 25.5
+        },
+        {
+          "text": "once",
+          "start": 25.5,
+          "end": 25.9
+        },
+        {
+          "text": "they",
+          "start": 25.9,
+          "end": 26.04
+        },
+        {
+          "text": "steamed",
+          "start": 26.04,
+          "end": 26.32
+        },
+        {
+          "text": "past",
+          "start": 26.32,
+          "end": 26.52
+        },
+        {
+          "text": "harbor",
+          "start": 26.52,
+          "end": 26.76
+        },
+        {
+          "text": "breakwaters",
+          "start": 26.76,
+          "end": 27.26
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Ice coated steel decks by the ton while cross-waves slammed ships sideways faster than veteran helmsmen could steer into the wind.",
+      "start_sec": 27.26,
+      "speech_end_sec": 33.46,
+      "end_sec": 34.12,
+      "words": [
+        {
+          "text": "Ice",
+          "start": 27.26,
+          "end": 27.92
+        },
+        {
+          "text": "coated",
+          "start": 27.92,
+          "end": 28.28
+        },
+        {
+          "text": "steel",
+          "start": 28.28,
+          "end": 28.48
+        },
+        {
+          "text": "decks",
+          "start": 28.48,
+          "end": 28.78
+        },
+        {
+          "text": "by",
+          "start": 28.78,
+          "end": 29.02
+        },
+        {
+          "text": "the",
+          "start": 29.02,
+          "end": 29.12
+        },
+        {
+          "text": "ton",
+          "start": 29.12,
+          "end": 29.3
+        },
+        {
+          "text": "while",
+          "start": 29.62,
+          "end": 29.84
+        },
+        {
+          "text": "cross-waves",
+          "start": 29.84,
+          "end": 30.28
+        },
+        {
+          "text": "slammed",
+          "start": 30.28,
+          "end": 30.6
+        },
+        {
+          "text": "ships",
+          "start": 30.6,
+          "end": 30.86
+        },
+        {
+          "text": "sideways",
+          "start": 30.86,
+          "end": 31.2
+        },
+        {
+          "text": "faster",
+          "start": 31.2,
+          "end": 31.64
+        },
+        {
+          "text": "than",
+          "start": 31.64,
+          "end": 31.94
+        },
+        {
+          "text": "veteran",
+          "start": 31.94,
+          "end": 32.14
+        },
+        {
+          "text": "helmsmen",
+          "start": 32.14,
+          "end": 32.6
+        },
+        {
+          "text": "could",
+          "start": 32.6,
+          "end": 32.76
+        },
+        {
+          "text": "steer",
+          "start": 32.76,
+          "end": 32.98
+        },
+        {
+          "text": "into",
+          "start": 32.98,
+          "end": 33.18
+        },
+        {
+          "text": "the",
+          "start": 33.18,
+          "end": 33.28
+        },
+        {
+          "text": "wind",
+          "start": 33.28,
+          "end": 33.46
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "By Monday morning, November 10, over 250 sailors were dead and massive steel freighters drifted upside down across Lake Huron with zero survivors.",
+      "start_sec": 34.12,
+      "speech_end_sec": 41.44,
+      "end_sec": 42.18,
+      "words": [
+        {
+          "text": "By",
+          "start": 34.18,
+          "end": 34.32
+        },
+        {
+          "text": "Monday",
+          "start": 34.32,
+          "end": 34.48
+        },
+        {
+          "text": "morning",
+          "start": 34.48,
+          "end": 34.74
+        },
+        {
+          "text": "November",
+          "start": 34.98,
+          "end": 35.1
+        },
+        {
+          "text": "10",
+          "start": 35.1,
+          "end": 35.46
+        },
+        {
+          "text": "over",
+          "start": 35.8,
+          "end": 36.06
+        },
+        {
+          "text": "250",
+          "start": 36.06,
+          "end": 36.28
+        },
+        {
+          "text": "sailors",
+          "start": 36.28,
+          "end": 36.94
+        },
+        {
+          "text": "were",
+          "start": 36.94,
+          "end": 37.24
+        },
+        {
+          "text": "dead",
+          "start": 37.24,
+          "end": 37.46
+        },
+        {
+          "text": "and",
+          "start": 37.78,
+          "end": 37.88
+        },
+        {
+          "text": "massive",
+          "start": 37.88,
+          "end": 38.08
+        },
+        {
+          "text": "steel",
+          "start": 38.08,
+          "end": 38.42
+        },
+        {
+          "text": "freighters",
+          "start": 38.42,
+          "end": 38.82
+        },
+        {
+          "text": "drifted",
+          "start": 38.82,
+          "end": 38.98
+        },
+        {
+          "text": "upside",
+          "start": 38.98,
+          "end": 39.24
+        },
+        {
+          "text": "down",
+          "start": 39.24,
+          "end": 39.64
+        },
+        {
+          "text": "across",
+          "start": 39.64,
+          "end": 39.86
+        },
+        {
+          "text": "Lake",
+          "start": 39.86,
+          "end": 40.14
+        },
+        {
+          "text": "Huron",
+          "start": 40.14,
+          "end": 40.48
+        },
+        {
+          "text": "with",
+          "start": 40.72,
+          "end": 40.84
+        },
+        {
+          "text": "zero",
+          "start": 40.84,
+          "end": 41.06
+        },
+        {
+          "text": "survivors",
+          "start": 41.06,
+          "end": 41.44
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Still the deadliest storm in Great Lakes history, 1913 forced stronger hull designs, better marine weather warnings, and shipboard radio networks.",
+      "start_sec": 42.18,
+      "speech_end_sec": 49.12,
+      "end_sec": 49.48,
+      "words": [
+        {
+          "text": "Still",
+          "start": 42.24,
+          "end": 42.3
+        },
+        {
+          "text": "the",
+          "start": 42.3,
+          "end": 42.48
+        },
+        {
+          "text": "deadliest",
+          "start": 42.48,
+          "end": 42.74
+        },
+        {
+          "text": "storm",
+          "start": 42.74,
+          "end": 43.12
+        },
+        {
+          "text": "in",
+          "start": 43.12,
+          "end": 43.28
+        },
+        {
+          "text": "Great",
+          "start": 43.28,
+          "end": 43.46
+        },
+        {
+          "text": "Lakes",
+          "start": 43.46,
+          "end": 43.62
+        },
+        {
+          "text": "history",
+          "start": 43.62,
+          "end": 43.98
+        },
+        {
+          "text": "1913",
+          "start": 44.44,
+          "end": 44.74
+        },
+        {
+          "text": "forced",
+          "start": 44.74,
+          "end": 45.28
+        },
+        {
+          "text": "stronger",
+          "start": 45.28,
+          "end": 45.74
+        },
+        {
+          "text": "hull",
+          "start": 45.74,
+          "end": 45.94
+        },
+        {
+          "text": "designs",
+          "start": 45.94,
+          "end": 46.28
+        },
+        {
+          "text": "better",
+          "start": 46.68,
+          "end": 46.82
+        },
+        {
+          "text": "marine",
+          "start": 46.82,
+          "end": 47.02
+        },
+        {
+          "text": "weather",
+          "start": 47.02,
+          "end": 47.36
+        },
+        {
+          "text": "warnings",
+          "start": 47.36,
+          "end": 47.66
+        },
+        {
+          "text": "and",
+          "start": 47.96,
+          "end": 48.14
+        },
+        {
+          "text": "shipboard",
+          "start": 48.14,
+          "end": 48.48
+        },
+        {
+          "text": "radio",
+          "start": 48.48,
+          "end": 48.74
+        },
+        {
+          "text": "networks",
+          "start": 48.74,
+          "end": 49.12
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment HURRICANE if you never knew the Great Lakes suffered a 90-mile-per-hour storm\u2014and now you know...",
+      "start_sec": 49.48,
+      "speech_end_sec": 53.98,
+      "end_sec": 54.013,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 49.54,
+          "end": 49.66
+        },
+        {
+          "text": "HURRICANE",
+          "start": 49.66,
+          "end": 49.98
+        },
+        {
+          "text": "if",
+          "start": 49.98,
+          "end": 50.36
+        },
+        {
+          "text": "you",
+          "start": 50.36,
+          "end": 50.44
+        },
+        {
+          "text": "never",
+          "start": 50.44,
+          "end": 50.58
+        },
+        {
+          "text": "knew",
+          "start": 50.58,
+          "end": 50.82
+        },
+        {
+          "text": "the",
+          "start": 50.82,
+          "end": 50.94
+        },
+        {
+          "text": "Great",
+          "start": 50.94,
+          "end": 51.1
+        },
+        {
+          "text": "Lakes",
+          "start": 51.1,
+          "end": 51.26
+        },
+        {
+          "text": "suffered",
+          "start": 51.26,
+          "end": 51.6
+        },
+        {
+          "text": "a",
+          "start": 51.6,
+          "end": 51.72
+        },
+        {
+          "text": "90-mile-per-hour",
+          "start": 51.72,
+          "end": 52.48
+        },
+        {
+          "text": "storm",
+          "start": 52.48,
+          "end": 52.76
+        },
+        {
+          "text": "and",
+          "start": 53.12,
+          "end": 53.34
+        },
+        {
+          "text": "now",
+          "start": 53.34,
+          "end": 53.48
+        },
+        {
+          "text": "you",
+          "start": 53.48,
+          "end": 53.6
+        },
+        {
+          "text": "know",
+          "start": 53.6,
+          "end": 53.98
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "November",
+      "start": 0.08,
+      "end": 0.26
+    },
+    {
+      "text": "1913",
+      "start": 0.26,
+      "end": 0.74
+    },
+    {
+      "text": "a",
+      "start": 1.42,
+      "end": 1.62
+    },
+    {
+      "text": "freak",
+      "start": 1.62,
+      "end": 1.84
+    },
+    {
+      "text": "inland",
+      "start": 1.84,
+      "end": 2.1
+    },
+    {
+      "text": "hurricane",
+      "start": 2.1,
+      "end": 2.4
+    },
+    {
+      "text": "with",
+      "start": 2.4,
+      "end": 2.84
+    },
+    {
+      "text": "ninety-mile-per-hour",
+      "start": 2.84,
+      "end": 3.72
+    },
+    {
+      "text": "winds",
+      "start": 3.72,
+      "end": 3.94
+    },
+    {
+      "text": "sank",
+      "start": 3.94,
+      "end": 4.34
+    },
+    {
+      "text": "at",
+      "start": 4.34,
+      "end": 4.5
+    },
+    {
+      "text": "least",
+      "start": 4.5,
+      "end": 4.64
+    },
+    {
+      "text": "twelve",
+      "start": 4.64,
+      "end": 4.98
+    },
+    {
+      "text": "ships",
+      "start": 4.98,
+      "end": 5.16
+    },
+    {
+      "text": "across",
+      "start": 5.16,
+      "end": 5.48
+    },
+    {
+      "text": "the",
+      "start": 5.48,
+      "end": 5.72
+    },
+    {
+      "text": "Great",
+      "start": 5.72,
+      "end": 5.86
+    },
+    {
+      "text": "Lakes",
+      "start": 5.86,
+      "end": 6.06
+    },
+    {
+      "text": "Known",
+      "start": 6.48,
+      "end": 6.74
+    },
+    {
+      "text": "forever",
+      "start": 6.74,
+      "end": 7.0
+    },
+    {
+      "text": "as",
+      "start": 7.0,
+      "end": 7.34
+    },
+    {
+      "text": "the",
+      "start": 7.34,
+      "end": 7.42
+    },
+    {
+      "text": "White",
+      "start": 7.42,
+      "end": 7.58
+    },
+    {
+      "text": "Hurricane",
+      "start": 7.58,
+      "end": 7.86
+    },
+    {
+      "text": "two",
+      "start": 8.48,
+      "end": 8.6
+    },
+    {
+      "text": "converging",
+      "start": 8.6,
+      "end": 9.04
+    },
+    {
+      "text": "weather",
+      "start": 9.04,
+      "end": 9.22
+    },
+    {
+      "text": "fronts",
+      "start": 9.22,
+      "end": 9.56
+    },
+    {
+      "text": "collided",
+      "start": 9.56,
+      "end": 9.76
+    },
+    {
+      "text": "over",
+      "start": 9.76,
+      "end": 10.16
+    },
+    {
+      "text": "warm",
+      "start": 10.16,
+      "end": 10.42
+    },
+    {
+      "text": "autumn",
+      "start": 10.42,
+      "end": 10.66
+    },
+    {
+      "text": "lakes",
+      "start": 10.66,
+      "end": 10.92
+    },
+    {
+      "text": "and",
+      "start": 10.92,
+      "end": 11.28
+    },
+    {
+      "text": "exploded",
+      "start": 11.28,
+      "end": 11.6
+    },
+    {
+      "text": "into",
+      "start": 11.6,
+      "end": 11.9
+    },
+    {
+      "text": "a",
+      "start": 11.9,
+      "end": 12.02
+    },
+    {
+      "text": "roaring",
+      "start": 12.02,
+      "end": 12.24
+    },
+    {
+      "text": "monster",
+      "start": 12.24,
+      "end": 12.66
+    },
+    {
+      "text": "Blinding",
+      "start": 13.1,
+      "end": 13.36
+    },
+    {
+      "text": "blizzards",
+      "start": 13.36,
+      "end": 13.92
+    },
+    {
+      "text": "buried",
+      "start": 13.92,
+      "end": 14.1
+    },
+    {
+      "text": "Cleveland",
+      "start": 14.1,
+      "end": 14.38
+    },
+    {
+      "text": "under",
+      "start": 14.38,
+      "end": 14.78
+    },
+    {
+      "text": "twenty-two",
+      "start": 14.78,
+      "end": 14.98
+    },
+    {
+      "text": "inches",
+      "start": 14.98,
+      "end": 15.38
+    },
+    {
+      "text": "of",
+      "start": 15.38,
+      "end": 15.52
+    },
+    {
+      "text": "snow",
+      "start": 15.52,
+      "end": 15.76
+    },
+    {
+      "text": "while",
+      "start": 15.76,
+      "end": 16.3
+    },
+    {
+      "text": "howling",
+      "start": 16.3,
+      "end": 16.64
+    },
+    {
+      "text": "gales",
+      "start": 16.64,
+      "end": 16.94
+    },
+    {
+      "text": "whipped",
+      "start": 16.94,
+      "end": 17.2
+    },
+    {
+      "text": "Lake",
+      "start": 17.2,
+      "end": 17.46
+    },
+    {
+      "text": "Huron",
+      "start": 17.46,
+      "end": 17.76
+    },
+    {
+      "text": "into",
+      "start": 17.76,
+      "end": 18.0
+    },
+    {
+      "text": "thirty-five-foot",
+      "start": 18.0,
+      "end": 18.78
+    },
+    {
+      "text": "walls",
+      "start": 18.78,
+      "end": 18.98
+    },
+    {
+      "text": "of",
+      "start": 18.98,
+      "end": 19.2
+    },
+    {
+      "text": "freezing",
+      "start": 19.2,
+      "end": 19.4
+    },
+    {
+      "text": "water",
+      "start": 19.4,
+      "end": 19.78
+    },
+    {
+      "text": "In",
+      "start": 20.6,
+      "end": 20.7
+    },
+    {
+      "text": "1913",
+      "start": 20.7,
+      "end": 21.16
+    },
+    {
+      "text": "most",
+      "start": 21.7,
+      "end": 21.94
+    },
+    {
+      "text": "lake",
+      "start": 21.94,
+      "end": 22.16
+    },
+    {
+      "text": "freighters",
+      "start": 22.16,
+      "end": 22.48
+    },
+    {
+      "text": "carried",
+      "start": 22.48,
+      "end": 22.74
+    },
+    {
+      "text": "no",
+      "start": 22.74,
+      "end": 23.02
+    },
+    {
+      "text": "wireless",
+      "start": 23.02,
+      "end": 23.32
+    },
+    {
+      "text": "radios",
+      "start": 23.32,
+      "end": 23.7
+    },
+    {
+      "text": "leaving",
+      "start": 24.3,
+      "end": 24.48
+    },
+    {
+      "text": "captains",
+      "start": 24.48,
+      "end": 24.7
+    },
+    {
+      "text": "completely",
+      "start": 24.7,
+      "end": 25.26
+    },
+    {
+      "text": "blind",
+      "start": 25.26,
+      "end": 25.5
+    },
+    {
+      "text": "once",
+      "start": 25.5,
+      "end": 25.9
+    },
+    {
+      "text": "they",
+      "start": 25.9,
+      "end": 26.04
+    },
+    {
+      "text": "steamed",
+      "start": 26.04,
+      "end": 26.32
+    },
+    {
+      "text": "past",
+      "start": 26.32,
+      "end": 26.52
+    },
+    {
+      "text": "harbor",
+      "start": 26.52,
+      "end": 26.76
+    },
+    {
+      "text": "breakwaters",
+      "start": 26.76,
+      "end": 27.26
+    },
+    {
+      "text": "Ice",
+      "start": 27.26,
+      "end": 27.92
+    },
+    {
+      "text": "coated",
+      "start": 27.92,
+      "end": 28.28
+    },
+    {
+      "text": "steel",
+      "start": 28.28,
+      "end": 28.48
+    },
+    {
+      "text": "decks",
+      "start": 28.48,
+      "end": 28.78
+    },
+    {
+      "text": "by",
+      "start": 28.78,
+      "end": 29.02
+    },
+    {
+      "text": "the",
+      "start": 29.02,
+      "end": 29.12
+    },
+    {
+      "text": "ton",
+      "start": 29.12,
+      "end": 29.3
+    },
+    {
+      "text": "while",
+      "start": 29.62,
+      "end": 29.84
+    },
+    {
+      "text": "cross-waves",
+      "start": 29.84,
+      "end": 30.28
+    },
+    {
+      "text": "slammed",
+      "start": 30.28,
+      "end": 30.6
+    },
+    {
+      "text": "ships",
+      "start": 30.6,
+      "end": 30.86
+    },
+    {
+      "text": "sideways",
+      "start": 30.86,
+      "end": 31.2
+    },
+    {
+      "text": "faster",
+      "start": 31.2,
+      "end": 31.64
+    },
+    {
+      "text": "than",
+      "start": 31.64,
+      "end": 31.94
+    },
+    {
+      "text": "veteran",
+      "start": 31.94,
+      "end": 32.14
+    },
+    {
+      "text": "helmsmen",
+      "start": 32.14,
+      "end": 32.6
+    },
+    {
+      "text": "could",
+      "start": 32.6,
+      "end": 32.76
+    },
+    {
+      "text": "steer",
+      "start": 32.76,
+      "end": 32.98
+    },
+    {
+      "text": "into",
+      "start": 32.98,
+      "end": 33.18
+    },
+    {
+      "text": "the",
+      "start": 33.18,
+      "end": 33.28
+    },
+    {
+      "text": "wind",
+      "start": 33.28,
+      "end": 33.46
+    },
+    {
+      "text": "By",
+      "start": 34.18,
+      "end": 34.32
+    },
+    {
+      "text": "Monday",
+      "start": 34.32,
+      "end": 34.48
+    },
+    {
+      "text": "morning",
+      "start": 34.48,
+      "end": 34.74
+    },
+    {
+      "text": "November",
+      "start": 34.98,
+      "end": 35.1
+    },
+    {
+      "text": "10",
+      "start": 35.1,
+      "end": 35.46
+    },
+    {
+      "text": "over",
+      "start": 35.8,
+      "end": 36.06
+    },
+    {
+      "text": "250",
+      "start": 36.06,
+      "end": 36.28
+    },
+    {
+      "text": "sailors",
+      "start": 36.28,
+      "end": 36.94
+    },
+    {
+      "text": "were",
+      "start": 36.94,
+      "end": 37.24
+    },
+    {
+      "text": "dead",
+      "start": 37.24,
+      "end": 37.46
+    },
+    {
+      "text": "and",
+      "start": 37.78,
+      "end": 37.88
+    },
+    {
+      "text": "massive",
+      "start": 37.88,
+      "end": 38.08
+    },
+    {
+      "text": "steel",
+      "start": 38.08,
+      "end": 38.42
+    },
+    {
+      "text": "freighters",
+      "start": 38.42,
+      "end": 38.82
+    },
+    {
+      "text": "drifted",
+      "start": 38.82,
+      "end": 38.98
+    },
+    {
+      "text": "upside",
+      "start": 38.98,
+      "end": 39.24
+    },
+    {
+      "text": "down",
+      "start": 39.24,
+      "end": 39.64
+    },
+    {
+      "text": "across",
+      "start": 39.64,
+      "end": 39.86
+    },
+    {
+      "text": "Lake",
+      "start": 39.86,
+      "end": 40.14
+    },
+    {
+      "text": "Huron",
+      "start": 40.14,
+      "end": 40.48
+    },
+    {
+      "text": "with",
+      "start": 40.72,
+      "end": 40.84
+    },
+    {
+      "text": "zero",
+      "start": 40.84,
+      "end": 41.06
+    },
+    {
+      "text": "survivors",
+      "start": 41.06,
+      "end": 41.44
+    },
+    {
+      "text": "Still",
+      "start": 42.24,
+      "end": 42.3
+    },
+    {
+      "text": "the",
+      "start": 42.3,
+      "end": 42.48
+    },
+    {
+      "text": "deadliest",
+      "start": 42.48,
+      "end": 42.74
+    },
+    {
+      "text": "storm",
+      "start": 42.74,
+      "end": 43.12
+    },
+    {
+      "text": "in",
+      "start": 43.12,
+      "end": 43.28
+    },
+    {
+      "text": "Great",
+      "start": 43.28,
+      "end": 43.46
+    },
+    {
+      "text": "Lakes",
+      "start": 43.46,
+      "end": 43.62
+    },
+    {
+      "text": "history",
+      "start": 43.62,
+      "end": 43.98
+    },
+    {
+      "text": "1913",
+      "start": 44.44,
+      "end": 44.74
+    },
+    {
+      "text": "forced",
+      "start": 44.74,
+      "end": 45.28
+    },
+    {
+      "text": "stronger",
+      "start": 45.28,
+      "end": 45.74
+    },
+    {
+      "text": "hull",
+      "start": 45.74,
+      "end": 45.94
+    },
+    {
+      "text": "designs",
+      "start": 45.94,
+      "end": 46.28
+    },
+    {
+      "text": "better",
+      "start": 46.68,
+      "end": 46.82
+    },
+    {
+      "text": "marine",
+      "start": 46.82,
+      "end": 47.02
+    },
+    {
+      "text": "weather",
+      "start": 47.02,
+      "end": 47.36
+    },
+    {
+      "text": "warnings",
+      "start": 47.36,
+      "end": 47.66
+    },
+    {
+      "text": "and",
+      "start": 47.96,
+      "end": 48.14
+    },
+    {
+      "text": "shipboard",
+      "start": 48.14,
+      "end": 48.48
+    },
+    {
+      "text": "radio",
+      "start": 48.48,
+      "end": 48.74
+    },
+    {
+      "text": "networks",
+      "start": 48.74,
+      "end": 49.12
+    },
+    {
+      "text": "Comment",
+      "start": 49.54,
+      "end": 49.66
+    },
+    {
+      "text": "HURRICANE",
+      "start": 49.66,
+      "end": 49.98
+    },
+    {
+      "text": "if",
+      "start": 49.98,
+      "end": 50.36
+    },
+    {
+      "text": "you",
+      "start": 50.36,
+      "end": 50.44
+    },
+    {
+      "text": "never",
+      "start": 50.44,
+      "end": 50.58
+    },
+    {
+      "text": "knew",
+      "start": 50.58,
+      "end": 50.82
+    },
+    {
+      "text": "the",
+      "start": 50.82,
+      "end": 50.94
+    },
+    {
+      "text": "Great",
+      "start": 50.94,
+      "end": 51.1
+    },
+    {
+      "text": "Lakes",
+      "start": 51.1,
+      "end": 51.26
+    },
+    {
+      "text": "suffered",
+      "start": 51.26,
+      "end": 51.6
+    },
+    {
+      "text": "a",
+      "start": 51.6,
+      "end": 51.72
+    },
+    {
+      "text": "90-mile-per-hour",
+      "start": 51.72,
+      "end": 52.48
+    },
+    {
+      "text": "storm",
+      "start": 52.48,
+      "end": 52.76
+    },
+    {
+      "text": "and",
+      "start": 53.12,
+      "end": 53.34
+    },
+    {
+      "text": "now",
+      "start": 53.34,
+      "end": 53.48
+    },
+    {
+      "text": "you",
+      "start": 53.48,
+      "end": 53.6
+    },
+    {
+      "text": "know",
+      "start": 53.6,
+      "end": 53.98
+    }
+  ]
+}

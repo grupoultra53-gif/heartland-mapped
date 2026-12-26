@@ -1,0 +1,510 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 50.332,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": 0.0,
+          "pan_y": -0.04,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.05,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.1,
+          "zoom": 2.04,
+          "pan_x": 0.14,
+          "pan_y": 0.04,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.14,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.445,
+            0.41,
+            0.555,
+            0.51
+          ],
+          "motion": "shudder",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.1,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.8,
+      "narration": "In 1913, four days of freezing rain buried downtown Dayton, Ohio under 20 feet of water\u2014and killed over 360 people."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.06,
+          "pan_x": 0.06,
+          "pan_y": -0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.06,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.5
+        },
+        {
+          "rel": 2.45,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 6.8,
+      "end_sec": 13.2,
+      "narration": "Sitting right where four rivers collide, Dayton watched nearly eleven inches of rain slam into frozen March soil with nowhere to drain."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.12,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.25,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.5,
+          "zoom": 2.08,
+          "pan_x": 0.1,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.1,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.6
+        },
+        {
+          "rel": 2.3,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 13.2,
+      "end_sec": 19.58,
+      "narration": "On March 25, earthen levees snapped all at once, sending a roaring brown wall straight into brick storefronts and family homes."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.1,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.6,
+          "zoom": 2.08,
+          "pan_x": 0.12,
+          "pan_y": -0.06,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.12,
+          "end_pan_y": -0.06,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.35,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 19.58,
+      "end_sec": 25.88,
+      "narration": "Thousands scrambled onto icy rooftops as ruptured gas lines lit entire flooded city blocks on fire while freezing water rose underneath."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.1,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": -0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.35,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.7,
+          "zoom": 2.08,
+          "pan_x": 0.12,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.12,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.56
+        },
+        {
+          "rel": 2.4,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 25.88,
+      "end_sec": 32.72,
+      "narration": "One factory boss refused to wait for help: cash-register founder John Patterson halted his plant and built nearly 300 rescue boats overnight."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.06,
+          "pan_x": -0.1,
+          "pan_y": -0.08,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.08,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.35,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.7,
+          "zoom": 2.08,
+          "pan_x": 0.14,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.14,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.4,
+          "type": "celesta_chime",
+          "gain": 0.56
+        }
+      ],
+      "start_sec": 32.72,
+      "end_sec": 39.3,
+      "narration": "When the water finally dropped, Dayton residents raised two million dollars themselves\u2014refusing to wait for Washington\u2014and hired engineer Arthur Morgan."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": 0.0,
+          "pan_y": -0.14,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.14,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.4,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.16,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.8,
+          "zoom": 2.08,
+          "pan_x": 0.04,
+          "pan_y": 0.02,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.2,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.02,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 2.45,
+          "type": "celesta_chime",
+          "gain": 0.62
+        }
+      ],
+      "start_sec": 39.3,
+      "end_sec": 46.98,
+      "narration": "They built five massive dry earthen dams across the Miami Valley, creating America's first regional flood-control district\u2014and Dayton has never flooded since."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.35,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [
+        {
+          "bbox": [
+            0.1,
+            0.21,
+            0.215,
+            0.315
+          ],
+          "motion": "football_hop_l",
+          "pop_delay": 0.0
+        },
+        {
+          "bbox": [
+            0.765,
+            0.235,
+            0.905,
+            0.34
+          ],
+          "motion": "football_hop_r",
+          "pop_delay": 0.0
+        }
+      ],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "FLOOD",
+        "comments": [
+          {
+            "handle": "@MiamiValleyOH",
+            "text": "FLOOD! Dayton built dry dams that saved us!",
+            "likes": "4.1K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@OhioHistory",
+            "text": "FLOOD \u2014 20 feet of water & fire on top!",
+            "likes": "2.8K \u2665",
+            "color": [
+              24,
+              128,
+              66
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 46.98,
+      "end_sec": 50.332,
+      "narration": "Comment FLOOD if you never knew about Ohio's worst disaster\u2014and now you know..."
+    }
+  ]
+}

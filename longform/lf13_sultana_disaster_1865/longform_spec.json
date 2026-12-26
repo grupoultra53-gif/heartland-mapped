@@ -1,0 +1,1251 @@
+{
+  "episode": "lf13_sultana_disaster_1865",
+  "title": "The 1865 SS Sultana Disaster: Deadlier Than the Titanic — Right on the Mississippi River",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: Deadlier Than the Titanic on the Mississippi (1865)"
+    },
+    {
+      "start": 86.9,
+      "title": "1. Vicksburg — Greed, Bribery & a Rushed Boiler Patch"
+    },
+    {
+      "start": 191.93,
+      "title": "2. April 27, 1865 · 2:00 AM — Inferno on the Mississippi"
+    },
+    {
+      "start": 285.45,
+      "title": "3. Deadlier Than Titanic — Why America Forgot"
+    },
+    {
+      "start": 384.57,
+      "title": "4. Buried Under an Arkansas Soybean Field Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 44.29,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 87.05,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 192.08,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 224.28,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 285.6,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 321.8,
+      "type": "bell",
+      "gain": 0.45
+    },
+    {
+      "t": 384.72,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      38.64,
+      40.14
+    ],
+    [
+      279.7,
+      281.2
+    ],
+    [
+      378.82,
+      380.32
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_sultana_route",
+      "type": "map",
+      "duration": 14.98,
+      "image": "maps/map_01_sultana_mississippi_route.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 8.64,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "1,547–1,800 DEAD",
+          "label": "WORST MARITIME DISASTER IN U.S. HISTORY",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_helena_photo",
+      "type": "archive",
+      "duration": 14.98,
+      "image": "archive/arc_01_sultana_helena_1865.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.99,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.99,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Licensed for 376 · Crammed With Over 2,100 Soldiers",
+          "subtitle": "Final photograph of the SS Sultana at Helena, Arkansas — hours before the blast",
+          "start": 0.6,
+          "end": 14.48
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_explosion",
+      "type": "archive",
+      "duration": 13.829,
+      "image": "archive/arc_04_sultana_disaster_harpers.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.61,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.22,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Deadlier than the Titanic —\"",
+            "\"47 years before the iceberg.\""
+          ],
+          "attribution": "April 27, 1865 · 7 Miles North of Memphis",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 13.33
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_tintype",
+      "type": "archive",
+      "duration": 21.556,
+      "image": "archive/arc_02_sultana_tintype.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.39,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.78,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.17,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "6X LEGAL LIMIT",
+          "label": "ENGINEERED BY BRIBERY & ONE RUSHED BOILER PATCH",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 21.06
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_overcrowded_cutaway",
+      "type": "map",
+      "duration": 21.557,
+      "image": "maps/map_02_sultana_overcrowded_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.39,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.78,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.17,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How Greed Doomed 2,100 Midwestern Boys — & Where the Wreck Lies Today",
+          "start": 0.6,
+          "end": 21.06
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "APRIL 23 - 26, 1865",
+        "title": "PACKED SIX TIMES FULL",
+        "subtitle": "Head Fees, Bribery & a Cracked Iron Boiler at Vicksburg"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_andersonville_pair",
+      "type": "composite_pair",
+      "duration": 35.164,
+      "image": "archive/arc_06_andersonville_birdseye.jpg",
+      "image_b": "archive/arc_07_andersonville_south.jpg",
+      "label_a": "Andersonville Prison (Aug 1864)",
+      "label_b": "Confederate POW Stockade",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.02,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.05,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.07,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.09,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.12,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 30.14,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Survivors of Andersonville & Cahaba Heading Home",
+          "subtitle": "Mostly young Midwestern farm boys from Ohio, Indiana, Michigan & Kentucky",
+          "start": 0.6,
+          "end": 34.66
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_camp_fisk",
+      "type": "archive",
+      "duration": 35.164,
+      "image": "archive/arc_05_camp_fisk_vicksburg_1865.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.02,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.05,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.07,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.09,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.12,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 30.14,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Camp Fisk Outside Vicksburg · $5 Per Enlisted Soldier",
+          "subtitle": "Capt. Mason & Quartermaster Hatch cut a quiet deal bypassing rival boats",
+          "start": 0.6,
+          "end": 34.66
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_boiler_cutaway",
+      "type": "map",
+      "duration": 32.352,
+      "image": "maps/map_03_sultana_boiler_patch_cutaway.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.39,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.78,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.18,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.57,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 26.96,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "A 24-Hour Thin Metal Patch Instead of a 3-Day Repair",
+          "subtitle": "Overloaded decks groaned visibly as Mason rushed north before losing fares",
+          "start": 0.6,
+          "end": 31.85
+        }
+      ]
+    },
+    {
+      "id": "s10_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "APRIL 27, 1865 · 2:00 AM",
+        "title": "THREE BOILERS BLOW",
+        "subtitle": "Scalding Steam & Icy Floodwaters North of Memphis"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s11_ch2_flooded_mississippi",
+      "type": "archive",
+      "duration": 29.955,
+      "image": "archive/arc_08_mississippi_crevasse_1872.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.99,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.98,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.98,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.97,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.96,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Pushing Upriver Against a Three-Mile-Wide Spring Flood",
+          "subtitle": "Top-heavy swaying sloshed water off red-hot interconnected boiler plates",
+          "start": 0.6,
+          "end": 29.45
+        }
+      ]
+    },
+    {
+      "id": "s12_ch2_explosion_map",
+      "type": "map",
+      "duration": 29.955,
+      "image": "maps/map_04_memphis_2am_explosion_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.99,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.98,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.98,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.97,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.96,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.5,
+          "cy": 0.45,
+          "radius": 0.12,
+          "color": "red",
+          "start": 0.8,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "2:00 AM · Paddy's Hen & Chickens Islands",
+          "subtitle": "Three of four boilers blew sky-high, heard seven miles away in Memphis",
+          "start": 0.6,
+          "end": 29.45
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_memphis_river_today",
+      "type": "today",
+      "duration": 31.258,
+      "image": "today/today_04_memphis_bridge.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.21,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.42,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.63,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.84,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 26.05,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Freezing Floodwaters Three Miles Wide in Pitch Darkness",
+          "subtitle": "Starved survivors clung to wooden shutters & hay bales drifting past Memphis",
+          "start": 0.6,
+          "end": 30.76
+        },
+        {
+          "type": "credit",
+          "text": "Photo: USchick (CC BY-SA 3.0)",
+          "start": 0.4,
+          "end": 30.96
+        }
+      ]
+    },
+    {
+      "id": "s14_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE FORGOTTEN TOLL",
+        "title": "BURIED ON PAGE SIX",
+        "subtitle": "Lincoln's Funeral, Booth's Capture & Zero Accountability"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s15_ch3_scale_graphic",
+      "type": "graphic",
+      "duration": 31.814,
+      "graphic_type": "scale_compare",
+      "headline": "DEADLIEST MARITIME TRAGEDIES IN U.S. MEMORY",
+      "left": {
+        "title": "RMS TITANIC (1912)",
+        "value": "1,517",
+        "subtitle": "World-famous North Atlantic ocean liner"
+      },
+      "right": {
+        "title": "SS SULTANA (1865)",
+        "value": "1,547–1,800",
+        "subtitle": "Mississippi riverboat · Virtually forgotten"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.3,
+          "zoom": 1.015
+        },
+        {
+          "t": 10.6,
+          "zoom": 1.03
+        },
+        {
+          "t": 15.91,
+          "zoom": 1.0
+        },
+        {
+          "t": 21.21,
+          "zoom": 1.015
+        },
+        {
+          "t": 26.51,
+          "zoom": 1.03
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_lincoln_train_pair",
+      "type": "composite_pair",
+      "duration": 35.791,
+      "image": "archive/arc_09_lincoln_funeral_engine.jpg",
+      "image_b": "archive/arc_11_lincoln_funeral_harrisburg.jpg",
+      "label_a": "Lincoln Funeral Engine 'Nashville'",
+      "label_b": "April 1865 National Mourning",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.11,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.23,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.34,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.45,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 25.56,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 30.68,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Overshadowed by Lincoln's Funeral & Booth's Capture",
+          "subtitle": "War-weary Northern newspapers buried the tragedy on the back pages",
+          "start": 0.6,
+          "end": 35.29
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_midwest_loss_chart",
+      "type": "map",
+      "duration": 29.163,
+      "image": "maps/map_05_sultana_midwest_states_chart.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "end_zoom": 1.04
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.04,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        },
+        {
+          "t": 20.8,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 26.0,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Zero Living Persons Ever Punished for the Disaster",
+          "subtitle": "Small Ohio, Indiana & Michigan farm towns waited in vain at train depots",
+          "start": 0.6,
+          "end": 28.66
+        }
+      ]
+    },
+    {
+      "id": "s18_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "LEGACY & TODAY",
+        "title": "BENEATH THE SOYBEANS",
+        "subtitle": "Where the Wreck Lies & Keeping Their Names Alive"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s19_ch4_meander_chart",
+      "type": "archive",
+      "duration": 18.373,
+      "image": "archive/arc_12_mississippi_meander_map.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.59,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.19,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 13.78,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Restless Mississippi Shifted Nearly 2 Miles East",
+          "subtitle": "Decades of sediment buried the charred wooden hull deep inland",
+          "start": 0.6,
+          "end": 17.87
+        }
+      ]
+    },
+    {
+      "id": "s20_ch4_soybean_burial_map",
+      "type": "map",
+      "duration": 21.568,
+      "image": "maps/map_06_soybean_field_river_shift.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.39,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.78,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.18,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1982 · Core Drills Struck Charred Planks 32 Feet Down",
+          "subtitle": "Jerry Potter located the SS Sultana beneath a peaceful Arkansas farm",
+          "start": 0.6,
+          "end": 21.07
+        }
+      ]
+    },
+    {
+      "id": "s21_ch4_soybean_and_marker",
+      "type": "composite_pair",
+      "duration": 21.568,
+      "image": "today/today_02_arkansas_soybean_field.jpg",
+      "image_b": "today/today_03_sultana_historic_marker.jpg",
+      "label_a": "Arkansas Delta Soybean Farmland",
+      "label_b": "SS Sultana Historic Marker",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.39,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.78,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.18,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · Marion, Arkansas & the Sultana Disaster Museum",
+          "subtitle": "Keeping the memory of 2,100 Midwestern soldiers alive forever",
+          "start": 0.6,
+          "end": 21.07
+        }
+      ]
+    },
+    {
+      "id": "s22_ch4_mississippi_today",
+      "type": "today",
+      "duration": 19.97,
+      "image": "today/today_05_mississippi_eunice_ar.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.99,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.99,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.98,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "April 27, 1865 · America's Forgotten Maritime Grave",
+          "subtitle": "They survived Andersonville & Cahaba — only to vanish miles from home",
+          "start": 0.6,
+          "end": 19.47
+        },
+        {
+          "type": "credit",
+          "text": "Photo: Magnolia677 (CC BY 4.0)",
+          "start": 0.4,
+          "end": 19.67
+        }
+      ]
+    },
+    {
+      "id": "s23_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Had you ever heard of the SS Sultana before today? Tell us below!",
+      "left_label": "WATCH NEXT: SS EASTLAND (1915)",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

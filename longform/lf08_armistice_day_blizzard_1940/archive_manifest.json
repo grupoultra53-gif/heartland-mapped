@@ -1,0 +1,137 @@
+{
+  "episode": "lf08_armistice_day_blizzard_1940",
+  "items": [
+    {
+      "id": "arc_01_armistice_weather_map_1940",
+      "category": "archive",
+      "commons_file": "File:Armistice Day Blizzard weather analysis, November 11, 1940.jpg",
+      "caption": "Official November 11, 1940 Surface Weather Analysis of the Armistice Day Panhandle Hook"
+    },
+    {
+      "id": "arc_02_st_peter_blizzard_1",
+      "category": "archive",
+      "commons_file": "File:Armistice Day blizzard, St. Peter, Minnesota - DPLA - 301acd52fe5f60f6c88ec027dde43345.jpg",
+      "caption": "Deep Drifts in St. Peter, Minnesota After the November 11, 1940 Armistice Day Blizzard (DPLA)"
+    },
+    {
+      "id": "arc_03_st_peter_blizzard_2",
+      "category": "archive",
+      "commons_file": "File:Armistice Day blizzard, St. Peter, Minnesota - DPLA - 63f7233b1a3408d2ad47f3100e3b6531.jpg",
+      "caption": "Buried Streets in Minnesota Following the Sudden 50-Degree Plunge of November 1940 (DPLA)"
+    },
+    {
+      "id": "arc_04_st_peter_blizzard_3",
+      "category": "archive",
+      "commons_file": "File:Armistice Day blizzard, St. Peter, Minnesota - DPLA - bef84a5e0cf02def4e75c83b3fd74f07.jpg",
+      "caption": "Digging Out From Wind-Packed Snowdrifts After Armistice Day 1940 in Minnesota (DPLA)"
+    },
+    {
+      "id": "arc_05_william_b_davock",
+      "category": "archive",
+      "commons_file": "File:William B. Davock.jpg",
+      "caption": "SS William B. Davock — Lost With All 33 Crewmen on Lake Michigan, November 11, 1940"
+    },
+    {
+      "id": "arc_06_anna_c_minch",
+      "category": "archive",
+      "commons_file": "File:Anna C. Minch.jpg",
+      "caption": "SS Anna C. Minch — Broke in Two Off Pentwater, Michigan With 24 Sailors Lost (1940)"
+    },
+    {
+      "id": "arc_07_ice_encrusted_freighter",
+      "category": "archive",
+      "commons_file": "File:An ice-encrusted Lake Freighter, from Curwood's 1909 The Great Lakes -at.png",
+      "caption": "An Ice-Encrusted Great Lakes Bulk Carrier Battling Freezing November Gales"
+    },
+    {
+      "id": "arc_08_lake_michigan_storm_nara",
+      "category": "archive",
+      "commons_file": "File:WINTER STORM ON LAKE MICHIGAN. HERE WAVES ARE POURING OVER STEPS THAT LEAD TO THE BEACH - NARA - 547162.jpg",
+      "caption": "Fierce Winter Gale Waves Pounding the Lake Michigan Shoreline (National Archives)"
+    },
+    {
+      "id": "arc_09_beverly_shores_storm_nara",
+      "category": "archive",
+      "commons_file": "File:STORM TOSSED WAVES POUND LAKE SIDE HOME AT BEVERLY SHORES - NARA - 551953.jpg",
+      "caption": "Storm-Tossed Lake Michigan Breakers Hammering the Frozen Coastline (National Archives)"
+    },
+    {
+      "id": "arc_10_duck_hunting_marsh_1920",
+      "category": "archive",
+      "commons_file": "File:Duck Hunting on Kankakee Marsh, 1920 - Kankakee River, Porter County, Indiana (50664378162).jpg",
+      "caption": "Midwest Waterfowl Hunters in Wooden Skiffs Along Autumn River Marshes"
+    },
+    {
+      "id": "arc_11_weather_bureau_kiosk_nara",
+      "category": "archive",
+      "commons_file": "File:U.S. Weather Bureau kiosk on Pennsylvania Avenue, Washington, D.C. - NARA - 513272.jpg",
+      "caption": "Early 20th-Century U.S. Weather Bureau Reporting Instruments (National Archives)"
+    },
+    {
+      "id": "arc_12_weather_balloon_nara",
+      "category": "archive",
+      "commons_file": "File:Historic weather balloon \"Explorer II.\" Lake Andes NWR, South Dakota. - NARA - 283833.jpg",
+      "caption": "Upper-Air Meteorological Balloon Research Expanded Across the Plains After 1940 (NARA)"
+    },
+    {
+      "id": "arc_13_winona_river_dpla",
+      "category": "archive",
+      "commons_file": "File:Mississippi River at Winona, Minnesota - DPLA - 48ca927664b98c98ed5e4e92206034b5.jpg",
+      "caption": "Historic View of the Braided Mississippi River Backwaters at Winona, Minnesota (DPLA)"
+    },
+    {
+      "id": "arc_14_ishpeming_freighter",
+      "category": "archive",
+      "commons_file": "File:Ishpemig (lake freighter), Detroit, Michigan, 1908 - DPLA - 5f6ec50ffaca14248b5daf931f634fd1.jpg",
+      "caption": "Early 20th-Century Great Lakes Steel Freighter Hauling Bulk Cargo Across the Inland Seas"
+    },
+    {
+      "id": "arc_15_armistice_marker",
+      "category": "archive",
+      "commons_file": "File:Armistice Day Storm state historic marker.jpg",
+      "caption": "Michigan State Historic Marker Remembering the 1940 Armistice Day Storm"
+    },
+    {
+      "id": "today_01_winona_bridge_today",
+      "category": "today",
+      "commons_file": "File:Main Channel Cantilever Bridge, Winona, Minnesota (36431685634).jpg",
+      "caption": "The Upper Mississippi River at Winona, Minnesota Today — Quiet Bluffs Above the 1940 Marshes"
+    },
+    {
+      "id": "today_02_lacrosse_river_today",
+      "category": "today",
+      "commons_file": "File:La Crosse, Wisconsin 4th.jpg",
+      "caption": "La Crosse, Wisconsin and the Mississippi River Valley Today"
+    },
+    {
+      "id": "today_03_ludington_light_today",
+      "category": "today",
+      "commons_file": "File:Ludington light (20469225594).jpg",
+      "caption": "Ludington Breakwater Light Along Lake Michigan's Eastern Shore Today"
+    },
+    {
+      "id": "today_04_lake_michigan_waves_today",
+      "category": "today",
+      "commons_file": "File:High waves in Lake Michigan along the Chicago shoreline (16807304806).jpg",
+      "caption": "November Gale Waves Surging Across Lake Michigan Today"
+    },
+    {
+      "id": "today_05_minneapolis_snow_today",
+      "category": "today",
+      "commons_file": "File:Minneapolis Snowstorm (16896674919).jpg",
+      "caption": "Minneapolis, Minnesota in Heavy Winter Snow — Now Protected by 24-Hour NWS Forecasting"
+    },
+    {
+      "id": "today_06_downtown_drifts_today",
+      "category": "today",
+      "commons_file": "File:Downtown Drifts (2080830494).jpg",
+      "caption": "Modern Midwest Winter Snowdrifts Forecast Days in Advance"
+    },
+    {
+      "id": "today_07_freighter_today",
+      "category": "today",
+      "commons_file": "File:Lake freighter Herbert C. Jackson at the upper harbor ore dock in Marquette, Michigan - Sept. 2009.jpg",
+      "caption": "Modern Great Lakes Bulk Carrier Protected by Real-Time Marine Storm Warnings"
+    }
+  ]
+}

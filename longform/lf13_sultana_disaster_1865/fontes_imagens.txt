@@ -1,0 +1,112 @@
+================================================================================
+HEARTLAND MAPPED — FONTES E LICENCAS DE IMAGENS (lf13_sultana_disaster_1865)
+Todos os arquivos abaixo foram verificados quanto a Dominio Publico ou CC BY / CC BY-SA.
+================================================================================
+
+[arc_01_sultana_helena_1865] (ARCHIVE) — archive/arc_01_sultana_helena_1865.jpg (2600x1534)
+  Descricao : File:Ill-fated Sultana, Helena, Arkansas, April 27, 1865.jpg
+  Autor     : Template:Thomas W. Bankes
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Ill-fated_Sultana,_Helena,_Arkansas,_April_27,_1865.jpg
+
+[arc_02_sultana_tintype] (ARCHIVE) — archive/arc_02_sultana_tintype.jpg (1638x1177)
+  Descricao : File:Civil War Steamer Sultana tintype, 1865.png
+  Autor     : Thomas W. Bankes
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Civil_War_Steamer_Sultana_tintype,_1865.png
+
+[arc_03_sultana_explosion_engraving] (ARCHIVE) — archive/arc_03_sultana_explosion_engraving.jpg (1536x1179)
+  Descricao : File:Explosion of the steamer SULTANA, April 28, 1865 LCCN2002699583.jpg
+  Autor     : Miscellaneous Items in High Demand, PPOC, Library of Congress
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Explosion_of_the_steamer_SULTANA,_April_28,_1865_LCCN2002699583.jpg
+
+[arc_04_sultana_disaster_harpers] (ARCHIVE) — archive/arc_04_sultana_disaster_harpers.jpg (2048x1426)
+  Descricao : File:Sultana Disaster.jpg
+  Autor     : Unknown / Archival
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Sultana_Disaster.jpg
+
+[arc_05_camp_fisk_vicksburg_1865] (ARCHIVE) — archive/arc_05_camp_fisk_vicksburg_1865.jpg (1536x927)
+  Descricao : File:The Last exchange. Camp Fisk, Four Mile Bridge (Vicksburg), April, 1865 LCCN90709414.jpg
+  Autor     : Miscellaneous Items in High Demand, PPOC, Library of Congress
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:The_Last_exchange._Camp_Fisk,_Four_Mile_Bridge_(Vicksburg),_April,_1865_LCCN90709414.jpg
+
+[arc_06_andersonville_birdseye] (ARCHIVE) — archive/arc_06_andersonville_birdseye.jpg (2600x1817)
+  Descricao : File:Andersonville Prison, Ga., August 17, 1864. Bird's eye view LCCN2013645524.jpg
+  Autor     : Civil War Glass Negatives
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Andersonville_Prison,_Ga.,_August_17,_1864._Bird%27s_eye_view_LCCN2013645524.jpg
+
+[arc_07_andersonville_south] (ARCHIVE) — archive/arc_07_andersonville_south.jpg (2600x1563)
+  Descricao : File:Andersonville Prison, Ga., August 17, 1864. South view of stockade LCCN2013645522.jpg
+  Autor     : Civil War Glass Negatives
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Andersonville_Prison,_Ga.,_August_17,_1864._South_view_of_stockade_LCCN2013645522.jpg
+
+[arc_08_mississippi_crevasse_1872] (ARCHIVE) — archive/arc_08_mississippi_crevasse_1872.jpg (1303x869)
+  Descricao : File:A "Crevasse" on the Mississippi (Picturesque America, 1872).jpg
+  Autor     : Harry Fenn
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:A_%22Crevasse%22_on_the_Mississippi_(Picturesque_America,_1872).jpg
+
+[arc_09_lincoln_funeral_engine] (ARCHIVE) — archive/arc_09_lincoln_funeral_engine.jpg (2600x1850)
+  Descricao : File:Engine "Nashville" of the Lincoln funeral train LCCN2009633711 (cropped).jpg
+  Autor     : Miscellaneous Items in High Demand, PPOC, Library of Congress
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Engine_%22Nashville%22_of_the_Lincoln_funeral_train_LCCN2009633711_(cropped).jpg
+
+[arc_10_lincoln_funeral_phila] (ARCHIVE) — archive/arc_10_lincoln_funeral_phila.jpg (2600x1973)
+  Descricao : File:The Lincoln Funeral Train, Philadelphia MET DP254761.jpg
+  Autor     : Creator:Charles L. Philippi
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:The_Lincoln_Funeral_Train,_Philadelphia_MET_DP254761.jpg
+
+[arc_11_lincoln_funeral_harrisburg] (ARCHIVE) — archive/arc_11_lincoln_funeral_harrisburg.jpg (2600x1733)
+  Descricao : File:Abraham-Lincoln-funeral-train Harrisburg.jpg
+  Autor     : David Clark Burnite
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Abraham-Lincoln-funeral-train_Harrisburg.jpg
+
+[arc_12_mississippi_meander_map] (ARCHIVE) — archive/arc_12_mississippi_meander_map.jpg (1800x2600)
+  Descricao : File:Ancient Courses Mississippi River Meander Belt, Plate 22 Sheet 07.jpg
+  Autor     : US Army Corps of Engineers – Mississippi River Commission, Harold N. Fisk
+  Licenca   : Public domain
+  URL       : https://commons.wikimedia.org/wiki/File:Ancient_Courses_Mississippi_River_Meander_Belt,_Plate_22_Sheet_07.jpg
+
+[today_01_crittenden_soybean_field] (TODAY) — today/today_01_crittenden_soybean_field.jpg (1365x1024)
+  Descricao : File:Soybean field Crittenden County AR 2013-08-03 003.jpg
+  Autor     : Thomas R Machnitzki ( thomas machnitzki.com)
+  Licenca   : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Soybean_field_Crittenden_County_AR_2013-08-03_003.jpg
+
+[today_02_arkansas_soybean_field] (TODAY) — today/today_02_arkansas_soybean_field.jpg (2600x1733)
+  Descricao : File:Soybean field along Clay County Route 143.jpg
+  Autor     : Brandonrush
+  Licenca   : CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+  URL       : https://commons.wikimedia.org/wiki/File:Soybean_field_along_Clay_County_Route_143.jpg
+
+[today_03_sultana_historic_marker] (TODAY) — today/today_03_sultana_historic_marker.jpg (2600x1950)
+  Descricao : File:Sultana disaster historic marker.jpg
+  Autor     : Pete unseth
+  Licenca   : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Sultana_disaster_historic_marker.jpg
+
+[today_04_memphis_bridge] (TODAY) — today/today_04_memphis_bridge.jpg (2600x1949)
+  Descricao : File:Memphis Bridge.jpg
+  Autor     : USchick
+  Licenca   : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Memphis_Bridge.jpg
+
+[today_05_mississippi_eunice_ar] (TODAY) — today/today_05_mississippi_eunice_ar.jpg (2600x1721)
+  Descricao : File:Mississippi River from Eunice, Arkansas.jpg
+  Autor     : Magnolia677
+  Licenca   : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  URL       : https://commons.wikimedia.org/wiki/File:Mississippi_River_from_Eunice,_Arkansas.jpg
+
+[today_06_mississippi_sandbar_sunset] (TODAY) — today/today_06_mississippi_sandbar_sunset.jpg (1749x1181)
+  Descricao : File:Mississippi-River-Sandbar-Sunset.jpg
+  Autor     : Gary Bridgman
+  Licenca   : CC BY 2.5 (https://creativecommons.org/licenses/by/2.5)
+  URL       : https://commons.wikimedia.org/wiki/File:Mississippi-River-Sandbar-Sunset.jpg

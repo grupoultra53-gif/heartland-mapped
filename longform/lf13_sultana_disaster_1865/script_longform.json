@@ -1,0 +1,112 @@
+{
+  "id": "lf13_sultana_disaster_1865",
+  "title": "The 1865 SS Sultana Disaster: Deadlier Than the Titanic — Right on the Mississippi River",
+  "scheduled_date": "2027-01-22",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.987,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "SS Sultana Explosion (April 27, 1865 — Worst Maritime Disaster in U.S. History)",
+      "label": "National Geographic / Smithsonian & American Battlefield Trust — The Sultana Disaster",
+      "url": "https://www.battlefields.org/learn/articles/sultana-disaster"
+    },
+    {
+      "topic": "Vicksburg Overcrowding (2,100+ Union POWs on 376-Capacity Vessel) & Boiler Patch",
+      "label": "Sultana Disaster Museum (Marion, Arkansas) & Library of Congress Archives",
+      "url": "https://sultanadisastermuseum.com/"
+    },
+    {
+      "topic": "Casualty Count Comparison (1,547 to 1,800+ Dead vs. RMS Titanic 1,517)",
+      "label": "U.S. Naval Institute & Official Army Court-Martial Records (Capt. Frederic Speed)",
+      "url": "https://www.usni.org/"
+    },
+    {
+      "topic": "Historic 1865 Photographs of SS Sultana at Helena, Arkansas & Civil War Archives",
+      "label": "Library of Congress Prints and Photographs Division (Public Domain)",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Ask almost anyone to name the worst maritime disaster in American history, and they immediately think of the Titanic. Yet forty-seven years before an iceberg sank that British ocean liner, an even deadlier catastrophe unfolded right in the heart of America on the swollen Mississippi River. In the dark hours of April 27, 1865, a wooden side-wheel steamboat legally licensed for 376 people—but crammed illegally with over two thousand exhausted Union soldiers heading home from Civil War prison camps—blew sky-high north of Memphis. Between 1,547 and 1,800 souls perished in a single freezing night, yet the entire tragedy was virtually erased from American memory.",
+      "fish_text": "Ask almost anyone to name the worst maritime disaster in American history, and they immediately think of the Titanic. Yet forty-seven years before an iceberg sank that British ocean liner, an even deadlier catastrophe unfolded right in the heart of America on the swollen Mississippi River. In the dark hours of April 27, 1865, a wooden side-wheel steamboat legally licensed for 376 people, but crammed illegally with over two thousand exhausted Union soldiers heading home from Civil War prison camps, blew sky-high north of Memphis. Between 1,547 and 1,800 souls perished in a single freezing night, yet the entire tragedy was virtually erased from American memory."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "They were overwhelmingly young Midwestern farm boys from Ohio, Indiana, Michigan, Kentucky, and Tennessee—men who had already survived the horrors of Andersonville and Cahaba prisons only to die miles from home. Even more infuriating, the explosion of the SS Sultana was no freak accident of nature: it was engineered by greed, kickbacks, and one fatal shortcut in a boiler room. Over the next eight minutes, we trace how bribery packed six times the legal limit onto a creaking wooden riverboat, follow that terrifying 2 AM explosion across icy floodwaters, reveal why history buried America's worst maritime disaster on the back pages, and see what remains beneath an Arkansas soybean field today.",
+      "fish_text": "They were overwhelmingly young Midwestern farm boys from Ohio, Indiana, Michigan, Kentucky, and Tennessee, men who had already survived the horrors of Andersonville and Cahaba prisons only to die miles from home. Even more infuriating, the explosion of the SS Sultana was no freak accident of nature: it was engineered by greed, kickbacks, and one fatal shortcut in a boiler room. Over the next eight minutes, we trace how bribery packed six times the legal limit onto a creaking wooden riverboat, follow that terrifying 2 AM explosion across icy floodwaters, reveal why history buried America's worst maritime disaster on the back pages, and see what remains beneath an Arkansas soybean field today."
+    },
+    {
+      "id": "03_cap1_vicksburg_bribery",
+      "chapter": "Chapter 1: Vicksburg — Greed, Bribery & a Rushed Boiler Patch",
+      "chapter_card": {
+        "number": "1",
+        "year": "APRIL 23 - 26, 1865",
+        "title": "PACKED SIX TIMES FULL",
+        "subtitle": "Head Fees, Bribery & a Cracked Iron Boiler at Vicksburg"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "In late April 1865, the American Civil War was finally winding down. Outside Vicksburg, Mississippi, thousands of gaunt, starving Union prisoners newly paroled from notorious Confederate camps at Cahaba and Andersonville waited eagerly for steamboats to carry them north up the Mississippi to Cairo, Illinois—and home. Under federal contract, the U.S. government paid private steamboat captains five dollars per enlisted soldier and ten dollars per officer—a lucrative jackpot in 1865. When the sleek, two-year-old Cincinnati-built steamboat SS Sultana docked at Vicksburg on April 23, her captain, James Cass Mason, was deep in debt and desperate for every single fare. Behind closed doors, Mason and corrupt Union quartermaster Captain Reuben Hatch cut a quiet deal to funnel virtually the entire parole camp onto the Sultana—bypassing two rival riverboats waiting cleanly at the same wharf. Built to carry just 376 people, the Sultana was crammed with over 2,100 Union soldiers, plus roughly 100 civilian passengers and 85 crew—packing decks so tight that men could barely lie down and wooden stanchions groaned visibly under the weight. Worse still, one of the Sultana's four tubular iron boilers had sprung a dangerous leak near Vicksburg. A boilermaker warned Mason it needed a full three-day plate replacement—but terrified of losing his human cargo to another boat, Mason ordered a quick, thin riveted metal patch hammered on in twenty-four hours so he could cast off north. Even ordinary riverboat pilots watching from the Vicksburg levee warned that the sagging wooden deck looked like an overloaded raft waiting to snap under steam pressure.",
+      "fish_text": "In late April 1865, the American Civil War was finally winding down. Outside Vicksburg, Mississippi, thousands of gaunt, starving Union prisoners newly paroled from notorious Confederate camps at Cahaba and Andersonville waited eagerly for steamboats to carry them north up the Mississippi to Cairo, Illinois, and home. Under federal contract, the U.S. government paid private steamboat captains five dollars per enlisted soldier and ten dollars per officer, a lucrative jackpot in 1865. When the sleek, two-year-old Cincinnati-built steamboat SS Sultana docked at Vicksburg on April 23, her captain, James Cass Mason, was deep in debt and desperate for every single fare. Behind closed doors, Mason and corrupt Union quartermaster Captain Reuben Hatch cut a quiet deal to funnel virtually the entire parole camp onto the Sultana, bypassing two rival riverboats waiting cleanly at the same wharf. Built to carry just 376 people, the Sultana was crammed with over 2,100 Union soldiers, plus roughly 100 civilian passengers and 85 crew, packing decks so tight that men could barely lie down and wooden stanchions groaned visibly under the weight. Worse still, one of the Sultana's four tubular iron boilers had sprung a dangerous leak near Vicksburg. A boilermaker warned Mason it needed a full three-day plate replacement, but terrified of losing his human cargo to another boat, Mason ordered a quick, thin riveted metal patch hammered on in twenty-four hours so he could cast off north. Even ordinary riverboat pilots watching from the Vicksburg levee warned that the sagging wooden deck looked like an overloaded raft waiting to snap under steam pressure."
+    },
+    {
+      "id": "04_cap2_2am_explosion",
+      "chapter": "Chapter 2: April 27, 1865 · 2:00 AM — Inferno on the Mississippi",
+      "chapter_card": {
+        "number": "2",
+        "year": "APRIL 27, 1865 · 2:00 AM",
+        "title": "THREE BOILERS BLOW",
+        "subtitle": "Scalding Steam & Icy Floodwaters North of Memphis"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Pushing heavily upriver against the worst spring flood in years, the dangerously top-heavy Sultana paused briefly at Helena, Arkansas—where photographer Thomas Bankes snapped the chilling final portrait showing soldiers packed like sardines across every railing—and unloaded sugar at Memphis before steaming north again around midnight on April 27. Because the overcrowded boat swayed side to side in the fierce current, water inside her interconnected boilers sloshed away from the upper iron plates, overheating the bare metal red-hot before icy river water surged back across it—creating an instantaneous spike of lethal steam pressure. Just before 2:00 AM, seven miles north of Memphis near a bend called Paddy's Hen and Chickens Islands, three of the four boilers exploded with a roar heard across Memphis. A volcano of superheated steam, scalding water, and blazing furnace coals tore straight upward through the center of the ship, blasting the pilothouse sky-high and showering sleeping soldiers with burning embers. Within minutes, the dry pine superstructure turned into a floating furnace. Weakened by months of prison starvation, many soldiers could barely swim. Hundreds clung desperately to wooden shutters, hay bales, and drifting mules in pitch-black freezing floodwaters three miles wide, while horrified Memphis residents woke to hear hundreds of distant cries drifting downriver through the darkness. Desperate soldiers who jumped clear of the flames found themselves swept miles downstream through flooded cottonwood forests where freezing currents dragged weakened men beneath the surface before dawn.",
+      "fish_text": "Pushing heavily upriver against the worst spring flood in years, the dangerously top-heavy Sultana paused briefly at Helena, Arkansas, where photographer Thomas Bankes snapped the chilling final portrait showing soldiers packed like sardines across every railing, and unloaded sugar at Memphis before steaming north again around midnight on April 27. Because the overcrowded boat swayed side to side in the fierce current, water inside her interconnected boilers sloshed away from the upper iron plates, overheating the bare metal red-hot before icy river water surged back across it, creating an instantaneous spike of lethal steam pressure. Just before 2:00 AM, seven miles north of Memphis near a bend called Paddy's Hen and Chickens Islands, three of the four boilers exploded with a roar heard across Memphis. A volcano of superheated steam, scalding water, and blazing furnace coals tore straight upward through the center of the ship, blasting the pilothouse sky-high and showering sleeping soldiers with burning embers. Within minutes, the dry pine superstructure turned into a floating furnace. Weakened by months of prison starvation, many soldiers could barely swim. Hundreds clung desperately to wooden shutters, hay bales, and drifting mules in pitch-black freezing floodwaters three miles wide, while horrified Memphis residents woke to hear hundreds of distant cries drifting downriver through the darkness. Desperate soldiers who jumped clear of the flames found themselves swept miles downstream through flooded cottonwood forests where freezing currents dragged weakened men beneath the surface before dawn."
+    },
+    {
+      "id": "05_cap3_buried_in_history",
+      "chapter": "Chapter 3: Deadlier Than Titanic — Why America Forgot",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE FORGOTTEN TOLL",
+        "title": "BURIED ON PAGE SIX",
+        "subtitle": "Lincoln's Funeral, Booth's Capture & Zero Accountability"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "Passing steamers like the Bostona Number Two and brave Memphis civilians rowing wooden skiffs pulled roughly seven hundred burned and hypothermia-stricken survivors out of treetops and muddy currents—yet between 1,547 and 1,800 human beings died that night, surpassing the 1,517 lives lost on the RMS Titanic forty-seven years later. Almost a third of the dead hailed from Ohio alone, alongside hundreds from Indiana, Michigan, Tennessee, and Kentucky. So why did every American learn about the Titanic while almost nobody ever learned about the Sultana? Timing—and war exhaustion. Just twelve days earlier, President Abraham Lincoln had been assassinated; on the very day before the Sultana blew up, federal troops had tracked down and killed John Wilkes Booth in Virginia; and that exact week, Lincoln's black-draped funeral train was rolling solemnly across the Midwest while General Joseph Johnston surrendered the last major Confederate army in the Carolinas. Newspapers across the North buried the Sultana disaster in brief back-page paragraphs. Worse still, justice vanished just as fast. Captain Mason had died in the blast; quartermaster Reuben Hatch resigned from the Army before he could be court-martialed; and the single junior officer convicted—Captain Frederic Speed—had his conviction quietly overturned in Washington. Not one living soul was ever punished for packing two thousand men onto a floating bomb. Families in small Ohio, Indiana, and Michigan farm towns waited anxiously at train stations for weeks before realizing their sons had survived Confederate prison camps only to vanish on the trip home.",
+      "fish_text": "Passing steamers like the Bostona Number Two and brave Memphis civilians rowing wooden skiffs pulled roughly seven hundred burned and hypothermia-stricken survivors out of treetops and muddy currents, yet between 1,547 and 1,800 human beings died that night, surpassing the 1,517 lives lost on the RMS Titanic forty-seven years later. Almost a third of the dead hailed from Ohio alone, alongside hundreds from Indiana, Michigan, Tennessee, and Kentucky. So why did every American learn about the Titanic while almost nobody ever learned about the Sultana? Timing, and war exhaustion. Just twelve days earlier, President Abraham Lincoln had been assassinated; on the very day before the Sultana blew up, federal troops had tracked down and killed John Wilkes Booth in Virginia; and that exact week, Lincoln's black-draped funeral train was rolling solemnly across the Midwest while General Joseph Johnston surrendered the last major Confederate army in the Carolinas. Newspapers across the North buried the Sultana disaster in brief back-page paragraphs. Worse still, justice vanished just as fast. Captain Mason had died in the blast; quartermaster Reuben Hatch resigned from the Army before he could be court-martialed; and the single junior officer convicted, Captain Frederic Speed, had his conviction quietly overturned in Washington. Not one living soul was ever punished for packing two thousand men onto a floating bomb. Families in small Ohio, Indiana, and Michigan farm towns waited anxiously at train stations for weeks before realizing their sons had survived Confederate prison camps only to vanish on the trip home."
+    },
+    {
+      "id": "06_cap4_soybean_field_and_today",
+      "chapter": "Chapter 4: Buried Under an Arkansas Soybean Field Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "LEGACY & TODAY",
+        "title": "BENEATH THE SOYBEANS",
+        "subtitle": "Where the Wreck Lies & Keeping Their Names Alive"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "For decades after 1865, aging Midwest survivors of the Sultana gathered every April in Ohio, Indiana, and Tennessee, determined that their fallen comrades would not be forgotten—even erecting quiet stone memorials in Mansfield, Ohio and Knoxville, Tennessee. Meanwhile, the restless Mississippi River gradually shifted its main channel nearly two miles east of where the burned hull had finally sunk. In 1982, maritime archaeologist Jerry Potter followed historic river charts out into flat farmland near Marion, Arkansas—and thirty-two feet underground beneath a peaceful green soybean field, core drills struck charred wooden timber planks from the vanished hull of the SS Sultana, resting quietly right where the river left her in 1865. Divers and historians studying the river charts still marvel at how completely a shifting river hid the largest maritime grave in American history beneath quiet farm rows. Today, the Sultana Disaster Museum in Marion, Arkansas—just across the river from Memphis—preserves survivor stories, personal artifacts, and a scale model honoring every soldier who survived Civil War prison camps only to vanish miles from home. Next time someone mentions the Titanic, remember those two thousand Midwestern boys on a wooden riverboat in April 1865—the worst maritime tragedy ever to strike American soil. Did one of your ancestors serve in a Midwest Civil War regiment—or had you ever heard of the SS Sultana before today? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of American history.",
+      "fish_text": "For decades after 1865, aging Midwest survivors of the Sultana gathered every April in Ohio, Indiana, and Tennessee, determined that their fallen comrades would not be forgotten, even erecting quiet stone memorials in Mansfield, Ohio and Knoxville, Tennessee. Meanwhile, the restless Mississippi River gradually shifted its main channel nearly two miles east of where the burned hull had finally sunk. In 1982, maritime archaeologist Jerry Potter followed historic river charts out into flat farmland near Marion, Arkansas, and thirty-two feet underground beneath a peaceful green soybean field, core drills struck charred wooden timber planks from the vanished hull of the SS Sultana, resting quietly right where the river left her in 1865. Divers and historians studying the river charts still marvel at how completely a shifting river hid the largest maritime grave in American history beneath quiet farm rows. Today, the Sultana Disaster Museum in Marion, Arkansas, just across the river from Memphis, preserves survivor stories, personal artifacts, and a scale model honoring every soldier who survived Civil War prison camps only to vanish miles from home. Next time someone mentions the Titanic, remember those two thousand Midwestern boys on a wooden riverboat in April 1865, the worst maritime tragedy ever to strike American soil. Did one of your ancestors serve in a Midwest Civil War regiment, or had you ever heard of the SS Sultana before today? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of American history."
+    }
+  ]
+}

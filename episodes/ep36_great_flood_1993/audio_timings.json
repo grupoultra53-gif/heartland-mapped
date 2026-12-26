@@ -1,0 +1,1730 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.354,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1993, the Mississippi River flooded so violently that an entire Illinois town literally packed up and moved 400 feet higher.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.22,
+      "end_sec": 6.7,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1993",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "text": "the",
+          "start": 1.14,
+          "end": 1.24
+        },
+        {
+          "text": "Mississippi",
+          "start": 1.24,
+          "end": 1.46
+        },
+        {
+          "text": "River",
+          "start": 1.46,
+          "end": 1.84
+        },
+        {
+          "text": "flooded",
+          "start": 1.84,
+          "end": 2.08
+        },
+        {
+          "text": "so",
+          "start": 2.08,
+          "end": 2.36
+        },
+        {
+          "text": "violently",
+          "start": 2.36,
+          "end": 2.72
+        },
+        {
+          "text": "that",
+          "start": 2.72,
+          "end": 3.2
+        },
+        {
+          "text": "an",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "entire",
+          "start": 3.28,
+          "end": 3.5
+        },
+        {
+          "text": "Illinois",
+          "start": 3.5,
+          "end": 3.82
+        },
+        {
+          "text": "town",
+          "start": 3.82,
+          "end": 4.18
+        },
+        {
+          "text": "literally",
+          "start": 4.18,
+          "end": 4.44
+        },
+        {
+          "text": "packed",
+          "start": 4.44,
+          "end": 4.76
+        },
+        {
+          "text": "up",
+          "start": 4.76,
+          "end": 5.0
+        },
+        {
+          "text": "and",
+          "start": 5.0,
+          "end": 5.1
+        },
+        {
+          "text": "moved",
+          "start": 5.1,
+          "end": 5.24
+        },
+        {
+          "text": "400",
+          "start": 5.24,
+          "end": 5.6
+        },
+        {
+          "text": "feet",
+          "start": 5.6,
+          "end": 5.96
+        },
+        {
+          "text": "higher",
+          "start": 5.96,
+          "end": 6.22
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "All summer long, stalled rainstorms hammered nine Midwestern states until the Mississippi and Missouri rivers swelled miles wide like an inland sea.",
+      "start_sec": 6.7,
+      "speech_end_sec": 12.86,
+      "end_sec": 13.28,
+      "words": [
+        {
+          "text": "All",
+          "start": 6.76,
+          "end": 6.92
+        },
+        {
+          "text": "summer",
+          "start": 6.92,
+          "end": 7.08
+        },
+        {
+          "text": "long",
+          "start": 7.08,
+          "end": 7.38
+        },
+        {
+          "text": "stalled",
+          "start": 7.66,
+          "end": 7.82
+        },
+        {
+          "text": "rainstorms",
+          "start": 7.82,
+          "end": 8.34
+        },
+        {
+          "text": "hammered",
+          "start": 8.34,
+          "end": 8.66
+        },
+        {
+          "text": "nine",
+          "start": 8.66,
+          "end": 8.92
+        },
+        {
+          "text": "Midwestern",
+          "start": 8.92,
+          "end": 9.4
+        },
+        {
+          "text": "states",
+          "start": 9.4,
+          "end": 9.66
+        },
+        {
+          "text": "until",
+          "start": 9.66,
+          "end": 10.04
+        },
+        {
+          "text": "the",
+          "start": 10.04,
+          "end": 10.2
+        },
+        {
+          "text": "Mississippi",
+          "start": 10.2,
+          "end": 10.48
+        },
+        {
+          "text": "and",
+          "start": 10.48,
+          "end": 10.7
+        },
+        {
+          "text": "Missouri",
+          "start": 10.7,
+          "end": 10.82
+        },
+        {
+          "text": "rivers",
+          "start": 10.82,
+          "end": 11.2
+        },
+        {
+          "text": "swelled",
+          "start": 11.2,
+          "end": 11.54
+        },
+        {
+          "text": "miles",
+          "start": 11.54,
+          "end": 11.74
+        },
+        {
+          "text": "wide",
+          "start": 11.74,
+          "end": 12.08
+        },
+        {
+          "text": "like",
+          "start": 12.08,
+          "end": 12.34
+        },
+        {
+          "text": "an",
+          "start": 12.34,
+          "end": 12.42
+        },
+        {
+          "text": "inland",
+          "start": 12.42,
+          "end": 12.56
+        },
+        {
+          "text": "sea",
+          "start": 12.56,
+          "end": 12.86
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Water stayed above flood stage for nearly two hundred days, overwhelming roughly five hundred of the Upper Mississippi's seven hundred levees.",
+      "start_sec": 13.28,
+      "speech_end_sec": 18.88,
+      "end_sec": 19.22,
+      "words": [
+        {
+          "text": "Water",
+          "start": 13.34,
+          "end": 13.44
+        },
+        {
+          "text": "stayed",
+          "start": 13.44,
+          "end": 13.7
+        },
+        {
+          "text": "above",
+          "start": 13.7,
+          "end": 13.92
+        },
+        {
+          "text": "flood",
+          "start": 13.92,
+          "end": 14.16
+        },
+        {
+          "text": "stage",
+          "start": 14.16,
+          "end": 14.4
+        },
+        {
+          "text": "for",
+          "start": 14.4,
+          "end": 14.64
+        },
+        {
+          "text": "nearly",
+          "start": 14.64,
+          "end": 14.8
+        },
+        {
+          "text": "two",
+          "start": 14.8,
+          "end": 14.94
+        },
+        {
+          "text": "hundred",
+          "start": 14.94,
+          "end": 15.08
+        },
+        {
+          "text": "days",
+          "start": 15.08,
+          "end": 15.52
+        },
+        {
+          "text": "overwhelming",
+          "start": 15.82,
+          "end": 16.16
+        },
+        {
+          "text": "roughly",
+          "start": 16.16,
+          "end": 16.62
+        },
+        {
+          "text": "five",
+          "start": 16.62,
+          "end": 16.78
+        },
+        {
+          "text": "hundred",
+          "start": 16.78,
+          "end": 16.94
+        },
+        {
+          "text": "of",
+          "start": 16.94,
+          "end": 17.28
+        },
+        {
+          "text": "the",
+          "start": 17.28,
+          "end": 17.34
+        },
+        {
+          "text": "Upper",
+          "start": 17.34,
+          "end": 17.48
+        },
+        {
+          "text": "Mississippi's",
+          "start": 17.48,
+          "end": 18.04
+        },
+        {
+          "text": "seven",
+          "start": 18.04,
+          "end": 18.17
+        },
+        {
+          "text": "hundred",
+          "start": 18.17,
+          "end": 18.3
+        },
+        {
+          "text": "levees",
+          "start": 18.3,
+          "end": 18.88
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "On August 1, catastrophic levee breaches slammed the American Bottom floodplain, swallowing ninety-five percent of the quiet town of Valmeyer, Illinois.",
+      "start_sec": 19.22,
+      "speech_end_sec": 25.8,
+      "end_sec": 25.8,
+      "words": [
+        {
+          "text": "On",
+          "start": 19.28,
+          "end": 19.5
+        },
+        {
+          "text": "August",
+          "start": 19.5,
+          "end": 19.7
+        },
+        {
+          "text": "1",
+          "start": 19.7,
+          "end": 20.02
+        },
+        {
+          "text": "catastrophic",
+          "start": 20.3,
+          "end": 20.58
+        },
+        {
+          "text": "levee",
+          "start": 20.58,
+          "end": 21.14
+        },
+        {
+          "text": "breaches",
+          "start": 21.14,
+          "end": 21.38
+        },
+        {
+          "text": "slammed",
+          "start": 21.38,
+          "end": 21.64
+        },
+        {
+          "text": "the",
+          "start": 21.64,
+          "end": 21.88
+        },
+        {
+          "text": "American",
+          "start": 21.88,
+          "end": 22.1
+        },
+        {
+          "text": "Bottom",
+          "start": 22.1,
+          "end": 22.36
+        },
+        {
+          "text": "floodplain",
+          "start": 22.36,
+          "end": 22.88
+        },
+        {
+          "text": "swallowing",
+          "start": 23.22,
+          "end": 23.44
+        },
+        {
+          "text": "ninety-five",
+          "start": 23.44,
+          "end": 23.9
+        },
+        {
+          "text": "percent",
+          "start": 23.9,
+          "end": 24.36
+        },
+        {
+          "text": "of",
+          "start": 24.36,
+          "end": 24.5
+        },
+        {
+          "text": "the",
+          "start": 24.5,
+          "end": 24.56
+        },
+        {
+          "text": "quiet",
+          "start": 24.56,
+          "end": 24.76
+        },
+        {
+          "text": "town",
+          "start": 24.76,
+          "end": 25.02
+        },
+        {
+          "text": "of",
+          "start": 25.02,
+          "end": 25.14
+        },
+        {
+          "text": "Valmeyer",
+          "start": 25.14,
+          "end": 25.44
+        },
+        {
+          "text": "Illinois",
+          "start": 25.7,
+          "end": 25.8
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Muddy river water rose all the way to rooftops, destroying homes, schools, and century-old farmsteads in a single afternoon.",
+      "start_sec": 25.8,
+      "speech_end_sec": 31.76,
+      "end_sec": 32.4,
+      "words": [
+        {
+          "text": "Muddy",
+          "start": 25.8,
+          "end": 26.5
+        },
+        {
+          "text": "river",
+          "start": 26.5,
+          "end": 26.72
+        },
+        {
+          "text": "water",
+          "start": 26.72,
+          "end": 26.94
+        },
+        {
+          "text": "rose",
+          "start": 26.94,
+          "end": 27.16
+        },
+        {
+          "text": "all",
+          "start": 27.16,
+          "end": 27.46
+        },
+        {
+          "text": "the",
+          "start": 27.46,
+          "end": 27.56
+        },
+        {
+          "text": "way",
+          "start": 27.56,
+          "end": 27.66
+        },
+        {
+          "text": "to",
+          "start": 27.66,
+          "end": 27.76
+        },
+        {
+          "text": "rooftops",
+          "start": 27.76,
+          "end": 28.14
+        },
+        {
+          "text": "destroying",
+          "start": 28.38,
+          "end": 28.68
+        },
+        {
+          "text": "homes",
+          "start": 28.68,
+          "end": 29.04
+        },
+        {
+          "text": "schools",
+          "start": 29.08,
+          "end": 29.52
+        },
+        {
+          "text": "and",
+          "start": 29.94,
+          "end": 29.98
+        },
+        {
+          "text": "century-old",
+          "start": 29.98,
+          "end": 30.48
+        },
+        {
+          "text": "farmsteads",
+          "start": 30.48,
+          "end": 31.06
+        },
+        {
+          "text": "in",
+          "start": 31.06,
+          "end": 31.12
+        },
+        {
+          "text": "a",
+          "start": 31.12,
+          "end": 31.18
+        },
+        {
+          "text": "single",
+          "start": 31.18,
+          "end": 31.34
+        },
+        {
+          "text": "afternoon",
+          "start": 31.34,
+          "end": 31.76
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Instead of rebuilding behind the same fragile earthen walls, Valmeyer's residents made an unprecedented vote to abandon the valley floor forever.",
+      "start_sec": 32.4,
+      "speech_end_sec": 38.16,
+      "end_sec": 38.68,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 32.46,
+          "end": 32.64
+        },
+        {
+          "text": "of",
+          "start": 32.64,
+          "end": 32.8
+        },
+        {
+          "text": "rebuilding",
+          "start": 32.8,
+          "end": 32.92
+        },
+        {
+          "text": "behind",
+          "start": 32.92,
+          "end": 33.38
+        },
+        {
+          "text": "the",
+          "start": 33.38,
+          "end": 33.54
+        },
+        {
+          "text": "same",
+          "start": 33.54,
+          "end": 33.7
+        },
+        {
+          "text": "fragile",
+          "start": 33.7,
+          "end": 33.92
+        },
+        {
+          "text": "earthen",
+          "start": 33.92,
+          "end": 34.36
+        },
+        {
+          "text": "walls",
+          "start": 34.36,
+          "end": 34.54
+        },
+        {
+          "text": "Valmeyer's",
+          "start": 35.0,
+          "end": 35.42
+        },
+        {
+          "text": "residents",
+          "start": 35.42,
+          "end": 35.54
+        },
+        {
+          "text": "made",
+          "start": 35.54,
+          "end": 35.92
+        },
+        {
+          "text": "an",
+          "start": 35.92,
+          "end": 36.02
+        },
+        {
+          "text": "unprecedented",
+          "start": 36.02,
+          "end": 36.38
+        },
+        {
+          "text": "vote",
+          "start": 36.38,
+          "end": 36.86
+        },
+        {
+          "text": "to",
+          "start": 36.86,
+          "end": 37.02
+        },
+        {
+          "text": "abandon",
+          "start": 37.02,
+          "end": 37.24
+        },
+        {
+          "text": "the",
+          "start": 37.24,
+          "end": 37.42
+        },
+        {
+          "text": "valley",
+          "start": 37.42,
+          "end": 37.62
+        },
+        {
+          "text": "floor",
+          "start": 37.62,
+          "end": 37.8
+        },
+        {
+          "text": "forever",
+          "start": 37.8,
+          "end": 38.16
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Using federal buyout grants, they built New Valmeyer two miles east and four hundred feet up atop solid limestone bluffs\u2014returning the old town to nature.",
+      "start_sec": 38.68,
+      "speech_end_sec": 45.42,
+      "end_sec": 45.42,
+      "words": [
+        {
+          "text": "Using",
+          "start": 38.74,
+          "end": 38.82
+        },
+        {
+          "text": "federal",
+          "start": 38.82,
+          "end": 39.06
+        },
+        {
+          "text": "buyout",
+          "start": 39.06,
+          "end": 39.46
+        },
+        {
+          "text": "grants",
+          "start": 39.46,
+          "end": 39.66
+        },
+        {
+          "text": "they",
+          "start": 40.04,
+          "end": 40.16
+        },
+        {
+          "text": "built",
+          "start": 40.16,
+          "end": 40.32
+        },
+        {
+          "text": "New",
+          "start": 40.32,
+          "end": 40.48
+        },
+        {
+          "text": "Valmeyer",
+          "start": 40.48,
+          "end": 40.88
+        },
+        {
+          "text": "two",
+          "start": 41.1,
+          "end": 41.16
+        },
+        {
+          "text": "miles",
+          "start": 41.16,
+          "end": 41.32
+        },
+        {
+          "text": "east",
+          "start": 41.32,
+          "end": 41.6
+        },
+        {
+          "text": "and",
+          "start": 41.82,
+          "end": 41.86
+        },
+        {
+          "text": "four",
+          "start": 41.86,
+          "end": 42.01
+        },
+        {
+          "text": "hundred",
+          "start": 42.01,
+          "end": 42.16
+        },
+        {
+          "text": "feet",
+          "start": 42.16,
+          "end": 42.42
+        },
+        {
+          "text": "up",
+          "start": 42.42,
+          "end": 42.6
+        },
+        {
+          "text": "atop",
+          "start": 42.6,
+          "end": 42.76
+        },
+        {
+          "text": "solid",
+          "start": 42.76,
+          "end": 43.16
+        },
+        {
+          "text": "limestone",
+          "start": 43.16,
+          "end": 43.36
+        },
+        {
+          "text": "bluffs",
+          "start": 43.36,
+          "end": 43.88
+        },
+        {
+          "text": "returning",
+          "start": 44.2,
+          "end": 44.48
+        },
+        {
+          "text": "the",
+          "start": 44.48,
+          "end": 44.68
+        },
+        {
+          "text": "old",
+          "start": 44.68,
+          "end": 44.8
+        },
+        {
+          "text": "town",
+          "start": 44.8,
+          "end": 45.02
+        },
+        {
+          "text": "to",
+          "start": 45.02,
+          "end": 45.2
+        },
+        {
+          "text": "nature",
+          "start": 45.2,
+          "end": 45.42
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment VALMEYER if you remember the Great Flood of 1993\u2014and now you know...",
+      "start_sec": 45.42,
+      "speech_end_sec": 50.32,
+      "end_sec": 50.354,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 45.42,
+          "end": 46.28
+        },
+        {
+          "text": "VALMEYER",
+          "start": 46.28,
+          "end": 46.84
+        },
+        {
+          "text": "if",
+          "start": 46.84,
+          "end": 47.44
+        },
+        {
+          "text": "you",
+          "start": 47.44,
+          "end": 47.52
+        },
+        {
+          "text": "remember",
+          "start": 47.52,
+          "end": 47.68
+        },
+        {
+          "text": "the",
+          "start": 47.68,
+          "end": 47.9
+        },
+        {
+          "text": "Great",
+          "start": 47.9,
+          "end": 48.08
+        },
+        {
+          "text": "Flood",
+          "start": 48.08,
+          "end": 48.3
+        },
+        {
+          "text": "of",
+          "start": 48.3,
+          "end": 48.44
+        },
+        {
+          "text": "1993",
+          "start": 48.44,
+          "end": 48.86
+        },
+        {
+          "text": "and",
+          "start": 49.54,
+          "end": 49.72
+        },
+        {
+          "text": "now",
+          "start": 49.72,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.96
+        },
+        {
+          "text": "know",
+          "start": 49.96,
+          "end": 50.32
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1993",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "the",
+      "start": 1.14,
+      "end": 1.24
+    },
+    {
+      "text": "Mississippi",
+      "start": 1.24,
+      "end": 1.46
+    },
+    {
+      "text": "River",
+      "start": 1.46,
+      "end": 1.84
+    },
+    {
+      "text": "flooded",
+      "start": 1.84,
+      "end": 2.08
+    },
+    {
+      "text": "so",
+      "start": 2.08,
+      "end": 2.36
+    },
+    {
+      "text": "violently",
+      "start": 2.36,
+      "end": 2.72
+    },
+    {
+      "text": "that",
+      "start": 2.72,
+      "end": 3.2
+    },
+    {
+      "text": "an",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "text": "entire",
+      "start": 3.28,
+      "end": 3.5
+    },
+    {
+      "text": "Illinois",
+      "start": 3.5,
+      "end": 3.82
+    },
+    {
+      "text": "town",
+      "start": 3.82,
+      "end": 4.18
+    },
+    {
+      "text": "literally",
+      "start": 4.18,
+      "end": 4.44
+    },
+    {
+      "text": "packed",
+      "start": 4.44,
+      "end": 4.76
+    },
+    {
+      "text": "up",
+      "start": 4.76,
+      "end": 5.0
+    },
+    {
+      "text": "and",
+      "start": 5.0,
+      "end": 5.1
+    },
+    {
+      "text": "moved",
+      "start": 5.1,
+      "end": 5.24
+    },
+    {
+      "text": "400",
+      "start": 5.24,
+      "end": 5.6
+    },
+    {
+      "text": "feet",
+      "start": 5.6,
+      "end": 5.96
+    },
+    {
+      "text": "higher",
+      "start": 5.96,
+      "end": 6.22
+    },
+    {
+      "text": "All",
+      "start": 6.76,
+      "end": 6.92
+    },
+    {
+      "text": "summer",
+      "start": 6.92,
+      "end": 7.08
+    },
+    {
+      "text": "long",
+      "start": 7.08,
+      "end": 7.38
+    },
+    {
+      "text": "stalled",
+      "start": 7.66,
+      "end": 7.82
+    },
+    {
+      "text": "rainstorms",
+      "start": 7.82,
+      "end": 8.34
+    },
+    {
+      "text": "hammered",
+      "start": 8.34,
+      "end": 8.66
+    },
+    {
+      "text": "nine",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "text": "Midwestern",
+      "start": 8.92,
+      "end": 9.4
+    },
+    {
+      "text": "states",
+      "start": 9.4,
+      "end": 9.66
+    },
+    {
+      "text": "until",
+      "start": 9.66,
+      "end": 10.04
+    },
+    {
+      "text": "the",
+      "start": 10.04,
+      "end": 10.2
+    },
+    {
+      "text": "Mississippi",
+      "start": 10.2,
+      "end": 10.48
+    },
+    {
+      "text": "and",
+      "start": 10.48,
+      "end": 10.7
+    },
+    {
+      "text": "Missouri",
+      "start": 10.7,
+      "end": 10.82
+    },
+    {
+      "text": "rivers",
+      "start": 10.82,
+      "end": 11.2
+    },
+    {
+      "text": "swelled",
+      "start": 11.2,
+      "end": 11.54
+    },
+    {
+      "text": "miles",
+      "start": 11.54,
+      "end": 11.74
+    },
+    {
+      "text": "wide",
+      "start": 11.74,
+      "end": 12.08
+    },
+    {
+      "text": "like",
+      "start": 12.08,
+      "end": 12.34
+    },
+    {
+      "text": "an",
+      "start": 12.34,
+      "end": 12.42
+    },
+    {
+      "text": "inland",
+      "start": 12.42,
+      "end": 12.56
+    },
+    {
+      "text": "sea",
+      "start": 12.56,
+      "end": 12.86
+    },
+    {
+      "text": "Water",
+      "start": 13.34,
+      "end": 13.44
+    },
+    {
+      "text": "stayed",
+      "start": 13.44,
+      "end": 13.7
+    },
+    {
+      "text": "above",
+      "start": 13.7,
+      "end": 13.92
+    },
+    {
+      "text": "flood",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "text": "stage",
+      "start": 14.16,
+      "end": 14.4
+    },
+    {
+      "text": "for",
+      "start": 14.4,
+      "end": 14.64
+    },
+    {
+      "text": "nearly",
+      "start": 14.64,
+      "end": 14.8
+    },
+    {
+      "text": "two",
+      "start": 14.8,
+      "end": 14.94
+    },
+    {
+      "text": "hundred",
+      "start": 14.94,
+      "end": 15.08
+    },
+    {
+      "text": "days",
+      "start": 15.08,
+      "end": 15.52
+    },
+    {
+      "text": "overwhelming",
+      "start": 15.82,
+      "end": 16.16
+    },
+    {
+      "text": "roughly",
+      "start": 16.16,
+      "end": 16.62
+    },
+    {
+      "text": "five",
+      "start": 16.62,
+      "end": 16.78
+    },
+    {
+      "text": "hundred",
+      "start": 16.78,
+      "end": 16.94
+    },
+    {
+      "text": "of",
+      "start": 16.94,
+      "end": 17.28
+    },
+    {
+      "text": "the",
+      "start": 17.28,
+      "end": 17.34
+    },
+    {
+      "text": "Upper",
+      "start": 17.34,
+      "end": 17.48
+    },
+    {
+      "text": "Mississippi's",
+      "start": 17.48,
+      "end": 18.04
+    },
+    {
+      "text": "seven",
+      "start": 18.04,
+      "end": 18.17
+    },
+    {
+      "text": "hundred",
+      "start": 18.17,
+      "end": 18.3
+    },
+    {
+      "text": "levees",
+      "start": 18.3,
+      "end": 18.88
+    },
+    {
+      "text": "On",
+      "start": 19.28,
+      "end": 19.5
+    },
+    {
+      "text": "August",
+      "start": 19.5,
+      "end": 19.7
+    },
+    {
+      "text": "1",
+      "start": 19.7,
+      "end": 20.02
+    },
+    {
+      "text": "catastrophic",
+      "start": 20.3,
+      "end": 20.58
+    },
+    {
+      "text": "levee",
+      "start": 20.58,
+      "end": 21.14
+    },
+    {
+      "text": "breaches",
+      "start": 21.14,
+      "end": 21.38
+    },
+    {
+      "text": "slammed",
+      "start": 21.38,
+      "end": 21.64
+    },
+    {
+      "text": "the",
+      "start": 21.64,
+      "end": 21.88
+    },
+    {
+      "text": "American",
+      "start": 21.88,
+      "end": 22.1
+    },
+    {
+      "text": "Bottom",
+      "start": 22.1,
+      "end": 22.36
+    },
+    {
+      "text": "floodplain",
+      "start": 22.36,
+      "end": 22.88
+    },
+    {
+      "text": "swallowing",
+      "start": 23.22,
+      "end": 23.44
+    },
+    {
+      "text": "ninety-five",
+      "start": 23.44,
+      "end": 23.9
+    },
+    {
+      "text": "percent",
+      "start": 23.9,
+      "end": 24.36
+    },
+    {
+      "text": "of",
+      "start": 24.36,
+      "end": 24.5
+    },
+    {
+      "text": "the",
+      "start": 24.5,
+      "end": 24.56
+    },
+    {
+      "text": "quiet",
+      "start": 24.56,
+      "end": 24.76
+    },
+    {
+      "text": "town",
+      "start": 24.76,
+      "end": 25.02
+    },
+    {
+      "text": "of",
+      "start": 25.02,
+      "end": 25.14
+    },
+    {
+      "text": "Valmeyer",
+      "start": 25.14,
+      "end": 25.44
+    },
+    {
+      "text": "Illinois",
+      "start": 25.7,
+      "end": 25.8
+    },
+    {
+      "text": "Muddy",
+      "start": 25.8,
+      "end": 26.5
+    },
+    {
+      "text": "river",
+      "start": 26.5,
+      "end": 26.72
+    },
+    {
+      "text": "water",
+      "start": 26.72,
+      "end": 26.94
+    },
+    {
+      "text": "rose",
+      "start": 26.94,
+      "end": 27.16
+    },
+    {
+      "text": "all",
+      "start": 27.16,
+      "end": 27.46
+    },
+    {
+      "text": "the",
+      "start": 27.46,
+      "end": 27.56
+    },
+    {
+      "text": "way",
+      "start": 27.56,
+      "end": 27.66
+    },
+    {
+      "text": "to",
+      "start": 27.66,
+      "end": 27.76
+    },
+    {
+      "text": "rooftops",
+      "start": 27.76,
+      "end": 28.14
+    },
+    {
+      "text": "destroying",
+      "start": 28.38,
+      "end": 28.68
+    },
+    {
+      "text": "homes",
+      "start": 28.68,
+      "end": 29.04
+    },
+    {
+      "text": "schools",
+      "start": 29.08,
+      "end": 29.52
+    },
+    {
+      "text": "and",
+      "start": 29.94,
+      "end": 29.98
+    },
+    {
+      "text": "century-old",
+      "start": 29.98,
+      "end": 30.48
+    },
+    {
+      "text": "farmsteads",
+      "start": 30.48,
+      "end": 31.06
+    },
+    {
+      "text": "in",
+      "start": 31.06,
+      "end": 31.12
+    },
+    {
+      "text": "a",
+      "start": 31.12,
+      "end": 31.18
+    },
+    {
+      "text": "single",
+      "start": 31.18,
+      "end": 31.34
+    },
+    {
+      "text": "afternoon",
+      "start": 31.34,
+      "end": 31.76
+    },
+    {
+      "text": "Instead",
+      "start": 32.46,
+      "end": 32.64
+    },
+    {
+      "text": "of",
+      "start": 32.64,
+      "end": 32.8
+    },
+    {
+      "text": "rebuilding",
+      "start": 32.8,
+      "end": 32.92
+    },
+    {
+      "text": "behind",
+      "start": 32.92,
+      "end": 33.38
+    },
+    {
+      "text": "the",
+      "start": 33.38,
+      "end": 33.54
+    },
+    {
+      "text": "same",
+      "start": 33.54,
+      "end": 33.7
+    },
+    {
+      "text": "fragile",
+      "start": 33.7,
+      "end": 33.92
+    },
+    {
+      "text": "earthen",
+      "start": 33.92,
+      "end": 34.36
+    },
+    {
+      "text": "walls",
+      "start": 34.36,
+      "end": 34.54
+    },
+    {
+      "text": "Valmeyer's",
+      "start": 35.0,
+      "end": 35.42
+    },
+    {
+      "text": "residents",
+      "start": 35.42,
+      "end": 35.54
+    },
+    {
+      "text": "made",
+      "start": 35.54,
+      "end": 35.92
+    },
+    {
+      "text": "an",
+      "start": 35.92,
+      "end": 36.02
+    },
+    {
+      "text": "unprecedented",
+      "start": 36.02,
+      "end": 36.38
+    },
+    {
+      "text": "vote",
+      "start": 36.38,
+      "end": 36.86
+    },
+    {
+      "text": "to",
+      "start": 36.86,
+      "end": 37.02
+    },
+    {
+      "text": "abandon",
+      "start": 37.02,
+      "end": 37.24
+    },
+    {
+      "text": "the",
+      "start": 37.24,
+      "end": 37.42
+    },
+    {
+      "text": "valley",
+      "start": 37.42,
+      "end": 37.62
+    },
+    {
+      "text": "floor",
+      "start": 37.62,
+      "end": 37.8
+    },
+    {
+      "text": "forever",
+      "start": 37.8,
+      "end": 38.16
+    },
+    {
+      "text": "Using",
+      "start": 38.74,
+      "end": 38.82
+    },
+    {
+      "text": "federal",
+      "start": 38.82,
+      "end": 39.06
+    },
+    {
+      "text": "buyout",
+      "start": 39.06,
+      "end": 39.46
+    },
+    {
+      "text": "grants",
+      "start": 39.46,
+      "end": 39.66
+    },
+    {
+      "text": "they",
+      "start": 40.04,
+      "end": 40.16
+    },
+    {
+      "text": "built",
+      "start": 40.16,
+      "end": 40.32
+    },
+    {
+      "text": "New",
+      "start": 40.32,
+      "end": 40.48
+    },
+    {
+      "text": "Valmeyer",
+      "start": 40.48,
+      "end": 40.88
+    },
+    {
+      "text": "two",
+      "start": 41.1,
+      "end": 41.16
+    },
+    {
+      "text": "miles",
+      "start": 41.16,
+      "end": 41.32
+    },
+    {
+      "text": "east",
+      "start": 41.32,
+      "end": 41.6
+    },
+    {
+      "text": "and",
+      "start": 41.82,
+      "end": 41.86
+    },
+    {
+      "text": "four",
+      "start": 41.86,
+      "end": 42.01
+    },
+    {
+      "text": "hundred",
+      "start": 42.01,
+      "end": 42.16
+    },
+    {
+      "text": "feet",
+      "start": 42.16,
+      "end": 42.42
+    },
+    {
+      "text": "up",
+      "start": 42.42,
+      "end": 42.6
+    },
+    {
+      "text": "atop",
+      "start": 42.6,
+      "end": 42.76
+    },
+    {
+      "text": "solid",
+      "start": 42.76,
+      "end": 43.16
+    },
+    {
+      "text": "limestone",
+      "start": 43.16,
+      "end": 43.36
+    },
+    {
+      "text": "bluffs",
+      "start": 43.36,
+      "end": 43.88
+    },
+    {
+      "text": "returning",
+      "start": 44.2,
+      "end": 44.48
+    },
+    {
+      "text": "the",
+      "start": 44.48,
+      "end": 44.68
+    },
+    {
+      "text": "old",
+      "start": 44.68,
+      "end": 44.8
+    },
+    {
+      "text": "town",
+      "start": 44.8,
+      "end": 45.02
+    },
+    {
+      "text": "to",
+      "start": 45.02,
+      "end": 45.2
+    },
+    {
+      "text": "nature",
+      "start": 45.2,
+      "end": 45.42
+    },
+    {
+      "text": "Comment",
+      "start": 45.42,
+      "end": 46.28
+    },
+    {
+      "text": "VALMEYER",
+      "start": 46.28,
+      "end": 46.84
+    },
+    {
+      "text": "if",
+      "start": 46.84,
+      "end": 47.44
+    },
+    {
+      "text": "you",
+      "start": 47.44,
+      "end": 47.52
+    },
+    {
+      "text": "remember",
+      "start": 47.52,
+      "end": 47.68
+    },
+    {
+      "text": "the",
+      "start": 47.68,
+      "end": 47.9
+    },
+    {
+      "text": "Great",
+      "start": 47.9,
+      "end": 48.08
+    },
+    {
+      "text": "Flood",
+      "start": 48.08,
+      "end": 48.3
+    },
+    {
+      "text": "of",
+      "start": 48.3,
+      "end": 48.44
+    },
+    {
+      "text": "1993",
+      "start": 48.44,
+      "end": 48.86
+    },
+    {
+      "text": "and",
+      "start": 49.54,
+      "end": 49.72
+    },
+    {
+      "text": "now",
+      "start": 49.72,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.96
+    },
+    {
+      "text": "know",
+      "start": 49.96,
+      "end": 50.32
+    }
+  ]
+}

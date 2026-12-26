@@ -1,0 +1,478 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 55.069,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": -0.06,
+          "pan_y": 0.1,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.1,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.15,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.29,
+          "zoom": 2.04,
+          "pan_x": 0.02,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.2,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 6.5,
+      "narration": "In 1967, a hidden crack barely one-tenth of an inch deep dropped an entire Ohio River bridge in under sixty seconds."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.31,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.61,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "parchment_brush",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.36,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 6.5,
+      "end_sec": 13.28,
+      "narration": "Built in 1928 between Point Pleasant, West Virginia and Ohio, the Silver Bridge hung from rigid steel eyebar chains instead of cables."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.07,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.13,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.12,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 13.28,
+      "end_sec": 19.36,
+      "narration": "Because the chain had zero structural backup, if even one single steel link snapped, the whole bridge would fail instantly."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.62,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.24,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "map_crack",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.67,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 19.36,
+      "end_sec": 27.06,
+      "narration": "At five o'clock on December 15, 1967, packed bumper-to-bumper with Christmas shoppers, a microscopic crack inside Eyebar 330 finally split."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.0,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 6.0,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "water_splash",
+          "gain": 0.54
+        },
+        {
+          "rel": 3.05,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 27.06,
+      "end_sec": 35.88,
+      "narration": "With a sound like cannon fire, 2,235 feet of highway folded into the freezing Ohio River, plunging thirty-seven vehicles down and killing forty-six people."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.94,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.89,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "jaw_drop",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.99,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 35.88,
+      "end_sec": 41.6,
+      "narration": "Before that evening, the United States had zero uniform federal rules requiring states to inspect aging highway bridges."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.9,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 5.79,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "celesta_chime",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.95,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 41.6,
+      "end_sec": 50.12,
+      "narration": "Shocked by the collapse, Congress passed the 1968 Federal-Aid Highway Act, creating mandatory National Bridge Inspection Standards that protect every driver today."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.98,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "INSPECT",
+        "comments": [
+          {
+            "handle": "@OhioRiver1967",
+            "text": "INSPECT! A 0.1-inch crack dropped the whole span!",
+            "likes": "5.8K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          },
+          {
+            "handle": "@BridgeEng",
+            "text": "INSPECT \u2014 Eyebar 330 changed U.S. bridge laws!",
+            "likes": "3.7K \u2665",
+            "color": [
+              24,
+              96,
+              152
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "start_sec": 50.12,
+      "end_sec": 55.069,
+      "narration": "Comment INSPECT if you never knew Eyebar 330 created America's bridge safety laws\u2014and now you know..."
+    }
+  ]
+}

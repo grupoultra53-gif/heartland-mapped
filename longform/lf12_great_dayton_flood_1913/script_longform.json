@@ -1,0 +1,112 @@
+{
+  "id": "lf12_great_dayton_flood_1913",
+  "title": "The 1913 Great Dayton Flood: 20 Feet of Water, Burning Roofs & the Dry Dams That Saved Ohio",
+  "scheduled_date": "2027-01-19",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.957,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "1913 Great Dayton Flood Overview, 20-Foot Inundation & 360+ Fatalities",
+      "label": "Miami Conservancy District & Ohio History Connection — The 1913 Flood",
+      "url": "https://www.mcdwater.org/history/the-1913-flood/"
+    },
+    {
+      "topic": "John H. Patterson, National Cash Register (NCR) Rescue Boats & Relief Operation",
+      "label": "Dayton History / Carillon Historical Park & Library of Congress",
+      "url": "https://www.daytonhistory.org/"
+    },
+    {
+      "topic": "Arthur Morgan & Construction of the Five Dry Earthen Retarding Dams (1918-1922)",
+      "label": "American Society of Civil Engineers (ASCE) — Miami Conservancy District Landmark",
+      "url": "https://www.asce.org/"
+    },
+    {
+      "topic": "March 1913 Ohio Flood Meteorological Event (9-11 Inches Rain on Frozen Ground)",
+      "label": "NOAA / National Weather Service Wilmington, Ohio",
+      "url": "https://www.weather.gov/iln/1913_flood"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Imagine waking up on a freezing spring morning to find twenty feet of churning river water surging down your city's Main Street—while whole downtown blocks catch fire right above the waterline so fire engines cannot even reach them. That nightmare happened in Dayton, Ohio in March 1913, during the greatest natural disaster in Ohio's history. Over 360 people died across the Miami Valley, yet almost nobody outside Ohio knows the story—or realizes that Dayton responded by inventing an ingenious network of 'dry dams' so effective that downtown Dayton has never flooded again for more than a century.",
+      "fish_text": "Imagine waking up on a freezing spring morning to find twenty feet of churning river water surging down your city's Main Street, while whole downtown blocks catch fire right above the waterline so fire engines cannot even reach them. That nightmare happened in Dayton, Ohio in March 1913, during the greatest natural disaster in Ohio's history. Over 360 people died across the Miami Valley, yet almost nobody outside Ohio knows the story, or realizes that Dayton responded by inventing an ingenious network of dry dams so effective that downtown Dayton has never flooded again for more than a century."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "In 1913, Dayton was America's booming capital of invention—home to the Wright brothers, the electric car starter, and the National Cash Register Company. Yet geography hid a lethal secret: four major waterways converged directly inside downtown like the spokes of a funnel. Over the next eight minutes, we trace how four days of relentless Easter weekend rain smashed every levee in town, follow factory tycoon John H. Patterson as he turned an assembly line into an overnight boat-building rescue force, and uncover how engineer Arthur Morgan built five giant earthen dams that still protect Ohio without holding back a single drop of water on sunny days.",
+      "fish_text": "In 1913, Dayton was America's booming capital of invention, home to the Wright brothers, the electric car starter, and the National Cash Register Company. Yet geography hid a lethal secret: four major waterways converged directly inside downtown like the spokes of a funnel. Over the next eight minutes, we trace how four days of relentless Easter weekend rain smashed every levee in town, follow factory tycoon John H. Patterson as he turned an assembly line into an overnight boat-building rescue force, and uncover how engineer Arthur Morgan built five giant earthen dams that still protect Ohio without holding back a single drop of water on sunny days."
+    },
+    {
+      "id": "03_cap1_four_rivers_converge",
+      "chapter": "Chapter 1: Four Rivers, Frozen Ground & Easter Weekend 1913",
+      "chapter_card": {
+        "number": "1",
+        "year": "MARCH 23 - 25, 1913",
+        "title": "THE FOUR-RIVER FUNNEL",
+        "subtitle": "Eleven Inches of Rain Slam Into Frozen Ohio Soil"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "To understand why Dayton drowned so fast, look at a map of western Ohio. Right at the heart of the city, the Stillwater River, the Mad River, and Wolf Creek all pour simultaneously into the Great Miami River—funnelling runoff from more than two thousand square miles of farmland straight through downtown's flat valley floor. Early pioneers knew the valley flooded every few decades, so Dayton built earthen levees along the riverbanks and assumed the problem was solved. Then came Easter Sunday, March 23, 1913. Two stalled weather fronts collided directly over Ohio and Indiana, unleashing four solid days of torrential freezing rain. Between nine and eleven inches of water—nearly three months of normal rain—dumped onto ground already frozen solid from winter and saturated from earlier storms. Not a drop could soak into the soil. Instead, the entire watershed roared straight into the four rivers like water pouring off a tin roof. By dawn on Tuesday, March 25, factory steam whistles screamed across Dayton as muddy crests surged over the levees. Within two hours, earthen walls snapped in multiple places, sending a roaring twenty-foot wall of icy floodwater straight into the heart of a city of 120,000 people. Upstream towns like Piqua, Troy, and Hamilton were already going under as telegraph wires snapped one by one across western Ohio, cutting Dayton off from the outside world.",
+      "fish_text": "To understand why Dayton drowned so fast, look at a map of western Ohio. Right at the heart of the city, the Stillwater River, the Mad River, and Wolf Creek all pour simultaneously into the Great Miami River, funnelling runoff from more than two thousand square miles of farmland straight through downtown's flat valley floor. Early pioneers knew the valley flooded every few decades, so Dayton built earthen levees along the riverbanks and assumed the problem was solved. Then came Easter Sunday, March 23, 1913. Two stalled weather fronts collided directly over Ohio and Indiana, unleashing four solid days of torrential freezing rain. Between nine and eleven inches of water, nearly three months of normal rain, dumped onto ground already frozen solid from winter and saturated from earlier storms. Not a drop could soak into the soil. Instead, the entire watershed roared straight into the four rivers like water pouring off a tin roof. By dawn on Tuesday, March 25, factory steam whistles screamed across Dayton as muddy crests surged over the levees. Within two hours, earthen walls snapped in multiple places, sending a roaring twenty-foot wall of icy floodwater straight into the heart of a city of 120,000 people. Upstream towns like Piqua, Troy, and Hamilton were already going under as telegraph wires snapped one by one across western Ohio, cutting Dayton off from the outside world."
+    },
+    {
+      "id": "04_cap2_water_and_fire",
+      "chapter": "Chapter 2: Water, Fire & John Patterson's Rescue Shipyard",
+      "chapter_card": {
+        "number": "2",
+        "year": "MARCH 25 - 27, 1913",
+        "title": "TWENTY FEET UNDER",
+        "subtitle": "Burning Rooftops & 250 Boats Built Overnight"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "What followed inside Dayton looked like the end of the world. Streetcars vanished completely beneath brown rapids, horses drowned in flooded livery stables, and seventy thousand residents scrambled into dark attics—hacking holes through their own shingles with hatchets to crawl onto freezing rooftops as snow began falling on Wednesday night. Even worse, shifting foundations snapped underground natural gas mains, sparking raging fires that jumped from block to block across downtown while stranded firemen stood helpless across impassable rivers of debris. Amid the chaos, one unlikely figure took command: John H. Patterson, the eccentric founder of the National Cash Register Company. His sprawling glass-walled factory sat safely on high hills just south of downtown. Seeing the city drowning below, Patterson immediately halted all cash-register production, wired Governor James Cox for supplies, and ordered his woodworkers to convert the assembly line into a rescue boatyard. Turning out one sturdy flat-bottom wooden skiff every seven minutes, NCR workers built more than two hundred fifty rescue boats within hours. Factory crews rowed straight into twenty-foot currents, pulling thousands of shivering families off rooftops and bringing them up to the warm NCR factory halls—transformed overnight into Dayton's makeshift hospital, soup kitchen, and temporary city hall. Inside the dark flooded downtown, entire families floated on overturned pianos and porch roofs while brave volunteers strung lifeline ropes across roaring street intersections to pull neighbors from collapsing brick storefronts.",
+      "fish_text": "What followed inside Dayton looked like the end of the world. Streetcars vanished completely beneath brown rapids, horses drowned in flooded livery stables, and seventy thousand residents scrambled into dark attics, hacking holes through their own shingles with hatchets to crawl onto freezing rooftops as snow began falling on Wednesday night. Even worse, shifting foundations snapped underground natural gas mains, sparking raging fires that jumped from block to block across downtown while stranded firemen stood helpless across impassable rivers of debris. Amid the chaos, one unlikely figure took command: John H. Patterson, the eccentric founder of the National Cash Register Company. His sprawling glass-walled factory sat safely on high hills just south of downtown. Seeing the city drowning below, Patterson immediately halted all cash-register production, wired Governor James Cox for supplies, and ordered his woodworkers to convert the assembly line into a rescue boatyard. Turning out one sturdy flat-bottom wooden skiff every seven minutes, NCR workers built more than two hundred fifty rescue boats within hours. Factory crews rowed straight into twenty-foot currents, pulling thousands of shivering families off rooftops and bringing them up to the warm NCR factory halls, transformed overnight into Dayton's makeshift hospital, soup kitchen, and temporary city hall. Inside the dark flooded downtown, entire families floated on overturned pianos and porch roofs while brave volunteers strung lifeline ropes across roaring street intersections to pull neighbors from collapsing brick storefronts."
+    },
+    {
+      "id": "05_cap3_dry_dams_invention",
+      "chapter": "Chapter 3: 'Remember the Promises' & Arthur Morgan's Dry Dams",
+      "chapter_card": {
+        "number": "3",
+        "year": "1913 - 1922",
+        "title": "THE FIVE DRY DAMS",
+        "subtitle": "2 Million Dollars in 10 Days & Genius Flood Engineering"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "When the muddy waters finally receded on March 28, Dayton stared at a shattered wasteland: over 360 dead across the Miami Valley, twenty thousand homes ruined, and more than one hundred million dollars in 1913 losses—billions today. Even the Wright brothers' bicycle shop and early aviation glass-plate negatives had been soaked in mud. Instead of waiting for federal Washington bailouts that didn't exist in 1913, Dayton citizens vowed: 'Remember the promises you made in the attic.' In just ten astonishing days, twenty-three thousand ordinary residents—from factory workers to schoolchildren—pledged two million dollars of their own money to fund a permanent flood-prevention plan. To lead it, they hired a brilliant self-taught hydraulic engineer named Arthur Morgan. Studying why old levees failed, Morgan realized you cannot wall off four furious rivers inside a city—you have to slow the water down miles upstream before it ever arrives. Fighting fierce courtroom battles to pass Ohio's landmark Conservancy Act, Morgan launched the Miami Conservancy District in 1915. Between 1918 and 1922, massive steam shovels and hydraulic jets built five colossal earthen 'retarding basins' upstream at Germantown, Englewood, Lockington, Taylorsville, and Huffman—each engineered to hold forty percent more water than the entire 1913 catastrophe. Skeptical farmers upstream initially protested that giant retarding basins would swamp their fields during floods, yet Morgan proved their rich bottomland soil would actually stay dry and farmable nearly every month of the year.",
+      "fish_text": "When the muddy waters finally receded on March 28, Dayton stared at a shattered wasteland: over 360 dead across the Miami Valley, twenty thousand homes ruined, and more than one hundred million dollars in 1913 losses, billions today. Even the Wright brothers' bicycle shop and early aviation glass-plate negatives had been soaked in mud. Instead of waiting for federal Washington bailouts that didn't exist in 1913, Dayton citizens vowed: Remember the promises you made in the attic. In just ten astonishing days, twenty-three thousand ordinary residents, from factory workers to schoolchildren, pledged two million dollars of their own money to fund a permanent flood-prevention plan. To lead it, they hired a brilliant self-taught hydraulic engineer named Arthur Morgan. Studying why old levees failed, Morgan realized you cannot wall off four furious rivers inside a city, you have to slow the water down miles upstream before it ever arrives. Fighting fierce courtroom battles to pass Ohio's landmark Conservancy Act, Morgan launched the Miami Conservancy District in 1915. Between 1918 and 1922, massive steam shovels and hydraulic jets built five colossal earthen retarding basins upstream at Germantown, Englewood, Lockington, Taylorsville, and Huffman, each engineered to hold forty percent more water than the entire 1913 catastrophe. Skeptical farmers upstream initially protested that giant retarding basins would swamp their fields during floods, yet Morgan proved their rich bottomland soil would actually stay dry and farmable nearly every month of the year."
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 4: A Century Dry — How the Five Dams Still Guard Ohio",
+      "chapter_card": {
+        "number": "4",
+        "year": "1922 - TODAY",
+        "title": "ONE CENTURY DRY",
+        "subtitle": "Zero Floodgates, Zero Failure & Visiting Dayton Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "What makes Arthur Morgan's five dams true engineering masterpieces is their breathtaking simplicity. None of them has a single movable gate, valve, or electric switch that could jam or fail in a blackout. Instead, wide concrete conduits at the base of each massive earthen dam let normal river water flow peacefully straight through—leaving the huge grassy valleys behind the dams completely dry most of the year, serving today as beloved MetroParks, hiking trails, and farmland. Only when extreme rainstorms strike do the rivers back up temporarily behind those giant grassy walls, metering water safely into Dayton at a pace downtown's deepened river channel can easily handle. Since the system opened in 1922, those five dry dams have stored floodwaters more than two thousand times—and downtown Dayton has NEVER suffered a major levee breach again. Even more remarkable, Arthur Morgan's success in Ohio directly inspired him a decade later as the very first chairman of the Tennessee Valley Authority, reshaping river engineering across America. During extreme modern storms like January 2005 and spring 2011, engineers watched billions of gallons pool safely behind the grassy embankments while downtown streets stayed completely dry. Today, walk along Dayton's scenic riverwalk, visit Carillon Historical Park to see an original 1913 NCR rescue skiff, or drive across the towering grassy crest of Englewood or Huffman Dam, and you are looking at one of the proudest civic triumphs in American history. Have you ever visited Dayton or driven across one of Ohio's famous dry dams? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland.",
+      "fish_text": "What makes Arthur Morgan's five dams true engineering masterpieces is their breathtaking simplicity. None of them has a single movable gate, valve, or electric switch that could jam or fail in a blackout. Instead, wide concrete conduits at the base of each massive earthen dam let normal river water flow peacefully straight through, leaving the huge grassy valleys behind the dams completely dry most of the year, serving today as beloved MetroParks, hiking trails, and farmland. Only when extreme rainstorms strike do the rivers back up temporarily behind those giant grassy walls, metering water safely into Dayton at a pace downtown's deepened river channel can easily handle. Since the system opened in 1922, those five dry dams have stored floodwaters more than two thousand times, and downtown Dayton has NEVER suffered a major levee breach again. Even more remarkable, Arthur Morgan's success in Ohio directly inspired him a decade later as the very first chairman of the Tennessee Valley Authority, reshaping river engineering across America. During extreme modern storms like January 2005 and spring 2011, engineers watched billions of gallons pool safely behind the grassy embankments while downtown streets stayed completely dry. Today, walk along Dayton's scenic riverwalk, visit Carillon Historical Park to see an original 1913 NCR rescue skiff, or drive across the towering grassy crest of Englewood or Huffman Dam, and you are looking at one of the proudest civic triumphs in American history. Have you ever visited Dayton or driven across one of Ohio's famous dry dams? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland."
+    }
+  ]
+}

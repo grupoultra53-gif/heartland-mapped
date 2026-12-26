@@ -1,0 +1,1670 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.341,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1881, a forgotten Michigan wildfire burned a million acres in less than a day\u2014and launched the American Red Cross's very first mission.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.68,
+      "end_sec": 6.68,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1881",
+          "start": 0.08,
+          "end": 0.64
+        },
+        {
+          "text": "a",
+          "start": 0.94,
+          "end": 1.14
+        },
+        {
+          "text": "forgotten",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "text": "Michigan",
+          "start": 1.34,
+          "end": 1.74
+        },
+        {
+          "text": "wildfire",
+          "start": 1.74,
+          "end": 2.04
+        },
+        {
+          "text": "burned",
+          "start": 2.04,
+          "end": 2.54
+        },
+        {
+          "text": "a",
+          "start": 2.54,
+          "end": 2.68
+        },
+        {
+          "text": "million",
+          "start": 2.68,
+          "end": 2.9
+        },
+        {
+          "text": "acres",
+          "start": 2.9,
+          "end": 3.22
+        },
+        {
+          "text": "in",
+          "start": 3.22,
+          "end": 3.42
+        },
+        {
+          "text": "less",
+          "start": 3.42,
+          "end": 3.56
+        },
+        {
+          "text": "than",
+          "start": 3.56,
+          "end": 3.74
+        },
+        {
+          "text": "a",
+          "start": 3.74,
+          "end": 3.8
+        },
+        {
+          "text": "day",
+          "start": 3.8,
+          "end": 4.0
+        },
+        {
+          "text": "and",
+          "start": 4.0,
+          "end": 4.58
+        },
+        {
+          "text": "launched",
+          "start": 4.58,
+          "end": 4.78
+        },
+        {
+          "text": "the",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "text": "American",
+          "start": 4.96,
+          "end": 5.24
+        },
+        {
+          "text": "Red",
+          "start": 5.24,
+          "end": 5.46
+        },
+        {
+          "text": "Cross's",
+          "start": 5.46,
+          "end": 5.88
+        },
+        {
+          "text": "very",
+          "start": 5.88,
+          "end": 6.08
+        },
+        {
+          "text": "first",
+          "start": 6.08,
+          "end": 6.34
+        },
+        {
+          "text": "mission",
+          "start": 6.34,
+          "end": 6.68
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "After a scorching summer drought, dry logging slash covered pioneer farms across Michigan's Thumb in Huron, Sanilac, and Tuscola counties.",
+      "start_sec": 6.68,
+      "speech_end_sec": 13.06,
+      "end_sec": 13.64,
+      "words": [
+        {
+          "text": "After",
+          "start": 6.68,
+          "end": 7.08
+        },
+        {
+          "text": "a",
+          "start": 7.08,
+          "end": 7.22
+        },
+        {
+          "text": "scorching",
+          "start": 7.22,
+          "end": 7.56
+        },
+        {
+          "text": "summer",
+          "start": 7.56,
+          "end": 7.76
+        },
+        {
+          "text": "drought",
+          "start": 7.76,
+          "end": 8.1
+        },
+        {
+          "text": "dry",
+          "start": 8.42,
+          "end": 8.66
+        },
+        {
+          "text": "logging",
+          "start": 8.66,
+          "end": 8.94
+        },
+        {
+          "text": "slash",
+          "start": 8.94,
+          "end": 9.2
+        },
+        {
+          "text": "covered",
+          "start": 9.2,
+          "end": 9.6
+        },
+        {
+          "text": "pioneer",
+          "start": 9.6,
+          "end": 9.84
+        },
+        {
+          "text": "farms",
+          "start": 9.84,
+          "end": 10.24
+        },
+        {
+          "text": "across",
+          "start": 10.24,
+          "end": 10.52
+        },
+        {
+          "text": "Michigan's",
+          "start": 10.52,
+          "end": 11.04
+        },
+        {
+          "text": "Thumb",
+          "start": 11.04,
+          "end": 11.2
+        },
+        {
+          "text": "in",
+          "start": 11.2,
+          "end": 11.4
+        },
+        {
+          "text": "Huron",
+          "start": 11.4,
+          "end": 11.7
+        },
+        {
+          "text": "Sanilac",
+          "start": 11.94,
+          "end": 12.26
+        },
+        {
+          "text": "and",
+          "start": 12.44,
+          "end": 12.47
+        },
+        {
+          "text": "Tuscola",
+          "start": 12.44,
+          "end": 12.86
+        },
+        {
+          "text": "counties",
+          "start": 12.86,
+          "end": 13.06
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "On September 5, hurricane-force winds whipped scattered clearing fires into a racing furnace that turned midday sky pitch black.",
+      "start_sec": 13.64,
+      "speech_end_sec": 19.38,
+      "end_sec": 19.92,
+      "words": [
+        {
+          "text": "On",
+          "start": 13.7,
+          "end": 13.78
+        },
+        {
+          "text": "September",
+          "start": 13.78,
+          "end": 13.92
+        },
+        {
+          "text": "5",
+          "start": 13.92,
+          "end": 14.62
+        },
+        {
+          "text": "hurricane-force",
+          "start": 14.62,
+          "end": 15.32
+        },
+        {
+          "text": "winds",
+          "start": 15.32,
+          "end": 15.58
+        },
+        {
+          "text": "whipped",
+          "start": 15.58,
+          "end": 15.9
+        },
+        {
+          "text": "scattered",
+          "start": 15.9,
+          "end": 16.24
+        },
+        {
+          "text": "clearing",
+          "start": 16.24,
+          "end": 16.54
+        },
+        {
+          "text": "fires",
+          "start": 16.54,
+          "end": 16.88
+        },
+        {
+          "text": "into",
+          "start": 16.88,
+          "end": 17.2
+        },
+        {
+          "text": "a",
+          "start": 17.2,
+          "end": 17.3
+        },
+        {
+          "text": "racing",
+          "start": 17.3,
+          "end": 17.52
+        },
+        {
+          "text": "furnace",
+          "start": 17.52,
+          "end": 17.78
+        },
+        {
+          "text": "that",
+          "start": 17.78,
+          "end": 18.06
+        },
+        {
+          "text": "turned",
+          "start": 18.06,
+          "end": 18.26
+        },
+        {
+          "text": "midday",
+          "start": 18.26,
+          "end": 18.46
+        },
+        {
+          "text": "sky",
+          "start": 18.46,
+          "end": 18.86
+        },
+        {
+          "text": "pitch",
+          "start": 18.86,
+          "end": 19.12
+        },
+        {
+          "text": "black",
+          "start": 19.12,
+          "end": 19.38
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Families jumped into farm wells and waded into Lake Huron as entire wooden villages vanished in minutes, leaving 282 people dead.",
+      "start_sec": 19.92,
+      "speech_end_sec": 26.38,
+      "end_sec": 26.38,
+      "words": [
+        {
+          "text": "Families",
+          "start": 19.98,
+          "end": 20.22
+        },
+        {
+          "text": "jumped",
+          "start": 20.22,
+          "end": 20.52
+        },
+        {
+          "text": "into",
+          "start": 20.52,
+          "end": 20.72
+        },
+        {
+          "text": "farm",
+          "start": 20.72,
+          "end": 20.96
+        },
+        {
+          "text": "wells",
+          "start": 20.96,
+          "end": 21.18
+        },
+        {
+          "text": "and",
+          "start": 21.18,
+          "end": 21.62
+        },
+        {
+          "text": "waded",
+          "start": 21.62,
+          "end": 21.8
+        },
+        {
+          "text": "into",
+          "start": 21.8,
+          "end": 22.08
+        },
+        {
+          "text": "Lake",
+          "start": 22.08,
+          "end": 22.24
+        },
+        {
+          "text": "Huron",
+          "start": 22.24,
+          "end": 22.6
+        },
+        {
+          "text": "as",
+          "start": 22.6,
+          "end": 22.8
+        },
+        {
+          "text": "entire",
+          "start": 22.8,
+          "end": 22.98
+        },
+        {
+          "text": "wooden",
+          "start": 22.98,
+          "end": 23.36
+        },
+        {
+          "text": "villages",
+          "start": 23.36,
+          "end": 23.68
+        },
+        {
+          "text": "vanished",
+          "start": 23.68,
+          "end": 23.98
+        },
+        {
+          "text": "in",
+          "start": 23.98,
+          "end": 24.24
+        },
+        {
+          "text": "minutes",
+          "start": 24.24,
+          "end": 24.48
+        },
+        {
+          "text": "leaving",
+          "start": 24.82,
+          "end": 25.04
+        },
+        {
+          "text": "282",
+          "start": 25.04,
+          "end": 25.26
+        },
+        {
+          "text": "people",
+          "start": 25.26,
+          "end": 26.18
+        },
+        {
+          "text": "dead",
+          "start": 26.18,
+          "end": 26.38
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Thousands of survivors stood penniless on blackened ash with winter approaching and zero federal disaster agencies to rescue them.",
+      "start_sec": 26.38,
+      "speech_end_sec": 32.36,
+      "end_sec": 32.96,
+      "words": [
+        {
+          "text": "Thousands",
+          "start": 26.38,
+          "end": 27.1
+        },
+        {
+          "text": "of",
+          "start": 27.1,
+          "end": 27.28
+        },
+        {
+          "text": "survivors",
+          "start": 27.28,
+          "end": 27.56
+        },
+        {
+          "text": "stood",
+          "start": 27.56,
+          "end": 27.92
+        },
+        {
+          "text": "penniless",
+          "start": 27.92,
+          "end": 28.32
+        },
+        {
+          "text": "on",
+          "start": 28.32,
+          "end": 28.54
+        },
+        {
+          "text": "blackened",
+          "start": 28.54,
+          "end": 28.88
+        },
+        {
+          "text": "ash",
+          "start": 28.88,
+          "end": 29.04
+        },
+        {
+          "text": "with",
+          "start": 29.04,
+          "end": 29.3
+        },
+        {
+          "text": "winter",
+          "start": 29.3,
+          "end": 29.48
+        },
+        {
+          "text": "approaching",
+          "start": 29.48,
+          "end": 29.88
+        },
+        {
+          "text": "and",
+          "start": 29.88,
+          "end": 30.38
+        },
+        {
+          "text": "zero",
+          "start": 30.38,
+          "end": 30.56
+        },
+        {
+          "text": "federal",
+          "start": 30.56,
+          "end": 30.86
+        },
+        {
+          "text": "disaster",
+          "start": 30.86,
+          "end": 31.18
+        },
+        {
+          "text": "agencies",
+          "start": 31.18,
+          "end": 31.76
+        },
+        {
+          "text": "to",
+          "start": 31.76,
+          "end": 31.92
+        },
+        {
+          "text": "rescue",
+          "start": 31.92,
+          "end": 32.08
+        },
+        {
+          "text": "them",
+          "start": 32.08,
+          "end": 32.36
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Just three months earlier, battlefield nurse Clara Barton had founded the tiny, untested American Red Cross in Washington.",
+      "start_sec": 32.96,
+      "speech_end_sec": 38.18,
+      "end_sec": 38.74,
+      "words": [
+        {
+          "text": "Just",
+          "start": 33.02,
+          "end": 33.2
+        },
+        {
+          "text": "three",
+          "start": 33.2,
+          "end": 33.42
+        },
+        {
+          "text": "months",
+          "start": 33.42,
+          "end": 33.58
+        },
+        {
+          "text": "earlier",
+          "start": 33.58,
+          "end": 33.94
+        },
+        {
+          "text": "battlefield",
+          "start": 34.24,
+          "end": 34.5
+        },
+        {
+          "text": "nurse",
+          "start": 34.5,
+          "end": 34.88
+        },
+        {
+          "text": "Clara",
+          "start": 34.88,
+          "end": 35.12
+        },
+        {
+          "text": "Barton",
+          "start": 35.12,
+          "end": 35.38
+        },
+        {
+          "text": "had",
+          "start": 35.38,
+          "end": 35.66
+        },
+        {
+          "text": "founded",
+          "start": 35.66,
+          "end": 35.9
+        },
+        {
+          "text": "the",
+          "start": 35.9,
+          "end": 36.06
+        },
+        {
+          "text": "tiny",
+          "start": 36.06,
+          "end": 36.28
+        },
+        {
+          "text": "untested",
+          "start": 36.38,
+          "end": 36.76
+        },
+        {
+          "text": "American",
+          "start": 36.76,
+          "end": 37.22
+        },
+        {
+          "text": "Red",
+          "start": 37.22,
+          "end": 37.4
+        },
+        {
+          "text": "Cross",
+          "start": 37.4,
+          "end": 37.58
+        },
+        {
+          "text": "in",
+          "start": 37.58,
+          "end": 37.8
+        },
+        {
+          "text": "Washington",
+          "start": 37.8,
+          "end": 38.18
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Answering Michigan's desperate appeal, Barton organized nationwide shipments of food, clothing, and funds\u2014proving the Red Cross could save lives in peacetime too.",
+      "start_sec": 38.74,
+      "speech_end_sec": 45.92,
+      "end_sec": 46.54,
+      "words": [
+        {
+          "text": "Answering",
+          "start": 38.8,
+          "end": 39.12
+        },
+        {
+          "text": "Michigan's",
+          "start": 39.12,
+          "end": 39.5
+        },
+        {
+          "text": "desperate",
+          "start": 39.5,
+          "end": 39.7
+        },
+        {
+          "text": "appeal",
+          "start": 39.7,
+          "end": 39.98
+        },
+        {
+          "text": "Barton",
+          "start": 40.46,
+          "end": 40.6
+        },
+        {
+          "text": "organized",
+          "start": 40.6,
+          "end": 40.86
+        },
+        {
+          "text": "nationwide",
+          "start": 40.86,
+          "end": 41.3
+        },
+        {
+          "text": "shipments",
+          "start": 41.3,
+          "end": 41.76
+        },
+        {
+          "text": "of",
+          "start": 41.76,
+          "end": 42.04
+        },
+        {
+          "text": "food",
+          "start": 42.04,
+          "end": 42.28
+        },
+        {
+          "text": "clothing",
+          "start": 42.5,
+          "end": 42.76
+        },
+        {
+          "text": "and",
+          "start": 42.8,
+          "end": 43.0
+        },
+        {
+          "text": "funds",
+          "start": 43.0,
+          "end": 43.2
+        },
+        {
+          "text": "proving",
+          "start": 43.86,
+          "end": 43.92
+        },
+        {
+          "text": "the",
+          "start": 43.92,
+          "end": 44.1
+        },
+        {
+          "text": "Red",
+          "start": 44.1,
+          "end": 44.22
+        },
+        {
+          "text": "Cross",
+          "start": 44.22,
+          "end": 44.46
+        },
+        {
+          "text": "could",
+          "start": 44.46,
+          "end": 44.64
+        },
+        {
+          "text": "save",
+          "start": 44.64,
+          "end": 44.86
+        },
+        {
+          "text": "lives",
+          "start": 44.86,
+          "end": 45.06
+        },
+        {
+          "text": "in",
+          "start": 45.06,
+          "end": 45.26
+        },
+        {
+          "text": "peacetime",
+          "start": 45.26,
+          "end": 45.62
+        },
+        {
+          "text": "too",
+          "start": 45.76,
+          "end": 45.92
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment REDCROSS if you never knew Michigan sparked their first mission\u2014and now you know...",
+      "start_sec": 46.54,
+      "speech_end_sec": 50.32,
+      "end_sec": 50.341,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.6,
+          "end": 46.8
+        },
+        {
+          "text": "REDCROSS",
+          "start": 46.8,
+          "end": 47.32
+        },
+        {
+          "text": "if",
+          "start": 47.32,
+          "end": 47.54
+        },
+        {
+          "text": "you",
+          "start": 47.54,
+          "end": 47.62
+        },
+        {
+          "text": "never",
+          "start": 47.62,
+          "end": 47.76
+        },
+        {
+          "text": "knew",
+          "start": 47.76,
+          "end": 47.98
+        },
+        {
+          "text": "Michigan",
+          "start": 47.98,
+          "end": 48.24
+        },
+        {
+          "text": "sparked",
+          "start": 48.24,
+          "end": 48.48
+        },
+        {
+          "text": "their",
+          "start": 48.48,
+          "end": 48.74
+        },
+        {
+          "text": "first",
+          "start": 48.74,
+          "end": 48.92
+        },
+        {
+          "text": "mission",
+          "start": 48.92,
+          "end": 49.12
+        },
+        {
+          "text": "and",
+          "start": 49.64,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.32
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1881",
+      "start": 0.08,
+      "end": 0.64
+    },
+    {
+      "text": "a",
+      "start": 0.94,
+      "end": 1.14
+    },
+    {
+      "text": "forgotten",
+      "start": 1.14,
+      "end": 1.34
+    },
+    {
+      "text": "Michigan",
+      "start": 1.34,
+      "end": 1.74
+    },
+    {
+      "text": "wildfire",
+      "start": 1.74,
+      "end": 2.04
+    },
+    {
+      "text": "burned",
+      "start": 2.04,
+      "end": 2.54
+    },
+    {
+      "text": "a",
+      "start": 2.54,
+      "end": 2.68
+    },
+    {
+      "text": "million",
+      "start": 2.68,
+      "end": 2.9
+    },
+    {
+      "text": "acres",
+      "start": 2.9,
+      "end": 3.22
+    },
+    {
+      "text": "in",
+      "start": 3.22,
+      "end": 3.42
+    },
+    {
+      "text": "less",
+      "start": 3.42,
+      "end": 3.56
+    },
+    {
+      "text": "than",
+      "start": 3.56,
+      "end": 3.74
+    },
+    {
+      "text": "a",
+      "start": 3.74,
+      "end": 3.8
+    },
+    {
+      "text": "day",
+      "start": 3.8,
+      "end": 4.0
+    },
+    {
+      "text": "and",
+      "start": 4.0,
+      "end": 4.58
+    },
+    {
+      "text": "launched",
+      "start": 4.58,
+      "end": 4.78
+    },
+    {
+      "text": "the",
+      "start": 4.78,
+      "end": 4.96
+    },
+    {
+      "text": "American",
+      "start": 4.96,
+      "end": 5.24
+    },
+    {
+      "text": "Red",
+      "start": 5.24,
+      "end": 5.46
+    },
+    {
+      "text": "Cross's",
+      "start": 5.46,
+      "end": 5.88
+    },
+    {
+      "text": "very",
+      "start": 5.88,
+      "end": 6.08
+    },
+    {
+      "text": "first",
+      "start": 6.08,
+      "end": 6.34
+    },
+    {
+      "text": "mission",
+      "start": 6.34,
+      "end": 6.68
+    },
+    {
+      "text": "After",
+      "start": 6.68,
+      "end": 7.08
+    },
+    {
+      "text": "a",
+      "start": 7.08,
+      "end": 7.22
+    },
+    {
+      "text": "scorching",
+      "start": 7.22,
+      "end": 7.56
+    },
+    {
+      "text": "summer",
+      "start": 7.56,
+      "end": 7.76
+    },
+    {
+      "text": "drought",
+      "start": 7.76,
+      "end": 8.1
+    },
+    {
+      "text": "dry",
+      "start": 8.42,
+      "end": 8.66
+    },
+    {
+      "text": "logging",
+      "start": 8.66,
+      "end": 8.94
+    },
+    {
+      "text": "slash",
+      "start": 8.94,
+      "end": 9.2
+    },
+    {
+      "text": "covered",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "text": "pioneer",
+      "start": 9.6,
+      "end": 9.84
+    },
+    {
+      "text": "farms",
+      "start": 9.84,
+      "end": 10.24
+    },
+    {
+      "text": "across",
+      "start": 10.24,
+      "end": 10.52
+    },
+    {
+      "text": "Michigan's",
+      "start": 10.52,
+      "end": 11.04
+    },
+    {
+      "text": "Thumb",
+      "start": 11.04,
+      "end": 11.2
+    },
+    {
+      "text": "in",
+      "start": 11.2,
+      "end": 11.4
+    },
+    {
+      "text": "Huron",
+      "start": 11.4,
+      "end": 11.7
+    },
+    {
+      "text": "Sanilac",
+      "start": 11.94,
+      "end": 12.26
+    },
+    {
+      "text": "and",
+      "start": 12.44,
+      "end": 12.47
+    },
+    {
+      "text": "Tuscola",
+      "start": 12.44,
+      "end": 12.86
+    },
+    {
+      "text": "counties",
+      "start": 12.86,
+      "end": 13.06
+    },
+    {
+      "text": "On",
+      "start": 13.7,
+      "end": 13.78
+    },
+    {
+      "text": "September",
+      "start": 13.78,
+      "end": 13.92
+    },
+    {
+      "text": "5",
+      "start": 13.92,
+      "end": 14.62
+    },
+    {
+      "text": "hurricane-force",
+      "start": 14.62,
+      "end": 15.32
+    },
+    {
+      "text": "winds",
+      "start": 15.32,
+      "end": 15.58
+    },
+    {
+      "text": "whipped",
+      "start": 15.58,
+      "end": 15.9
+    },
+    {
+      "text": "scattered",
+      "start": 15.9,
+      "end": 16.24
+    },
+    {
+      "text": "clearing",
+      "start": 16.24,
+      "end": 16.54
+    },
+    {
+      "text": "fires",
+      "start": 16.54,
+      "end": 16.88
+    },
+    {
+      "text": "into",
+      "start": 16.88,
+      "end": 17.2
+    },
+    {
+      "text": "a",
+      "start": 17.2,
+      "end": 17.3
+    },
+    {
+      "text": "racing",
+      "start": 17.3,
+      "end": 17.52
+    },
+    {
+      "text": "furnace",
+      "start": 17.52,
+      "end": 17.78
+    },
+    {
+      "text": "that",
+      "start": 17.78,
+      "end": 18.06
+    },
+    {
+      "text": "turned",
+      "start": 18.06,
+      "end": 18.26
+    },
+    {
+      "text": "midday",
+      "start": 18.26,
+      "end": 18.46
+    },
+    {
+      "text": "sky",
+      "start": 18.46,
+      "end": 18.86
+    },
+    {
+      "text": "pitch",
+      "start": 18.86,
+      "end": 19.12
+    },
+    {
+      "text": "black",
+      "start": 19.12,
+      "end": 19.38
+    },
+    {
+      "text": "Families",
+      "start": 19.98,
+      "end": 20.22
+    },
+    {
+      "text": "jumped",
+      "start": 20.22,
+      "end": 20.52
+    },
+    {
+      "text": "into",
+      "start": 20.52,
+      "end": 20.72
+    },
+    {
+      "text": "farm",
+      "start": 20.72,
+      "end": 20.96
+    },
+    {
+      "text": "wells",
+      "start": 20.96,
+      "end": 21.18
+    },
+    {
+      "text": "and",
+      "start": 21.18,
+      "end": 21.62
+    },
+    {
+      "text": "waded",
+      "start": 21.62,
+      "end": 21.8
+    },
+    {
+      "text": "into",
+      "start": 21.8,
+      "end": 22.08
+    },
+    {
+      "text": "Lake",
+      "start": 22.08,
+      "end": 22.24
+    },
+    {
+      "text": "Huron",
+      "start": 22.24,
+      "end": 22.6
+    },
+    {
+      "text": "as",
+      "start": 22.6,
+      "end": 22.8
+    },
+    {
+      "text": "entire",
+      "start": 22.8,
+      "end": 22.98
+    },
+    {
+      "text": "wooden",
+      "start": 22.98,
+      "end": 23.36
+    },
+    {
+      "text": "villages",
+      "start": 23.36,
+      "end": 23.68
+    },
+    {
+      "text": "vanished",
+      "start": 23.68,
+      "end": 23.98
+    },
+    {
+      "text": "in",
+      "start": 23.98,
+      "end": 24.24
+    },
+    {
+      "text": "minutes",
+      "start": 24.24,
+      "end": 24.48
+    },
+    {
+      "text": "leaving",
+      "start": 24.82,
+      "end": 25.04
+    },
+    {
+      "text": "282",
+      "start": 25.04,
+      "end": 25.26
+    },
+    {
+      "text": "people",
+      "start": 25.26,
+      "end": 26.18
+    },
+    {
+      "text": "dead",
+      "start": 26.18,
+      "end": 26.38
+    },
+    {
+      "text": "Thousands",
+      "start": 26.38,
+      "end": 27.1
+    },
+    {
+      "text": "of",
+      "start": 27.1,
+      "end": 27.28
+    },
+    {
+      "text": "survivors",
+      "start": 27.28,
+      "end": 27.56
+    },
+    {
+      "text": "stood",
+      "start": 27.56,
+      "end": 27.92
+    },
+    {
+      "text": "penniless",
+      "start": 27.92,
+      "end": 28.32
+    },
+    {
+      "text": "on",
+      "start": 28.32,
+      "end": 28.54
+    },
+    {
+      "text": "blackened",
+      "start": 28.54,
+      "end": 28.88
+    },
+    {
+      "text": "ash",
+      "start": 28.88,
+      "end": 29.04
+    },
+    {
+      "text": "with",
+      "start": 29.04,
+      "end": 29.3
+    },
+    {
+      "text": "winter",
+      "start": 29.3,
+      "end": 29.48
+    },
+    {
+      "text": "approaching",
+      "start": 29.48,
+      "end": 29.88
+    },
+    {
+      "text": "and",
+      "start": 29.88,
+      "end": 30.38
+    },
+    {
+      "text": "zero",
+      "start": 30.38,
+      "end": 30.56
+    },
+    {
+      "text": "federal",
+      "start": 30.56,
+      "end": 30.86
+    },
+    {
+      "text": "disaster",
+      "start": 30.86,
+      "end": 31.18
+    },
+    {
+      "text": "agencies",
+      "start": 31.18,
+      "end": 31.76
+    },
+    {
+      "text": "to",
+      "start": 31.76,
+      "end": 31.92
+    },
+    {
+      "text": "rescue",
+      "start": 31.92,
+      "end": 32.08
+    },
+    {
+      "text": "them",
+      "start": 32.08,
+      "end": 32.36
+    },
+    {
+      "text": "Just",
+      "start": 33.02,
+      "end": 33.2
+    },
+    {
+      "text": "three",
+      "start": 33.2,
+      "end": 33.42
+    },
+    {
+      "text": "months",
+      "start": 33.42,
+      "end": 33.58
+    },
+    {
+      "text": "earlier",
+      "start": 33.58,
+      "end": 33.94
+    },
+    {
+      "text": "battlefield",
+      "start": 34.24,
+      "end": 34.5
+    },
+    {
+      "text": "nurse",
+      "start": 34.5,
+      "end": 34.88
+    },
+    {
+      "text": "Clara",
+      "start": 34.88,
+      "end": 35.12
+    },
+    {
+      "text": "Barton",
+      "start": 35.12,
+      "end": 35.38
+    },
+    {
+      "text": "had",
+      "start": 35.38,
+      "end": 35.66
+    },
+    {
+      "text": "founded",
+      "start": 35.66,
+      "end": 35.9
+    },
+    {
+      "text": "the",
+      "start": 35.9,
+      "end": 36.06
+    },
+    {
+      "text": "tiny",
+      "start": 36.06,
+      "end": 36.28
+    },
+    {
+      "text": "untested",
+      "start": 36.38,
+      "end": 36.76
+    },
+    {
+      "text": "American",
+      "start": 36.76,
+      "end": 37.22
+    },
+    {
+      "text": "Red",
+      "start": 37.22,
+      "end": 37.4
+    },
+    {
+      "text": "Cross",
+      "start": 37.4,
+      "end": 37.58
+    },
+    {
+      "text": "in",
+      "start": 37.58,
+      "end": 37.8
+    },
+    {
+      "text": "Washington",
+      "start": 37.8,
+      "end": 38.18
+    },
+    {
+      "text": "Answering",
+      "start": 38.8,
+      "end": 39.12
+    },
+    {
+      "text": "Michigan's",
+      "start": 39.12,
+      "end": 39.5
+    },
+    {
+      "text": "desperate",
+      "start": 39.5,
+      "end": 39.7
+    },
+    {
+      "text": "appeal",
+      "start": 39.7,
+      "end": 39.98
+    },
+    {
+      "text": "Barton",
+      "start": 40.46,
+      "end": 40.6
+    },
+    {
+      "text": "organized",
+      "start": 40.6,
+      "end": 40.86
+    },
+    {
+      "text": "nationwide",
+      "start": 40.86,
+      "end": 41.3
+    },
+    {
+      "text": "shipments",
+      "start": 41.3,
+      "end": 41.76
+    },
+    {
+      "text": "of",
+      "start": 41.76,
+      "end": 42.04
+    },
+    {
+      "text": "food",
+      "start": 42.04,
+      "end": 42.28
+    },
+    {
+      "text": "clothing",
+      "start": 42.5,
+      "end": 42.76
+    },
+    {
+      "text": "and",
+      "start": 42.8,
+      "end": 43.0
+    },
+    {
+      "text": "funds",
+      "start": 43.0,
+      "end": 43.2
+    },
+    {
+      "text": "proving",
+      "start": 43.86,
+      "end": 43.92
+    },
+    {
+      "text": "the",
+      "start": 43.92,
+      "end": 44.1
+    },
+    {
+      "text": "Red",
+      "start": 44.1,
+      "end": 44.22
+    },
+    {
+      "text": "Cross",
+      "start": 44.22,
+      "end": 44.46
+    },
+    {
+      "text": "could",
+      "start": 44.46,
+      "end": 44.64
+    },
+    {
+      "text": "save",
+      "start": 44.64,
+      "end": 44.86
+    },
+    {
+      "text": "lives",
+      "start": 44.86,
+      "end": 45.06
+    },
+    {
+      "text": "in",
+      "start": 45.06,
+      "end": 45.26
+    },
+    {
+      "text": "peacetime",
+      "start": 45.26,
+      "end": 45.62
+    },
+    {
+      "text": "too",
+      "start": 45.76,
+      "end": 45.92
+    },
+    {
+      "text": "Comment",
+      "start": 46.6,
+      "end": 46.8
+    },
+    {
+      "text": "REDCROSS",
+      "start": 46.8,
+      "end": 47.32
+    },
+    {
+      "text": "if",
+      "start": 47.32,
+      "end": 47.54
+    },
+    {
+      "text": "you",
+      "start": 47.54,
+      "end": 47.62
+    },
+    {
+      "text": "never",
+      "start": 47.62,
+      "end": 47.76
+    },
+    {
+      "text": "knew",
+      "start": 47.76,
+      "end": 47.98
+    },
+    {
+      "text": "Michigan",
+      "start": 47.98,
+      "end": 48.24
+    },
+    {
+      "text": "sparked",
+      "start": 48.24,
+      "end": 48.48
+    },
+    {
+      "text": "their",
+      "start": 48.48,
+      "end": 48.74
+    },
+    {
+      "text": "first",
+      "start": 48.74,
+      "end": 48.92
+    },
+    {
+      "text": "mission",
+      "start": 48.92,
+      "end": 49.12
+    },
+    {
+      "text": "and",
+      "start": 49.64,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.32
+    }
+  ]
+}

@@ -1,0 +1,1730 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.351,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1966, a 603-foot Great Lakes freighter snapped cleanly in half on Lake Huron\u2014and her back half kept steaming forward for five miles.",
+      "start_sec": 0.0,
+      "speech_end_sec": 7.3,
+      "end_sec": 7.8,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1966",
+          "start": 0.08,
+          "end": 0.54
+        },
+        {
+          "text": "a",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "text": "603-foot",
+          "start": 1.32,
+          "end": 2.28
+        },
+        {
+          "text": "Great",
+          "start": 2.28,
+          "end": 2.46
+        },
+        {
+          "text": "Lakes",
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "text": "freighter",
+          "start": 2.7,
+          "end": 3.04
+        },
+        {
+          "text": "snapped",
+          "start": 3.04,
+          "end": 3.3
+        },
+        {
+          "text": "cleanly",
+          "start": 3.3,
+          "end": 3.78
+        },
+        {
+          "text": "in",
+          "start": 3.78,
+          "end": 3.86
+        },
+        {
+          "text": "half",
+          "start": 3.86,
+          "end": 4.06
+        },
+        {
+          "text": "on",
+          "start": 4.06,
+          "end": 4.24
+        },
+        {
+          "text": "Lake",
+          "start": 4.24,
+          "end": 4.38
+        },
+        {
+          "text": "Huron",
+          "start": 4.38,
+          "end": 4.74
+        },
+        {
+          "text": "and",
+          "start": 5.2,
+          "end": 5.24
+        },
+        {
+          "text": "her",
+          "start": 5.24,
+          "end": 5.32
+        },
+        {
+          "text": "back",
+          "start": 5.32,
+          "end": 5.52
+        },
+        {
+          "text": "half",
+          "start": 5.52,
+          "end": 5.74
+        },
+        {
+          "text": "kept",
+          "start": 5.74,
+          "end": 5.94
+        },
+        {
+          "text": "steaming",
+          "start": 5.94,
+          "end": 6.3
+        },
+        {
+          "text": "forward",
+          "start": 6.3,
+          "end": 6.58
+        },
+        {
+          "text": "for",
+          "start": 6.58,
+          "end": 6.8
+        },
+        {
+          "text": "five",
+          "start": 6.8,
+          "end": 7.04
+        },
+        {
+          "text": "miles",
+          "start": 7.04,
+          "end": 7.3
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Built in 1906 from brittle pre-war steel, the SS Daniel J. Morrell sailed north on November 29 straight into a savage sixty-five-mile-per-hour gale.",
+      "start_sec": 7.8,
+      "speech_end_sec": 15.7,
+      "end_sec": 15.96,
+      "words": [
+        {
+          "text": "Built",
+          "start": 7.86,
+          "end": 8.04
+        },
+        {
+          "text": "in",
+          "start": 8.04,
+          "end": 8.22
+        },
+        {
+          "text": "1906",
+          "start": 8.22,
+          "end": 8.74
+        },
+        {
+          "text": "from",
+          "start": 8.74,
+          "end": 9.08
+        },
+        {
+          "text": "brittle",
+          "start": 9.08,
+          "end": 9.28
+        },
+        {
+          "text": "pre-war",
+          "start": 9.28,
+          "end": 9.72
+        },
+        {
+          "text": "steel",
+          "start": 9.72,
+          "end": 9.98
+        },
+        {
+          "text": "the",
+          "start": 10.48,
+          "end": 10.56
+        },
+        {
+          "text": "SS",
+          "start": 10.56,
+          "end": 10.76
+        },
+        {
+          "text": "Daniel",
+          "start": 10.76,
+          "end": 11.2
+        },
+        {
+          "text": "J",
+          "start": 11.2,
+          "end": 11.38
+        },
+        {
+          "text": "Morrell",
+          "start": 11.54,
+          "end": 11.72
+        },
+        {
+          "text": "sailed",
+          "start": 11.72,
+          "end": 12.02
+        },
+        {
+          "text": "north",
+          "start": 12.02,
+          "end": 12.32
+        },
+        {
+          "text": "on",
+          "start": 12.32,
+          "end": 12.48
+        },
+        {
+          "text": "November",
+          "start": 12.48,
+          "end": 12.62
+        },
+        {
+          "text": "29",
+          "start": 12.62,
+          "end": 13.12
+        },
+        {
+          "text": "straight",
+          "start": 13.44,
+          "end": 13.58
+        },
+        {
+          "text": "into",
+          "start": 13.58,
+          "end": 13.78
+        },
+        {
+          "text": "a",
+          "start": 13.78,
+          "end": 13.92
+        },
+        {
+          "text": "savage",
+          "start": 13.92,
+          "end": 14.14
+        },
+        {
+          "text": "sixty-five-mile-per-hour",
+          "start": 14.14,
+          "end": 15.34
+        },
+        {
+          "text": "gale",
+          "start": 15.34,
+          "end": 15.7
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Pounded by freezing thirty-five-foot waves, her sixty-year-old hull cracked with a thunderous boom and broke completely apart midships.",
+      "start_sec": 15.96,
+      "speech_end_sec": 21.68,
+      "end_sec": 22.18,
+      "words": [
+        {
+          "text": "Pounded",
+          "start": 16.02,
+          "end": 16.3
+        },
+        {
+          "text": "by",
+          "start": 16.3,
+          "end": 16.52
+        },
+        {
+          "text": "freezing",
+          "start": 16.52,
+          "end": 16.76
+        },
+        {
+          "text": "thirty-five-foot",
+          "start": 16.76,
+          "end": 17.56
+        },
+        {
+          "text": "waves",
+          "start": 17.56,
+          "end": 17.76
+        },
+        {
+          "text": "her",
+          "start": 18.26,
+          "end": 18.32
+        },
+        {
+          "text": "sixty-year-old",
+          "start": 18.32,
+          "end": 18.9
+        },
+        {
+          "text": "hull",
+          "start": 18.9,
+          "end": 19.06
+        },
+        {
+          "text": "cracked",
+          "start": 19.06,
+          "end": 19.34
+        },
+        {
+          "text": "with",
+          "start": 19.34,
+          "end": 19.62
+        },
+        {
+          "text": "a",
+          "start": 19.62,
+          "end": 19.68
+        },
+        {
+          "text": "thunderous",
+          "start": 19.68,
+          "end": 20.06
+        },
+        {
+          "text": "boom",
+          "start": 20.06,
+          "end": 20.22
+        },
+        {
+          "text": "and",
+          "start": 20.22,
+          "end": 20.44
+        },
+        {
+          "text": "broke",
+          "start": 20.44,
+          "end": 20.6
+        },
+        {
+          "text": "completely",
+          "start": 20.6,
+          "end": 20.96
+        },
+        {
+          "text": "apart",
+          "start": 20.96,
+          "end": 21.28
+        },
+        {
+          "text": "midships",
+          "start": 21.28,
+          "end": 21.68
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "As the bow section went dark and sank, the massive steam engine in the severed stern stayed at full throttle.",
+      "start_sec": 22.18,
+      "speech_end_sec": 26.74,
+      "end_sec": 26.74,
+      "words": [
+        {
+          "text": "As",
+          "start": 22.24,
+          "end": 22.5
+        },
+        {
+          "text": "the",
+          "start": 22.5,
+          "end": 22.6
+        },
+        {
+          "text": "bow",
+          "start": 22.6,
+          "end": 22.72
+        },
+        {
+          "text": "section",
+          "start": 22.72,
+          "end": 22.96
+        },
+        {
+          "text": "went",
+          "start": 22.96,
+          "end": 23.24
+        },
+        {
+          "text": "dark",
+          "start": 23.24,
+          "end": 23.46
+        },
+        {
+          "text": "and",
+          "start": 23.46,
+          "end": 23.66
+        },
+        {
+          "text": "sank",
+          "start": 23.66,
+          "end": 23.88
+        },
+        {
+          "text": "the",
+          "start": 24.28,
+          "end": 24.34
+        },
+        {
+          "text": "massive",
+          "start": 24.34,
+          "end": 24.56
+        },
+        {
+          "text": "steam",
+          "start": 24.56,
+          "end": 24.84
+        },
+        {
+          "text": "engine",
+          "start": 24.84,
+          "end": 25.02
+        },
+        {
+          "text": "in",
+          "start": 25.02,
+          "end": 25.26
+        },
+        {
+          "text": "the",
+          "start": 25.26,
+          "end": 25.32
+        },
+        {
+          "text": "severed",
+          "start": 25.32,
+          "end": 25.5
+        },
+        {
+          "text": "stern",
+          "start": 25.5,
+          "end": 25.76
+        },
+        {
+          "text": "stayed",
+          "start": 25.76,
+          "end": 26.14
+        },
+        {
+          "text": "at",
+          "start": 26.14,
+          "end": 26.32
+        },
+        {
+          "text": "full",
+          "start": 26.32,
+          "end": 26.48
+        },
+        {
+          "text": "throttle",
+          "start": 26.48,
+          "end": 26.74
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Like a glowing ghost ship, the rear half drove forward five whole miles across the raging lake before finally flooding and plunging down.",
+      "start_sec": 26.74,
+      "speech_end_sec": 33.02,
+      "end_sec": 33.46,
+      "words": [
+        {
+          "text": "Like",
+          "start": 26.74,
+          "end": 27.4
+        },
+        {
+          "text": "a",
+          "start": 27.4,
+          "end": 27.52
+        },
+        {
+          "text": "glowing",
+          "start": 27.52,
+          "end": 27.72
+        },
+        {
+          "text": "ghost",
+          "start": 27.72,
+          "end": 27.98
+        },
+        {
+          "text": "ship",
+          "start": 27.98,
+          "end": 28.28
+        },
+        {
+          "text": "the",
+          "start": 28.66,
+          "end": 28.7
+        },
+        {
+          "text": "rear",
+          "start": 28.7,
+          "end": 28.84
+        },
+        {
+          "text": "half",
+          "start": 28.84,
+          "end": 29.1
+        },
+        {
+          "text": "drove",
+          "start": 29.1,
+          "end": 29.3
+        },
+        {
+          "text": "forward",
+          "start": 29.3,
+          "end": 29.64
+        },
+        {
+          "text": "five",
+          "start": 29.64,
+          "end": 29.92
+        },
+        {
+          "text": "whole",
+          "start": 29.92,
+          "end": 30.12
+        },
+        {
+          "text": "miles",
+          "start": 30.12,
+          "end": 30.38
+        },
+        {
+          "text": "across",
+          "start": 30.38,
+          "end": 30.68
+        },
+        {
+          "text": "the",
+          "start": 30.68,
+          "end": 30.9
+        },
+        {
+          "text": "raging",
+          "start": 30.9,
+          "end": 31.06
+        },
+        {
+          "text": "lake",
+          "start": 31.06,
+          "end": 31.34
+        },
+        {
+          "text": "before",
+          "start": 31.34,
+          "end": 31.66
+        },
+        {
+          "text": "finally",
+          "start": 31.66,
+          "end": 31.96
+        },
+        {
+          "text": "flooding",
+          "start": 31.96,
+          "end": 32.24
+        },
+        {
+          "text": "and",
+          "start": 32.24,
+          "end": 32.44
+        },
+        {
+          "text": "plunging",
+          "start": 32.44,
+          "end": 32.8
+        },
+        {
+          "text": "down",
+          "start": 32.8,
+          "end": 33.02
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Out of twenty-nine crewmen, twenty-six-year-old watchman Dennis Hale scrambled onto a raft wearing only underwear, a wool peacoat, and a life jacket.",
+      "start_sec": 33.46,
+      "speech_end_sec": 39.82,
+      "end_sec": 40.32,
+      "words": [
+        {
+          "text": "Out",
+          "start": 33.52,
+          "end": 33.58
+        },
+        {
+          "text": "of",
+          "start": 33.58,
+          "end": 33.68
+        },
+        {
+          "text": "twenty-nine",
+          "start": 33.68,
+          "end": 33.9
+        },
+        {
+          "text": "crewmen",
+          "start": 33.9,
+          "end": 34.42
+        },
+        {
+          "text": "twenty-six-year-old",
+          "start": 34.66,
+          "end": 35.42
+        },
+        {
+          "text": "watchman",
+          "start": 35.42,
+          "end": 35.78
+        },
+        {
+          "text": "Dennis",
+          "start": 35.78,
+          "end": 35.98
+        },
+        {
+          "text": "Hale",
+          "start": 35.98,
+          "end": 36.2
+        },
+        {
+          "text": "scrambled",
+          "start": 36.2,
+          "end": 36.52
+        },
+        {
+          "text": "onto",
+          "start": 36.52,
+          "end": 36.92
+        },
+        {
+          "text": "a",
+          "start": 36.92,
+          "end": 37.06
+        },
+        {
+          "text": "raft",
+          "start": 37.06,
+          "end": 37.22
+        },
+        {
+          "text": "wearing",
+          "start": 37.22,
+          "end": 37.5
+        },
+        {
+          "text": "only",
+          "start": 37.5,
+          "end": 37.82
+        },
+        {
+          "text": "underwear",
+          "start": 37.82,
+          "end": 38.1
+        },
+        {
+          "text": "a",
+          "start": 38.5,
+          "end": 38.58
+        },
+        {
+          "text": "wool",
+          "start": 38.58,
+          "end": 38.7
+        },
+        {
+          "text": "peacoat",
+          "start": 38.7,
+          "end": 39.1
+        },
+        {
+          "text": "and",
+          "start": 39.3,
+          "end": 39.36
+        },
+        {
+          "text": "a",
+          "start": 39.36,
+          "end": 39.44
+        },
+        {
+          "text": "life",
+          "start": 39.44,
+          "end": 39.58
+        },
+        {
+          "text": "jacket",
+          "start": 39.58,
+          "end": 39.82
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Three shipmates froze beside him before a Coast Guard helicopter finally rescued Hale thirty-eight agonizing hours later\u2014the sole survivor.",
+      "start_sec": 40.32,
+      "speech_end_sec": 46.24,
+      "end_sec": 46.94,
+      "words": [
+        {
+          "text": "Three",
+          "start": 40.38,
+          "end": 40.52
+        },
+        {
+          "text": "shipmates",
+          "start": 40.52,
+          "end": 40.9
+        },
+        {
+          "text": "froze",
+          "start": 40.9,
+          "end": 41.16
+        },
+        {
+          "text": "beside",
+          "start": 41.16,
+          "end": 41.54
+        },
+        {
+          "text": "him",
+          "start": 41.54,
+          "end": 41.74
+        },
+        {
+          "text": "before",
+          "start": 41.74,
+          "end": 41.96
+        },
+        {
+          "text": "a",
+          "start": 41.96,
+          "end": 42.08
+        },
+        {
+          "text": "Coast",
+          "start": 42.08,
+          "end": 42.28
+        },
+        {
+          "text": "Guard",
+          "start": 42.28,
+          "end": 42.4
+        },
+        {
+          "text": "helicopter",
+          "start": 42.4,
+          "end": 42.74
+        },
+        {
+          "text": "finally",
+          "start": 42.74,
+          "end": 43.24
+        },
+        {
+          "text": "rescued",
+          "start": 43.24,
+          "end": 43.58
+        },
+        {
+          "text": "Hale",
+          "start": 43.58,
+          "end": 43.76
+        },
+        {
+          "text": "thirty-eight",
+          "start": 43.76,
+          "end": 44.28
+        },
+        {
+          "text": "agonizing",
+          "start": 44.28,
+          "end": 44.72
+        },
+        {
+          "text": "hours",
+          "start": 44.72,
+          "end": 45.0
+        },
+        {
+          "text": "later",
+          "start": 45.0,
+          "end": 45.24
+        },
+        {
+          "text": "the",
+          "start": 45.62,
+          "end": 45.72
+        },
+        {
+          "text": "sole",
+          "start": 45.72,
+          "end": 45.88
+        },
+        {
+          "text": "survivor",
+          "start": 45.88,
+          "end": 46.24
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment HURON if you never heard about the Daniel J. Morrell\u2014and now you know...",
+      "start_sec": 46.94,
+      "speech_end_sec": 50.32,
+      "end_sec": 50.351,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.0,
+          "end": 47.22
+        },
+        {
+          "text": "HURON",
+          "start": 47.22,
+          "end": 47.68
+        },
+        {
+          "text": "if",
+          "start": 47.68,
+          "end": 47.84
+        },
+        {
+          "text": "you",
+          "start": 47.84,
+          "end": 47.94
+        },
+        {
+          "text": "never",
+          "start": 47.94,
+          "end": 48.06
+        },
+        {
+          "text": "heard",
+          "start": 48.06,
+          "end": 48.28
+        },
+        {
+          "text": "about",
+          "start": 48.28,
+          "end": 48.46
+        },
+        {
+          "text": "the",
+          "start": 48.46,
+          "end": 48.56
+        },
+        {
+          "text": "Daniel",
+          "start": 48.56,
+          "end": 48.78
+        },
+        {
+          "text": "J",
+          "start": 48.78,
+          "end": 48.98
+        },
+        {
+          "text": "Morrell",
+          "start": 49.14,
+          "end": 49.3
+        },
+        {
+          "text": "and",
+          "start": 49.52,
+          "end": 49.7
+        },
+        {
+          "text": "now",
+          "start": 49.7,
+          "end": 49.82
+        },
+        {
+          "text": "you",
+          "start": 49.82,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.32
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1966",
+      "start": 0.08,
+      "end": 0.54
+    },
+    {
+      "text": "a",
+      "start": 1.22,
+      "end": 1.32
+    },
+    {
+      "text": "603-foot",
+      "start": 1.32,
+      "end": 2.28
+    },
+    {
+      "text": "Great",
+      "start": 2.28,
+      "end": 2.46
+    },
+    {
+      "text": "Lakes",
+      "start": 2.46,
+      "end": 2.7
+    },
+    {
+      "text": "freighter",
+      "start": 2.7,
+      "end": 3.04
+    },
+    {
+      "text": "snapped",
+      "start": 3.04,
+      "end": 3.3
+    },
+    {
+      "text": "cleanly",
+      "start": 3.3,
+      "end": 3.78
+    },
+    {
+      "text": "in",
+      "start": 3.78,
+      "end": 3.86
+    },
+    {
+      "text": "half",
+      "start": 3.86,
+      "end": 4.06
+    },
+    {
+      "text": "on",
+      "start": 4.06,
+      "end": 4.24
+    },
+    {
+      "text": "Lake",
+      "start": 4.24,
+      "end": 4.38
+    },
+    {
+      "text": "Huron",
+      "start": 4.38,
+      "end": 4.74
+    },
+    {
+      "text": "and",
+      "start": 5.2,
+      "end": 5.24
+    },
+    {
+      "text": "her",
+      "start": 5.24,
+      "end": 5.32
+    },
+    {
+      "text": "back",
+      "start": 5.32,
+      "end": 5.52
+    },
+    {
+      "text": "half",
+      "start": 5.52,
+      "end": 5.74
+    },
+    {
+      "text": "kept",
+      "start": 5.74,
+      "end": 5.94
+    },
+    {
+      "text": "steaming",
+      "start": 5.94,
+      "end": 6.3
+    },
+    {
+      "text": "forward",
+      "start": 6.3,
+      "end": 6.58
+    },
+    {
+      "text": "for",
+      "start": 6.58,
+      "end": 6.8
+    },
+    {
+      "text": "five",
+      "start": 6.8,
+      "end": 7.04
+    },
+    {
+      "text": "miles",
+      "start": 7.04,
+      "end": 7.3
+    },
+    {
+      "text": "Built",
+      "start": 7.86,
+      "end": 8.04
+    },
+    {
+      "text": "in",
+      "start": 8.04,
+      "end": 8.22
+    },
+    {
+      "text": "1906",
+      "start": 8.22,
+      "end": 8.74
+    },
+    {
+      "text": "from",
+      "start": 8.74,
+      "end": 9.08
+    },
+    {
+      "text": "brittle",
+      "start": 9.08,
+      "end": 9.28
+    },
+    {
+      "text": "pre-war",
+      "start": 9.28,
+      "end": 9.72
+    },
+    {
+      "text": "steel",
+      "start": 9.72,
+      "end": 9.98
+    },
+    {
+      "text": "the",
+      "start": 10.48,
+      "end": 10.56
+    },
+    {
+      "text": "SS",
+      "start": 10.56,
+      "end": 10.76
+    },
+    {
+      "text": "Daniel",
+      "start": 10.76,
+      "end": 11.2
+    },
+    {
+      "text": "J",
+      "start": 11.2,
+      "end": 11.38
+    },
+    {
+      "text": "Morrell",
+      "start": 11.54,
+      "end": 11.72
+    },
+    {
+      "text": "sailed",
+      "start": 11.72,
+      "end": 12.02
+    },
+    {
+      "text": "north",
+      "start": 12.02,
+      "end": 12.32
+    },
+    {
+      "text": "on",
+      "start": 12.32,
+      "end": 12.48
+    },
+    {
+      "text": "November",
+      "start": 12.48,
+      "end": 12.62
+    },
+    {
+      "text": "29",
+      "start": 12.62,
+      "end": 13.12
+    },
+    {
+      "text": "straight",
+      "start": 13.44,
+      "end": 13.58
+    },
+    {
+      "text": "into",
+      "start": 13.58,
+      "end": 13.78
+    },
+    {
+      "text": "a",
+      "start": 13.78,
+      "end": 13.92
+    },
+    {
+      "text": "savage",
+      "start": 13.92,
+      "end": 14.14
+    },
+    {
+      "text": "sixty-five-mile-per-hour",
+      "start": 14.14,
+      "end": 15.34
+    },
+    {
+      "text": "gale",
+      "start": 15.34,
+      "end": 15.7
+    },
+    {
+      "text": "Pounded",
+      "start": 16.02,
+      "end": 16.3
+    },
+    {
+      "text": "by",
+      "start": 16.3,
+      "end": 16.52
+    },
+    {
+      "text": "freezing",
+      "start": 16.52,
+      "end": 16.76
+    },
+    {
+      "text": "thirty-five-foot",
+      "start": 16.76,
+      "end": 17.56
+    },
+    {
+      "text": "waves",
+      "start": 17.56,
+      "end": 17.76
+    },
+    {
+      "text": "her",
+      "start": 18.26,
+      "end": 18.32
+    },
+    {
+      "text": "sixty-year-old",
+      "start": 18.32,
+      "end": 18.9
+    },
+    {
+      "text": "hull",
+      "start": 18.9,
+      "end": 19.06
+    },
+    {
+      "text": "cracked",
+      "start": 19.06,
+      "end": 19.34
+    },
+    {
+      "text": "with",
+      "start": 19.34,
+      "end": 19.62
+    },
+    {
+      "text": "a",
+      "start": 19.62,
+      "end": 19.68
+    },
+    {
+      "text": "thunderous",
+      "start": 19.68,
+      "end": 20.06
+    },
+    {
+      "text": "boom",
+      "start": 20.06,
+      "end": 20.22
+    },
+    {
+      "text": "and",
+      "start": 20.22,
+      "end": 20.44
+    },
+    {
+      "text": "broke",
+      "start": 20.44,
+      "end": 20.6
+    },
+    {
+      "text": "completely",
+      "start": 20.6,
+      "end": 20.96
+    },
+    {
+      "text": "apart",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "text": "midships",
+      "start": 21.28,
+      "end": 21.68
+    },
+    {
+      "text": "As",
+      "start": 22.24,
+      "end": 22.5
+    },
+    {
+      "text": "the",
+      "start": 22.5,
+      "end": 22.6
+    },
+    {
+      "text": "bow",
+      "start": 22.6,
+      "end": 22.72
+    },
+    {
+      "text": "section",
+      "start": 22.72,
+      "end": 22.96
+    },
+    {
+      "text": "went",
+      "start": 22.96,
+      "end": 23.24
+    },
+    {
+      "text": "dark",
+      "start": 23.24,
+      "end": 23.46
+    },
+    {
+      "text": "and",
+      "start": 23.46,
+      "end": 23.66
+    },
+    {
+      "text": "sank",
+      "start": 23.66,
+      "end": 23.88
+    },
+    {
+      "text": "the",
+      "start": 24.28,
+      "end": 24.34
+    },
+    {
+      "text": "massive",
+      "start": 24.34,
+      "end": 24.56
+    },
+    {
+      "text": "steam",
+      "start": 24.56,
+      "end": 24.84
+    },
+    {
+      "text": "engine",
+      "start": 24.84,
+      "end": 25.02
+    },
+    {
+      "text": "in",
+      "start": 25.02,
+      "end": 25.26
+    },
+    {
+      "text": "the",
+      "start": 25.26,
+      "end": 25.32
+    },
+    {
+      "text": "severed",
+      "start": 25.32,
+      "end": 25.5
+    },
+    {
+      "text": "stern",
+      "start": 25.5,
+      "end": 25.76
+    },
+    {
+      "text": "stayed",
+      "start": 25.76,
+      "end": 26.14
+    },
+    {
+      "text": "at",
+      "start": 26.14,
+      "end": 26.32
+    },
+    {
+      "text": "full",
+      "start": 26.32,
+      "end": 26.48
+    },
+    {
+      "text": "throttle",
+      "start": 26.48,
+      "end": 26.74
+    },
+    {
+      "text": "Like",
+      "start": 26.74,
+      "end": 27.4
+    },
+    {
+      "text": "a",
+      "start": 27.4,
+      "end": 27.52
+    },
+    {
+      "text": "glowing",
+      "start": 27.52,
+      "end": 27.72
+    },
+    {
+      "text": "ghost",
+      "start": 27.72,
+      "end": 27.98
+    },
+    {
+      "text": "ship",
+      "start": 27.98,
+      "end": 28.28
+    },
+    {
+      "text": "the",
+      "start": 28.66,
+      "end": 28.7
+    },
+    {
+      "text": "rear",
+      "start": 28.7,
+      "end": 28.84
+    },
+    {
+      "text": "half",
+      "start": 28.84,
+      "end": 29.1
+    },
+    {
+      "text": "drove",
+      "start": 29.1,
+      "end": 29.3
+    },
+    {
+      "text": "forward",
+      "start": 29.3,
+      "end": 29.64
+    },
+    {
+      "text": "five",
+      "start": 29.64,
+      "end": 29.92
+    },
+    {
+      "text": "whole",
+      "start": 29.92,
+      "end": 30.12
+    },
+    {
+      "text": "miles",
+      "start": 30.12,
+      "end": 30.38
+    },
+    {
+      "text": "across",
+      "start": 30.38,
+      "end": 30.68
+    },
+    {
+      "text": "the",
+      "start": 30.68,
+      "end": 30.9
+    },
+    {
+      "text": "raging",
+      "start": 30.9,
+      "end": 31.06
+    },
+    {
+      "text": "lake",
+      "start": 31.06,
+      "end": 31.34
+    },
+    {
+      "text": "before",
+      "start": 31.34,
+      "end": 31.66
+    },
+    {
+      "text": "finally",
+      "start": 31.66,
+      "end": 31.96
+    },
+    {
+      "text": "flooding",
+      "start": 31.96,
+      "end": 32.24
+    },
+    {
+      "text": "and",
+      "start": 32.24,
+      "end": 32.44
+    },
+    {
+      "text": "plunging",
+      "start": 32.44,
+      "end": 32.8
+    },
+    {
+      "text": "down",
+      "start": 32.8,
+      "end": 33.02
+    },
+    {
+      "text": "Out",
+      "start": 33.52,
+      "end": 33.58
+    },
+    {
+      "text": "of",
+      "start": 33.58,
+      "end": 33.68
+    },
+    {
+      "text": "twenty-nine",
+      "start": 33.68,
+      "end": 33.9
+    },
+    {
+      "text": "crewmen",
+      "start": 33.9,
+      "end": 34.42
+    },
+    {
+      "text": "twenty-six-year-old",
+      "start": 34.66,
+      "end": 35.42
+    },
+    {
+      "text": "watchman",
+      "start": 35.42,
+      "end": 35.78
+    },
+    {
+      "text": "Dennis",
+      "start": 35.78,
+      "end": 35.98
+    },
+    {
+      "text": "Hale",
+      "start": 35.98,
+      "end": 36.2
+    },
+    {
+      "text": "scrambled",
+      "start": 36.2,
+      "end": 36.52
+    },
+    {
+      "text": "onto",
+      "start": 36.52,
+      "end": 36.92
+    },
+    {
+      "text": "a",
+      "start": 36.92,
+      "end": 37.06
+    },
+    {
+      "text": "raft",
+      "start": 37.06,
+      "end": 37.22
+    },
+    {
+      "text": "wearing",
+      "start": 37.22,
+      "end": 37.5
+    },
+    {
+      "text": "only",
+      "start": 37.5,
+      "end": 37.82
+    },
+    {
+      "text": "underwear",
+      "start": 37.82,
+      "end": 38.1
+    },
+    {
+      "text": "a",
+      "start": 38.5,
+      "end": 38.58
+    },
+    {
+      "text": "wool",
+      "start": 38.58,
+      "end": 38.7
+    },
+    {
+      "text": "peacoat",
+      "start": 38.7,
+      "end": 39.1
+    },
+    {
+      "text": "and",
+      "start": 39.3,
+      "end": 39.36
+    },
+    {
+      "text": "a",
+      "start": 39.36,
+      "end": 39.44
+    },
+    {
+      "text": "life",
+      "start": 39.44,
+      "end": 39.58
+    },
+    {
+      "text": "jacket",
+      "start": 39.58,
+      "end": 39.82
+    },
+    {
+      "text": "Three",
+      "start": 40.38,
+      "end": 40.52
+    },
+    {
+      "text": "shipmates",
+      "start": 40.52,
+      "end": 40.9
+    },
+    {
+      "text": "froze",
+      "start": 40.9,
+      "end": 41.16
+    },
+    {
+      "text": "beside",
+      "start": 41.16,
+      "end": 41.54
+    },
+    {
+      "text": "him",
+      "start": 41.54,
+      "end": 41.74
+    },
+    {
+      "text": "before",
+      "start": 41.74,
+      "end": 41.96
+    },
+    {
+      "text": "a",
+      "start": 41.96,
+      "end": 42.08
+    },
+    {
+      "text": "Coast",
+      "start": 42.08,
+      "end": 42.28
+    },
+    {
+      "text": "Guard",
+      "start": 42.28,
+      "end": 42.4
+    },
+    {
+      "text": "helicopter",
+      "start": 42.4,
+      "end": 42.74
+    },
+    {
+      "text": "finally",
+      "start": 42.74,
+      "end": 43.24
+    },
+    {
+      "text": "rescued",
+      "start": 43.24,
+      "end": 43.58
+    },
+    {
+      "text": "Hale",
+      "start": 43.58,
+      "end": 43.76
+    },
+    {
+      "text": "thirty-eight",
+      "start": 43.76,
+      "end": 44.28
+    },
+    {
+      "text": "agonizing",
+      "start": 44.28,
+      "end": 44.72
+    },
+    {
+      "text": "hours",
+      "start": 44.72,
+      "end": 45.0
+    },
+    {
+      "text": "later",
+      "start": 45.0,
+      "end": 45.24
+    },
+    {
+      "text": "the",
+      "start": 45.62,
+      "end": 45.72
+    },
+    {
+      "text": "sole",
+      "start": 45.72,
+      "end": 45.88
+    },
+    {
+      "text": "survivor",
+      "start": 45.88,
+      "end": 46.24
+    },
+    {
+      "text": "Comment",
+      "start": 47.0,
+      "end": 47.22
+    },
+    {
+      "text": "HURON",
+      "start": 47.22,
+      "end": 47.68
+    },
+    {
+      "text": "if",
+      "start": 47.68,
+      "end": 47.84
+    },
+    {
+      "text": "you",
+      "start": 47.84,
+      "end": 47.94
+    },
+    {
+      "text": "never",
+      "start": 47.94,
+      "end": 48.06
+    },
+    {
+      "text": "heard",
+      "start": 48.06,
+      "end": 48.28
+    },
+    {
+      "text": "about",
+      "start": 48.28,
+      "end": 48.46
+    },
+    {
+      "text": "the",
+      "start": 48.46,
+      "end": 48.56
+    },
+    {
+      "text": "Daniel",
+      "start": 48.56,
+      "end": 48.78
+    },
+    {
+      "text": "J",
+      "start": 48.78,
+      "end": 48.98
+    },
+    {
+      "text": "Morrell",
+      "start": 49.14,
+      "end": 49.3
+    },
+    {
+      "text": "and",
+      "start": 49.52,
+      "end": 49.7
+    },
+    {
+      "text": "now",
+      "start": 49.7,
+      "end": 49.82
+    },
+    {
+      "text": "you",
+      "start": 49.82,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.32
+    }
+  ]
+}

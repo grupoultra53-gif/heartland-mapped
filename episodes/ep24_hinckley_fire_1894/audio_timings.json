@@ -1,0 +1,1750 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.349,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1894, a Minnesota firestorm burned so hot it literally melted railroad tracks\u2014killing over 418 people in four hours.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.66,
+      "end_sec": 7.12,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1894",
+          "start": 0.08,
+          "end": 0.82
+        },
+        {
+          "text": "a",
+          "start": 1.08,
+          "end": 1.22
+        },
+        {
+          "text": "Minnesota",
+          "start": 1.22,
+          "end": 1.44
+        },
+        {
+          "text": "firestorm",
+          "start": 1.44,
+          "end": 2.04
+        },
+        {
+          "text": "burned",
+          "start": 2.04,
+          "end": 2.26
+        },
+        {
+          "text": "so",
+          "start": 2.26,
+          "end": 2.5
+        },
+        {
+          "text": "hot",
+          "start": 2.5,
+          "end": 2.76
+        },
+        {
+          "text": "it",
+          "start": 2.76,
+          "end": 2.9
+        },
+        {
+          "text": "literally",
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "text": "melted",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "text": "railroad",
+          "start": 3.42,
+          "end": 3.74
+        },
+        {
+          "text": "tracks",
+          "start": 3.74,
+          "end": 4.18
+        },
+        {
+          "text": "killing",
+          "start": 4.46,
+          "end": 4.74
+        },
+        {
+          "text": "over",
+          "start": 4.74,
+          "end": 4.96
+        },
+        {
+          "text": "418",
+          "start": 4.96,
+          "end": 5.3
+        },
+        {
+          "text": "people",
+          "start": 5.3,
+          "end": 6.08
+        },
+        {
+          "text": "in",
+          "start": 6.08,
+          "end": 6.22
+        },
+        {
+          "text": "four",
+          "start": 6.22,
+          "end": 6.4
+        },
+        {
+          "text": "hours",
+          "start": 6.4,
+          "end": 6.66
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "After months of scorching drought, tiny brush fires around the lumber town of Hinckley merged into a roaring tornado of flame on September 1.",
+      "start_sec": 7.12,
+      "speech_end_sec": 13.14,
+      "end_sec": 13.46,
+      "words": [
+        {
+          "text": "After",
+          "start": 7.18,
+          "end": 7.3
+        },
+        {
+          "text": "months",
+          "start": 7.3,
+          "end": 7.54
+        },
+        {
+          "text": "of",
+          "start": 7.54,
+          "end": 7.74
+        },
+        {
+          "text": "scorching",
+          "start": 7.74,
+          "end": 8.08
+        },
+        {
+          "text": "drought",
+          "start": 8.08,
+          "end": 8.26
+        },
+        {
+          "text": "tiny",
+          "start": 8.6,
+          "end": 8.82
+        },
+        {
+          "text": "brush",
+          "start": 8.82,
+          "end": 9.06
+        },
+        {
+          "text": "fires",
+          "start": 9.06,
+          "end": 9.28
+        },
+        {
+          "text": "around",
+          "start": 9.28,
+          "end": 9.6
+        },
+        {
+          "text": "the",
+          "start": 9.6,
+          "end": 9.74
+        },
+        {
+          "text": "lumber",
+          "start": 9.74,
+          "end": 9.88
+        },
+        {
+          "text": "town",
+          "start": 9.88,
+          "end": 10.14
+        },
+        {
+          "text": "of",
+          "start": 10.14,
+          "end": 10.26
+        },
+        {
+          "text": "Hinckley",
+          "start": 10.26,
+          "end": 10.56
+        },
+        {
+          "text": "merged",
+          "start": 10.56,
+          "end": 11.0
+        },
+        {
+          "text": "into",
+          "start": 11.0,
+          "end": 11.26
+        },
+        {
+          "text": "a",
+          "start": 11.26,
+          "end": 11.38
+        },
+        {
+          "text": "roaring",
+          "start": 11.38,
+          "end": 11.6
+        },
+        {
+          "text": "tornado",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "text": "of",
+          "start": 11.84,
+          "end": 12.18
+        },
+        {
+          "text": "flame",
+          "start": 12.18,
+          "end": 12.34
+        },
+        {
+          "text": "on",
+          "start": 12.34,
+          "end": 12.56
+        },
+        {
+          "text": "September",
+          "start": 12.56,
+          "end": 12.76
+        },
+        {
+          "text": "1",
+          "start": 12.76,
+          "end": 13.14
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "With wooden homes exploding into embers and 2,000-degree heat scorching the sky, residents had only one way out: the railroad.",
+      "start_sec": 13.46,
+      "speech_end_sec": 19.2,
+      "end_sec": 19.86,
+      "words": [
+        {
+          "text": "With",
+          "start": 13.52,
+          "end": 13.66
+        },
+        {
+          "text": "wooden",
+          "start": 13.66,
+          "end": 13.86
+        },
+        {
+          "text": "homes",
+          "start": 13.86,
+          "end": 14.08
+        },
+        {
+          "text": "exploding",
+          "start": 14.08,
+          "end": 14.48
+        },
+        {
+          "text": "into",
+          "start": 14.48,
+          "end": 14.8
+        },
+        {
+          "text": "embers",
+          "start": 14.8,
+          "end": 15.08
+        },
+        {
+          "text": "and",
+          "start": 15.08,
+          "end": 15.5
+        },
+        {
+          "text": "2,000-degree",
+          "start": 15.5,
+          "end": 16.16
+        },
+        {
+          "text": "heat",
+          "start": 16.16,
+          "end": 16.4
+        },
+        {
+          "text": "scorching",
+          "start": 16.4,
+          "end": 16.76
+        },
+        {
+          "text": "the",
+          "start": 16.76,
+          "end": 16.88
+        },
+        {
+          "text": "sky",
+          "start": 16.88,
+          "end": 17.08
+        },
+        {
+          "text": "residents",
+          "start": 17.46,
+          "end": 17.66
+        },
+        {
+          "text": "had",
+          "start": 17.66,
+          "end": 17.92
+        },
+        {
+          "text": "only",
+          "start": 17.92,
+          "end": 18.04
+        },
+        {
+          "text": "one",
+          "start": 18.04,
+          "end": 18.26
+        },
+        {
+          "text": "way",
+          "start": 18.26,
+          "end": 18.46
+        },
+        {
+          "text": "out",
+          "start": 18.46,
+          "end": 18.68
+        },
+        {
+          "text": "the",
+          "start": 18.94,
+          "end": 19.04
+        },
+        {
+          "text": "railroad",
+          "start": 19.04,
+          "end": 19.2
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Engineer James Root packed nearly 200 terrified families onto his train, then threw the throttle in reverse as flames engulfed the wooden coaches.",
+      "start_sec": 19.86,
+      "speech_end_sec": 26.16,
+      "end_sec": 26.6,
+      "words": [
+        {
+          "text": "Engineer",
+          "start": 19.92,
+          "end": 20.18
+        },
+        {
+          "text": "James",
+          "start": 20.18,
+          "end": 20.56
+        },
+        {
+          "text": "Root",
+          "start": 20.56,
+          "end": 20.78
+        },
+        {
+          "text": "packed",
+          "start": 20.78,
+          "end": 21.0
+        },
+        {
+          "text": "nearly",
+          "start": 21.0,
+          "end": 21.26
+        },
+        {
+          "text": "200",
+          "start": 21.26,
+          "end": 21.56
+        },
+        {
+          "text": "terrified",
+          "start": 21.56,
+          "end": 21.98
+        },
+        {
+          "text": "families",
+          "start": 21.98,
+          "end": 22.5
+        },
+        {
+          "text": "onto",
+          "start": 22.5,
+          "end": 22.66
+        },
+        {
+          "text": "his",
+          "start": 22.66,
+          "end": 22.86
+        },
+        {
+          "text": "train",
+          "start": 22.86,
+          "end": 23.04
+        },
+        {
+          "text": "then",
+          "start": 23.5,
+          "end": 23.64
+        },
+        {
+          "text": "threw",
+          "start": 23.64,
+          "end": 23.8
+        },
+        {
+          "text": "the",
+          "start": 23.8,
+          "end": 23.92
+        },
+        {
+          "text": "throttle",
+          "start": 23.92,
+          "end": 24.14
+        },
+        {
+          "text": "in",
+          "start": 24.14,
+          "end": 24.32
+        },
+        {
+          "text": "reverse",
+          "start": 24.32,
+          "end": 24.5
+        },
+        {
+          "text": "as",
+          "start": 24.5,
+          "end": 24.92
+        },
+        {
+          "text": "flames",
+          "start": 24.92,
+          "end": 25.14
+        },
+        {
+          "text": "engulfed",
+          "start": 25.14,
+          "end": 25.42
+        },
+        {
+          "text": "the",
+          "start": 25.42,
+          "end": 25.76
+        },
+        {
+          "text": "wooden",
+          "start": 25.76,
+          "end": 25.88
+        },
+        {
+          "text": "coaches",
+          "start": 25.88,
+          "end": 26.16
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Blinded by shattered glass and doused with bucket water by his fireman, Root backed his burning train miles into shallow Skunk Lake.",
+      "start_sec": 26.6,
+      "speech_end_sec": 32.22,
+      "end_sec": 32.68,
+      "words": [
+        {
+          "text": "Blinded",
+          "start": 26.66,
+          "end": 26.9
+        },
+        {
+          "text": "by",
+          "start": 26.9,
+          "end": 27.16
+        },
+        {
+          "text": "shattered",
+          "start": 27.16,
+          "end": 27.4
+        },
+        {
+          "text": "glass",
+          "start": 27.4,
+          "end": 27.68
+        },
+        {
+          "text": "and",
+          "start": 28.06,
+          "end": 28.1
+        },
+        {
+          "text": "doused",
+          "start": 28.1,
+          "end": 28.32
+        },
+        {
+          "text": "with",
+          "start": 28.32,
+          "end": 28.46
+        },
+        {
+          "text": "bucket",
+          "start": 28.46,
+          "end": 28.74
+        },
+        {
+          "text": "water",
+          "start": 28.74,
+          "end": 28.9
+        },
+        {
+          "text": "by",
+          "start": 28.9,
+          "end": 29.1
+        },
+        {
+          "text": "his",
+          "start": 29.1,
+          "end": 29.22
+        },
+        {
+          "text": "fireman",
+          "start": 29.22,
+          "end": 29.56
+        },
+        {
+          "text": "Root",
+          "start": 29.86,
+          "end": 30.0
+        },
+        {
+          "text": "backed",
+          "start": 30.0,
+          "end": 30.2
+        },
+        {
+          "text": "his",
+          "start": 30.2,
+          "end": 30.4
+        },
+        {
+          "text": "burning",
+          "start": 30.4,
+          "end": 30.56
+        },
+        {
+          "text": "train",
+          "start": 30.56,
+          "end": 30.82
+        },
+        {
+          "text": "miles",
+          "start": 30.82,
+          "end": 31.12
+        },
+        {
+          "text": "into",
+          "start": 31.12,
+          "end": 31.44
+        },
+        {
+          "text": "shallow",
+          "start": 31.44,
+          "end": 31.64
+        },
+        {
+          "text": "Skunk",
+          "start": 31.64,
+          "end": 32.06
+        },
+        {
+          "text": "Lake",
+          "start": 32.06,
+          "end": 32.22
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Meanwhile, a second evacuation train carrying 400 refugees charged across the blazing Kettle River trestle\u2014just minutes before the bridge collapsed.",
+      "start_sec": 32.68,
+      "speech_end_sec": 39.08,
+      "end_sec": 39.74,
+      "words": [
+        {
+          "text": "Meanwhile",
+          "start": 32.74,
+          "end": 32.98
+        },
+        {
+          "text": "a",
+          "start": 33.32,
+          "end": 33.46
+        },
+        {
+          "text": "second",
+          "start": 33.46,
+          "end": 33.7
+        },
+        {
+          "text": "evacuation",
+          "start": 33.7,
+          "end": 33.96
+        },
+        {
+          "text": "train",
+          "start": 33.96,
+          "end": 34.48
+        },
+        {
+          "text": "carrying",
+          "start": 34.48,
+          "end": 34.7
+        },
+        {
+          "text": "400",
+          "start": 34.7,
+          "end": 35.04
+        },
+        {
+          "text": "refugees",
+          "start": 35.04,
+          "end": 35.54
+        },
+        {
+          "text": "charged",
+          "start": 35.54,
+          "end": 36.0
+        },
+        {
+          "text": "across",
+          "start": 36.0,
+          "end": 36.28
+        },
+        {
+          "text": "the",
+          "start": 36.28,
+          "end": 36.48
+        },
+        {
+          "text": "blazing",
+          "start": 36.48,
+          "end": 36.64
+        },
+        {
+          "text": "Kettle",
+          "start": 36.64,
+          "end": 36.96
+        },
+        {
+          "text": "River",
+          "start": 36.96,
+          "end": 37.2
+        },
+        {
+          "text": "trestle",
+          "start": 37.2,
+          "end": 37.62
+        },
+        {
+          "text": "just",
+          "start": 37.84,
+          "end": 38.02
+        },
+        {
+          "text": "minutes",
+          "start": 38.02,
+          "end": 38.24
+        },
+        {
+          "text": "before",
+          "start": 38.24,
+          "end": 38.56
+        },
+        {
+          "text": "the",
+          "start": 38.56,
+          "end": 38.7
+        },
+        {
+          "text": "bridge",
+          "start": 38.7,
+          "end": 38.86
+        },
+        {
+          "text": "collapsed",
+          "start": 38.86,
+          "end": 39.08
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Hinckley vanished into gray ash, yet those heroic railroad crews saved over 600 lives and sparked Minnesota's first forestry and fire-warden laws.",
+      "start_sec": 39.74,
+      "speech_end_sec": 46.54,
+      "end_sec": 47.24,
+      "words": [
+        {
+          "text": "Hinckley",
+          "start": 39.8,
+          "end": 39.98
+        },
+        {
+          "text": "vanished",
+          "start": 39.98,
+          "end": 40.16
+        },
+        {
+          "text": "into",
+          "start": 40.16,
+          "end": 40.52
+        },
+        {
+          "text": "gray",
+          "start": 40.52,
+          "end": 40.7
+        },
+        {
+          "text": "ash",
+          "start": 40.7,
+          "end": 40.9
+        },
+        {
+          "text": "yet",
+          "start": 41.32,
+          "end": 41.42
+        },
+        {
+          "text": "those",
+          "start": 41.42,
+          "end": 41.58
+        },
+        {
+          "text": "heroic",
+          "start": 41.58,
+          "end": 41.82
+        },
+        {
+          "text": "railroad",
+          "start": 41.82,
+          "end": 42.08
+        },
+        {
+          "text": "crews",
+          "start": 42.08,
+          "end": 42.44
+        },
+        {
+          "text": "saved",
+          "start": 42.44,
+          "end": 42.78
+        },
+        {
+          "text": "over",
+          "start": 42.78,
+          "end": 43.04
+        },
+        {
+          "text": "600",
+          "start": 43.04,
+          "end": 43.26
+        },
+        {
+          "text": "lives",
+          "start": 43.26,
+          "end": 43.74
+        },
+        {
+          "text": "and",
+          "start": 43.74,
+          "end": 44.16
+        },
+        {
+          "text": "sparked",
+          "start": 44.16,
+          "end": 44.38
+        },
+        {
+          "text": "Minnesota's",
+          "start": 44.38,
+          "end": 44.98
+        },
+        {
+          "text": "first",
+          "start": 44.98,
+          "end": 45.16
+        },
+        {
+          "text": "forestry",
+          "start": 45.16,
+          "end": 45.46
+        },
+        {
+          "text": "and",
+          "start": 45.46,
+          "end": 45.8
+        },
+        {
+          "text": "fire-warden",
+          "start": 45.8,
+          "end": 46.3
+        },
+        {
+          "text": "laws",
+          "start": 46.3,
+          "end": 46.54
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment TRAIN if you never heard of the Great Hinckley Fire\u2014and now you know...",
+      "start_sec": 47.24,
+      "speech_end_sec": 50.1,
+      "end_sec": 50.349,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.3,
+          "end": 47.4
+        },
+        {
+          "text": "TRAIN",
+          "start": 47.4,
+          "end": 47.7
+        },
+        {
+          "text": "if",
+          "start": 47.7,
+          "end": 47.94
+        },
+        {
+          "text": "you",
+          "start": 47.94,
+          "end": 48.02
+        },
+        {
+          "text": "never",
+          "start": 48.02,
+          "end": 48.16
+        },
+        {
+          "text": "heard",
+          "start": 48.16,
+          "end": 48.4
+        },
+        {
+          "text": "of",
+          "start": 48.4,
+          "end": 48.48
+        },
+        {
+          "text": "the",
+          "start": 48.48,
+          "end": 48.56
+        },
+        {
+          "text": "Great",
+          "start": 48.56,
+          "end": 48.72
+        },
+        {
+          "text": "Hinckley",
+          "start": 48.72,
+          "end": 49.04
+        },
+        {
+          "text": "Fire",
+          "start": 49.04,
+          "end": 49.28
+        },
+        {
+          "text": "and",
+          "start": 49.58,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.82
+        },
+        {
+          "text": "you",
+          "start": 49.82,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.1
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1894",
+      "start": 0.08,
+      "end": 0.82
+    },
+    {
+      "text": "a",
+      "start": 1.08,
+      "end": 1.22
+    },
+    {
+      "text": "Minnesota",
+      "start": 1.22,
+      "end": 1.44
+    },
+    {
+      "text": "firestorm",
+      "start": 1.44,
+      "end": 2.04
+    },
+    {
+      "text": "burned",
+      "start": 2.04,
+      "end": 2.26
+    },
+    {
+      "text": "so",
+      "start": 2.26,
+      "end": 2.5
+    },
+    {
+      "text": "hot",
+      "start": 2.5,
+      "end": 2.76
+    },
+    {
+      "text": "it",
+      "start": 2.76,
+      "end": 2.9
+    },
+    {
+      "text": "literally",
+      "start": 2.9,
+      "end": 3.14
+    },
+    {
+      "text": "melted",
+      "start": 3.14,
+      "end": 3.42
+    },
+    {
+      "text": "railroad",
+      "start": 3.42,
+      "end": 3.74
+    },
+    {
+      "text": "tracks",
+      "start": 3.74,
+      "end": 4.18
+    },
+    {
+      "text": "killing",
+      "start": 4.46,
+      "end": 4.74
+    },
+    {
+      "text": "over",
+      "start": 4.74,
+      "end": 4.96
+    },
+    {
+      "text": "418",
+      "start": 4.96,
+      "end": 5.3
+    },
+    {
+      "text": "people",
+      "start": 5.3,
+      "end": 6.08
+    },
+    {
+      "text": "in",
+      "start": 6.08,
+      "end": 6.22
+    },
+    {
+      "text": "four",
+      "start": 6.22,
+      "end": 6.4
+    },
+    {
+      "text": "hours",
+      "start": 6.4,
+      "end": 6.66
+    },
+    {
+      "text": "After",
+      "start": 7.18,
+      "end": 7.3
+    },
+    {
+      "text": "months",
+      "start": 7.3,
+      "end": 7.54
+    },
+    {
+      "text": "of",
+      "start": 7.54,
+      "end": 7.74
+    },
+    {
+      "text": "scorching",
+      "start": 7.74,
+      "end": 8.08
+    },
+    {
+      "text": "drought",
+      "start": 8.08,
+      "end": 8.26
+    },
+    {
+      "text": "tiny",
+      "start": 8.6,
+      "end": 8.82
+    },
+    {
+      "text": "brush",
+      "start": 8.82,
+      "end": 9.06
+    },
+    {
+      "text": "fires",
+      "start": 9.06,
+      "end": 9.28
+    },
+    {
+      "text": "around",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "text": "the",
+      "start": 9.6,
+      "end": 9.74
+    },
+    {
+      "text": "lumber",
+      "start": 9.74,
+      "end": 9.88
+    },
+    {
+      "text": "town",
+      "start": 9.88,
+      "end": 10.14
+    },
+    {
+      "text": "of",
+      "start": 10.14,
+      "end": 10.26
+    },
+    {
+      "text": "Hinckley",
+      "start": 10.26,
+      "end": 10.56
+    },
+    {
+      "text": "merged",
+      "start": 10.56,
+      "end": 11.0
+    },
+    {
+      "text": "into",
+      "start": 11.0,
+      "end": 11.26
+    },
+    {
+      "text": "a",
+      "start": 11.26,
+      "end": 11.38
+    },
+    {
+      "text": "roaring",
+      "start": 11.38,
+      "end": 11.6
+    },
+    {
+      "text": "tornado",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "text": "of",
+      "start": 11.84,
+      "end": 12.18
+    },
+    {
+      "text": "flame",
+      "start": 12.18,
+      "end": 12.34
+    },
+    {
+      "text": "on",
+      "start": 12.34,
+      "end": 12.56
+    },
+    {
+      "text": "September",
+      "start": 12.56,
+      "end": 12.76
+    },
+    {
+      "text": "1",
+      "start": 12.76,
+      "end": 13.14
+    },
+    {
+      "text": "With",
+      "start": 13.52,
+      "end": 13.66
+    },
+    {
+      "text": "wooden",
+      "start": 13.66,
+      "end": 13.86
+    },
+    {
+      "text": "homes",
+      "start": 13.86,
+      "end": 14.08
+    },
+    {
+      "text": "exploding",
+      "start": 14.08,
+      "end": 14.48
+    },
+    {
+      "text": "into",
+      "start": 14.48,
+      "end": 14.8
+    },
+    {
+      "text": "embers",
+      "start": 14.8,
+      "end": 15.08
+    },
+    {
+      "text": "and",
+      "start": 15.08,
+      "end": 15.5
+    },
+    {
+      "text": "2,000-degree",
+      "start": 15.5,
+      "end": 16.16
+    },
+    {
+      "text": "heat",
+      "start": 16.16,
+      "end": 16.4
+    },
+    {
+      "text": "scorching",
+      "start": 16.4,
+      "end": 16.76
+    },
+    {
+      "text": "the",
+      "start": 16.76,
+      "end": 16.88
+    },
+    {
+      "text": "sky",
+      "start": 16.88,
+      "end": 17.08
+    },
+    {
+      "text": "residents",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "text": "had",
+      "start": 17.66,
+      "end": 17.92
+    },
+    {
+      "text": "only",
+      "start": 17.92,
+      "end": 18.04
+    },
+    {
+      "text": "one",
+      "start": 18.04,
+      "end": 18.26
+    },
+    {
+      "text": "way",
+      "start": 18.26,
+      "end": 18.46
+    },
+    {
+      "text": "out",
+      "start": 18.46,
+      "end": 18.68
+    },
+    {
+      "text": "the",
+      "start": 18.94,
+      "end": 19.04
+    },
+    {
+      "text": "railroad",
+      "start": 19.04,
+      "end": 19.2
+    },
+    {
+      "text": "Engineer",
+      "start": 19.92,
+      "end": 20.18
+    },
+    {
+      "text": "James",
+      "start": 20.18,
+      "end": 20.56
+    },
+    {
+      "text": "Root",
+      "start": 20.56,
+      "end": 20.78
+    },
+    {
+      "text": "packed",
+      "start": 20.78,
+      "end": 21.0
+    },
+    {
+      "text": "nearly",
+      "start": 21.0,
+      "end": 21.26
+    },
+    {
+      "text": "200",
+      "start": 21.26,
+      "end": 21.56
+    },
+    {
+      "text": "terrified",
+      "start": 21.56,
+      "end": 21.98
+    },
+    {
+      "text": "families",
+      "start": 21.98,
+      "end": 22.5
+    },
+    {
+      "text": "onto",
+      "start": 22.5,
+      "end": 22.66
+    },
+    {
+      "text": "his",
+      "start": 22.66,
+      "end": 22.86
+    },
+    {
+      "text": "train",
+      "start": 22.86,
+      "end": 23.04
+    },
+    {
+      "text": "then",
+      "start": 23.5,
+      "end": 23.64
+    },
+    {
+      "text": "threw",
+      "start": 23.64,
+      "end": 23.8
+    },
+    {
+      "text": "the",
+      "start": 23.8,
+      "end": 23.92
+    },
+    {
+      "text": "throttle",
+      "start": 23.92,
+      "end": 24.14
+    },
+    {
+      "text": "in",
+      "start": 24.14,
+      "end": 24.32
+    },
+    {
+      "text": "reverse",
+      "start": 24.32,
+      "end": 24.5
+    },
+    {
+      "text": "as",
+      "start": 24.5,
+      "end": 24.92
+    },
+    {
+      "text": "flames",
+      "start": 24.92,
+      "end": 25.14
+    },
+    {
+      "text": "engulfed",
+      "start": 25.14,
+      "end": 25.42
+    },
+    {
+      "text": "the",
+      "start": 25.42,
+      "end": 25.76
+    },
+    {
+      "text": "wooden",
+      "start": 25.76,
+      "end": 25.88
+    },
+    {
+      "text": "coaches",
+      "start": 25.88,
+      "end": 26.16
+    },
+    {
+      "text": "Blinded",
+      "start": 26.66,
+      "end": 26.9
+    },
+    {
+      "text": "by",
+      "start": 26.9,
+      "end": 27.16
+    },
+    {
+      "text": "shattered",
+      "start": 27.16,
+      "end": 27.4
+    },
+    {
+      "text": "glass",
+      "start": 27.4,
+      "end": 27.68
+    },
+    {
+      "text": "and",
+      "start": 28.06,
+      "end": 28.1
+    },
+    {
+      "text": "doused",
+      "start": 28.1,
+      "end": 28.32
+    },
+    {
+      "text": "with",
+      "start": 28.32,
+      "end": 28.46
+    },
+    {
+      "text": "bucket",
+      "start": 28.46,
+      "end": 28.74
+    },
+    {
+      "text": "water",
+      "start": 28.74,
+      "end": 28.9
+    },
+    {
+      "text": "by",
+      "start": 28.9,
+      "end": 29.1
+    },
+    {
+      "text": "his",
+      "start": 29.1,
+      "end": 29.22
+    },
+    {
+      "text": "fireman",
+      "start": 29.22,
+      "end": 29.56
+    },
+    {
+      "text": "Root",
+      "start": 29.86,
+      "end": 30.0
+    },
+    {
+      "text": "backed",
+      "start": 30.0,
+      "end": 30.2
+    },
+    {
+      "text": "his",
+      "start": 30.2,
+      "end": 30.4
+    },
+    {
+      "text": "burning",
+      "start": 30.4,
+      "end": 30.56
+    },
+    {
+      "text": "train",
+      "start": 30.56,
+      "end": 30.82
+    },
+    {
+      "text": "miles",
+      "start": 30.82,
+      "end": 31.12
+    },
+    {
+      "text": "into",
+      "start": 31.12,
+      "end": 31.44
+    },
+    {
+      "text": "shallow",
+      "start": 31.44,
+      "end": 31.64
+    },
+    {
+      "text": "Skunk",
+      "start": 31.64,
+      "end": 32.06
+    },
+    {
+      "text": "Lake",
+      "start": 32.06,
+      "end": 32.22
+    },
+    {
+      "text": "Meanwhile",
+      "start": 32.74,
+      "end": 32.98
+    },
+    {
+      "text": "a",
+      "start": 33.32,
+      "end": 33.46
+    },
+    {
+      "text": "second",
+      "start": 33.46,
+      "end": 33.7
+    },
+    {
+      "text": "evacuation",
+      "start": 33.7,
+      "end": 33.96
+    },
+    {
+      "text": "train",
+      "start": 33.96,
+      "end": 34.48
+    },
+    {
+      "text": "carrying",
+      "start": 34.48,
+      "end": 34.7
+    },
+    {
+      "text": "400",
+      "start": 34.7,
+      "end": 35.04
+    },
+    {
+      "text": "refugees",
+      "start": 35.04,
+      "end": 35.54
+    },
+    {
+      "text": "charged",
+      "start": 35.54,
+      "end": 36.0
+    },
+    {
+      "text": "across",
+      "start": 36.0,
+      "end": 36.28
+    },
+    {
+      "text": "the",
+      "start": 36.28,
+      "end": 36.48
+    },
+    {
+      "text": "blazing",
+      "start": 36.48,
+      "end": 36.64
+    },
+    {
+      "text": "Kettle",
+      "start": 36.64,
+      "end": 36.96
+    },
+    {
+      "text": "River",
+      "start": 36.96,
+      "end": 37.2
+    },
+    {
+      "text": "trestle",
+      "start": 37.2,
+      "end": 37.62
+    },
+    {
+      "text": "just",
+      "start": 37.84,
+      "end": 38.02
+    },
+    {
+      "text": "minutes",
+      "start": 38.02,
+      "end": 38.24
+    },
+    {
+      "text": "before",
+      "start": 38.24,
+      "end": 38.56
+    },
+    {
+      "text": "the",
+      "start": 38.56,
+      "end": 38.7
+    },
+    {
+      "text": "bridge",
+      "start": 38.7,
+      "end": 38.86
+    },
+    {
+      "text": "collapsed",
+      "start": 38.86,
+      "end": 39.08
+    },
+    {
+      "text": "Hinckley",
+      "start": 39.8,
+      "end": 39.98
+    },
+    {
+      "text": "vanished",
+      "start": 39.98,
+      "end": 40.16
+    },
+    {
+      "text": "into",
+      "start": 40.16,
+      "end": 40.52
+    },
+    {
+      "text": "gray",
+      "start": 40.52,
+      "end": 40.7
+    },
+    {
+      "text": "ash",
+      "start": 40.7,
+      "end": 40.9
+    },
+    {
+      "text": "yet",
+      "start": 41.32,
+      "end": 41.42
+    },
+    {
+      "text": "those",
+      "start": 41.42,
+      "end": 41.58
+    },
+    {
+      "text": "heroic",
+      "start": 41.58,
+      "end": 41.82
+    },
+    {
+      "text": "railroad",
+      "start": 41.82,
+      "end": 42.08
+    },
+    {
+      "text": "crews",
+      "start": 42.08,
+      "end": 42.44
+    },
+    {
+      "text": "saved",
+      "start": 42.44,
+      "end": 42.78
+    },
+    {
+      "text": "over",
+      "start": 42.78,
+      "end": 43.04
+    },
+    {
+      "text": "600",
+      "start": 43.04,
+      "end": 43.26
+    },
+    {
+      "text": "lives",
+      "start": 43.26,
+      "end": 43.74
+    },
+    {
+      "text": "and",
+      "start": 43.74,
+      "end": 44.16
+    },
+    {
+      "text": "sparked",
+      "start": 44.16,
+      "end": 44.38
+    },
+    {
+      "text": "Minnesota's",
+      "start": 44.38,
+      "end": 44.98
+    },
+    {
+      "text": "first",
+      "start": 44.98,
+      "end": 45.16
+    },
+    {
+      "text": "forestry",
+      "start": 45.16,
+      "end": 45.46
+    },
+    {
+      "text": "and",
+      "start": 45.46,
+      "end": 45.8
+    },
+    {
+      "text": "fire-warden",
+      "start": 45.8,
+      "end": 46.3
+    },
+    {
+      "text": "laws",
+      "start": 46.3,
+      "end": 46.54
+    },
+    {
+      "text": "Comment",
+      "start": 47.3,
+      "end": 47.4
+    },
+    {
+      "text": "TRAIN",
+      "start": 47.4,
+      "end": 47.7
+    },
+    {
+      "text": "if",
+      "start": 47.7,
+      "end": 47.94
+    },
+    {
+      "text": "you",
+      "start": 47.94,
+      "end": 48.02
+    },
+    {
+      "text": "never",
+      "start": 48.02,
+      "end": 48.16
+    },
+    {
+      "text": "heard",
+      "start": 48.16,
+      "end": 48.4
+    },
+    {
+      "text": "of",
+      "start": 48.4,
+      "end": 48.48
+    },
+    {
+      "text": "the",
+      "start": 48.48,
+      "end": 48.56
+    },
+    {
+      "text": "Great",
+      "start": 48.56,
+      "end": 48.72
+    },
+    {
+      "text": "Hinckley",
+      "start": 48.72,
+      "end": 49.04
+    },
+    {
+      "text": "Fire",
+      "start": 49.04,
+      "end": 49.28
+    },
+    {
+      "text": "and",
+      "start": 49.58,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.82
+    },
+    {
+      "text": "you",
+      "start": 49.82,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.1
+    }
+  ]
+}

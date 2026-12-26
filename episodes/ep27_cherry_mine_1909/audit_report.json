@@ -1,0 +1,14 @@
+{
+  "episode": "ep27_cherry_mine_1909",
+  "video_file": "heartland_mapped_ep27_cherry_mine_1909.mp4",
+  "duration_sec": 50.32,
+  "visual_jumps_per_10s": 25.44,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 61.7,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.18,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

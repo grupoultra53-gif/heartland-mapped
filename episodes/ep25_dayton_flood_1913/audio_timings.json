@@ -1,0 +1,1740 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.332,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1913, four days of freezing rain buried downtown Dayton, Ohio under 20 feet of water\u2014and killed over 360 people.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.38,
+      "end_sec": 6.8,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1913",
+          "start": 0.08,
+          "end": 0.5
+        },
+        {
+          "text": "four",
+          "start": 1.04,
+          "end": 1.28
+        },
+        {
+          "text": "days",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "text": "of",
+          "start": 1.48,
+          "end": 1.62
+        },
+        {
+          "text": "freezing",
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "text": "rain",
+          "start": 1.78,
+          "end": 2.08
+        },
+        {
+          "text": "buried",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "text": "downtown",
+          "start": 2.32,
+          "end": 2.66
+        },
+        {
+          "text": "Dayton",
+          "start": 2.66,
+          "end": 3.0
+        },
+        {
+          "text": "Ohio",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "text": "under",
+          "start": 3.36,
+          "end": 3.7
+        },
+        {
+          "text": "20",
+          "start": 3.7,
+          "end": 3.96
+        },
+        {
+          "text": "feet",
+          "start": 3.96,
+          "end": 4.18
+        },
+        {
+          "text": "of",
+          "start": 4.18,
+          "end": 4.28
+        },
+        {
+          "text": "water",
+          "start": 4.28,
+          "end": 4.5
+        },
+        {
+          "text": "and",
+          "start": 4.5,
+          "end": 4.92
+        },
+        {
+          "text": "killed",
+          "start": 4.92,
+          "end": 5.1
+        },
+        {
+          "text": "over",
+          "start": 5.1,
+          "end": 5.34
+        },
+        {
+          "text": "360",
+          "start": 5.34,
+          "end": 5.6
+        },
+        {
+          "text": "people",
+          "start": 5.6,
+          "end": 6.38
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Sitting right where four rivers collide, Dayton watched nearly eleven inches of rain slam into frozen March soil with nowhere to drain.",
+      "start_sec": 6.8,
+      "speech_end_sec": 12.68,
+      "end_sec": 13.2,
+      "words": [
+        {
+          "text": "Sitting",
+          "start": 6.86,
+          "end": 7.08
+        },
+        {
+          "text": "right",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "text": "where",
+          "start": 7.32,
+          "end": 7.48
+        },
+        {
+          "text": "four",
+          "start": 7.48,
+          "end": 7.68
+        },
+        {
+          "text": "rivers",
+          "start": 7.68,
+          "end": 7.9
+        },
+        {
+          "text": "collide",
+          "start": 7.9,
+          "end": 8.2
+        },
+        {
+          "text": "Dayton",
+          "start": 8.88,
+          "end": 8.91
+        },
+        {
+          "text": "watched",
+          "start": 8.88,
+          "end": 9.14
+        },
+        {
+          "text": "nearly",
+          "start": 9.14,
+          "end": 9.42
+        },
+        {
+          "text": "eleven",
+          "start": 9.42,
+          "end": 9.8
+        },
+        {
+          "text": "inches",
+          "start": 9.8,
+          "end": 10.08
+        },
+        {
+          "text": "of",
+          "start": 10.08,
+          "end": 10.24
+        },
+        {
+          "text": "rain",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "text": "slam",
+          "start": 10.4,
+          "end": 10.7
+        },
+        {
+          "text": "into",
+          "start": 10.7,
+          "end": 10.94
+        },
+        {
+          "text": "frozen",
+          "start": 10.94,
+          "end": 11.2
+        },
+        {
+          "text": "March",
+          "start": 11.2,
+          "end": 11.5
+        },
+        {
+          "text": "soil",
+          "start": 11.5,
+          "end": 11.74
+        },
+        {
+          "text": "with",
+          "start": 11.74,
+          "end": 12.06
+        },
+        {
+          "text": "nowhere",
+          "start": 12.06,
+          "end": 12.28
+        },
+        {
+          "text": "to",
+          "start": 12.28,
+          "end": 12.48
+        },
+        {
+          "text": "drain",
+          "start": 12.48,
+          "end": 12.68
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "On March 25, earthen levees snapped all at once, sending a roaring brown wall straight into brick storefronts and family homes.",
+      "start_sec": 13.2,
+      "speech_end_sec": 19.0,
+      "end_sec": 19.58,
+      "words": [
+        {
+          "text": "On",
+          "start": 13.26,
+          "end": 13.34
+        },
+        {
+          "text": "March",
+          "start": 13.34,
+          "end": 13.5
+        },
+        {
+          "text": "25",
+          "start": 13.5,
+          "end": 14.0
+        },
+        {
+          "text": "earthen",
+          "start": 14.34,
+          "end": 14.54
+        },
+        {
+          "text": "levees",
+          "start": 14.54,
+          "end": 14.74
+        },
+        {
+          "text": "snapped",
+          "start": 14.74,
+          "end": 15.04
+        },
+        {
+          "text": "all",
+          "start": 15.04,
+          "end": 15.38
+        },
+        {
+          "text": "at",
+          "start": 15.38,
+          "end": 15.48
+        },
+        {
+          "text": "once",
+          "start": 15.48,
+          "end": 15.66
+        },
+        {
+          "text": "sending",
+          "start": 16.0,
+          "end": 16.26
+        },
+        {
+          "text": "a",
+          "start": 16.26,
+          "end": 16.36
+        },
+        {
+          "text": "roaring",
+          "start": 16.36,
+          "end": 16.56
+        },
+        {
+          "text": "brown",
+          "start": 16.56,
+          "end": 16.82
+        },
+        {
+          "text": "wall",
+          "start": 16.82,
+          "end": 17.14
+        },
+        {
+          "text": "straight",
+          "start": 17.14,
+          "end": 17.4
+        },
+        {
+          "text": "into",
+          "start": 17.4,
+          "end": 17.6
+        },
+        {
+          "text": "brick",
+          "start": 17.6,
+          "end": 17.82
+        },
+        {
+          "text": "storefronts",
+          "start": 17.82,
+          "end": 18.44
+        },
+        {
+          "text": "and",
+          "start": 18.44,
+          "end": 18.52
+        },
+        {
+          "text": "family",
+          "start": 18.52,
+          "end": 18.76
+        },
+        {
+          "text": "homes",
+          "start": 18.76,
+          "end": 19.0
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Thousands scrambled onto icy rooftops as ruptured gas lines lit entire flooded city blocks on fire while freezing water rose underneath.",
+      "start_sec": 19.58,
+      "speech_end_sec": 25.32,
+      "end_sec": 25.88,
+      "words": [
+        {
+          "text": "Thousands",
+          "start": 19.64,
+          "end": 19.96
+        },
+        {
+          "text": "scrambled",
+          "start": 19.96,
+          "end": 20.22
+        },
+        {
+          "text": "onto",
+          "start": 20.22,
+          "end": 20.54
+        },
+        {
+          "text": "icy",
+          "start": 20.54,
+          "end": 20.74
+        },
+        {
+          "text": "rooftops",
+          "start": 20.74,
+          "end": 21.24
+        },
+        {
+          "text": "as",
+          "start": 21.24,
+          "end": 21.5
+        },
+        {
+          "text": "ruptured",
+          "start": 21.5,
+          "end": 21.82
+        },
+        {
+          "text": "gas",
+          "start": 21.82,
+          "end": 22.0
+        },
+        {
+          "text": "lines",
+          "start": 22.0,
+          "end": 22.26
+        },
+        {
+          "text": "lit",
+          "start": 22.26,
+          "end": 22.48
+        },
+        {
+          "text": "entire",
+          "start": 22.48,
+          "end": 22.74
+        },
+        {
+          "text": "flooded",
+          "start": 22.74,
+          "end": 23.1
+        },
+        {
+          "text": "city",
+          "start": 23.1,
+          "end": 23.32
+        },
+        {
+          "text": "blocks",
+          "start": 23.32,
+          "end": 23.5
+        },
+        {
+          "text": "on",
+          "start": 23.5,
+          "end": 23.74
+        },
+        {
+          "text": "fire",
+          "start": 23.74,
+          "end": 24.0
+        },
+        {
+          "text": "while",
+          "start": 24.0,
+          "end": 24.32
+        },
+        {
+          "text": "freezing",
+          "start": 24.32,
+          "end": 24.56
+        },
+        {
+          "text": "water",
+          "start": 24.56,
+          "end": 24.84
+        },
+        {
+          "text": "rose",
+          "start": 24.84,
+          "end": 25.04
+        },
+        {
+          "text": "underneath",
+          "start": 25.04,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "One factory boss refused to wait for help: cash-register founder John Patterson halted his plant and built nearly 300 rescue boats overnight.",
+      "start_sec": 25.88,
+      "speech_end_sec": 32.14,
+      "end_sec": 32.72,
+      "words": [
+        {
+          "text": "One",
+          "start": 25.94,
+          "end": 26.0
+        },
+        {
+          "text": "factory",
+          "start": 26.0,
+          "end": 26.26
+        },
+        {
+          "text": "boss",
+          "start": 26.26,
+          "end": 26.52
+        },
+        {
+          "text": "refused",
+          "start": 26.52,
+          "end": 26.84
+        },
+        {
+          "text": "to",
+          "start": 26.84,
+          "end": 27.1
+        },
+        {
+          "text": "wait",
+          "start": 27.1,
+          "end": 27.2
+        },
+        {
+          "text": "for",
+          "start": 27.2,
+          "end": 29.98
+        },
+        {
+          "text": "help",
+          "start": 29.98,
+          "end": 30.01
+        },
+        {
+          "text": "cash-register",
+          "start": 29.98,
+          "end": 30.01
+        },
+        {
+          "text": "founder",
+          "start": 30.007,
+          "end": 30.037
+        },
+        {
+          "text": "John",
+          "start": 30.033,
+          "end": 30.063
+        },
+        {
+          "text": "Patterson",
+          "start": 30.06,
+          "end": 30.09
+        },
+        {
+          "text": "halted",
+          "start": 30.087,
+          "end": 30.117
+        },
+        {
+          "text": "his",
+          "start": 30.113,
+          "end": 30.143
+        },
+        {
+          "text": "plant",
+          "start": 30.14,
+          "end": 30.17
+        },
+        {
+          "text": "and",
+          "start": 30.14,
+          "end": 30.5
+        },
+        {
+          "text": "built",
+          "start": 30.5,
+          "end": 30.64
+        },
+        {
+          "text": "nearly",
+          "start": 30.64,
+          "end": 30.8
+        },
+        {
+          "text": "300",
+          "start": 30.8,
+          "end": 31.2
+        },
+        {
+          "text": "rescue",
+          "start": 31.2,
+          "end": 31.58
+        },
+        {
+          "text": "boats",
+          "start": 31.58,
+          "end": 31.86
+        },
+        {
+          "text": "overnight",
+          "start": 31.86,
+          "end": 32.14
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "When the water finally dropped, Dayton residents raised two million dollars themselves\u2014refusing to wait for Washington\u2014and hired engineer Arthur Morgan.",
+      "start_sec": 32.72,
+      "speech_end_sec": 38.74,
+      "end_sec": 39.3,
+      "words": [
+        {
+          "text": "When",
+          "start": 32.78,
+          "end": 32.86
+        },
+        {
+          "text": "the",
+          "start": 32.86,
+          "end": 32.92
+        },
+        {
+          "text": "water",
+          "start": 32.92,
+          "end": 33.06
+        },
+        {
+          "text": "finally",
+          "start": 33.06,
+          "end": 33.34
+        },
+        {
+          "text": "dropped",
+          "start": 33.34,
+          "end": 33.64
+        },
+        {
+          "text": "Dayton",
+          "start": 34.02,
+          "end": 34.14
+        },
+        {
+          "text": "residents",
+          "start": 34.14,
+          "end": 34.4
+        },
+        {
+          "text": "raised",
+          "start": 34.4,
+          "end": 34.82
+        },
+        {
+          "text": "two",
+          "start": 34.82,
+          "end": 35.08
+        },
+        {
+          "text": "million",
+          "start": 35.08,
+          "end": 35.22
+        },
+        {
+          "text": "dollars",
+          "start": 35.22,
+          "end": 35.25
+        },
+        {
+          "text": "themselves",
+          "start": 35.22,
+          "end": 36.0
+        },
+        {
+          "text": "refusing",
+          "start": 36.26,
+          "end": 36.52
+        },
+        {
+          "text": "to",
+          "start": 36.52,
+          "end": 36.72
+        },
+        {
+          "text": "wait",
+          "start": 36.72,
+          "end": 36.84
+        },
+        {
+          "text": "for",
+          "start": 36.84,
+          "end": 36.98
+        },
+        {
+          "text": "Washington",
+          "start": 36.98,
+          "end": 37.26
+        },
+        {
+          "text": "and",
+          "start": 37.26,
+          "end": 37.7
+        },
+        {
+          "text": "hired",
+          "start": 37.7,
+          "end": 37.88
+        },
+        {
+          "text": "engineer",
+          "start": 37.88,
+          "end": 38.2
+        },
+        {
+          "text": "Arthur",
+          "start": 38.2,
+          "end": 38.5
+        },
+        {
+          "text": "Morgan",
+          "start": 38.5,
+          "end": 38.74
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "They built five massive dry earthen dams across the Miami Valley, creating America's first regional flood-control district\u2014and Dayton has never flooded since.",
+      "start_sec": 39.3,
+      "speech_end_sec": 46.26,
+      "end_sec": 46.98,
+      "words": [
+        {
+          "text": "They",
+          "start": 39.36,
+          "end": 39.42
+        },
+        {
+          "text": "built",
+          "start": 39.42,
+          "end": 39.58
+        },
+        {
+          "text": "five",
+          "start": 39.58,
+          "end": 39.88
+        },
+        {
+          "text": "massive",
+          "start": 39.88,
+          "end": 40.26
+        },
+        {
+          "text": "dry",
+          "start": 40.26,
+          "end": 40.56
+        },
+        {
+          "text": "earthen",
+          "start": 40.56,
+          "end": 40.94
+        },
+        {
+          "text": "dams",
+          "start": 40.94,
+          "end": 41.1
+        },
+        {
+          "text": "across",
+          "start": 41.1,
+          "end": 41.44
+        },
+        {
+          "text": "the",
+          "start": 41.44,
+          "end": 41.66
+        },
+        {
+          "text": "Miami",
+          "start": 41.66,
+          "end": 41.78
+        },
+        {
+          "text": "Valley",
+          "start": 41.78,
+          "end": 42.18
+        },
+        {
+          "text": "creating",
+          "start": 42.5,
+          "end": 42.74
+        },
+        {
+          "text": "America's",
+          "start": 42.74,
+          "end": 43.2
+        },
+        {
+          "text": "first",
+          "start": 43.2,
+          "end": 43.38
+        },
+        {
+          "text": "regional",
+          "start": 43.38,
+          "end": 43.76
+        },
+        {
+          "text": "flood-control",
+          "start": 43.76,
+          "end": 44.16
+        },
+        {
+          "text": "district",
+          "start": 44.16,
+          "end": 44.6
+        },
+        {
+          "text": "and",
+          "start": 44.98,
+          "end": 45.1
+        },
+        {
+          "text": "Dayton",
+          "start": 45.1,
+          "end": 45.26
+        },
+        {
+          "text": "has",
+          "start": 45.26,
+          "end": 45.48
+        },
+        {
+          "text": "never",
+          "start": 45.48,
+          "end": 45.78
+        },
+        {
+          "text": "flooded",
+          "start": 45.78,
+          "end": 46.02
+        },
+        {
+          "text": "since",
+          "start": 46.02,
+          "end": 46.26
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment FLOOD if you never knew about Ohio's worst disaster\u2014and now you know...",
+      "start_sec": 46.98,
+      "speech_end_sec": 50.1,
+      "end_sec": 50.332,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 47.04,
+          "end": 47.14
+        },
+        {
+          "text": "FLOOD",
+          "start": 47.14,
+          "end": 47.46
+        },
+        {
+          "text": "if",
+          "start": 47.46,
+          "end": 47.72
+        },
+        {
+          "text": "you",
+          "start": 47.72,
+          "end": 47.8
+        },
+        {
+          "text": "never",
+          "start": 47.8,
+          "end": 47.92
+        },
+        {
+          "text": "knew",
+          "start": 47.92,
+          "end": 48.12
+        },
+        {
+          "text": "about",
+          "start": 48.12,
+          "end": 48.3
+        },
+        {
+          "text": "Ohio's",
+          "start": 48.3,
+          "end": 48.66
+        },
+        {
+          "text": "worst",
+          "start": 48.66,
+          "end": 48.8
+        },
+        {
+          "text": "disaster",
+          "start": 48.8,
+          "end": 49.14
+        },
+        {
+          "text": "and",
+          "start": 49.64,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.94
+        },
+        {
+          "text": "know",
+          "start": 49.94,
+          "end": 50.1
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1913",
+      "start": 0.08,
+      "end": 0.5
+    },
+    {
+      "text": "four",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "text": "days",
+      "start": 1.28,
+      "end": 1.48
+    },
+    {
+      "text": "of",
+      "start": 1.48,
+      "end": 1.62
+    },
+    {
+      "text": "freezing",
+      "start": 1.62,
+      "end": 1.78
+    },
+    {
+      "text": "rain",
+      "start": 1.78,
+      "end": 2.08
+    },
+    {
+      "text": "buried",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "downtown",
+      "start": 2.32,
+      "end": 2.66
+    },
+    {
+      "text": "Dayton",
+      "start": 2.66,
+      "end": 3.0
+    },
+    {
+      "text": "Ohio",
+      "start": 3.2,
+      "end": 3.36
+    },
+    {
+      "text": "under",
+      "start": 3.36,
+      "end": 3.7
+    },
+    {
+      "text": "20",
+      "start": 3.7,
+      "end": 3.96
+    },
+    {
+      "text": "feet",
+      "start": 3.96,
+      "end": 4.18
+    },
+    {
+      "text": "of",
+      "start": 4.18,
+      "end": 4.28
+    },
+    {
+      "text": "water",
+      "start": 4.28,
+      "end": 4.5
+    },
+    {
+      "text": "and",
+      "start": 4.5,
+      "end": 4.92
+    },
+    {
+      "text": "killed",
+      "start": 4.92,
+      "end": 5.1
+    },
+    {
+      "text": "over",
+      "start": 5.1,
+      "end": 5.34
+    },
+    {
+      "text": "360",
+      "start": 5.34,
+      "end": 5.6
+    },
+    {
+      "text": "people",
+      "start": 5.6,
+      "end": 6.38
+    },
+    {
+      "text": "Sitting",
+      "start": 6.86,
+      "end": 7.08
+    },
+    {
+      "text": "right",
+      "start": 7.08,
+      "end": 7.32
+    },
+    {
+      "text": "where",
+      "start": 7.32,
+      "end": 7.48
+    },
+    {
+      "text": "four",
+      "start": 7.48,
+      "end": 7.68
+    },
+    {
+      "text": "rivers",
+      "start": 7.68,
+      "end": 7.9
+    },
+    {
+      "text": "collide",
+      "start": 7.9,
+      "end": 8.2
+    },
+    {
+      "text": "Dayton",
+      "start": 8.88,
+      "end": 8.91
+    },
+    {
+      "text": "watched",
+      "start": 8.88,
+      "end": 9.14
+    },
+    {
+      "text": "nearly",
+      "start": 9.14,
+      "end": 9.42
+    },
+    {
+      "text": "eleven",
+      "start": 9.42,
+      "end": 9.8
+    },
+    {
+      "text": "inches",
+      "start": 9.8,
+      "end": 10.08
+    },
+    {
+      "text": "of",
+      "start": 10.08,
+      "end": 10.24
+    },
+    {
+      "text": "rain",
+      "start": 10.24,
+      "end": 10.4
+    },
+    {
+      "text": "slam",
+      "start": 10.4,
+      "end": 10.7
+    },
+    {
+      "text": "into",
+      "start": 10.7,
+      "end": 10.94
+    },
+    {
+      "text": "frozen",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "text": "March",
+      "start": 11.2,
+      "end": 11.5
+    },
+    {
+      "text": "soil",
+      "start": 11.5,
+      "end": 11.74
+    },
+    {
+      "text": "with",
+      "start": 11.74,
+      "end": 12.06
+    },
+    {
+      "text": "nowhere",
+      "start": 12.06,
+      "end": 12.28
+    },
+    {
+      "text": "to",
+      "start": 12.28,
+      "end": 12.48
+    },
+    {
+      "text": "drain",
+      "start": 12.48,
+      "end": 12.68
+    },
+    {
+      "text": "On",
+      "start": 13.26,
+      "end": 13.34
+    },
+    {
+      "text": "March",
+      "start": 13.34,
+      "end": 13.5
+    },
+    {
+      "text": "25",
+      "start": 13.5,
+      "end": 14.0
+    },
+    {
+      "text": "earthen",
+      "start": 14.34,
+      "end": 14.54
+    },
+    {
+      "text": "levees",
+      "start": 14.54,
+      "end": 14.74
+    },
+    {
+      "text": "snapped",
+      "start": 14.74,
+      "end": 15.04
+    },
+    {
+      "text": "all",
+      "start": 15.04,
+      "end": 15.38
+    },
+    {
+      "text": "at",
+      "start": 15.38,
+      "end": 15.48
+    },
+    {
+      "text": "once",
+      "start": 15.48,
+      "end": 15.66
+    },
+    {
+      "text": "sending",
+      "start": 16.0,
+      "end": 16.26
+    },
+    {
+      "text": "a",
+      "start": 16.26,
+      "end": 16.36
+    },
+    {
+      "text": "roaring",
+      "start": 16.36,
+      "end": 16.56
+    },
+    {
+      "text": "brown",
+      "start": 16.56,
+      "end": 16.82
+    },
+    {
+      "text": "wall",
+      "start": 16.82,
+      "end": 17.14
+    },
+    {
+      "text": "straight",
+      "start": 17.14,
+      "end": 17.4
+    },
+    {
+      "text": "into",
+      "start": 17.4,
+      "end": 17.6
+    },
+    {
+      "text": "brick",
+      "start": 17.6,
+      "end": 17.82
+    },
+    {
+      "text": "storefronts",
+      "start": 17.82,
+      "end": 18.44
+    },
+    {
+      "text": "and",
+      "start": 18.44,
+      "end": 18.52
+    },
+    {
+      "text": "family",
+      "start": 18.52,
+      "end": 18.76
+    },
+    {
+      "text": "homes",
+      "start": 18.76,
+      "end": 19.0
+    },
+    {
+      "text": "Thousands",
+      "start": 19.64,
+      "end": 19.96
+    },
+    {
+      "text": "scrambled",
+      "start": 19.96,
+      "end": 20.22
+    },
+    {
+      "text": "onto",
+      "start": 20.22,
+      "end": 20.54
+    },
+    {
+      "text": "icy",
+      "start": 20.54,
+      "end": 20.74
+    },
+    {
+      "text": "rooftops",
+      "start": 20.74,
+      "end": 21.24
+    },
+    {
+      "text": "as",
+      "start": 21.24,
+      "end": 21.5
+    },
+    {
+      "text": "ruptured",
+      "start": 21.5,
+      "end": 21.82
+    },
+    {
+      "text": "gas",
+      "start": 21.82,
+      "end": 22.0
+    },
+    {
+      "text": "lines",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "text": "lit",
+      "start": 22.26,
+      "end": 22.48
+    },
+    {
+      "text": "entire",
+      "start": 22.48,
+      "end": 22.74
+    },
+    {
+      "text": "flooded",
+      "start": 22.74,
+      "end": 23.1
+    },
+    {
+      "text": "city",
+      "start": 23.1,
+      "end": 23.32
+    },
+    {
+      "text": "blocks",
+      "start": 23.32,
+      "end": 23.5
+    },
+    {
+      "text": "on",
+      "start": 23.5,
+      "end": 23.74
+    },
+    {
+      "text": "fire",
+      "start": 23.74,
+      "end": 24.0
+    },
+    {
+      "text": "while",
+      "start": 24.0,
+      "end": 24.32
+    },
+    {
+      "text": "freezing",
+      "start": 24.32,
+      "end": 24.56
+    },
+    {
+      "text": "water",
+      "start": 24.56,
+      "end": 24.84
+    },
+    {
+      "text": "rose",
+      "start": 24.84,
+      "end": 25.04
+    },
+    {
+      "text": "underneath",
+      "start": 25.04,
+      "end": 25.32
+    },
+    {
+      "text": "One",
+      "start": 25.94,
+      "end": 26.0
+    },
+    {
+      "text": "factory",
+      "start": 26.0,
+      "end": 26.26
+    },
+    {
+      "text": "boss",
+      "start": 26.26,
+      "end": 26.52
+    },
+    {
+      "text": "refused",
+      "start": 26.52,
+      "end": 26.84
+    },
+    {
+      "text": "to",
+      "start": 26.84,
+      "end": 27.1
+    },
+    {
+      "text": "wait",
+      "start": 27.1,
+      "end": 27.2
+    },
+    {
+      "text": "for",
+      "start": 27.2,
+      "end": 29.98
+    },
+    {
+      "text": "help",
+      "start": 29.98,
+      "end": 30.01
+    },
+    {
+      "text": "cash-register",
+      "start": 29.98,
+      "end": 30.01
+    },
+    {
+      "text": "founder",
+      "start": 30.007,
+      "end": 30.037
+    },
+    {
+      "text": "John",
+      "start": 30.033,
+      "end": 30.063
+    },
+    {
+      "text": "Patterson",
+      "start": 30.06,
+      "end": 30.09
+    },
+    {
+      "text": "halted",
+      "start": 30.087,
+      "end": 30.117
+    },
+    {
+      "text": "his",
+      "start": 30.113,
+      "end": 30.143
+    },
+    {
+      "text": "plant",
+      "start": 30.14,
+      "end": 30.17
+    },
+    {
+      "text": "and",
+      "start": 30.14,
+      "end": 30.5
+    },
+    {
+      "text": "built",
+      "start": 30.5,
+      "end": 30.64
+    },
+    {
+      "text": "nearly",
+      "start": 30.64,
+      "end": 30.8
+    },
+    {
+      "text": "300",
+      "start": 30.8,
+      "end": 31.2
+    },
+    {
+      "text": "rescue",
+      "start": 31.2,
+      "end": 31.58
+    },
+    {
+      "text": "boats",
+      "start": 31.58,
+      "end": 31.86
+    },
+    {
+      "text": "overnight",
+      "start": 31.86,
+      "end": 32.14
+    },
+    {
+      "text": "When",
+      "start": 32.78,
+      "end": 32.86
+    },
+    {
+      "text": "the",
+      "start": 32.86,
+      "end": 32.92
+    },
+    {
+      "text": "water",
+      "start": 32.92,
+      "end": 33.06
+    },
+    {
+      "text": "finally",
+      "start": 33.06,
+      "end": 33.34
+    },
+    {
+      "text": "dropped",
+      "start": 33.34,
+      "end": 33.64
+    },
+    {
+      "text": "Dayton",
+      "start": 34.02,
+      "end": 34.14
+    },
+    {
+      "text": "residents",
+      "start": 34.14,
+      "end": 34.4
+    },
+    {
+      "text": "raised",
+      "start": 34.4,
+      "end": 34.82
+    },
+    {
+      "text": "two",
+      "start": 34.82,
+      "end": 35.08
+    },
+    {
+      "text": "million",
+      "start": 35.08,
+      "end": 35.22
+    },
+    {
+      "text": "dollars",
+      "start": 35.22,
+      "end": 35.25
+    },
+    {
+      "text": "themselves",
+      "start": 35.22,
+      "end": 36.0
+    },
+    {
+      "text": "refusing",
+      "start": 36.26,
+      "end": 36.52
+    },
+    {
+      "text": "to",
+      "start": 36.52,
+      "end": 36.72
+    },
+    {
+      "text": "wait",
+      "start": 36.72,
+      "end": 36.84
+    },
+    {
+      "text": "for",
+      "start": 36.84,
+      "end": 36.98
+    },
+    {
+      "text": "Washington",
+      "start": 36.98,
+      "end": 37.26
+    },
+    {
+      "text": "and",
+      "start": 37.26,
+      "end": 37.7
+    },
+    {
+      "text": "hired",
+      "start": 37.7,
+      "end": 37.88
+    },
+    {
+      "text": "engineer",
+      "start": 37.88,
+      "end": 38.2
+    },
+    {
+      "text": "Arthur",
+      "start": 38.2,
+      "end": 38.5
+    },
+    {
+      "text": "Morgan",
+      "start": 38.5,
+      "end": 38.74
+    },
+    {
+      "text": "They",
+      "start": 39.36,
+      "end": 39.42
+    },
+    {
+      "text": "built",
+      "start": 39.42,
+      "end": 39.58
+    },
+    {
+      "text": "five",
+      "start": 39.58,
+      "end": 39.88
+    },
+    {
+      "text": "massive",
+      "start": 39.88,
+      "end": 40.26
+    },
+    {
+      "text": "dry",
+      "start": 40.26,
+      "end": 40.56
+    },
+    {
+      "text": "earthen",
+      "start": 40.56,
+      "end": 40.94
+    },
+    {
+      "text": "dams",
+      "start": 40.94,
+      "end": 41.1
+    },
+    {
+      "text": "across",
+      "start": 41.1,
+      "end": 41.44
+    },
+    {
+      "text": "the",
+      "start": 41.44,
+      "end": 41.66
+    },
+    {
+      "text": "Miami",
+      "start": 41.66,
+      "end": 41.78
+    },
+    {
+      "text": "Valley",
+      "start": 41.78,
+      "end": 42.18
+    },
+    {
+      "text": "creating",
+      "start": 42.5,
+      "end": 42.74
+    },
+    {
+      "text": "America's",
+      "start": 42.74,
+      "end": 43.2
+    },
+    {
+      "text": "first",
+      "start": 43.2,
+      "end": 43.38
+    },
+    {
+      "text": "regional",
+      "start": 43.38,
+      "end": 43.76
+    },
+    {
+      "text": "flood-control",
+      "start": 43.76,
+      "end": 44.16
+    },
+    {
+      "text": "district",
+      "start": 44.16,
+      "end": 44.6
+    },
+    {
+      "text": "and",
+      "start": 44.98,
+      "end": 45.1
+    },
+    {
+      "text": "Dayton",
+      "start": 45.1,
+      "end": 45.26
+    },
+    {
+      "text": "has",
+      "start": 45.26,
+      "end": 45.48
+    },
+    {
+      "text": "never",
+      "start": 45.48,
+      "end": 45.78
+    },
+    {
+      "text": "flooded",
+      "start": 45.78,
+      "end": 46.02
+    },
+    {
+      "text": "since",
+      "start": 46.02,
+      "end": 46.26
+    },
+    {
+      "text": "Comment",
+      "start": 47.04,
+      "end": 47.14
+    },
+    {
+      "text": "FLOOD",
+      "start": 47.14,
+      "end": 47.46
+    },
+    {
+      "text": "if",
+      "start": 47.46,
+      "end": 47.72
+    },
+    {
+      "text": "you",
+      "start": 47.72,
+      "end": 47.8
+    },
+    {
+      "text": "never",
+      "start": 47.8,
+      "end": 47.92
+    },
+    {
+      "text": "knew",
+      "start": 47.92,
+      "end": 48.12
+    },
+    {
+      "text": "about",
+      "start": 48.12,
+      "end": 48.3
+    },
+    {
+      "text": "Ohio's",
+      "start": 48.3,
+      "end": 48.66
+    },
+    {
+      "text": "worst",
+      "start": 48.66,
+      "end": 48.8
+    },
+    {
+      "text": "disaster",
+      "start": 48.8,
+      "end": 49.14
+    },
+    {
+      "text": "and",
+      "start": 49.64,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.94
+    },
+    {
+      "text": "know",
+      "start": 49.94,
+      "end": 50.1
+    }
+  ]
+}

@@ -241,7 +241,34 @@ def align_narration(
     with open(out_timings_path, "w", encoding="utf-8") as f:
         json.dump(out_meta, f, indent=2)
 
-    print(f"Saved {out_timings_path} ({total_dur:.2f}s, {len(all_words)} aligned words):")
+    # 6. Export clean English SRT (for YouTube/Facebook Reels closed captions)
+    def _fmt_srt(sec: float) -> str:
+        ms = max(0, int(round(sec * 1000)))
+        h, rem = divmod(ms, 3600000)
+        m, rem = divmod(rem, 60000)
+        s, rem = divmod(rem, 1000)
+        return f"{h:02d}:{m:02d}:{s:02d},{rem:03d}"
+
+    srt_lines = []
+    cue_idx = 1
+    for sc in timeline:
+        sw = sc["words"]
+        buf = []
+        for w in sw:
+            candidate = " ".join([x["text"] for x in buf] + [w["text"]])
+            if buf and (len(buf) >= 5 or len(candidate) > 38):
+                srt_lines.append(f"{cue_idx}\n{_fmt_srt(buf[0]['start'])} --> {_fmt_srt(buf[-1]['end'])}\n{' '.join(x['text'] for x in buf)}\n")
+                cue_idx += 1
+                buf = [w]
+            else:
+                buf.append(w)
+        if buf:
+            srt_lines.append(f"{cue_idx}\n{_fmt_srt(buf[0]['start'])} --> {_fmt_srt(buf[-1]['end'])}\n{' '.join(x['text'] for x in buf)}\n")
+            cue_idx += 1
+    out_srt_path = out_timings_path.parent / "legendas.srt"
+    out_srt_path.write_text("\n".join(srt_lines), encoding="utf-8")
+
+    print(f"Saved {out_timings_path} + {out_srt_path.name} ({total_dur:.2f}s, {len(all_words)} aligned words):")
     for sc in timeline:
         print(f"  {sc['id']}: {sc['start_sec']:6.2f}s -> {sc['end_sec']:6.2f}s ({sc['end_sec']-sc['start_sec']:.2f}s)")
     return out_meta

@@ -1,0 +1,1680 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.363,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In freezing January 1937, two weeks of nonstop rain left one million Americans homeless along the Ohio River.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.46,
+      "end_sec": 5.92,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "freezing",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "January",
+          "start": 0.3,
+          "end": 0.6
+        },
+        {
+          "text": "1937",
+          "start": 0.6,
+          "end": 1.34
+        },
+        {
+          "text": "two",
+          "start": 1.86,
+          "end": 2.08
+        },
+        {
+          "text": "weeks",
+          "start": 2.08,
+          "end": 2.28
+        },
+        {
+          "text": "of",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "text": "nonstop",
+          "start": 2.44,
+          "end": 2.88
+        },
+        {
+          "text": "rain",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "text": "left",
+          "start": 3.12,
+          "end": 3.3
+        },
+        {
+          "text": "one",
+          "start": 3.3,
+          "end": 3.56
+        },
+        {
+          "text": "million",
+          "start": 3.56,
+          "end": 3.78
+        },
+        {
+          "text": "Americans",
+          "start": 3.78,
+          "end": 4.06
+        },
+        {
+          "text": "homeless",
+          "start": 4.06,
+          "end": 4.4
+        },
+        {
+          "text": "along",
+          "start": 4.4,
+          "end": 4.82
+        },
+        {
+          "text": "the",
+          "start": 4.82,
+          "end": 4.94
+        },
+        {
+          "text": "Ohio",
+          "start": 4.94,
+          "end": 5.04
+        },
+        {
+          "text": "River",
+          "start": 5.04,
+          "end": 5.46
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Striking in the dead center of the Great Depression, storms dumped four times normal monthly rain from Pittsburgh all the way to Illinois.",
+      "start_sec": 5.92,
+      "speech_end_sec": 11.34,
+      "end_sec": 11.88,
+      "words": [
+        {
+          "text": "Striking",
+          "start": 5.98,
+          "end": 6.3
+        },
+        {
+          "text": "in",
+          "start": 6.3,
+          "end": 6.42
+        },
+        {
+          "text": "the",
+          "start": 6.42,
+          "end": 6.48
+        },
+        {
+          "text": "dead",
+          "start": 6.48,
+          "end": 6.62
+        },
+        {
+          "text": "center",
+          "start": 6.62,
+          "end": 6.86
+        },
+        {
+          "text": "of",
+          "start": 6.86,
+          "end": 7.04
+        },
+        {
+          "text": "the",
+          "start": 7.04,
+          "end": 7.1
+        },
+        {
+          "text": "Great",
+          "start": 7.1,
+          "end": 7.24
+        },
+        {
+          "text": "Depression",
+          "start": 7.24,
+          "end": 7.62
+        },
+        {
+          "text": "storms",
+          "start": 7.98,
+          "end": 8.22
+        },
+        {
+          "text": "dumped",
+          "start": 8.22,
+          "end": 8.54
+        },
+        {
+          "text": "four",
+          "start": 8.54,
+          "end": 8.84
+        },
+        {
+          "text": "times",
+          "start": 8.84,
+          "end": 9.16
+        },
+        {
+          "text": "normal",
+          "start": 9.16,
+          "end": 9.36
+        },
+        {
+          "text": "monthly",
+          "start": 9.36,
+          "end": 9.68
+        },
+        {
+          "text": "rain",
+          "start": 9.68,
+          "end": 10.02
+        },
+        {
+          "text": "from",
+          "start": 10.02,
+          "end": 10.24
+        },
+        {
+          "text": "Pittsburgh",
+          "start": 10.24,
+          "end": 10.42
+        },
+        {
+          "text": "all",
+          "start": 10.42,
+          "end": 10.82
+        },
+        {
+          "text": "the",
+          "start": 10.82,
+          "end": 10.92
+        },
+        {
+          "text": "way",
+          "start": 10.92,
+          "end": 11.04
+        },
+        {
+          "text": "to",
+          "start": 11.04,
+          "end": 11.14
+        },
+        {
+          "text": "Illinois",
+          "start": 11.14,
+          "end": 11.34
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "On January 26, the Ohio River surged to an all-time record eighty feet in Cincinnati, knocking out power, water, and winter heat.",
+      "start_sec": 11.88,
+      "speech_end_sec": 18.18,
+      "end_sec": 18.8,
+      "words": [
+        {
+          "text": "On",
+          "start": 11.94,
+          "end": 12.1
+        },
+        {
+          "text": "January",
+          "start": 12.1,
+          "end": 12.28
+        },
+        {
+          "text": "26",
+          "start": 12.28,
+          "end": 12.88
+        },
+        {
+          "text": "the",
+          "start": 13.24,
+          "end": 13.38
+        },
+        {
+          "text": "Ohio",
+          "start": 13.38,
+          "end": 13.52
+        },
+        {
+          "text": "River",
+          "start": 13.52,
+          "end": 13.84
+        },
+        {
+          "text": "surged",
+          "start": 13.84,
+          "end": 14.06
+        },
+        {
+          "text": "to",
+          "start": 14.06,
+          "end": 14.34
+        },
+        {
+          "text": "an",
+          "start": 14.34,
+          "end": 14.4
+        },
+        {
+          "text": "all-time",
+          "start": 14.4,
+          "end": 14.76
+        },
+        {
+          "text": "record",
+          "start": 14.76,
+          "end": 15.04
+        },
+        {
+          "text": "eighty",
+          "start": 15.04,
+          "end": 15.26
+        },
+        {
+          "text": "feet",
+          "start": 15.26,
+          "end": 15.5
+        },
+        {
+          "text": "in",
+          "start": 15.5,
+          "end": 15.62
+        },
+        {
+          "text": "Cincinnati",
+          "start": 15.62,
+          "end": 15.9
+        },
+        {
+          "text": "knocking",
+          "start": 16.42,
+          "end": 16.58
+        },
+        {
+          "text": "out",
+          "start": 16.58,
+          "end": 16.78
+        },
+        {
+          "text": "power",
+          "start": 16.78,
+          "end": 17.0
+        },
+        {
+          "text": "water",
+          "start": 17.34,
+          "end": 17.48
+        },
+        {
+          "text": "and",
+          "start": 17.72,
+          "end": 17.78
+        },
+        {
+          "text": "winter",
+          "start": 17.78,
+          "end": 17.9
+        },
+        {
+          "text": "heat",
+          "start": 17.9,
+          "end": 18.18
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Downriver in Louisville, Kentucky, brown floodwaters swallowed seventy percent of the entire city, forcing 175,000 residents to flee in boats.",
+      "start_sec": 18.8,
+      "speech_end_sec": 25.86,
+      "end_sec": 25.86,
+      "words": [
+        {
+          "text": "Downriver",
+          "start": 18.86,
+          "end": 19.18
+        },
+        {
+          "text": "in",
+          "start": 19.18,
+          "end": 19.38
+        },
+        {
+          "text": "Louisville",
+          "start": 19.38,
+          "end": 19.5
+        },
+        {
+          "text": "Kentucky",
+          "start": 20.04,
+          "end": 20.07
+        },
+        {
+          "text": "brown",
+          "start": 20.42,
+          "end": 20.56
+        },
+        {
+          "text": "floodwaters",
+          "start": 20.56,
+          "end": 21.14
+        },
+        {
+          "text": "swallowed",
+          "start": 21.14,
+          "end": 21.36
+        },
+        {
+          "text": "seventy",
+          "start": 21.36,
+          "end": 21.72
+        },
+        {
+          "text": "percent",
+          "start": 21.72,
+          "end": 22.08
+        },
+        {
+          "text": "of",
+          "start": 22.08,
+          "end": 22.26
+        },
+        {
+          "text": "the",
+          "start": 22.26,
+          "end": 22.36
+        },
+        {
+          "text": "entire",
+          "start": 22.36,
+          "end": 22.46
+        },
+        {
+          "text": "city",
+          "start": 22.46,
+          "end": 22.86
+        },
+        {
+          "text": "forcing",
+          "start": 23.22,
+          "end": 23.48
+        },
+        {
+          "text": "175,000",
+          "start": 23.48,
+          "end": 24.86
+        },
+        {
+          "text": "residents",
+          "start": 24.86,
+          "end": 25.06
+        },
+        {
+          "text": "to",
+          "start": 25.06,
+          "end": 25.4
+        },
+        {
+          "text": "flee",
+          "start": 25.4,
+          "end": 25.56
+        },
+        {
+          "text": "in",
+          "start": 25.56,
+          "end": 25.68
+        },
+        {
+          "text": "boats",
+          "start": 25.68,
+          "end": 25.86
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Refugees lined up outside Churchill Downs while LIFE photographer Margaret Bourke-White captured haunting images of families stranded in winter mud.",
+      "start_sec": 25.86,
+      "speech_end_sec": 32.32,
+      "end_sec": 32.7,
+      "words": [
+        {
+          "text": "Refugees",
+          "start": 25.86,
+          "end": 26.76
+        },
+        {
+          "text": "lined",
+          "start": 26.76,
+          "end": 27.08
+        },
+        {
+          "text": "up",
+          "start": 27.08,
+          "end": 27.28
+        },
+        {
+          "text": "outside",
+          "start": 27.28,
+          "end": 27.42
+        },
+        {
+          "text": "Churchill",
+          "start": 27.42,
+          "end": 27.78
+        },
+        {
+          "text": "Downs",
+          "start": 27.78,
+          "end": 28.16
+        },
+        {
+          "text": "while",
+          "start": 28.42,
+          "end": 28.48
+        },
+        {
+          "text": "LIFE",
+          "start": 28.48,
+          "end": 28.68
+        },
+        {
+          "text": "photographer",
+          "start": 28.68,
+          "end": 29.06
+        },
+        {
+          "text": "Margaret",
+          "start": 29.06,
+          "end": 29.36
+        },
+        {
+          "text": "Bourke-White",
+          "start": 29.36,
+          "end": 29.84
+        },
+        {
+          "text": "captured",
+          "start": 29.84,
+          "end": 30.18
+        },
+        {
+          "text": "haunting",
+          "start": 30.18,
+          "end": 30.46
+        },
+        {
+          "text": "images",
+          "start": 30.46,
+          "end": 30.84
+        },
+        {
+          "text": "of",
+          "start": 30.84,
+          "end": 31.02
+        },
+        {
+          "text": "families",
+          "start": 31.02,
+          "end": 31.32
+        },
+        {
+          "text": "stranded",
+          "start": 31.32,
+          "end": 31.6
+        },
+        {
+          "text": "in",
+          "start": 31.6,
+          "end": 31.86
+        },
+        {
+          "text": "winter",
+          "start": 31.86,
+          "end": 31.98
+        },
+        {
+          "text": "mud",
+          "start": 31.98,
+          "end": 32.32
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Across the valley, roughly 385 people perished and half a billion Depression-era dollars vanished beneath the surging current.",
+      "start_sec": 32.7,
+      "speech_end_sec": 38.5,
+      "end_sec": 38.94,
+      "words": [
+        {
+          "text": "Across",
+          "start": 32.76,
+          "end": 32.94
+        },
+        {
+          "text": "the",
+          "start": 32.94,
+          "end": 33.16
+        },
+        {
+          "text": "valley",
+          "start": 33.16,
+          "end": 33.4
+        },
+        {
+          "text": "roughly",
+          "start": 33.62,
+          "end": 33.86
+        },
+        {
+          "text": "385",
+          "start": 33.86,
+          "end": 34.2
+        },
+        {
+          "text": "people",
+          "start": 34.2,
+          "end": 35.1
+        },
+        {
+          "text": "perished",
+          "start": 35.1,
+          "end": 35.4
+        },
+        {
+          "text": "and",
+          "start": 35.76,
+          "end": 35.82
+        },
+        {
+          "text": "half",
+          "start": 35.82,
+          "end": 35.96
+        },
+        {
+          "text": "a",
+          "start": 35.96,
+          "end": 36.1
+        },
+        {
+          "text": "billion",
+          "start": 36.1,
+          "end": 36.28
+        },
+        {
+          "text": "Depression-era",
+          "start": 36.28,
+          "end": 36.58
+        },
+        {
+          "text": "dollars",
+          "start": 36.58,
+          "end": 37.26
+        },
+        {
+          "text": "vanished",
+          "start": 37.26,
+          "end": 37.42
+        },
+        {
+          "text": "beneath",
+          "start": 37.42,
+          "end": 37.82
+        },
+        {
+          "text": "the",
+          "start": 37.82,
+          "end": 38.0
+        },
+        {
+          "text": "surging",
+          "start": 38.0,
+          "end": 38.2
+        },
+        {
+          "text": "current",
+          "start": 38.2,
+          "end": 38.5
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "To make sure 1937 never happened again, the Army Corps of Engineers ringed Ohio River cities with towering concrete floodwalls and giant pump stations.",
+      "start_sec": 38.94,
+      "speech_end_sec": 45.76,
+      "end_sec": 45.76,
+      "words": [
+        {
+          "text": "To",
+          "start": 39.0,
+          "end": 39.08
+        },
+        {
+          "text": "make",
+          "start": 39.08,
+          "end": 39.22
+        },
+        {
+          "text": "sure",
+          "start": 39.22,
+          "end": 39.36
+        },
+        {
+          "text": "1937",
+          "start": 39.36,
+          "end": 39.96
+        },
+        {
+          "text": "never",
+          "start": 39.96,
+          "end": 40.36
+        },
+        {
+          "text": "happened",
+          "start": 40.36,
+          "end": 40.64
+        },
+        {
+          "text": "again",
+          "start": 40.64,
+          "end": 40.9
+        },
+        {
+          "text": "the",
+          "start": 41.3,
+          "end": 41.38
+        },
+        {
+          "text": "Army",
+          "start": 41.38,
+          "end": 41.54
+        },
+        {
+          "text": "Corps",
+          "start": 41.54,
+          "end": 41.76
+        },
+        {
+          "text": "of",
+          "start": 41.76,
+          "end": 41.9
+        },
+        {
+          "text": "Engineers",
+          "start": 41.9,
+          "end": 42.1
+        },
+        {
+          "text": "ringed",
+          "start": 42.1,
+          "end": 42.58
+        },
+        {
+          "text": "Ohio",
+          "start": 42.58,
+          "end": 42.66
+        },
+        {
+          "text": "River",
+          "start": 42.66,
+          "end": 42.98
+        },
+        {
+          "text": "cities",
+          "start": 42.98,
+          "end": 43.26
+        },
+        {
+          "text": "with",
+          "start": 43.26,
+          "end": 43.44
+        },
+        {
+          "text": "towering",
+          "start": 43.44,
+          "end": 43.68
+        },
+        {
+          "text": "concrete",
+          "start": 43.68,
+          "end": 44.06
+        },
+        {
+          "text": "floodwalls",
+          "start": 44.06,
+          "end": 44.68
+        },
+        {
+          "text": "and",
+          "start": 44.68,
+          "end": 45.04
+        },
+        {
+          "text": "giant",
+          "start": 45.04,
+          "end": 45.24
+        },
+        {
+          "text": "pump",
+          "start": 45.24,
+          "end": 45.46
+        },
+        {
+          "text": "stations",
+          "start": 45.46,
+          "end": 45.76
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment WALL if your family remembers the Great Flood of 1937\u2014and now you know...",
+      "start_sec": 45.76,
+      "speech_end_sec": 50.12,
+      "end_sec": 50.363,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 45.76,
+          "end": 46.48
+        },
+        {
+          "text": "WALL",
+          "start": 46.48,
+          "end": 46.82
+        },
+        {
+          "text": "if",
+          "start": 46.82,
+          "end": 47.14
+        },
+        {
+          "text": "your",
+          "start": 47.14,
+          "end": 47.24
+        },
+        {
+          "text": "family",
+          "start": 47.24,
+          "end": 47.52
+        },
+        {
+          "text": "remembers",
+          "start": 47.52,
+          "end": 47.94
+        },
+        {
+          "text": "the",
+          "start": 47.94,
+          "end": 48.04
+        },
+        {
+          "text": "Great",
+          "start": 48.04,
+          "end": 48.2
+        },
+        {
+          "text": "Flood",
+          "start": 48.2,
+          "end": 48.4
+        },
+        {
+          "text": "of",
+          "start": 48.4,
+          "end": 48.54
+        },
+        {
+          "text": "1937",
+          "start": 48.54,
+          "end": 49.02
+        },
+        {
+          "text": "and",
+          "start": 49.5,
+          "end": 49.68
+        },
+        {
+          "text": "now",
+          "start": 49.68,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.96
+        },
+        {
+          "text": "know",
+          "start": 49.96,
+          "end": 50.12
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "freezing",
+      "start": 0.08,
+      "end": 0.3
+    },
+    {
+      "text": "January",
+      "start": 0.3,
+      "end": 0.6
+    },
+    {
+      "text": "1937",
+      "start": 0.6,
+      "end": 1.34
+    },
+    {
+      "text": "two",
+      "start": 1.86,
+      "end": 2.08
+    },
+    {
+      "text": "weeks",
+      "start": 2.08,
+      "end": 2.28
+    },
+    {
+      "text": "of",
+      "start": 2.28,
+      "end": 2.44
+    },
+    {
+      "text": "nonstop",
+      "start": 2.44,
+      "end": 2.88
+    },
+    {
+      "text": "rain",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "text": "left",
+      "start": 3.12,
+      "end": 3.3
+    },
+    {
+      "text": "one",
+      "start": 3.3,
+      "end": 3.56
+    },
+    {
+      "text": "million",
+      "start": 3.56,
+      "end": 3.78
+    },
+    {
+      "text": "Americans",
+      "start": 3.78,
+      "end": 4.06
+    },
+    {
+      "text": "homeless",
+      "start": 4.06,
+      "end": 4.4
+    },
+    {
+      "text": "along",
+      "start": 4.4,
+      "end": 4.82
+    },
+    {
+      "text": "the",
+      "start": 4.82,
+      "end": 4.94
+    },
+    {
+      "text": "Ohio",
+      "start": 4.94,
+      "end": 5.04
+    },
+    {
+      "text": "River",
+      "start": 5.04,
+      "end": 5.46
+    },
+    {
+      "text": "Striking",
+      "start": 5.98,
+      "end": 6.3
+    },
+    {
+      "text": "in",
+      "start": 6.3,
+      "end": 6.42
+    },
+    {
+      "text": "the",
+      "start": 6.42,
+      "end": 6.48
+    },
+    {
+      "text": "dead",
+      "start": 6.48,
+      "end": 6.62
+    },
+    {
+      "text": "center",
+      "start": 6.62,
+      "end": 6.86
+    },
+    {
+      "text": "of",
+      "start": 6.86,
+      "end": 7.04
+    },
+    {
+      "text": "the",
+      "start": 7.04,
+      "end": 7.1
+    },
+    {
+      "text": "Great",
+      "start": 7.1,
+      "end": 7.24
+    },
+    {
+      "text": "Depression",
+      "start": 7.24,
+      "end": 7.62
+    },
+    {
+      "text": "storms",
+      "start": 7.98,
+      "end": 8.22
+    },
+    {
+      "text": "dumped",
+      "start": 8.22,
+      "end": 8.54
+    },
+    {
+      "text": "four",
+      "start": 8.54,
+      "end": 8.84
+    },
+    {
+      "text": "times",
+      "start": 8.84,
+      "end": 9.16
+    },
+    {
+      "text": "normal",
+      "start": 9.16,
+      "end": 9.36
+    },
+    {
+      "text": "monthly",
+      "start": 9.36,
+      "end": 9.68
+    },
+    {
+      "text": "rain",
+      "start": 9.68,
+      "end": 10.02
+    },
+    {
+      "text": "from",
+      "start": 10.02,
+      "end": 10.24
+    },
+    {
+      "text": "Pittsburgh",
+      "start": 10.24,
+      "end": 10.42
+    },
+    {
+      "text": "all",
+      "start": 10.42,
+      "end": 10.82
+    },
+    {
+      "text": "the",
+      "start": 10.82,
+      "end": 10.92
+    },
+    {
+      "text": "way",
+      "start": 10.92,
+      "end": 11.04
+    },
+    {
+      "text": "to",
+      "start": 11.04,
+      "end": 11.14
+    },
+    {
+      "text": "Illinois",
+      "start": 11.14,
+      "end": 11.34
+    },
+    {
+      "text": "On",
+      "start": 11.94,
+      "end": 12.1
+    },
+    {
+      "text": "January",
+      "start": 12.1,
+      "end": 12.28
+    },
+    {
+      "text": "26",
+      "start": 12.28,
+      "end": 12.88
+    },
+    {
+      "text": "the",
+      "start": 13.24,
+      "end": 13.38
+    },
+    {
+      "text": "Ohio",
+      "start": 13.38,
+      "end": 13.52
+    },
+    {
+      "text": "River",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "text": "surged",
+      "start": 13.84,
+      "end": 14.06
+    },
+    {
+      "text": "to",
+      "start": 14.06,
+      "end": 14.34
+    },
+    {
+      "text": "an",
+      "start": 14.34,
+      "end": 14.4
+    },
+    {
+      "text": "all-time",
+      "start": 14.4,
+      "end": 14.76
+    },
+    {
+      "text": "record",
+      "start": 14.76,
+      "end": 15.04
+    },
+    {
+      "text": "eighty",
+      "start": 15.04,
+      "end": 15.26
+    },
+    {
+      "text": "feet",
+      "start": 15.26,
+      "end": 15.5
+    },
+    {
+      "text": "in",
+      "start": 15.5,
+      "end": 15.62
+    },
+    {
+      "text": "Cincinnati",
+      "start": 15.62,
+      "end": 15.9
+    },
+    {
+      "text": "knocking",
+      "start": 16.42,
+      "end": 16.58
+    },
+    {
+      "text": "out",
+      "start": 16.58,
+      "end": 16.78
+    },
+    {
+      "text": "power",
+      "start": 16.78,
+      "end": 17.0
+    },
+    {
+      "text": "water",
+      "start": 17.34,
+      "end": 17.48
+    },
+    {
+      "text": "and",
+      "start": 17.72,
+      "end": 17.78
+    },
+    {
+      "text": "winter",
+      "start": 17.78,
+      "end": 17.9
+    },
+    {
+      "text": "heat",
+      "start": 17.9,
+      "end": 18.18
+    },
+    {
+      "text": "Downriver",
+      "start": 18.86,
+      "end": 19.18
+    },
+    {
+      "text": "in",
+      "start": 19.18,
+      "end": 19.38
+    },
+    {
+      "text": "Louisville",
+      "start": 19.38,
+      "end": 19.5
+    },
+    {
+      "text": "Kentucky",
+      "start": 20.04,
+      "end": 20.07
+    },
+    {
+      "text": "brown",
+      "start": 20.42,
+      "end": 20.56
+    },
+    {
+      "text": "floodwaters",
+      "start": 20.56,
+      "end": 21.14
+    },
+    {
+      "text": "swallowed",
+      "start": 21.14,
+      "end": 21.36
+    },
+    {
+      "text": "seventy",
+      "start": 21.36,
+      "end": 21.72
+    },
+    {
+      "text": "percent",
+      "start": 21.72,
+      "end": 22.08
+    },
+    {
+      "text": "of",
+      "start": 22.08,
+      "end": 22.26
+    },
+    {
+      "text": "the",
+      "start": 22.26,
+      "end": 22.36
+    },
+    {
+      "text": "entire",
+      "start": 22.36,
+      "end": 22.46
+    },
+    {
+      "text": "city",
+      "start": 22.46,
+      "end": 22.86
+    },
+    {
+      "text": "forcing",
+      "start": 23.22,
+      "end": 23.48
+    },
+    {
+      "text": "175,000",
+      "start": 23.48,
+      "end": 24.86
+    },
+    {
+      "text": "residents",
+      "start": 24.86,
+      "end": 25.06
+    },
+    {
+      "text": "to",
+      "start": 25.06,
+      "end": 25.4
+    },
+    {
+      "text": "flee",
+      "start": 25.4,
+      "end": 25.56
+    },
+    {
+      "text": "in",
+      "start": 25.56,
+      "end": 25.68
+    },
+    {
+      "text": "boats",
+      "start": 25.68,
+      "end": 25.86
+    },
+    {
+      "text": "Refugees",
+      "start": 25.86,
+      "end": 26.76
+    },
+    {
+      "text": "lined",
+      "start": 26.76,
+      "end": 27.08
+    },
+    {
+      "text": "up",
+      "start": 27.08,
+      "end": 27.28
+    },
+    {
+      "text": "outside",
+      "start": 27.28,
+      "end": 27.42
+    },
+    {
+      "text": "Churchill",
+      "start": 27.42,
+      "end": 27.78
+    },
+    {
+      "text": "Downs",
+      "start": 27.78,
+      "end": 28.16
+    },
+    {
+      "text": "while",
+      "start": 28.42,
+      "end": 28.48
+    },
+    {
+      "text": "LIFE",
+      "start": 28.48,
+      "end": 28.68
+    },
+    {
+      "text": "photographer",
+      "start": 28.68,
+      "end": 29.06
+    },
+    {
+      "text": "Margaret",
+      "start": 29.06,
+      "end": 29.36
+    },
+    {
+      "text": "Bourke-White",
+      "start": 29.36,
+      "end": 29.84
+    },
+    {
+      "text": "captured",
+      "start": 29.84,
+      "end": 30.18
+    },
+    {
+      "text": "haunting",
+      "start": 30.18,
+      "end": 30.46
+    },
+    {
+      "text": "images",
+      "start": 30.46,
+      "end": 30.84
+    },
+    {
+      "text": "of",
+      "start": 30.84,
+      "end": 31.02
+    },
+    {
+      "text": "families",
+      "start": 31.02,
+      "end": 31.32
+    },
+    {
+      "text": "stranded",
+      "start": 31.32,
+      "end": 31.6
+    },
+    {
+      "text": "in",
+      "start": 31.6,
+      "end": 31.86
+    },
+    {
+      "text": "winter",
+      "start": 31.86,
+      "end": 31.98
+    },
+    {
+      "text": "mud",
+      "start": 31.98,
+      "end": 32.32
+    },
+    {
+      "text": "Across",
+      "start": 32.76,
+      "end": 32.94
+    },
+    {
+      "text": "the",
+      "start": 32.94,
+      "end": 33.16
+    },
+    {
+      "text": "valley",
+      "start": 33.16,
+      "end": 33.4
+    },
+    {
+      "text": "roughly",
+      "start": 33.62,
+      "end": 33.86
+    },
+    {
+      "text": "385",
+      "start": 33.86,
+      "end": 34.2
+    },
+    {
+      "text": "people",
+      "start": 34.2,
+      "end": 35.1
+    },
+    {
+      "text": "perished",
+      "start": 35.1,
+      "end": 35.4
+    },
+    {
+      "text": "and",
+      "start": 35.76,
+      "end": 35.82
+    },
+    {
+      "text": "half",
+      "start": 35.82,
+      "end": 35.96
+    },
+    {
+      "text": "a",
+      "start": 35.96,
+      "end": 36.1
+    },
+    {
+      "text": "billion",
+      "start": 36.1,
+      "end": 36.28
+    },
+    {
+      "text": "Depression-era",
+      "start": 36.28,
+      "end": 36.58
+    },
+    {
+      "text": "dollars",
+      "start": 36.58,
+      "end": 37.26
+    },
+    {
+      "text": "vanished",
+      "start": 37.26,
+      "end": 37.42
+    },
+    {
+      "text": "beneath",
+      "start": 37.42,
+      "end": 37.82
+    },
+    {
+      "text": "the",
+      "start": 37.82,
+      "end": 38.0
+    },
+    {
+      "text": "surging",
+      "start": 38.0,
+      "end": 38.2
+    },
+    {
+      "text": "current",
+      "start": 38.2,
+      "end": 38.5
+    },
+    {
+      "text": "To",
+      "start": 39.0,
+      "end": 39.08
+    },
+    {
+      "text": "make",
+      "start": 39.08,
+      "end": 39.22
+    },
+    {
+      "text": "sure",
+      "start": 39.22,
+      "end": 39.36
+    },
+    {
+      "text": "1937",
+      "start": 39.36,
+      "end": 39.96
+    },
+    {
+      "text": "never",
+      "start": 39.96,
+      "end": 40.36
+    },
+    {
+      "text": "happened",
+      "start": 40.36,
+      "end": 40.64
+    },
+    {
+      "text": "again",
+      "start": 40.64,
+      "end": 40.9
+    },
+    {
+      "text": "the",
+      "start": 41.3,
+      "end": 41.38
+    },
+    {
+      "text": "Army",
+      "start": 41.38,
+      "end": 41.54
+    },
+    {
+      "text": "Corps",
+      "start": 41.54,
+      "end": 41.76
+    },
+    {
+      "text": "of",
+      "start": 41.76,
+      "end": 41.9
+    },
+    {
+      "text": "Engineers",
+      "start": 41.9,
+      "end": 42.1
+    },
+    {
+      "text": "ringed",
+      "start": 42.1,
+      "end": 42.58
+    },
+    {
+      "text": "Ohio",
+      "start": 42.58,
+      "end": 42.66
+    },
+    {
+      "text": "River",
+      "start": 42.66,
+      "end": 42.98
+    },
+    {
+      "text": "cities",
+      "start": 42.98,
+      "end": 43.26
+    },
+    {
+      "text": "with",
+      "start": 43.26,
+      "end": 43.44
+    },
+    {
+      "text": "towering",
+      "start": 43.44,
+      "end": 43.68
+    },
+    {
+      "text": "concrete",
+      "start": 43.68,
+      "end": 44.06
+    },
+    {
+      "text": "floodwalls",
+      "start": 44.06,
+      "end": 44.68
+    },
+    {
+      "text": "and",
+      "start": 44.68,
+      "end": 45.04
+    },
+    {
+      "text": "giant",
+      "start": 45.04,
+      "end": 45.24
+    },
+    {
+      "text": "pump",
+      "start": 45.24,
+      "end": 45.46
+    },
+    {
+      "text": "stations",
+      "start": 45.46,
+      "end": 45.76
+    },
+    {
+      "text": "Comment",
+      "start": 45.76,
+      "end": 46.48
+    },
+    {
+      "text": "WALL",
+      "start": 46.48,
+      "end": 46.82
+    },
+    {
+      "text": "if",
+      "start": 46.82,
+      "end": 47.14
+    },
+    {
+      "text": "your",
+      "start": 47.14,
+      "end": 47.24
+    },
+    {
+      "text": "family",
+      "start": 47.24,
+      "end": 47.52
+    },
+    {
+      "text": "remembers",
+      "start": 47.52,
+      "end": 47.94
+    },
+    {
+      "text": "the",
+      "start": 47.94,
+      "end": 48.04
+    },
+    {
+      "text": "Great",
+      "start": 48.04,
+      "end": 48.2
+    },
+    {
+      "text": "Flood",
+      "start": 48.2,
+      "end": 48.4
+    },
+    {
+      "text": "of",
+      "start": 48.4,
+      "end": 48.54
+    },
+    {
+      "text": "1937",
+      "start": 48.54,
+      "end": 49.02
+    },
+    {
+      "text": "and",
+      "start": 49.5,
+      "end": 49.68
+    },
+    {
+      "text": "now",
+      "start": 49.68,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.96
+    },
+    {
+      "text": "know",
+      "start": 49.96,
+      "end": 50.12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "episode": "ep24_hinckley_fire_1894",
+  "video_file": "heartland_mapped_ep24_hinckley_fire_1894.mp4",
+  "duration_sec": 50.35,
+  "visual_jumps_per_10s": 25.82,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 62.0,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 5.37,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

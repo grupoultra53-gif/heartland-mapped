@@ -1,0 +1,1720 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.357,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1896, a monster tornado slammed downtown St. Louis so hard it shot a wooden plank straight through solid iron.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.54,
+      "end_sec": 6.06,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1896",
+          "start": 0.08,
+          "end": 0.42
+        },
+        {
+          "text": "a",
+          "start": 1.12,
+          "end": 1.26
+        },
+        {
+          "text": "monster",
+          "start": 1.26,
+          "end": 1.48
+        },
+        {
+          "text": "tornado",
+          "start": 1.48,
+          "end": 1.86
+        },
+        {
+          "text": "slammed",
+          "start": 1.86,
+          "end": 2.2
+        },
+        {
+          "text": "downtown",
+          "start": 2.2,
+          "end": 2.56
+        },
+        {
+          "text": "St",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "text": "Louis",
+          "start": 2.96,
+          "end": 3.12
+        },
+        {
+          "text": "so",
+          "start": 3.12,
+          "end": 3.38
+        },
+        {
+          "text": "hard",
+          "start": 3.38,
+          "end": 3.66
+        },
+        {
+          "text": "it",
+          "start": 3.66,
+          "end": 3.78
+        },
+        {
+          "text": "shot",
+          "start": 3.78,
+          "end": 3.96
+        },
+        {
+          "text": "a",
+          "start": 3.96,
+          "end": 4.06
+        },
+        {
+          "text": "wooden",
+          "start": 4.06,
+          "end": 4.2
+        },
+        {
+          "text": "plank",
+          "start": 4.2,
+          "end": 4.48
+        },
+        {
+          "text": "straight",
+          "start": 4.48,
+          "end": 4.78
+        },
+        {
+          "text": "through",
+          "start": 4.78,
+          "end": 5.06
+        },
+        {
+          "text": "solid",
+          "start": 5.06,
+          "end": 5.28
+        },
+        {
+          "text": "iron",
+          "start": 5.28,
+          "end": 5.54
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On the evening of May 27, black skies boiled over the Mississippi River with zero tornado warnings and winds nearing 260 miles per hour.",
+      "start_sec": 6.06,
+      "speech_end_sec": 12.72,
+      "end_sec": 13.12,
+      "words": [
+        {
+          "text": "On",
+          "start": 6.12,
+          "end": 6.2
+        },
+        {
+          "text": "the",
+          "start": 6.2,
+          "end": 6.28
+        },
+        {
+          "text": "evening",
+          "start": 6.28,
+          "end": 6.46
+        },
+        {
+          "text": "of",
+          "start": 6.46,
+          "end": 6.64
+        },
+        {
+          "text": "May",
+          "start": 6.64,
+          "end": 6.78
+        },
+        {
+          "text": "27",
+          "start": 6.78,
+          "end": 7.52
+        },
+        {
+          "text": "black",
+          "start": 7.56,
+          "end": 7.72
+        },
+        {
+          "text": "skies",
+          "start": 7.72,
+          "end": 8.08
+        },
+        {
+          "text": "boiled",
+          "start": 8.08,
+          "end": 8.26
+        },
+        {
+          "text": "over",
+          "start": 8.26,
+          "end": 8.6
+        },
+        {
+          "text": "the",
+          "start": 8.6,
+          "end": 8.68
+        },
+        {
+          "text": "Mississippi",
+          "start": 8.68,
+          "end": 8.9
+        },
+        {
+          "text": "River",
+          "start": 8.9,
+          "end": 9.28
+        },
+        {
+          "text": "with",
+          "start": 9.28,
+          "end": 9.48
+        },
+        {
+          "text": "zero",
+          "start": 9.48,
+          "end": 9.72
+        },
+        {
+          "text": "tornado",
+          "start": 9.72,
+          "end": 10.0
+        },
+        {
+          "text": "warnings",
+          "start": 10.0,
+          "end": 10.38
+        },
+        {
+          "text": "and",
+          "start": 10.38,
+          "end": 10.84
+        },
+        {
+          "text": "winds",
+          "start": 10.84,
+          "end": 11.0
+        },
+        {
+          "text": "nearing",
+          "start": 11.0,
+          "end": 11.32
+        },
+        {
+          "text": "260",
+          "start": 11.32,
+          "end": 11.62
+        },
+        {
+          "text": "miles",
+          "start": 11.62,
+          "end": 12.3
+        },
+        {
+          "text": "per",
+          "start": 12.3,
+          "end": 12.52
+        },
+        {
+          "text": "hour",
+          "start": 12.52,
+          "end": 12.72
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "In just twenty terrifying minutes, the violent F4 funnel carved straight through Lafayette Square, Mill Creek Valley, and the crowded riverfront.",
+      "start_sec": 13.12,
+      "speech_end_sec": 19.28,
+      "end_sec": 19.6,
+      "words": [
+        {
+          "text": "In",
+          "start": 13.18,
+          "end": 13.3
+        },
+        {
+          "text": "just",
+          "start": 13.3,
+          "end": 13.42
+        },
+        {
+          "text": "twenty",
+          "start": 13.42,
+          "end": 13.72
+        },
+        {
+          "text": "terrifying",
+          "start": 13.72,
+          "end": 14.06
+        },
+        {
+          "text": "minutes",
+          "start": 14.06,
+          "end": 14.48
+        },
+        {
+          "text": "the",
+          "start": 14.7,
+          "end": 14.82
+        },
+        {
+          "text": "violent",
+          "start": 14.82,
+          "end": 15.04
+        },
+        {
+          "text": "F4",
+          "start": 15.04,
+          "end": 15.48
+        },
+        {
+          "text": "funnel",
+          "start": 15.48,
+          "end": 15.74
+        },
+        {
+          "text": "carved",
+          "start": 15.74,
+          "end": 15.96
+        },
+        {
+          "text": "straight",
+          "start": 15.96,
+          "end": 16.32
+        },
+        {
+          "text": "through",
+          "start": 16.32,
+          "end": 16.54
+        },
+        {
+          "text": "Lafayette",
+          "start": 16.54,
+          "end": 16.74
+        },
+        {
+          "text": "Square",
+          "start": 16.74,
+          "end": 17.14
+        },
+        {
+          "text": "Mill",
+          "start": 17.56,
+          "end": 17.62
+        },
+        {
+          "text": "Creek",
+          "start": 17.62,
+          "end": 17.78
+        },
+        {
+          "text": "Valley",
+          "start": 17.78,
+          "end": 18.08
+        },
+        {
+          "text": "and",
+          "start": 18.44,
+          "end": 18.5
+        },
+        {
+          "text": "the",
+          "start": 18.5,
+          "end": 18.58
+        },
+        {
+          "text": "crowded",
+          "start": 18.58,
+          "end": 18.76
+        },
+        {
+          "text": "riverfront",
+          "start": 18.76,
+          "end": 19.28
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "It hurled steamboats onto shore and slammed head-on into the famous 1874 Eads Bridge\u2014long boasted by engineers as completely tornado-proof.",
+      "start_sec": 19.6,
+      "speech_end_sec": 26.32,
+      "end_sec": 26.78,
+      "words": [
+        {
+          "text": "It",
+          "start": 19.66,
+          "end": 19.8
+        },
+        {
+          "text": "hurled",
+          "start": 19.8,
+          "end": 19.94
+        },
+        {
+          "text": "steamboats",
+          "start": 19.94,
+          "end": 20.46
+        },
+        {
+          "text": "onto",
+          "start": 20.46,
+          "end": 20.64
+        },
+        {
+          "text": "shore",
+          "start": 20.64,
+          "end": 20.92
+        },
+        {
+          "text": "and",
+          "start": 20.92,
+          "end": 21.3
+        },
+        {
+          "text": "slammed",
+          "start": 21.3,
+          "end": 21.5
+        },
+        {
+          "text": "head-on",
+          "start": 21.5,
+          "end": 21.92
+        },
+        {
+          "text": "into",
+          "start": 21.92,
+          "end": 22.08
+        },
+        {
+          "text": "the",
+          "start": 22.08,
+          "end": 22.18
+        },
+        {
+          "text": "famous",
+          "start": 22.18,
+          "end": 22.42
+        },
+        {
+          "text": "1874",
+          "start": 22.42,
+          "end": 23.32
+        },
+        {
+          "text": "Eads",
+          "start": 23.32,
+          "end": 23.6
+        },
+        {
+          "text": "Bridge",
+          "start": 23.6,
+          "end": 23.82
+        },
+        {
+          "text": "long",
+          "start": 23.82,
+          "end": 24.28
+        },
+        {
+          "text": "boasted",
+          "start": 24.28,
+          "end": 24.64
+        },
+        {
+          "text": "by",
+          "start": 24.64,
+          "end": 24.86
+        },
+        {
+          "text": "engineers",
+          "start": 24.86,
+          "end": 25.1
+        },
+        {
+          "text": "as",
+          "start": 25.1,
+          "end": 25.4
+        },
+        {
+          "text": "completely",
+          "start": 25.4,
+          "end": 25.68
+        },
+        {
+          "text": "tornado-proof",
+          "start": 25.68,
+          "end": 26.32
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Miraculously, the world's first great steel-arch bridge refused to fall, though wind drove a two-by-ten pine board right through a thick iron plate.",
+      "start_sec": 26.78,
+      "speech_end_sec": 33.32,
+      "end_sec": 33.9,
+      "words": [
+        {
+          "text": "Miraculously",
+          "start": 26.84,
+          "end": 27.28
+        },
+        {
+          "text": "the",
+          "start": 27.76,
+          "end": 27.82
+        },
+        {
+          "text": "world's",
+          "start": 27.82,
+          "end": 28.14
+        },
+        {
+          "text": "first",
+          "start": 28.14,
+          "end": 28.32
+        },
+        {
+          "text": "great",
+          "start": 28.32,
+          "end": 28.56
+        },
+        {
+          "text": "steel-arch",
+          "start": 28.56,
+          "end": 29.1
+        },
+        {
+          "text": "bridge",
+          "start": 29.1,
+          "end": 29.3
+        },
+        {
+          "text": "refused",
+          "start": 29.3,
+          "end": 29.68
+        },
+        {
+          "text": "to",
+          "start": 29.68,
+          "end": 29.88
+        },
+        {
+          "text": "fall",
+          "start": 29.88,
+          "end": 30.08
+        },
+        {
+          "text": "though",
+          "start": 30.46,
+          "end": 30.56
+        },
+        {
+          "text": "wind",
+          "start": 30.56,
+          "end": 30.72
+        },
+        {
+          "text": "drove",
+          "start": 30.72,
+          "end": 31.02
+        },
+        {
+          "text": "a",
+          "start": 31.02,
+          "end": 31.2
+        },
+        {
+          "text": "two-by-ten",
+          "start": 31.2,
+          "end": 31.7
+        },
+        {
+          "text": "pine",
+          "start": 31.7,
+          "end": 31.88
+        },
+        {
+          "text": "board",
+          "start": 31.88,
+          "end": 32.14
+        },
+        {
+          "text": "right",
+          "start": 32.14,
+          "end": 32.38
+        },
+        {
+          "text": "through",
+          "start": 32.38,
+          "end": 32.6
+        },
+        {
+          "text": "a",
+          "start": 32.6,
+          "end": 32.68
+        },
+        {
+          "text": "thick",
+          "start": 32.68,
+          "end": 32.86
+        },
+        {
+          "text": "iron",
+          "start": 32.86,
+          "end": 33.04
+        },
+        {
+          "text": "plate",
+          "start": 33.04,
+          "end": 33.32
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Leaping across the river into East St. Louis, Illinois, the cyclone flattened rail yards and factories, killing at least 255 people.",
+      "start_sec": 33.9,
+      "speech_end_sec": 40.02,
+      "end_sec": 40.58,
+      "words": [
+        {
+          "text": "Leaping",
+          "start": 33.96,
+          "end": 34.22
+        },
+        {
+          "text": "across",
+          "start": 34.22,
+          "end": 34.42
+        },
+        {
+          "text": "the",
+          "start": 34.42,
+          "end": 34.64
+        },
+        {
+          "text": "river",
+          "start": 34.64,
+          "end": 34.78
+        },
+        {
+          "text": "into",
+          "start": 34.78,
+          "end": 35.0
+        },
+        {
+          "text": "East",
+          "start": 35.0,
+          "end": 35.18
+        },
+        {
+          "text": "St",
+          "start": 35.18,
+          "end": 35.42
+        },
+        {
+          "text": "Louis",
+          "start": 35.5,
+          "end": 35.58
+        },
+        {
+          "text": "Illinois",
+          "start": 35.74,
+          "end": 36.0
+        },
+        {
+          "text": "the",
+          "start": 36.3,
+          "end": 36.4
+        },
+        {
+          "text": "cyclone",
+          "start": 36.4,
+          "end": 36.74
+        },
+        {
+          "text": "flattened",
+          "start": 36.74,
+          "end": 36.92
+        },
+        {
+          "text": "rail",
+          "start": 36.92,
+          "end": 37.22
+        },
+        {
+          "text": "yards",
+          "start": 37.22,
+          "end": 37.42
+        },
+        {
+          "text": "and",
+          "start": 37.42,
+          "end": 37.6
+        },
+        {
+          "text": "factories",
+          "start": 37.6,
+          "end": 37.86
+        },
+        {
+          "text": "killing",
+          "start": 38.38,
+          "end": 38.48
+        },
+        {
+          "text": "at",
+          "start": 38.48,
+          "end": 38.64
+        },
+        {
+          "text": "least",
+          "start": 38.64,
+          "end": 38.78
+        },
+        {
+          "text": "255",
+          "start": 38.78,
+          "end": 39.1
+        },
+        {
+          "text": "people",
+          "start": 39.1,
+          "end": 40.02
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Still America's third-deadliest tornado, it proved no major river city was too big or sturdy for Heartland twisters.",
+      "start_sec": 40.58,
+      "speech_end_sec": 45.64,
+      "end_sec": 46.26,
+      "words": [
+        {
+          "text": "Still",
+          "start": 40.64,
+          "end": 40.74
+        },
+        {
+          "text": "America's",
+          "start": 40.74,
+          "end": 41.2
+        },
+        {
+          "text": "third-deadliest",
+          "start": 41.2,
+          "end": 41.76
+        },
+        {
+          "text": "tornado",
+          "start": 41.76,
+          "end": 42.08
+        },
+        {
+          "text": "it",
+          "start": 42.68,
+          "end": 42.72
+        },
+        {
+          "text": "proved",
+          "start": 42.72,
+          "end": 42.9
+        },
+        {
+          "text": "no",
+          "start": 42.9,
+          "end": 43.12
+        },
+        {
+          "text": "major",
+          "start": 43.12,
+          "end": 43.38
+        },
+        {
+          "text": "river",
+          "start": 43.38,
+          "end": 43.56
+        },
+        {
+          "text": "city",
+          "start": 43.56,
+          "end": 43.82
+        },
+        {
+          "text": "was",
+          "start": 43.82,
+          "end": 43.98
+        },
+        {
+          "text": "too",
+          "start": 43.98,
+          "end": 44.18
+        },
+        {
+          "text": "big",
+          "start": 44.18,
+          "end": 44.36
+        },
+        {
+          "text": "or",
+          "start": 44.36,
+          "end": 44.58
+        },
+        {
+          "text": "sturdy",
+          "start": 44.58,
+          "end": 44.78
+        },
+        {
+          "text": "for",
+          "start": 44.78,
+          "end": 45.04
+        },
+        {
+          "text": "Heartland",
+          "start": 45.04,
+          "end": 45.3
+        },
+        {
+          "text": "twisters",
+          "start": 45.3,
+          "end": 45.64
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment BRIDGE if you never heard about the 1896 St. Louis cyclone\u2014and now you know...",
+      "start_sec": 46.26,
+      "speech_end_sec": 50.32,
+      "end_sec": 50.357,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.32,
+          "end": 46.44
+        },
+        {
+          "text": "BRIDGE",
+          "start": 46.44,
+          "end": 46.76
+        },
+        {
+          "text": "if",
+          "start": 46.76,
+          "end": 47.02
+        },
+        {
+          "text": "you",
+          "start": 47.02,
+          "end": 47.08
+        },
+        {
+          "text": "never",
+          "start": 47.08,
+          "end": 47.2
+        },
+        {
+          "text": "heard",
+          "start": 47.2,
+          "end": 47.44
+        },
+        {
+          "text": "about",
+          "start": 47.44,
+          "end": 47.62
+        },
+        {
+          "text": "the",
+          "start": 47.62,
+          "end": 47.72
+        },
+        {
+          "text": "1896",
+          "start": 47.72,
+          "end": 47.98
+        },
+        {
+          "text": "St",
+          "start": 47.98,
+          "end": 48.64
+        },
+        {
+          "text": "Louis",
+          "start": 48.72,
+          "end": 48.8
+        },
+        {
+          "text": "cyclone",
+          "start": 48.8,
+          "end": 49.3
+        },
+        {
+          "text": "and",
+          "start": 49.62,
+          "end": 49.72
+        },
+        {
+          "text": "now",
+          "start": 49.72,
+          "end": 49.86
+        },
+        {
+          "text": "you",
+          "start": 49.86,
+          "end": 49.98
+        },
+        {
+          "text": "know",
+          "start": 49.98,
+          "end": 50.32
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1896",
+      "start": 0.08,
+      "end": 0.42
+    },
+    {
+      "text": "a",
+      "start": 1.12,
+      "end": 1.26
+    },
+    {
+      "text": "monster",
+      "start": 1.26,
+      "end": 1.48
+    },
+    {
+      "text": "tornado",
+      "start": 1.48,
+      "end": 1.86
+    },
+    {
+      "text": "slammed",
+      "start": 1.86,
+      "end": 2.2
+    },
+    {
+      "text": "downtown",
+      "start": 2.2,
+      "end": 2.56
+    },
+    {
+      "text": "St",
+      "start": 2.56,
+      "end": 2.92
+    },
+    {
+      "text": "Louis",
+      "start": 2.96,
+      "end": 3.12
+    },
+    {
+      "text": "so",
+      "start": 3.12,
+      "end": 3.38
+    },
+    {
+      "text": "hard",
+      "start": 3.38,
+      "end": 3.66
+    },
+    {
+      "text": "it",
+      "start": 3.66,
+      "end": 3.78
+    },
+    {
+      "text": "shot",
+      "start": 3.78,
+      "end": 3.96
+    },
+    {
+      "text": "a",
+      "start": 3.96,
+      "end": 4.06
+    },
+    {
+      "text": "wooden",
+      "start": 4.06,
+      "end": 4.2
+    },
+    {
+      "text": "plank",
+      "start": 4.2,
+      "end": 4.48
+    },
+    {
+      "text": "straight",
+      "start": 4.48,
+      "end": 4.78
+    },
+    {
+      "text": "through",
+      "start": 4.78,
+      "end": 5.06
+    },
+    {
+      "text": "solid",
+      "start": 5.06,
+      "end": 5.28
+    },
+    {
+      "text": "iron",
+      "start": 5.28,
+      "end": 5.54
+    },
+    {
+      "text": "On",
+      "start": 6.12,
+      "end": 6.2
+    },
+    {
+      "text": "the",
+      "start": 6.2,
+      "end": 6.28
+    },
+    {
+      "text": "evening",
+      "start": 6.28,
+      "end": 6.46
+    },
+    {
+      "text": "of",
+      "start": 6.46,
+      "end": 6.64
+    },
+    {
+      "text": "May",
+      "start": 6.64,
+      "end": 6.78
+    },
+    {
+      "text": "27",
+      "start": 6.78,
+      "end": 7.52
+    },
+    {
+      "text": "black",
+      "start": 7.56,
+      "end": 7.72
+    },
+    {
+      "text": "skies",
+      "start": 7.72,
+      "end": 8.08
+    },
+    {
+      "text": "boiled",
+      "start": 8.08,
+      "end": 8.26
+    },
+    {
+      "text": "over",
+      "start": 8.26,
+      "end": 8.6
+    },
+    {
+      "text": "the",
+      "start": 8.6,
+      "end": 8.68
+    },
+    {
+      "text": "Mississippi",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "text": "River",
+      "start": 8.9,
+      "end": 9.28
+    },
+    {
+      "text": "with",
+      "start": 9.28,
+      "end": 9.48
+    },
+    {
+      "text": "zero",
+      "start": 9.48,
+      "end": 9.72
+    },
+    {
+      "text": "tornado",
+      "start": 9.72,
+      "end": 10.0
+    },
+    {
+      "text": "warnings",
+      "start": 10.0,
+      "end": 10.38
+    },
+    {
+      "text": "and",
+      "start": 10.38,
+      "end": 10.84
+    },
+    {
+      "text": "winds",
+      "start": 10.84,
+      "end": 11.0
+    },
+    {
+      "text": "nearing",
+      "start": 11.0,
+      "end": 11.32
+    },
+    {
+      "text": "260",
+      "start": 11.32,
+      "end": 11.62
+    },
+    {
+      "text": "miles",
+      "start": 11.62,
+      "end": 12.3
+    },
+    {
+      "text": "per",
+      "start": 12.3,
+      "end": 12.52
+    },
+    {
+      "text": "hour",
+      "start": 12.52,
+      "end": 12.72
+    },
+    {
+      "text": "In",
+      "start": 13.18,
+      "end": 13.3
+    },
+    {
+      "text": "just",
+      "start": 13.3,
+      "end": 13.42
+    },
+    {
+      "text": "twenty",
+      "start": 13.42,
+      "end": 13.72
+    },
+    {
+      "text": "terrifying",
+      "start": 13.72,
+      "end": 14.06
+    },
+    {
+      "text": "minutes",
+      "start": 14.06,
+      "end": 14.48
+    },
+    {
+      "text": "the",
+      "start": 14.7,
+      "end": 14.82
+    },
+    {
+      "text": "violent",
+      "start": 14.82,
+      "end": 15.04
+    },
+    {
+      "text": "F4",
+      "start": 15.04,
+      "end": 15.48
+    },
+    {
+      "text": "funnel",
+      "start": 15.48,
+      "end": 15.74
+    },
+    {
+      "text": "carved",
+      "start": 15.74,
+      "end": 15.96
+    },
+    {
+      "text": "straight",
+      "start": 15.96,
+      "end": 16.32
+    },
+    {
+      "text": "through",
+      "start": 16.32,
+      "end": 16.54
+    },
+    {
+      "text": "Lafayette",
+      "start": 16.54,
+      "end": 16.74
+    },
+    {
+      "text": "Square",
+      "start": 16.74,
+      "end": 17.14
+    },
+    {
+      "text": "Mill",
+      "start": 17.56,
+      "end": 17.62
+    },
+    {
+      "text": "Creek",
+      "start": 17.62,
+      "end": 17.78
+    },
+    {
+      "text": "Valley",
+      "start": 17.78,
+      "end": 18.08
+    },
+    {
+      "text": "and",
+      "start": 18.44,
+      "end": 18.5
+    },
+    {
+      "text": "the",
+      "start": 18.5,
+      "end": 18.58
+    },
+    {
+      "text": "crowded",
+      "start": 18.58,
+      "end": 18.76
+    },
+    {
+      "text": "riverfront",
+      "start": 18.76,
+      "end": 19.28
+    },
+    {
+      "text": "It",
+      "start": 19.66,
+      "end": 19.8
+    },
+    {
+      "text": "hurled",
+      "start": 19.8,
+      "end": 19.94
+    },
+    {
+      "text": "steamboats",
+      "start": 19.94,
+      "end": 20.46
+    },
+    {
+      "text": "onto",
+      "start": 20.46,
+      "end": 20.64
+    },
+    {
+      "text": "shore",
+      "start": 20.64,
+      "end": 20.92
+    },
+    {
+      "text": "and",
+      "start": 20.92,
+      "end": 21.3
+    },
+    {
+      "text": "slammed",
+      "start": 21.3,
+      "end": 21.5
+    },
+    {
+      "text": "head-on",
+      "start": 21.5,
+      "end": 21.92
+    },
+    {
+      "text": "into",
+      "start": 21.92,
+      "end": 22.08
+    },
+    {
+      "text": "the",
+      "start": 22.08,
+      "end": 22.18
+    },
+    {
+      "text": "famous",
+      "start": 22.18,
+      "end": 22.42
+    },
+    {
+      "text": "1874",
+      "start": 22.42,
+      "end": 23.32
+    },
+    {
+      "text": "Eads",
+      "start": 23.32,
+      "end": 23.6
+    },
+    {
+      "text": "Bridge",
+      "start": 23.6,
+      "end": 23.82
+    },
+    {
+      "text": "long",
+      "start": 23.82,
+      "end": 24.28
+    },
+    {
+      "text": "boasted",
+      "start": 24.28,
+      "end": 24.64
+    },
+    {
+      "text": "by",
+      "start": 24.64,
+      "end": 24.86
+    },
+    {
+      "text": "engineers",
+      "start": 24.86,
+      "end": 25.1
+    },
+    {
+      "text": "as",
+      "start": 25.1,
+      "end": 25.4
+    },
+    {
+      "text": "completely",
+      "start": 25.4,
+      "end": 25.68
+    },
+    {
+      "text": "tornado-proof",
+      "start": 25.68,
+      "end": 26.32
+    },
+    {
+      "text": "Miraculously",
+      "start": 26.84,
+      "end": 27.28
+    },
+    {
+      "text": "the",
+      "start": 27.76,
+      "end": 27.82
+    },
+    {
+      "text": "world's",
+      "start": 27.82,
+      "end": 28.14
+    },
+    {
+      "text": "first",
+      "start": 28.14,
+      "end": 28.32
+    },
+    {
+      "text": "great",
+      "start": 28.32,
+      "end": 28.56
+    },
+    {
+      "text": "steel-arch",
+      "start": 28.56,
+      "end": 29.1
+    },
+    {
+      "text": "bridge",
+      "start": 29.1,
+      "end": 29.3
+    },
+    {
+      "text": "refused",
+      "start": 29.3,
+      "end": 29.68
+    },
+    {
+      "text": "to",
+      "start": 29.68,
+      "end": 29.88
+    },
+    {
+      "text": "fall",
+      "start": 29.88,
+      "end": 30.08
+    },
+    {
+      "text": "though",
+      "start": 30.46,
+      "end": 30.56
+    },
+    {
+      "text": "wind",
+      "start": 30.56,
+      "end": 30.72
+    },
+    {
+      "text": "drove",
+      "start": 30.72,
+      "end": 31.02
+    },
+    {
+      "text": "a",
+      "start": 31.02,
+      "end": 31.2
+    },
+    {
+      "text": "two-by-ten",
+      "start": 31.2,
+      "end": 31.7
+    },
+    {
+      "text": "pine",
+      "start": 31.7,
+      "end": 31.88
+    },
+    {
+      "text": "board",
+      "start": 31.88,
+      "end": 32.14
+    },
+    {
+      "text": "right",
+      "start": 32.14,
+      "end": 32.38
+    },
+    {
+      "text": "through",
+      "start": 32.38,
+      "end": 32.6
+    },
+    {
+      "text": "a",
+      "start": 32.6,
+      "end": 32.68
+    },
+    {
+      "text": "thick",
+      "start": 32.68,
+      "end": 32.86
+    },
+    {
+      "text": "iron",
+      "start": 32.86,
+      "end": 33.04
+    },
+    {
+      "text": "plate",
+      "start": 33.04,
+      "end": 33.32
+    },
+    {
+      "text": "Leaping",
+      "start": 33.96,
+      "end": 34.22
+    },
+    {
+      "text": "across",
+      "start": 34.22,
+      "end": 34.42
+    },
+    {
+      "text": "the",
+      "start": 34.42,
+      "end": 34.64
+    },
+    {
+      "text": "river",
+      "start": 34.64,
+      "end": 34.78
+    },
+    {
+      "text": "into",
+      "start": 34.78,
+      "end": 35.0
+    },
+    {
+      "text": "East",
+      "start": 35.0,
+      "end": 35.18
+    },
+    {
+      "text": "St",
+      "start": 35.18,
+      "end": 35.42
+    },
+    {
+      "text": "Louis",
+      "start": 35.5,
+      "end": 35.58
+    },
+    {
+      "text": "Illinois",
+      "start": 35.74,
+      "end": 36.0
+    },
+    {
+      "text": "the",
+      "start": 36.3,
+      "end": 36.4
+    },
+    {
+      "text": "cyclone",
+      "start": 36.4,
+      "end": 36.74
+    },
+    {
+      "text": "flattened",
+      "start": 36.74,
+      "end": 36.92
+    },
+    {
+      "text": "rail",
+      "start": 36.92,
+      "end": 37.22
+    },
+    {
+      "text": "yards",
+      "start": 37.22,
+      "end": 37.42
+    },
+    {
+      "text": "and",
+      "start": 37.42,
+      "end": 37.6
+    },
+    {
+      "text": "factories",
+      "start": 37.6,
+      "end": 37.86
+    },
+    {
+      "text": "killing",
+      "start": 38.38,
+      "end": 38.48
+    },
+    {
+      "text": "at",
+      "start": 38.48,
+      "end": 38.64
+    },
+    {
+      "text": "least",
+      "start": 38.64,
+      "end": 38.78
+    },
+    {
+      "text": "255",
+      "start": 38.78,
+      "end": 39.1
+    },
+    {
+      "text": "people",
+      "start": 39.1,
+      "end": 40.02
+    },
+    {
+      "text": "Still",
+      "start": 40.64,
+      "end": 40.74
+    },
+    {
+      "text": "America's",
+      "start": 40.74,
+      "end": 41.2
+    },
+    {
+      "text": "third-deadliest",
+      "start": 41.2,
+      "end": 41.76
+    },
+    {
+      "text": "tornado",
+      "start": 41.76,
+      "end": 42.08
+    },
+    {
+      "text": "it",
+      "start": 42.68,
+      "end": 42.72
+    },
+    {
+      "text": "proved",
+      "start": 42.72,
+      "end": 42.9
+    },
+    {
+      "text": "no",
+      "start": 42.9,
+      "end": 43.12
+    },
+    {
+      "text": "major",
+      "start": 43.12,
+      "end": 43.38
+    },
+    {
+      "text": "river",
+      "start": 43.38,
+      "end": 43.56
+    },
+    {
+      "text": "city",
+      "start": 43.56,
+      "end": 43.82
+    },
+    {
+      "text": "was",
+      "start": 43.82,
+      "end": 43.98
+    },
+    {
+      "text": "too",
+      "start": 43.98,
+      "end": 44.18
+    },
+    {
+      "text": "big",
+      "start": 44.18,
+      "end": 44.36
+    },
+    {
+      "text": "or",
+      "start": 44.36,
+      "end": 44.58
+    },
+    {
+      "text": "sturdy",
+      "start": 44.58,
+      "end": 44.78
+    },
+    {
+      "text": "for",
+      "start": 44.78,
+      "end": 45.04
+    },
+    {
+      "text": "Heartland",
+      "start": 45.04,
+      "end": 45.3
+    },
+    {
+      "text": "twisters",
+      "start": 45.3,
+      "end": 45.64
+    },
+    {
+      "text": "Comment",
+      "start": 46.32,
+      "end": 46.44
+    },
+    {
+      "text": "BRIDGE",
+      "start": 46.44,
+      "end": 46.76
+    },
+    {
+      "text": "if",
+      "start": 46.76,
+      "end": 47.02
+    },
+    {
+      "text": "you",
+      "start": 47.02,
+      "end": 47.08
+    },
+    {
+      "text": "never",
+      "start": 47.08,
+      "end": 47.2
+    },
+    {
+      "text": "heard",
+      "start": 47.2,
+      "end": 47.44
+    },
+    {
+      "text": "about",
+      "start": 47.44,
+      "end": 47.62
+    },
+    {
+      "text": "the",
+      "start": 47.62,
+      "end": 47.72
+    },
+    {
+      "text": "1896",
+      "start": 47.72,
+      "end": 47.98
+    },
+    {
+      "text": "St",
+      "start": 47.98,
+      "end": 48.64
+    },
+    {
+      "text": "Louis",
+      "start": 48.72,
+      "end": 48.8
+    },
+    {
+      "text": "cyclone",
+      "start": 48.8,
+      "end": 49.3
+    },
+    {
+      "text": "and",
+      "start": 49.62,
+      "end": 49.72
+    },
+    {
+      "text": "now",
+      "start": 49.72,
+      "end": 49.86
+    },
+    {
+      "text": "you",
+      "start": 49.86,
+      "end": 49.98
+    },
+    {
+      "text": "know",
+      "start": 49.98,
+      "end": 50.32
+    }
+  ]
+}

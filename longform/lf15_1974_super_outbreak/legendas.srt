@@ -1,0 +1,591 @@
+1
+00:00:00,000 --> 00:00:05,100
+Between noon on April 3, 1974
+and sunrise the next morning, the
+
+2
+00:00:05,140 --> 00:00:07,920
+skies over the American
+Heartland went completely mad.
+
+3
+00:00:08,620 --> 00:00:13,320
+148 tornadoes tore across 13
+states in less than 24 hours,
+
+4
+00:00:13,820 --> 00:00:18,680
+including 30 monster F4 and F5 twisters,
+more violent tornadoes in a single
+
+5
+00:00:18,720 --> 00:00:22,160
+day than the United States normally
+sees across several years combined.
+
+6
+00:00:22,200 --> 00:00:27,300
+Half of Zinnia, Ohio vanished in
+minutes, more than 315 people
+
+7
+00:00:27,340 --> 00:00:29,240
+died, and 6,000 were injured.
+
+8
+00:00:29,900 --> 00:00:33,760
+Yet out of that unforgettable nightmare,
+one brilliant University of Chicago
+
+9
+00:00:33,800 --> 00:00:37,960
+scientist climbed into a tiny Cessna
+airplane and changed modern weather radar
+
+10
+00:00:38,000 --> 00:00:39,000
+forever.
+
+11
+00:00:39,300 --> 00:00:41,600
+Anyone alive across Ohio, Indiana,
+
+12
+00:00:42,400 --> 00:00:45,280
+Kentucky, Michigan, Illinois
+or Tennessee on April 3,
+
+13
+00:00:46,280 --> 00:00:50,460
+1974 still remembers the eerie greenish
+sky and the non-stop scream of county
+
+14
+00:00:50,500 --> 00:00:55,220
+sirens. From small Indiana farming
+towns to busy Kentucky River crossings
+
+15
+00:00:55,260 --> 00:00:57,060
+and Ohio college campuses,
+
+16
+00:00:57,820 --> 00:01:01,360
+families huddled in dark storm
+cellars while monster funnels marched
+
+17
+00:01:01,400 --> 00:01:03,680
+relentlessly northeast hour after hour.
+
+18
+00:01:04,160 --> 00:01:09,280
+Even more startling, in 1974
+meteorologists were still watching grainy
+
+19
+00:01:09,320 --> 00:01:13,720
+and green 1950s radar screens that could
+not even measure wind rotation inside
+
+20
+00:01:13,760 --> 00:01:17,300
+a thunderstorm. Over the next eight
+minutes we traced the explosive
+
+21
+00:01:17,340 --> 00:01:21,540
+atmospheric collision that
+triggered 148 twisters in 24 hours.
+
+22
+00:01:22,100 --> 00:01:26,240
+Relive the terrifying minutes when
+F5 monsters struck Zinnia, Ohio and
+
+23
+00:01:26,280 --> 00:01:28,320
+Brandenburg, Kentucky, follow Dr.
+
+24
+00:01:29,180 --> 00:01:34,000
+Ted Fujita's groundbreaking aerial
+survey and reveal how 1974 built today's
+
+25
+00:01:34,040 --> 00:01:35,740
+nationwide next-rad Doppler network.
+
+26
+00:01:38,900 --> 00:01:41,500
+On Wednesday morning, April 3, 1974,
+
+27
+00:01:42,320 --> 00:01:46,440
+meteorologists at the National Severe
+Storms Forecast Center in Kansas City
+
+28
+00:01:46,480 --> 00:01:48,880
+stared at weather maps
+that looked almost unreal.
+
+29
+00:01:49,780 --> 00:01:53,500
+A deep, violent, low-pressure cyclone
+spinning out of the central plains was
+
+30
+00:01:53,540 --> 00:01:57,360
+dragging three incompatible air masses
+onto a direct collision course across
+
+31
+00:01:57,400 --> 00:01:58,400
+the Ohio Valley.
+
+32
+00:01:59,020 --> 00:02:02,520
+Warm, muggy spring air surged north
+straight off the Gulf of Mexico,
+
+33
+00:02:03,280 --> 00:02:06,600
+razor-dry desert air blasted
+northeast off the Mexican plateau,
+
+34
+00:02:07,360 --> 00:02:10,282
+and overhead, an astonishing
+140-mile-per-hour
+
+35
+00:02:10,282 --> 00:02:12,060
+jet stream roared across the
+
+36
+00:02:12,100 --> 00:02:16,160
+Midwest, twisting rising thunderstorms
+into giant rotating supercells.
+
+37
+00:02:16,740 --> 00:02:21,160
+Forecasters issued rare, urgent tornado
+watches stretching from Illinois and
+
+38
+00:02:21,200 --> 00:02:25,460
+Indiana across Michigan, Ohio,
+Kentucky, Tennessee, and Alabama.
+
+39
+00:02:26,300 --> 00:02:30,080
+Yet local weather offices in
+1974 had a massive blind spot.
+
+40
+00:02:30,620 --> 00:02:35,660
+Their aging WSR-57 radar dishes,
+designed back in the late 1950s,
+
+41
+00:02:35,940 --> 00:02:40,000
+could only detect rain and hail
+reflectivity as fuzzy glowing blobs on dim
+
+42
+00:02:40,040 --> 00:02:41,040
+monochrome screens.
+
+43
+00:02:41,900 --> 00:02:45,960
+They could not see Doppler wind velocity
+or spot a funnel spinning inside rain
+
+44
+00:02:46,000 --> 00:02:46,920
+curtains.
+
+45
+00:02:46,960 --> 00:02:50,920
+Broadcasters and county sheriffs still
+had to rely largely on volunteer storm
+
+46
+00:02:50,960 --> 00:02:54,640
+spotters calling rotary telephones from
+highway shoulders to confirm a tornado
+
+47
+00:02:54,680 --> 00:02:59,760
+was actually on the ground. Worse still,
+dozens of rural Midwest counties had
+
+48
+00:02:59,800 --> 00:03:04,240
+no outdoor tornado sirens at all, and
+television stations frequently lost
+
+49
+00:03:04,280 --> 00:03:07,120
+electrical power minutes before
+the deadliest funnels arrived.
+
+50
+00:03:07,340 --> 00:03:09,835
+Leaving families relying
+on battery-powered
+
+51
+00:03:09,835 --> 00:03:11,460
+AM radios and their own eyes
+
+52
+00:03:11,500 --> 00:03:12,500
+staring west.
+
+53
+00:03:15,080 --> 00:03:19,320
+By mid-afternoon, three huge squall
+lines erupted simultaneously,
+
+54
+00:03:20,160 --> 00:03:24,180
+and at one unbelievable point, 15
+separate tornadoes were carving across
+
+55
+00:03:24,220 --> 00:03:26,060
+America at the exact same minute.
+
+56
+00:03:26,560 --> 00:03:31,680
+At 4.40 pm, a half-mile-wide F5
+monster dropped southwest of Zenio,
+
+57
+00:03:31,940 --> 00:03:36,780
+Ohio, a quiet town of 25,000 near
+Dayton, with zero working outdoor
+
+58
+00:03:36,820 --> 00:03:41,020
+sirens in town. High school students
+rehearsing a play inside Zenia High
+
+59
+00:03:41,060 --> 00:03:45,120
+School looked out the windows just in
+time to sprint into interior hallways
+
+60
+00:03:45,160 --> 00:03:48,520
+seconds before school buses were
+hurled straight onto the stage.
+
+61
+00:03:49,020 --> 00:03:53,400
+Grinding across downtown for eight
+agonizing minutes, the mile-wide swirl of
+
+62
+00:03:53,440 --> 00:03:57,900
+multiple spinning vortices flattened
+over 1400 buildings, tossed freight rail
+
+63
+00:03:57,940 --> 00:04:02,380
+cars like toys, erased half
+the city, and killed 32 people.
+
+64
+00:04:02,420 --> 00:04:06,460
+Nearby Wilberforce and Central State
+University were also slammed hard before
+
+65
+00:04:06,500 --> 00:04:08,280
+the funnel finally lifted east of town.
+
+66
+00:04:08,980 --> 00:04:13,060
+At virtually the same hour along the
+Ohio River, a terrifying F5 funnel
+
+67
+00:04:13,100 --> 00:04:16,840
+exploded out of Indiana, and slammed
+directly into Brandenburg, Kentucky,
+
+68
+00:04:17,660 --> 00:04:19,140
+killing 31 residents in minutes.
+
+69
+00:04:20,260 --> 00:04:24,980
+Up in Monticello, Indiana, a monster
+F4 tornado carved an astonishing 121
+
+70
+00:04:25,020 --> 00:04:28,880
+-mile track, one of the longest
+continuous paths of the outbreak.
+
+71
+00:04:29,420 --> 00:04:32,940
+While another F5 roared straight through
+Sailor Park on the edge of Cincinnati
+
+72
+00:04:32,980 --> 00:04:35,740
+and still more struck Gin
+and Tanner in Alabama,
+
+73
+00:04:36,400 --> 00:04:40,520
+where two violent F5 tornadoes hit the
+exact same community 30 minutes apart,
+
+74
+00:04:41,060 --> 00:04:45,160
+even Louisville, Kentucky suffered a
+direct F4 hit through Cherokee Park and
+
+75
+00:04:45,200 --> 00:04:48,820
+the state fairgrounds, while overwhelmed
+hospital crews worked by emergency
+
+76
+00:04:48,860 --> 00:04:49,860
+generator light.
+
+77
+00:04:52,660 --> 00:04:55,300
+When sunrise finally broke on April 4,
+
+78
+00:04:56,700 --> 00:04:57,960
+1974, the toll was staggering.
+
+79
+00:04:58,740 --> 00:05:02,480
+148 confirmed tornadoes
+across 13 states and Ontario,
+
+80
+00:05:03,220 --> 00:05:08,120
+more than 2,600 combined miles
+of ground damage paths, over 315
+
+81
+00:05:08,160 --> 00:05:10,960
+lives lost, and nearly 6,000 injured.
+
+82
+00:05:11,620 --> 00:05:15,620
+Before debris crews had even cleared
+zenia's streets, a tireless University of
+
+83
+00:05:15,660 --> 00:05:17,400
+Chicago meteorologist named Dr.
+
+84
+00:05:18,200 --> 00:05:23,180
+Tetsuya Ted Fujita, who had introduced
+his now-famous F0 to F5 Fujita tornado
+
+85
+00:05:23,220 --> 00:05:27,780
+intensity scale just three years earlier,
+chartered small Cessna airplanes and
+
+86
+00:05:27,820 --> 00:05:30,360
+spent months flying thousands
+of miles above the scars.
+
+87
+00:05:31,140 --> 00:05:35,040
+Studying zenia homeowner films and
+mysterious looping cycloid marks etched
+
+88
+00:05:35,080 --> 00:05:39,480
+into muddy Ohio and Indiana cornfields,
+Fujita solved a riddle that had
+
+89
+00:05:39,520 --> 00:05:43,440
+baffled weather science for decades,
+why one house could be swept completely
+
+90
+00:05:43,480 --> 00:05:47,520
+down to its bare slab, while the
+neighbor's house 50 feet away barely lost
+
+91
+00:05:47,560 --> 00:05:48,560
+shingles.
+
+92
+00:05:48,740 --> 00:05:52,900
+The largest violent tornadoes, Fujita
+proved, were not single-spinning tubes.
+
+93
+00:05:53,540 --> 00:05:57,000
+They were terrifying multi-vortex
+monsters containing smaller, deadlier
+
+94
+00:05:57,040 --> 00:06:01,660
+suction vortices orbiting inside the
+main funnel at speeds past 260 miles per
+
+95
+00:06:01,700 --> 00:06:06,060
+hour. Even more astonishing, Fujita
+carefully photographed a rare 8
+
+96
+00:06:06,100 --> 00:06:10,520
+-millimeter home movie shot in zenia
+by 16-year-old Bruce Boyd, measuring
+
+97
+00:06:10,560 --> 00:06:14,460
+debris speeds frame-by-frame to
+document the rotating mini-funnels in
+
+98
+00:06:14,500 --> 00:06:19,580
+unprecedented detail. Fujita's
+meticulous 1974 super-outbreak atlas
+
+99
+00:06:19,620 --> 00:06:24,140
+became the rosetta stone of modern
+severe storm science and proved once and
+
+100
+00:06:24,180 --> 00:06:27,260
+for all that grainy 1950s
+radar was completely obsolete.
+
+101
+00:06:30,300 --> 00:06:32,120
+Out of the rubble of April 3,
+
+102
+00:06:32,940 --> 00:06:36,680
+1974, came the modern severe weather
+shield Americans rely on every spring.
+
+103
+00:06:37,380 --> 00:06:40,920
+Congress expanded NOAA weather radio
+transmitters across rural Heartland
+
+104
+00:06:40,960 --> 00:06:45,640
+counties, towns like zenia installed
+comprehensive outdoor warning sirens, and
+
+105
+00:06:45,680 --> 00:06:49,280
+meteorologists accelerated research at
+the National Severe Storms Laboratory
+
+106
+00:06:49,320 --> 00:06:54,080
+in Norman, into revolutionary Doppler
+radar capable of reading wind speed and
+
+107
+00:06:54,120 --> 00:06:55,780
+spin directly inside storm clouds.
+
+108
+00:06:56,640 --> 00:07:01,480
+That push culminated in the nationwide
+NEXRAD WSR-88D Doppler radar network,
+
+109
+00:07:01,900 --> 00:07:05,480
+the gleaming white golf ball domes
+standing guard across the Midwest today,
+
+110
+00:07:06,000 --> 00:07:09,780
+extending average tornado warning lid
+times from barely a few frantic minutes
+
+111
+00:07:09,820 --> 00:07:14,920
+in 1974 to 13 to 15 life-saving minutes
+before a funnel ever touches town.
+
+112
+00:07:15,380 --> 00:07:19,140
+Paired with modern storm prediction
+center convective outlooks and wireless
+
+113
+00:07:19,180 --> 00:07:21,300
+emergency alerts buzzing
+straight to smartphones,
+
+114
+00:07:22,220 --> 00:07:27,500
+the lessons paid for in blood across 13
+states in 1974 now protect millions of
+
+115
+00:07:27,540 --> 00:07:28,940
+American families every spring.
+
+116
+00:07:29,680 --> 00:07:34,580
+Today, walk down zenia's rebuilt main
+street past the solemn 1974 tornado
+
+117
+00:07:34,620 --> 00:07:39,260
+memorial beside City Hall, or drive
+through Brandenburg and Monticello, and
+
+118
+00:07:39,300 --> 00:07:43,220
+communities rebuilt stronger still
+pause every April 3 to honor the 315
+
+119
+00:07:43,260 --> 00:07:47,720
+neighbors lost and the millions saved
+since by the science born from that dark
+
+120
+00:07:47,760 --> 00:07:48,760
+Wednesday.
+
+121
+00:07:49,100 --> 00:07:52,940
+Do you, or anyone in your family,
+remember where you were on April 3,
+
+122
+00:07:53,800 --> 00:07:54,600
+1974?
+
+123
+00:07:54,560 --> 00:07:57,800
+Tell us which state you're watching from
+down in the comments, and subscribe
+
+124
+00:07:57,840 --> 00:08:01,280
+to Heartland Mapped for more unforgettable
+chapters of Heartland history.

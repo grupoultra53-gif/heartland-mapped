@@ -1,0 +1,1351 @@
+{
+  "episode": "lf09_black_sunday_dust_bowl_1935",
+  "title": "Black Sunday 1935: The Day a 1,000-Mile Wall of Dirt Erased Daylight",
+  "output_mp4": "video.mp4",
+  "remaster_audio": false,
+  "chapters": [
+    {
+      "start": 0.0,
+      "title": "Cold Open: Black Sunday — 300 Million Tons of Topsoil (1935)"
+    },
+    {
+      "start": 82.17,
+      "title": "1. The Great Plow-Up: How America Broke the Prairie (1910–1934)"
+    },
+    {
+      "start": 192.22,
+      "title": "2. April 14, 1935: The Day Daylight Vanished"
+    },
+    {
+      "start": 288.94,
+      "title": "3. Dust Pneumonia, 2.5M Displaced & the Storm Over Congress"
+    },
+    {
+      "start": 381.8,
+      "title": "4. How America Healed the Plains & What's Left Today"
+    }
+  ],
+  "foley_cues": [
+    {
+      "t": 0.5,
+      "type": "whoosh",
+      "gain": 0.45
+    },
+    {
+      "t": 37.47,
+      "type": "parchment",
+      "gain": 0.52
+    },
+    {
+      "t": 82.32,
+      "type": "parchment",
+      "gain": 0.58
+    },
+    {
+      "t": 192.37,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 228.57,
+      "type": "whoosh",
+      "gain": 0.5
+    },
+    {
+      "t": 289.09,
+      "type": "parchment",
+      "gain": 0.6
+    },
+    {
+      "t": 331.29,
+      "type": "bell",
+      "gain": 0.46
+    },
+    {
+      "t": 381.95,
+      "type": "parchment",
+      "gain": 0.55
+    }
+  ],
+  "silence_dips": [
+    [
+      31.82,
+      33.32
+    ],
+    [
+      283.19,
+      284.69
+    ],
+    [
+      376.05,
+      377.55
+    ]
+  ],
+  "scenes": [
+    {
+      "id": "s01_cold_open_black_sunday_map",
+      "type": "map",
+      "duration": 12.963,
+      "image": "maps/map_01_black_sunday_track_1935.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.1800000000000002,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": -0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 2.3,
+          "zoom": 1.04,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 7.63,
+          "zoom": 1.14,
+          "pan_x": 0.025,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.05,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "300M TONS",
+          "label": "BLACK SUNDAY · APRIL 14, 1935 · 60 MPH WALL",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "s02_cold_open_stratford_wall",
+      "type": "archive",
+      "duration": 12.003,
+      "image": "archive/arc_01_stratford_wall_1935.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.0,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "A 1,000-Foot-Tall Wall of Pitch-Black Earth",
+          "subtitle": "More soil lifted in one storm than excavated for the Panama Canal",
+          "start": 0.6,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "s03_cold_open_spearman",
+      "type": "archive",
+      "duration": 12.002,
+      "image": "archive/arc_02_spearman_black_sunday.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 6.0,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "destaque",
+          "lines": [
+            "\"Nature did not create\"",
+            "\"this catastrophe alone.\""
+          ],
+          "attribution": "Spearman, Texas — April 14, 1935",
+          "pos": "bottom",
+          "start": 0.7,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "s04_promise_texas_highway",
+      "type": "archive",
+      "duration": 22.6,
+      "image": "archive/arc_08_texas_panhandle_fsa.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.65,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.3,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.95,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "stat",
+          "big": "6 STATES",
+          "label": "MIDDAY TURNED DARKER THAN MIDNIGHT",
+          "pos": "top_left",
+          "start": 0.5,
+          "end": 22.1
+        }
+      ]
+    },
+    {
+      "id": "s05_promise_300m_map",
+      "type": "map",
+      "duration": 22.6,
+      "image": "maps/map_03_300m_tons_to_dc.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.65,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.3,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.95,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Heartland Mapped",
+          "subtitle": "How America Broke the Prairie—and the Law That Finally Healed It",
+          "start": 0.6,
+          "end": 22.1
+        }
+      ]
+    },
+    {
+      "id": "s06_ch1_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "1",
+        "year": "1910 - 1934",
+        "title": "THE GREAT PLOW-UP",
+        "subtitle": "Ripping Out 10,000 Years of Native Grass Roots"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s07_ch1_kansas_harvester",
+      "type": "archive",
+      "duration": 26.142,
+      "image": "archive/arc_11_kansas_wheat_harvester.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.23,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.46,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.69,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.91,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "'Rain Follows the Plow' (1915 to 1930)",
+          "subtitle": "Gasoline tractors ripped up more than 30 million acres of ancient sod",
+          "start": 0.6,
+          "end": 25.64
+        }
+      ]
+    },
+    {
+      "id": "s08_ch1_prairie_roots_map",
+      "type": "map",
+      "duration": 29.278,
+      "image": "maps/map_02_prairie_roots_vs_plow.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.88,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.76,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.64,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.52,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 24.4,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Six-Foot Buffalo Grass vs. Bare Plowed Dirt",
+          "subtitle": "For 10,000 years, native prairie roots locked the Great Plains in place",
+          "start": 0.6,
+          "end": 28.78
+        }
+      ]
+    },
+    {
+      "id": "s09_ch1_dallas_sd_eroded",
+      "type": "archive",
+      "duration": 26.142,
+      "image": "archive/arc_09_dallas_sd_1936.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.23,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.46,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.69,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.91,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1931: The Rains Shut Off",
+          "subtitle": "100 million acres of exposed farmland dried into loose powder",
+          "start": 0.6,
+          "end": 25.64
+        }
+      ]
+    },
+    {
+      "id": "s10_ch1_dalhart_farm",
+      "type": "archive",
+      "duration": 26.141,
+      "image": "archive/arc_07_dalhart_farm_1938.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.23,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.46,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.68,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.91,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Waiting for One Fierce Arctic Front",
+          "subtitle": "Fence lines and farm equipment began disappearing beneath drifted soil",
+          "start": 0.6,
+          "end": 25.64
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "2",
+        "year": "APRIL 14, 1935",
+        "title": "BLACK SUNDAY",
+        "subtitle": "A Thousand-Foot Wall of Earth at 60 MPH"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s12_ch2_weather_analysis_pair",
+      "type": "composite_pair",
+      "duration": 24.055,
+      "image": "archive/arc_03_weather_map_april_15_1935.jpg",
+      "image_b": "archive/arc_04_beaver_ok_april_1935.jpg",
+      "label_a": "April 1935 Arctic Cold Front",
+      "label_b": "Beaver, OK Weather Log",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.81,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.62,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.43,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.24,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2:40 PM · Dodge City, Kansas Goes Pitch Black",
+          "subtitle": "Temperatures fell 25°F in minutes as visibility dropped to zero",
+          "start": 0.6,
+          "end": 23.55
+        }
+      ]
+    },
+    {
+      "id": "s13_ch2_black_sunday_callback",
+      "type": "map",
+      "duration": 23.13,
+      "image": "maps/map_01_black_sunday_track_1935.jpg",
+      "intentional_callback": true,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.78,
+          "zoom": 1.2,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.56,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.18,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 17.35,
+          "zoom": 1.2,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.32,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "highlight_ring",
+          "cx": 0.52,
+          "cy": 0.54,
+          "radius": 0.13,
+          "color": "red",
+          "start": 1.0,
+          "end": 5.5
+        },
+        {
+          "type": "rodape",
+          "title": "Dodge City · Guymon · Boise City · Amarillo",
+          "subtitle": "Static electricity leaped off barbed wire and shorted car ignitions",
+          "start": 0.6,
+          "end": 22.63
+        }
+      ]
+    },
+    {
+      "id": "s14_ch2_rothstein_cimarron_pair",
+      "type": "composite_pair",
+      "duration": 24.981,
+      "image": "archive/arc_05_rothstein_cimarron_walk.jpg",
+      "image_b": "archive/arc_06_cimarron_abandoned_farm.jpg",
+      "label_a": "Cimarron County, OK (FSA)",
+      "label_b": "Buried Homestead, OK",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.0,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.99,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.99,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 19.98,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Wet Sheets Over Windows & Rags Over Mouths",
+          "subtitle": "Razor-fine grit still drifted like black snow across cribs and tables",
+          "start": 0.6,
+          "end": 24.48
+        }
+      ]
+    },
+    {
+      "id": "s15_ch2_texas_county_ok",
+      "type": "archive",
+      "duration": 22.205,
+      "image": "archive/arc_10_texas_county_ok.jpg",
+      "frame_style": "photo",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.55,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.1,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 16.65,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "April 15, 1935: 'The Dust Bowl' Is Named",
+          "subtitle": "Reporter Robert Geiger wired the phrase from Guymon, Oklahoma",
+          "start": 0.6,
+          "end": 21.7
+        }
+      ]
+    },
+    {
+      "id": "s16_ch3_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "3",
+        "year": "THE HUMAN TOLL",
+        "title": "THE DARKEST SPRING",
+        "subtitle": "Dust Pneumonia, 2.5 Million Displaced & Washington's Wake-Up"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s17_ch3_lange_abandoned",
+      "type": "archive",
+      "duration": 17.24,
+      "image": "archive/arc_12_lange_abandoned_home.jpg",
+      "frame_style": "fullbleed",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.75,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.49,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Dust Pneumonia & 20-Foot Dunes",
+          "subtitle": "Microscopic silica claimed children & elderly farmworkers across the Plains",
+          "start": 0.6,
+          "end": 16.74
+        }
+      ]
+    },
+    {
+      "id": "s18_ch3_exodus_map",
+      "type": "map",
+      "duration": 19.395,
+      "image": "maps/map_04_route66_exodus.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.7,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.55,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "2.5 Million Fled West Along Route 66",
+          "subtitle": "The largest internal migration in United States history",
+          "start": 0.6,
+          "end": 18.89
+        }
+      ]
+    },
+    {
+      "id": "s19_ch3_lange_refugees_pair",
+      "type": "composite_pair",
+      "duration": 18.677,
+      "image": "archive/arc_13_lange_refugees_roadside.jpg",
+      "image_b": "archive/arc_14_lange_missouri_family.jpg",
+      "label_a": "Oklahoma Refugees (D. Lange)",
+      "label_b": "Midwest Family Bound West",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.67,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.34,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.01,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Everything Owned Tied to a Model T",
+          "subtitle": "Families left generations of homesteads buried under barren silt",
+          "start": 0.6,
+          "end": 18.18
+        }
+      ]
+    },
+    {
+      "id": "s20_ch3_scale_graphic",
+      "type": "graphic",
+      "duration": 15.804,
+      "graphic_type": "scale_compare",
+      "headline": "SCALE OF BLACK SUNDAY (APRIL 14, 1935)",
+      "left": {
+        "title": "PANAMA CANAL DIG",
+        "value": "240M",
+        "subtitle": "Cubic yards over 10 years"
+      },
+      "right": {
+        "title": "BLACK SUNDAY STORM",
+        "value": "300M",
+        "subtitle": "Tons of topsoil in ONE storm"
+      },
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0
+        },
+        {
+          "t": 5.27,
+          "zoom": 1.02
+        },
+        {
+          "t": 10.54,
+          "zoom": 1.04
+        }
+      ]
+    },
+    {
+      "id": "s21_ch3_bennett_senate_pair",
+      "type": "composite_pair",
+      "duration": 19.395,
+      "image": "archive/arc_15_bennett_senate_1935.jpg",
+      "image_b": "archive/arc_16_bennett_south_dakota.jpg",
+      "label_a": "Bennett Before U.S. Senate",
+      "label_b": "Inspecting Plains Erosion",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 4.85,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 9.7,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 14.55,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Kansas Dirt Darkened the U.S. Capitol",
+          "subtitle": "Hugh Hammond Bennett: 'This, gentlemen, is what I have been talking about'",
+          "start": 0.6,
+          "end": 18.9
+        }
+      ]
+    },
+    {
+      "id": "s22_ch4_card",
+      "type": "chapter_card",
+      "duration": 2.35,
+      "card": {
+        "number": "4",
+        "year": "1935 - TODAY",
+        "title": "HEALING THE HEARTLAND",
+        "subtitle": "The Soil Conservation Act & Living Scars Today"
+      },
+      "soft_fade": true
+    },
+    {
+      "id": "s23_ch4_healing_map",
+      "type": "map",
+      "duration": 17.093,
+      "image": "maps/map_05_healing_shelterbelt.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.7,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.4,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "April 27, 1935: The Soil Conservation Act",
+          "subtitle": "Signed just 13 days after Black Sunday — launching a 1,000-mile windbreak",
+          "start": 0.6,
+          "end": 16.59
+        }
+      ]
+    },
+    {
+      "id": "s24_ch4_shelterbelt_pair",
+      "type": "composite_pair",
+      "duration": 17.093,
+      "image": "archive/arc_17_shelterbelt_nebraska_1938.jpg",
+      "image_b": "archive/arc_18_shelterbelt_windbreak_dpla.jpg",
+      "label_a": "Nebraska Shelterbelt (1938)",
+      "label_b": "Plains Windbreak Planting",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.7,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.4,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "200+ Million Trees & Contour Plowing",
+          "subtitle": "Blowing soil across the Southern Plains fell by more than 60% by 1939",
+          "start": 0.6,
+          "end": 16.59
+        }
+      ]
+    },
+    {
+      "id": "s25_ch4_contour_grassland_pair",
+      "type": "composite_pair",
+      "duration": 16.436,
+      "image": "today/today_01_contour_plowing_usda.jpg",
+      "image_b": "today/today_02_cimarron_grassland.jpg",
+      "label_a": "USDA Contour Strip Cropping",
+      "label_b": "Cimarron National Grassland",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.48,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.22,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.96,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Millions of Fragile Acres Returned to Grass",
+          "subtitle": "National Grasslands & strip cropping hold the Plains together today",
+          "start": 0.6,
+          "end": 15.94
+        }
+      ]
+    },
+    {
+      "id": "s26_ch4_today_map",
+      "type": "map",
+      "duration": 15.779,
+      "image": "maps/map_06_dust_bowl_today.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.26,
+          "zoom": 1.14,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.26,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.52,
+          "zoom": 1.0,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Echoes of 1935 Still Visible Across the Plains",
+          "subtitle": "Cimarron County · Dodge City · Shelterbelt tree rows along section roads",
+          "start": 0.6,
+          "end": 15.28
+        }
+      ]
+    },
+    {
+      "id": "s27_ch4_kansas_then_now",
+      "type": "then_now",
+      "duration": 17.094,
+      "image": "today/today_03_kansas_wheat_panorama.jpg",
+      "image_b": "today/today_04_kansas_fields_fema.jpg",
+      "frame_style_a": "fullbleed",
+      "frame_style_b": "fullbleed",
+      "dissolve_at": 8.21,
+      "dissolve_dur": 1.25,
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.7,
+          "zoom": 1.16,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 11.4,
+          "zoom": 1.02,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "end_zoom": 1.14,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "TODAY · A Heartland Saved From Darkness",
+          "subtitle": "Modern agriculture built on conservation lessons born on Black Sunday",
+          "start": 0.6,
+          "end": 16.59
+        }
+      ]
+    },
+    {
+      "id": "s28_end_screen",
+      "type": "end_screen",
+      "duration": 19.5,
+      "headline": "HEARTLAND MAPPED",
+      "subline": "Did anyone in your family live through the Dust Bowl? Tell us below!",
+      "left_label": "WATCH NEXT: 1925 TRI-STATE TORNADO",
+      "right_label": "PLAYLIST: HEARTLAND DISASTERS"
+    }
+  ]
+}

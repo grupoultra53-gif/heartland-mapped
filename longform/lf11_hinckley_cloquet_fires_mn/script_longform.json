@@ -1,0 +1,112 @@
+{
+  "id": "lf11_hinckley_cloquet_fires_mn",
+  "title": "Minnesota's Forgotten Firestorms: Hinckley 1894 & Cloquet 1918 (870+ Dead)",
+  "scheduled_date": "2027-01-15",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.951,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 530,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "Great Hinckley Fire (September 1, 1894 — 418+ Dead, Engineer James Root & Rescue Trains)",
+      "label": "Minnesota Historical Society (MNopedia) — The Great Hinckley Fire of 1894",
+      "url": "https://www.mnopedia.org/event/hinckley-fire-1894"
+    },
+    {
+      "topic": "Cloquet-Moose Lake Fire (October 12, 1918 — 453 Dead, 38 Towns Destroyed, Duluth Saved)",
+      "label": "National Weather Service Duluth & Minnesota Historical Society — 1918 Cloquet Fire",
+      "url": "https://www.weather.gov/dlh/1918-cloquet-fire"
+    },
+    {
+      "topic": "Logging Slash, Railroad Sparks & Founding of the Minnesota Forest Service",
+      "label": "Minnesota Department of Natural Resources (Forestry History)",
+      "url": "https://www.dnr.state.mn.us/"
+    },
+    {
+      "topic": "Historic 1894 & 1918 Minnesota Fire Photographs",
+      "label": "Minnesota Historical Society / Wikimedia Commons (Public Domain)",
+      "url": "https://commons.wikimedia.org/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "Most Americans think catastrophic wildfires belong to California or the Rocky Mountains. Yet twice in just twenty-four years, the quiet pine woods of northeastern Minnesota exploded into twin firestorms so violent they melted railroad tracks into twisted ribbons, erased more than forty towns off the map, and killed over 870 people in two single afternoons. Even more haunting: the exact same reckless logging practices caused both disasters—separated by nearly a quarter century—and almost nobody outside Minnesota has ever heard of either one.",
+      "fish_text": "Most Americans think catastrophic wildfires belong to California or the Rocky Mountains. Yet twice in just twenty-four years, the quiet pine woods of northeastern Minnesota exploded into twin firestorms so violent they melted railroad tracks into twisted ribbons, erased more than forty towns off the map, and killed over 870 people in two single afternoons. Even more haunting: the exact same reckless logging practices caused both disasters, separated by nearly a quarter century, and almost nobody outside Minnesota has ever heard of either one."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "First came the Great Hinckley Fire of September 1, 1894, wiping out six Pine County towns in four hours while two heroic railroad crews raced backwards and across blazing wooden trestles to save nearly six hundred refugees. Then, barely a generation later on October 12, 1918, an even larger monster—the Cloquet and Moose Lake Fire—consumed 1,500 square miles and marched straight to the doorstep of Duluth. Over the next eight minutes, we map Minnesota's twin forgotten infernos, trace the incredible real-life train escapes that defied flames hotter than a blast furnace, and explore how 870 deaths transformed the Northwoods forever.",
+      "fish_text": "First came the Great Hinckley Fire of September 1, 1894, wiping out six Pine County towns in four hours while two heroic railroad crews raced backwards and across blazing wooden trestles to save nearly six hundred refugees. Then, barely a generation later on October 12, 1918, an even larger monster, the Cloquet and Moose Lake Fire, consumed 1,500 square miles and marched straight to the doorstep of Duluth. Over the next eight minutes, we map Minnesota's twin forgotten infernos, trace the incredible real-life train escapes that defied flames hotter than a blast furnace, and explore how 870 deaths transformed the Northwoods forever."
+    },
+    {
+      "id": "03_cap1_hinckley_1894",
+      "chapter": "Chapter 1: September 1, 1894 — The Great Hinckley Inferno",
+      "chapter_card": {
+        "number": "1",
+        "year": "SEPT 1, 1894",
+        "title": "THE HINCKLEY FIRESTORM",
+        "subtitle": "Six Minnesota Towns Vaporized in Four Hours"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "In the late 1800s, Pine County in eastern Minnesota was booming lumber country—and a ticking time bomb. Lumber barons clear-cut giant white pines to build Chicago and Minneapolis, stripping the trunks and leaving mountains of resin-soaked branches and wood chips, called 'slash,' piled chest-high across hundreds of square miles. Throughout the blisteringly dry summer of 1894, small brush fires smoldered lazily along railroad tracks without alarming anyone. Then, on the afternoon of Saturday, September 1, 1894, a temperature inversion trapped superheated air over the parched woods. Two separate brush fires suddenly merged south of the lumber town of Hinckley, sucking oxygen inward and exploding into a roaring cyclone of flame estimated at two thousand degrees Fahrenheit. Eyewitnesses saw tornadoes of blue-white fire leap miles ahead of the main front, igniting pine houses before flames even touched them. Within twenty minutes, Hinckley—a proud railroad hub of 1,200 people—was gone. Towns like Sandstone, Mission Creek, and Brook Park vanished into white ash. Desperate residents jumped into the shallow Grindstone River or huddled inside town gravel pits while blazing embers rained from an ink-black afternoon sky. By sunset, at least 418 people were officially dead—and historians suspect the real toll topped five hundred. Almost no measurable rain had fallen across eastern Minnesota for three straight months, leaving smoke hanging over every rail depot day after day until townspeople barely noticed the smell.",
+      "fish_text": "In the late 1800s, Pine County in eastern Minnesota was booming lumber country, and a ticking time bomb. Lumber barons clear-cut giant white pines to build Chicago and Minneapolis, stripping the trunks and leaving mountains of resin-soaked branches and wood chips, called slash, piled chest-high across hundreds of square miles. Throughout the blisteringly dry summer of 1894, small brush fires smoldered lazily along railroad tracks without alarming anyone. Then, on the afternoon of Saturday, September 1, 1894, a temperature inversion trapped superheated air over the parched woods. Two separate brush fires suddenly merged south of the lumber town of Hinckley, sucking oxygen inward and exploding into a roaring cyclone of flame estimated at two thousand degrees Fahrenheit. Eyewitnesses saw tornadoes of blue-white fire leap miles ahead of the main front, igniting pine houses before flames even touched them. Within twenty minutes, Hinckley, a proud railroad hub of 1,200 people, was gone. Towns like Sandstone, Mission Creek, and Brook Park vanished into white ash. Desperate residents jumped into the shallow Grindstone River or huddled inside town gravel pits while blazing embers rained from an ink-black afternoon sky. By sunset, at least 418 people were officially dead, and historians suspect the real toll topped five hundred. Almost no measurable rain had fallen across eastern Minnesota for three straight months, leaving smoke hanging over every rail depot day after day until townspeople barely noticed the smell."
+    },
+    {
+      "id": "04_cap2_two_heroic_trains",
+      "chapter": "Chapter 2: The Two Rescue Trains That Outran Hell",
+      "chapter_card": {
+        "number": "2",
+        "year": "THE RAIL ESCAPE",
+        "title": "TWO TRAINS THROUGH FIRE",
+        "subtitle": "Engineer James Root & the Burning Kettle River Trestle"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Hundreds more would have perished at Hinckley except for two legendary acts of railroad courage that unfolded almost simultaneously. First, southbound St. Paul and Duluth Limited Number Four pulled straight into the burning Hinckley depot under veteran engineer James Root. As flames engulfed the wooden passenger cars, terrified townspeople swarmed aboard until nearly two hundred refugees packed the aisles. With the tracks ahead blocked by fire, Root slammed the steam engine into reverse and backed six agonizing miles north toward a muddy pond called Skunk Lake. Burning glass shattered into his cab, scorching his neck and hands; his fireman doused him with water buckets from the tender as Root literally fainted and woke back up with his hand still locked on the throttle. Reaching Skunk Lake just as the wooden coaches burst into flames, Root led everyone into the muddy water—saving virtually every passenger aboard. At that same hour, a second rescue train on the Eastern Minnesota Railway loaded nearly five hundred fleeing residents and charged north toward Superior, Wisconsin—roaring across the towering wooden Kettle River High Bridge just seconds before its blazing timbers collapsed into the gorge behind them. Together, those two iron horses pulled roughly six hundred Minnesotans straight out of the jaws of death. Alongside Root's legendary reverse run, engineer William Best and conductor Edward Powers kept the Eastern Minnesota relief train rolling straight through roaring walls of sparks without slowing once.",
+      "fish_text": "Hundreds more would have perished at Hinckley except for two legendary acts of railroad courage that unfolded almost simultaneously. First, southbound St. Paul and Duluth Limited Number Four pulled straight into the burning Hinckley depot under veteran engineer James Root. As flames engulfed the wooden passenger cars, terrified townspeople swarmed aboard until nearly two hundred refugees packed the aisles. With the tracks ahead blocked by fire, Root slammed the steam engine into reverse and backed six agonizing miles north toward a muddy pond called Skunk Lake. Burning glass shattered into his cab, scorching his neck and hands; his fireman doused him with water buckets from the tender as Root literally fainted and woke back up with his hand still locked on the throttle. Reaching Skunk Lake just as the wooden coaches burst into flames, Root led everyone into the muddy water, saving virtually every passenger aboard. At that same hour, a second rescue train on the Eastern Minnesota Railway loaded nearly five hundred fleeing residents and charged north toward Superior, Wisconsin, roaring across the towering wooden Kettle River High Bridge just seconds before its blazing timbers collapsed into the gorge behind them. Together, those two iron horses pulled roughly six hundred Minnesotans straight out of the jaws of death. Alongside Root's legendary reverse run, engineer William Best and conductor Edward Powers kept the Eastern Minnesota relief train rolling straight through roaring walls of sparks without slowing once."
+    },
+    {
+      "id": "05_cap3_cloquet_1918",
+      "chapter": "Chapter 3: October 12, 1918 — The Monster Returns Even Bigger",
+      "chapter_card": {
+        "number": "3",
+        "year": "OCT 12, 1918",
+        "title": "CLOQUET & MOOSE LAKE",
+        "subtitle": "453 Dead, 38 Towns Erased & Duluth on the Brink"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "After Hinckley, Minnesota hired its very first Chief Fire Warden—yet timber companies lobbied hard against costly cleanup laws, and two decades later, dried-out peat bogs and fresh logging slash still ringed the Northwoods. On Saturday, October 12, 1918, while America's attention focused on World War One trenches in France and the deadly Spanish flu pandemic, history repeated itself on an even more terrifying scale. Locomotive sparks had ignited dozens of small peat fires across Carlton and St. Louis counties during a bone-dry autumn. That afternoon, a brutal cold front slammed down with hurricane-force gusts hitting seventy-six miles per hour, fusing scattered blazes into multiple racing walls of fire across 1,500 square miles. The bustling mill city of Cloquet—home to twelve thousand people—burned completely flat within hours, though emergency boxcar trains miraculously evacuated almost the entire town to Superior. South in Moose Lake and Kettle River, there was no time for trains. Over two hundred residents perished in root cellars, ditches, and along a sharp curve on Highway 73 where twenty-five fleeing motorists burned in their Model Ts—forever named 'Dead Man's Curve.' By evening, roaring flames crashed straight into the outer hillside neighborhoods of Duluth. Only when the ferocious winds abruptly died down around nine o'clock along Lake Superior's cold shore did downtown Duluth escape becoming a third American inferno. Officially, 453 people died and thirty-eight towns lay in ruins—making 1918 Minnesota's deadliest natural disaster ever recorded. Across Moose Head Lake, families who waded neck-deep into freezing autumn water watched their homes, churches, and barns vanish in sheets of glowing sparks across the opposite shoreline.",
+      "fish_text": "After Hinckley, Minnesota hired its very first Chief Fire Warden, yet timber companies lobbied hard against costly cleanup laws, and two decades later, dried-out peat bogs and fresh logging slash still ringed the Northwoods. On Saturday, October 12, 1918, while America's attention focused on World War One trenches in France and the deadly Spanish flu pandemic, history repeated itself on an even more terrifying scale. Locomotive sparks had ignited dozens of small peat fires across Carlton and St. Louis counties during a bone-dry autumn. That afternoon, a brutal cold front slammed down with hurricane-force gusts hitting seventy-six miles per hour, fusing scattered blazes into multiple racing walls of fire across 1,500 square miles. The bustling mill city of Cloquet, home to twelve thousand people, burned completely flat within hours, though emergency boxcar trains miraculously evacuated almost the entire town to Superior. South in Moose Lake and Kettle River, there was no time for trains. Over two hundred residents perished in root cellars, ditches, and along a sharp curve on Highway 73 where twenty-five fleeing motorists burned in their Model Ts, forever named Dead Man's Curve. By evening, roaring flames crashed straight into the outer hillside neighborhoods of Duluth. Only when the ferocious winds abruptly died down around nine o'clock along Lake Superior's cold shore did downtown Duluth escape becoming a third American inferno. Officially, 453 people died and thirty-eight towns lay in ruins, making 1918 Minnesota's deadliest natural disaster ever recorded. Across Moose Head Lake, families who waded neck-deep into freezing autumn water watched their homes, churches, and barns vanish in sheets of glowing sparks across the opposite shoreline."
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 4: How 870 Lives Changed the Northwoods Forever",
+      "chapter_card": {
+        "number": "4",
+        "year": "1918 - TODAY",
+        "title": "REBORN FROM THE ASHES",
+        "subtitle": "Modern Forestry & Visiting the Fire Trails Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "Together, the twin fires of 1894 and 1918 claimed more than 870 lives, left fifty-two thousand Minnesotans homeless, and finally forced a permanent change in how America managed northern forests. Railroads were forced to install strict spark arresters and patrol dry corridors; logging companies faced tough slash-disposal mandates; and the Minnesota Forest Service expanded dramatically—building steel fire lookout towers across the Northwoods, opening ranger stations, and pioneering rapid firefighting networks that would inspire federal forestry nationwide. Survivors also fought a landmark legal battle against the federally operated wartime railroad administration, winning millions in historic damage claims years after the embers cooled. Today, drive north along Interstate 35 between Hinckley, Moose Lake, and Cloquet, and you travel through peaceful green birch and pine forests where few travelers ever guess what happened beneath those trees. Yet stop at the old Northern Pacific depot in Hinckley—now the Hinckley Fire Museum—or walk the quiet Willard Munger Trail built along the very railroad grade James Root backed his flaming train down, or visit the somber granite monument at Moose Lake, and the memory of those two terrifying afternoons comes rushing back. Did your family have roots in northern Minnesota during 1894 or 1918—or have you ever visited the Hinckley Fire Museum? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of the American Heartland.",
+      "fish_text": "Together, the twin fires of 1894 and 1918 claimed more than 870 lives, left fifty-two thousand Minnesotans homeless, and finally forced a permanent change in how America managed northern forests. Railroads were forced to install strict spark arresters and patrol dry corridors; logging companies faced tough slash-disposal mandates; and the Minnesota Forest Service expanded dramatically, building steel fire lookout towers across the Northwoods, opening ranger stations, and pioneering rapid firefighting networks that would inspire federal forestry nationwide. Survivors also fought a landmark legal battle against the federally operated wartime railroad administration, winning millions in historic damage claims years after the embers cooled. Today, drive north along Interstate 35 between Hinckley, Moose Lake, and Cloquet, and you travel through peaceful green birch and pine forests where few travelers ever guess what happened beneath those trees. Yet stop at the old Northern Pacific depot in Hinckley, now the Hinckley Fire Museum, or walk the quiet Willard Munger Trail built along the very railroad grade James Root backed his flaming train down, or visit the somber granite monument at Moose Lake, and the memory of those two terrifying afternoons comes rushing back. Did your family have roots in northern Minnesota during 1894 or 1918, or have you ever visited the Hinckley Fire Museum? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten chapters of the American Heartland."
+    }
+  ]
+}

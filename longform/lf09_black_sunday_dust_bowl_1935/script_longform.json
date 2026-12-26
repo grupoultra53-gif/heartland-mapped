@@ -1,0 +1,112 @@
+{
+  "id": "lf09_black_sunday_dust_bowl_1935",
+  "title": "Black Sunday 1935: The Day a 1,000-Mile Wall of Dirt Erased Daylight",
+  "scheduled_date": "2027-01-08",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 0.945,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 525,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "Black Sunday (April 14, 1935) & Dust Bowl Meteorological Overview",
+      "label": "NOAA / National Weather Service (NWS Norman & Dodge City) — Black Sunday April 14, 1935",
+      "url": "https://www.weather.gov/oun/events-19350414"
+    },
+    {
+      "topic": "Great Plow-Up, Prairie Grass Removal, and 300 Million Tons of Displaced Topsoil",
+      "label": "USDA Natural Resources Conservation Service (NRCS) — History of the Dust Bowl",
+      "url": "https://www.nrcs.usda.gov/"
+    },
+    {
+      "topic": "Hugh Hammond Bennett & The Soil Conservation Act of April 27, 1935",
+      "label": "Library of Congress & National Archives — Soil Conservation Act of 1935",
+      "url": "https://www.loc.gov/"
+    },
+    {
+      "topic": "Farm Security Administration (FSA) Documentary Photographs of the Dust Bowl",
+      "label": "Library of Congress Prints and Photographs Division (Public Domain)",
+      "url": "https://www.loc.gov/pictures/collection/fsa/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "On the bright, peaceful afternoon of Sunday, April 14, 1935, families across Kansas, Oklahoma, and Texas walked out of church into a clear blue sky—and minutes later watched a thousand-foot-tall wall of pitch-black earth swallow the sun. Moving at sixty miles per hour, the 'Black Blizzard' of Black Sunday tore an estimated three hundred million tons of fertile prairie topsoil straight off the Great Plains—more dirt in a single storm than crews dug to build the entire Panama Canal. Yet the most disturbing truth about the Dust Bowl was that nature did not create this catastrophe alone.",
+      "fish_text": "On the bright, peaceful afternoon of Sunday, April 14, 1935, families across Kansas, Oklahoma, and Texas walked out of church into a clear blue sky, and minutes later watched a thousand-foot-tall wall of pitch-black earth swallow the sun. Moving at sixty miles per hour, the Black Blizzard of Black Sunday tore an estimated three hundred million tons of fertile prairie topsoil straight off the Great Plains, more dirt in a single storm than crews dug to build the entire Panama Canal. Yet the most disturbing truth about the Dust Bowl was that nature did not create this catastrophe alone."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "Within minutes, midday turned darker than midnight across six states, static electricity shorted out running car engines, and panicked birds flew straight into windows trying to outrun the rolling blackness. Thousands of families who had woken up to clear spring sunlight suddenly found themselves gasping in their own kitchens, wondering whether the world itself was ending. Over the next eight minutes, we trace how decades of reckless 'Great Plow-Up' speculation stripped away the native grass that had anchored the Plains for ten thousand years, follow Black Sunday hour by hour across Kansas, Oklahoma, and Texas, and reveal how a single soil scientist's dramatic gamble in Washington forced Congress to pass the landmark law that finally healed America's Heartland.",
+      "fish_text": "Within minutes, midday turned darker than midnight across six states, static electricity shorted out running car engines, and panicked birds flew straight into windows trying to outrun the rolling blackness. Thousands of families who had woken up to clear spring sunlight suddenly found themselves gasping in their own kitchens, wondering whether the world itself was ending. Over the next eight minutes, we trace how decades of reckless Great Plow-Up speculation stripped away the native grass that had anchored the Plains for ten thousand years, follow Black Sunday hour by hour across Kansas, Oklahoma, and Texas, and reveal how a single soil scientist's dramatic gamble in Washington forced Congress to pass the landmark law that finally healed America's Heartland."
+    },
+    {
+      "id": "03_cap1_the_great_plow_up",
+      "chapter": "Chapter 1: How America Broke the Prairie (1910–1934)",
+      "chapter_card": {
+        "number": "1",
+        "year": "1910 - 1934",
+        "title": "THE GREAT PLOW-UP",
+        "subtitle": "Ripping Out 10,000 Years of Native Grass Roots"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "To understand why the sky literally turned to solid dirt in 1935, you have to go back twenty years earlier. For millennia, the semi-arid Southern Plains—stretching across the Oklahoma and Texas panhandles, western Kansas, southeastern Colorado, and northeastern New Mexico—survived periodic droughts thanks to one miracle of nature: deep, tangled buffalo grass whose roots locked soil tightly six feet down. Even in blistering dry summers, that living prairie mat held moisture underground and kept fierce Great Plains winds from lifting a single handful of earth. Then came World War One wheat prices, booming land promoters, and brand-new gasoline tractors. Promoters swore a dangerous myth: 'rain follows the plow.' Between 1915 and 1930, homesteaders and absentee suitcase farmers ripped up more than thirty million acres of ancient prairie turf, replacing deep-rooted grass with shallow winter wheat and leaving bare pulverized dirt exposed to every gust of wind. Banks lent eagerly, new combine harvesters tore across unfenced sections day and night, and as long as wet 1920s rains fell, fortunes were made overnight. Booming county towns celebrated record wheat harvests, ignoring veteran soil scientists who warned that severe dry cycles always return to the High Plains. Then, in 1931, the rains simply shut off. Crops withered into dry stubble, wheat prices collapsed during the Great Depression, and farmers plowed even more land desperately trying to pay their mortgages. By 1934, a hundred million acres of the Great Plains had turned into loose powder—waiting for a single fierce Arctic cold front to lift the continent into the sky.",
+      "fish_text": "To understand why the sky literally turned to solid dirt in 1935, you have to go back twenty years earlier. For millennia, the semi-arid Southern Plains, stretching across the Oklahoma and Texas panhandles, western Kansas, southeastern Colorado, and northeastern New Mexico, survived periodic droughts thanks to one miracle of nature: deep, tangled buffalo grass whose roots locked soil tightly six feet down. Even in blistering dry summers, that living prairie mat held moisture underground and kept fierce Great Plains winds from lifting a single handful of earth. Then came World War One wheat prices, booming land promoters, and brand-new gasoline tractors. Promoters swore a dangerous myth: rain follows the plow. Between 1915 and 1930, homesteaders and absentee suitcase farmers ripped up more than thirty million acres of ancient prairie turf, replacing deep-rooted grass with shallow winter wheat and leaving bare pulverized dirt exposed to every gust of wind. Banks lent eagerly, new combine harvesters tore across unfenced sections day and night, and as long as wet 1920s rains fell, fortunes were made overnight. Booming county towns celebrated record wheat harvests, ignoring veteran soil scientists who warned that severe dry cycles always return to the High Plains. Then, in 1931, the rains simply shut off. Crops withered into dry stubble, wheat prices collapsed during the Great Depression, and farmers plowed even more land desperately trying to pay their mortgages. By 1934, a hundred million acres of the Great Plains had turned into loose powder, waiting for a single fierce Arctic cold front to lift the continent into the sky."
+    },
+    {
+      "id": "04_cap2_april_14_1935",
+      "chapter": "Chapter 2: April 14, 1935 — The Day Daylight Vanished",
+      "chapter_card": {
+        "number": "2",
+        "year": "APRIL 14, 1935",
+        "title": "BLACK SUNDAY",
+        "subtitle": "A Thousand-Foot Wall of Earth at 60 MPH"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Sunday morning, April 14, 1935 dawned strangely calm and warm across the Plains—giving exhausted families their first clean, sunny day in weeks. People washed laundry, drove to church, and picnicked in their yards, grateful to step outside without a handkerchief tied over their nose. Far to the north, however, a sharp Arctic cold front was hurtling south out of the Dakotas, scooping up dry silt along a front hundreds of miles wide. Just after 2:30 PM, residents of Dodge City, Kansas noticed flocks of terrified birds streaking south—followed moments later by a boiling black cliff towering thousands of feet above the horizon. At 2:40 PM, the wall hit Dodge City at sixty miles per hour, dropping temperatures twenty-five degrees in minutes and plunging streets into absolute pitch darkness for forty terrifying minutes. Survivors could not see their own hands inches from their faces, and drivers stranded along country roads had to feel their way along barbed-wire fences just to reach shelter. Pushing south into Boise City and Guymon in the Oklahoma Panhandle and down into Stratford and Amarillo, Texas, the churning dust built up so much static electricity that blue sparks leaped off metal fences, knocked drivers back from door handles, and shorted out car ignitions on open highways. Families stuffed wet bedsheets under doors and held damp rags over their children's mouths—yet razor-fine grit still sifted through keyholes and drifted like black snow across dinner tables and sleeping cribs.",
+      "fish_text": "Sunday morning, April 14, 1935 dawned strangely calm and warm across the Plains, giving exhausted families their first clean, sunny day in weeks. People washed laundry, drove to church, and picnicked in their yards, grateful to step outside without a handkerchief tied over their nose. Far to the north, however, a sharp Arctic cold front was hurtling south out of the Dakotas, scooping up dry silt along a front hundreds of miles wide. Just after 2:30 PM, residents of Dodge City, Kansas noticed flocks of terrified birds streaking south, followed moments later by a boiling black cliff towering thousands of feet above the horizon. At 2:40 PM, the wall hit Dodge City at sixty miles per hour, dropping temperatures twenty-five degrees in minutes and plunging streets into absolute pitch darkness for forty terrifying minutes. Survivors could not see their own hands inches from their faces, and drivers stranded along country roads had to feel their way along barbed-wire fences just to reach shelter. Pushing south into Boise City and Guymon in the Oklahoma Panhandle and down into Stratford and Amarillo, Texas, the churning dust built up so much static electricity that blue sparks leaped off metal fences, knocked drivers back from door handles, and shorted out car ignitions on open highways. Families stuffed wet bedsheets under doors and held damp rags over their children's mouths, yet razor-fine grit still sifted through keyholes and drifted like black snow across dinner tables and sleeping cribs."
+    },
+    {
+      "id": "05_cap3_dust_pneumonia_and_washington",
+      "chapter": "Chapter 3: Dust Pneumonia, Exodus & the Storm Over Congress",
+      "chapter_card": {
+        "number": "3",
+        "year": "THE HUMAN TOLL",
+        "title": "THE DARKEST SPRING",
+        "subtitle": "Dust Pneumonia, 2.5 Million Displaced & Washington's Wake-Up"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "The very next day, Associated Press reporter Robert Geiger wired a dispatch from Guymon, Oklahoma coining a brand-new phrase that stuck forever: 'the Dust Bowl.' Behind that famous headline lay an agonizing human toll that rarely made East Coast newspapers. Hundreds of children and elderly farmworkers succumbed to 'dust pneumonia' as microscopic silica clogged their lungs, cattle suffocated with mud packed inside their throats, and entire farmsteads vanished beneath twenty-foot dunes of drifted soil that buried tractors and fence lines completely out of sight. Hospital wards across western Kansas and the Panhandle ran out of beds while Red Cross volunteers handed out cloth dust masks to schoolchildren walking to class. Across the decade, roughly two and a half million people fled the Plains states in the largest internal migration in American history—many loading mattresses onto battered Model Ts and heading west along Route 66. Yet what finally broke Washington's indifference was the dust traveling east. Weeks earlier, soil scientist Hugh Hammond Bennett had been pleading with a skeptical Senate committee to fund permanent soil conservation—when a massive Kansas dust plume swept two thousand miles across the continent and literally darkened the windows of the U.S. Capitol mid-hearing. Pointing outside into the brown haze over Washington, Bennett told stunned lawmakers: 'This, gentlemen, is what I have been talking about.' Combined with the shock of Black Sunday, resistance collapsed overnight.",
+      "fish_text": "The very next day, Associated Press reporter Robert Geiger wired a dispatch from Guymon, Oklahoma coining a brand-new phrase that stuck forever: the Dust Bowl. Behind that famous headline lay an agonizing human toll that rarely made East Coast newspapers. Hundreds of children and elderly farmworkers succumbed to dust pneumonia as microscopic silica clogged their lungs, cattle suffocated with mud packed inside their throats, and entire farmsteads vanished beneath twenty-foot dunes of drifted soil that buried tractors and fence lines completely out of sight. Hospital wards across western Kansas and the Panhandle ran out of beds while Red Cross volunteers handed out cloth dust masks to schoolchildren walking to class. Across the decade, roughly two and a half million people fled the Plains states in the largest internal migration in American history, many loading mattresses onto battered Model Ts and heading west along Route 66. Yet what finally broke Washington's indifference was the dust traveling east. Weeks earlier, soil scientist Hugh Hammond Bennett had been pleading with a skeptical Senate committee to fund permanent soil conservation, when a massive Kansas dust plume swept two thousand miles across the continent and literally darkened the windows of the U.S. Capitol mid-hearing. Pointing outside into the brown haze over Washington, Bennett told stunned lawmakers: This, gentlemen, is what I have been talking about. Combined with the shock of Black Sunday, resistance collapsed overnight."
+    },
+    {
+      "id": "06_cap4_healing_and_today",
+      "chapter": "Chapter 4: How America Healed the Plains & What's Left Today",
+      "chapter_card": {
+        "number": "4",
+        "year": "1935 - TODAY",
+        "title": "HEALING THE HEARTLAND",
+        "subtitle": "The Soil Conservation Act & Living Scars Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "Just thirteen days after Black Sunday, on April 27, 1935, President Franklin D. Roosevelt signed the landmark Soil Conservation Act into law, launching the permanent Soil Conservation Service with Hugh Hammond Bennett at the helm. Over the next decade, federal crews and Plains farmers engineered one of the greatest ecological rescues in modern history. They retired millions of fragile acres back into native National Grasslands, paid farmers to rest exhausted fields, introduced contour plowing and strip cropping to trap moisture, and planted more than two hundred million shelterbelt trees in a thousand-mile green windbreak stretching from Canada to Texas. Slowly, county by county, living roots took hold again and anchored the prairie earth against the relentless plains wind. By the time steady rains returned in 1939, blowing soil across the Southern Plains had dropped by more than sixty percent—proving that the Heartland could recover when people finally worked with the land instead of against it. Today, drive through Cimarron County in the Oklahoma Panhandle or across western Kansas, and you can still spot quiet echoes of 1935: weathered shelterbelt tree rows standing sentinel along mile-square section roads, abandoned limestone farmhouses, and fertile green fields kept alive by conservation rules born in absolute darkness. Did anyone in your family live through Black Sunday or the Dust Bowl years—or make the trip west along Route 66? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland.",
+      "fish_text": "Just thirteen days after Black Sunday, on April 27, 1935, President Franklin D. Roosevelt signed the landmark Soil Conservation Act into law, launching the permanent Soil Conservation Service with Hugh Hammond Bennett at the helm. Over the next decade, federal crews and Plains farmers engineered one of the greatest ecological rescues in modern history. They retired millions of fragile acres back into native National Grasslands, paid farmers to rest exhausted fields, introduced contour plowing and strip cropping to trap moisture, and planted more than two hundred million shelterbelt trees in a thousand-mile green windbreak stretching from Canada to Texas. Slowly, county by county, living roots took hold again and anchored the prairie earth against the relentless plains wind. By the time steady rains returned in 1939, blowing soil across the Southern Plains had dropped by more than sixty percent, proving that the Heartland could recover when people finally worked with the land instead of against it. Today, drive through Cimarron County in the Oklahoma Panhandle or across western Kansas, and you can still spot quiet echoes of 1935: weathered shelterbelt tree rows standing sentinel along mile-square section roads, abandoned limestone farmhouses, and fertile green fields kept alive by conservation rules born in absolute darkness. Did anyone in your family live through Black Sunday or the Dust Bowl years, or make the trip west along Route 66? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more unforgettable stories from the American Heartland."
+    }
+  ]
+}

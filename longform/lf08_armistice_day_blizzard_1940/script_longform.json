@@ -1,0 +1,126 @@
+{
+  "id": "lf08_armistice_day_blizzard_1940",
+  "title": "The 1940 Armistice Day Blizzard: From a 60°F Morning to 154 Dead",
+  "scheduled_date": "2027-01-05",
+  "scheduled_time_rr": "09:00",
+  "voice": "Fish Audio S2.1 Pro - Ethan (@Fish Official)",
+  "voice_tempo": 1.0,
+  "music_overrides": {
+    "curiosity": "mood_steady_akesa_a.wav",
+    "warm": "mood_warm_akesa_b.wav",
+    "tension": "mood_tension_drone.mp3",
+    "nostalgia": "mood_nostalgia_garden_wisdom.mp3"
+  },
+  "target_duration_sec": 525,
+  "pronunciation_notes": {},
+  "research_sources": [
+    {
+      "topic": "November 11, 1940 Armistice Day Blizzard Overview & Casualty Count (154 Dead)",
+      "label": "NOAA / National Weather Service (NWS La Crosse & Twin Cities) — Armistice Day Blizzard of 1940",
+      "url": "https://www.weather.gov/arx/nov1140"
+    },
+    {
+      "topic": "Lake Michigan Shipwrecks (SS William B. Davock, SS Anna C. Minch, Novadoc — 59 Sailors Lost)",
+      "label": "National Weather Service Marquette & Great Lakes Maritime Historical Society",
+      "url": "https://www.weather.gov/mqt/armistice_day_1940"
+    },
+    {
+      "topic": "Mississippi River Duck Hunters Near Winona, Minnesota & La Crosse, Wisconsin",
+      "label": "Minnesota Department of Natural Resources & La Crosse Public Library Archives",
+      "url": "https://www.dnr.state.mn.us/"
+    },
+    {
+      "topic": "1940 U.S. Weather Bureau Restructuring & 24-Hour Midwest Forecasting",
+      "label": "NOAA Central Library & Iowa Department of Natural Resources",
+      "url": "https://www.weather.gov/"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "01_cold_open",
+      "chapter": "Cold Open",
+      "pause_after_sec": 0.65,
+      "mood": "tension",
+      "display_text": "On the morning of November 11, 1940, families across Minnesota, Iowa, and Wisconsin stepped outside in shirt-sleeves to enjoy a golden, sixty-degree holiday. Sixteen hours later, 154 Midwesterners were freezing to death in blinding eighty-mile-per-hour snow—trapped on icy river islands and aboard sinking steel freighters. Worse still, the disaster did not strike because meteorologists couldn't see a storm forming. It struck because the single regional weather office in charge of the Upper Midwest sat hundreds of miles away in Chicago—and wasn't even staffed around the clock.",
+      "fish_text": "On the morning of November 11, 1940, families across Minnesota, Iowa, and Wisconsin stepped outside in shirt-sleeves to enjoy a golden, sixty-degree holiday. Sixteen hours later, 154 Midwesterners were freezing to death in blinding eighty-mile-per-hour snow, trapped on icy river islands and aboard sinking steel freighters. Worse still, the disaster did not strike because meteorologists couldn't see a storm forming. It struck because the single regional weather office in charge of the Upper Midwest sat hundreds of miles away in Chicago, and wasn't even staffed around the clock."
+    },
+    {
+      "id": "02_promise_map",
+      "chapter": "Intro",
+      "pause_after_sec": 0.7,
+      "mood": "curiosity",
+      "display_text": "Known ever since along the Upper Mississippi as 'the day the duck hunters died,' the 1940 Armistice Day Blizzard dropped temperatures fifty degrees in a single afternoon and buried cities beneath more than two feet of drifting snow. Over the next eight minutes, we trace how a false spring morning lured hundreds of hunters onto open marsh islands in light canvas jackets, how a monster panhandle-hook cyclone exploded across four states while Chicago's forecast mentioned only light flurries, how three freighters vanished on Lake Michigan in a single night, and how one forgotten blizzard forced America to build 24-hour Midwest storm forecasting.",
+      "fish_text": "Known ever since along the Upper Mississippi as the day the duck hunters died, the 1940 Armistice Day Blizzard dropped temperatures fifty degrees in a single afternoon and buried cities beneath more than two feet of drifting snow. Over the next eight minutes, we trace how a false spring morning lured hundreds of hunters onto open marsh islands in light canvas jackets, how a monster panhandle-hook cyclone exploded across four states while Chicago's forecast mentioned only light flurries, how three freighters vanished on Lake Michigan in a single night, and how one forgotten blizzard forced America to build 24-hour Midwest storm forecasting."
+    },
+    {
+      "id": "03_cap1_false_spring_and_silence",
+      "chapter": "Chapter 1: A False Spring & A Blind Weather Bureau",
+      "chapter_card": {
+        "number": "1",
+        "year": "NOV 11, 1940 · 7:00 AM",
+        "title": "THE FALSE SPRING",
+        "subtitle": "Shirt-Sleeve Weather & a Part-Time Forecast Desk"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "curiosity",
+      "display_text": "Monday, November 11, 1940 was Armistice Day—the holiday honoring the end of World War One. With offices, banks, and schools closed across the Upper Midwest, the morning felt almost like early October. Thermometers climbed past fifty degrees in Minneapolis and touched sixty across parts of Iowa and southern Wisconsin. Drawn by the unseasonable warmth and huge flocks of migrating mallards moving south ahead of falling barometers, hundreds of men and teenage boys loaded wooden skiffs along the Mississippi River backwaters near Winona, Red Wing, and La Crosse. Most wore only light cotton shirts, canvas hunting coats, and rubber boots—leaving heavy wool parkas at home. Why? Because the official U.S. Weather Bureau forecast printed in morning newspapers called merely for 'turning colder with snow flurries.' In 1940, local offices in Minneapolis and La Crosse were actually forbidden to issue independent major storm warnings. Every regional forecast for the Upper Midwest had to come from the district headquarters in Chicago—where forecasters worked limited shifts, lacked radar or satellite imagery, and sent out their morning update hours before a violent low-pressure core rapidly bombed out over Kansas and began racing northeast straight toward Minnesota.",
+      "fish_text": "Monday, November 11, 1940 was Armistice Day, the holiday honoring the end of World War One. With offices, banks, and schools closed across the Upper Midwest, the morning felt almost like early October. Thermometers climbed past fifty degrees in Minneapolis and touched sixty across parts of Iowa and southern Wisconsin. Drawn by the unseasonable warmth and huge flocks of migrating mallards moving south ahead of falling barometers, hundreds of men and teenage boys loaded wooden skiffs along the Mississippi River backwaters near Winona, Red Wing, and La Crosse. Most wore only light cotton shirts, canvas hunting coats, and rubber boots, leaving heavy wool parkas at home. Why? Because the official U.S. Weather Bureau forecast printed in morning newspapers called merely for turning colder with snow flurries. In 1940, local offices in Minneapolis and La Crosse were actually forbidden to issue independent major storm warnings. Every regional forecast for the Upper Midwest had to come from the district headquarters in Chicago, where forecasters worked limited shifts, lacked radar or satellite imagery, and sent out their morning update hours before a violent low-pressure core rapidly bombed out over Kansas and began racing northeast straight toward Minnesota."
+    },
+    {
+      "id": "04_cap2_trapped_on_the_mississippi",
+      "chapter": "Chapter 2: The Plunge — Trapped on the Mississippi River",
+      "chapter_card": {
+        "number": "2",
+        "year": "11:00 AM - MIDNIGHT",
+        "title": "THE 50-DEGREE PLUNGE",
+        "subtitle": "Hunters Stranded in the Mississippi Backwaters"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Late that morning, the sky over Iowa and southern Minnesota suddenly bruised dark green and purple. Rain began spitting into the river marshes, then turned within minutes into stinging sleet and horizontal snow driven by sixty-to-eighty-mile-per-hour gales. Across the Upper Midwest, temperatures plummeted forty to fifty degrees before sunset, diving straight into the single digits. Out in the braided channels of the Mississippi near Winona and La Crosse, hunters realized the trap too late. Fierce northwest winds whipped open river pools into five-foot whitecaps that swamped small wooden duck boats in seconds, while blowing water instantly froze oars, coats, and marsh reeds into solid sheets of ice. Dozens of hunters scrambled onto exposed mud sandbars barely a foot above the surging river. With no dry firewood on the bare islands, survivors huddled beneath overturned skiffs, stuffed frozen grass inside their shirts, and even burned their own wooden duck decoys and gunstocks just to keep their fingers from freezing solid through the howling blackness. By dawn on November 12, rescuers fighting waist-deep drifts found men frozen upright beside their blinds—twenty duck hunters dead along the Mississippi backwaters alone, and forty-nine lives lost across Minnesota as nearly twenty-seven inches of wind-packed snow paralyzed the Twin Cities.",
+      "fish_text": "Late that morning, the sky over Iowa and southern Minnesota suddenly bruised dark green and purple. Rain began spitting into the river marshes, then turned within minutes into stinging sleet and horizontal snow driven by sixty-to-eighty-mile-per-hour gales. Across the Upper Midwest, temperatures plummeted forty to fifty degrees before sunset, diving straight into the single digits. Out in the braided channels of the Mississippi near Winona and La Crosse, hunters realized the trap too late. Fierce northwest winds whipped open river pools into five-foot whitecaps that swamped small wooden duck boats in seconds, while blowing water instantly froze oars, coats, and marsh reeds into solid sheets of ice. Dozens of hunters scrambled onto exposed mud sandbars barely a foot above the surging river. With no dry firewood on the bare islands, survivors huddled beneath overturned skiffs, stuffed frozen grass inside their shirts, and even burned their own wooden duck decoys and gunstocks just to keep their fingers from freezing solid through the howling blackness. By dawn on November 12, rescuers fighting waist-deep drifts found men frozen upright beside their blinds, twenty duck hunters dead along the Mississippi backwaters alone, and forty-nine lives lost across Minnesota as nearly twenty-seven inches of wind-packed snow paralyzed the Twin Cities."
+    },
+    {
+      "id": "05_cap3_terror_on_lake_michigan",
+      "chapter": "Chapter 3: Three Freighters Lost on Lake Michigan",
+      "chapter_card": {
+        "number": "3",
+        "year": "LAKE MICHIGAN · NIGHT",
+        "title": "THE INLAND HURRICANE",
+        "subtitle": "59 Sailors Lost Off Ludington & Pentwater"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "tension",
+      "display_text": "Even as inland farms lost more than a million turkeys and thousands of cattle to the sudden freeze, the deadliest chapter of the Armistice Day storm unfolded after dark on Lake Michigan. Barometric pressure plunged to near-hurricane levels, driving thirty-to-forty-foot waves and blinding snow across open water off Michigan's western shore near Ludington and Pentwater. Caught without shelter, three massive commercial freighters fought for their lives through the night of November 11. The 420-foot steel bulk carrier William B. Davock, hauling coal, vanished completely into the boiling surf with all thirty-three crewmen aboard—leaving behind only splintered lifeboats and bodies washed onto frozen beaches. Just miles away, the Canadian grain carrier Anna C. Minch broke violently in two, plunging all twenty-four sailors into the freezing dark. A third vessel, the Novadoc, slammed hard onto a submerged shoal off Pentwater; two crewmen washed overboard and perished, while seventeen terrified survivors clung to the ice-encrusted wreckage for thirty-six hours until a courageous local fishing tug crew fought through monstrous breakers to haul them to safety. When dawn finally cleared over Lake Michigan, fifty-nine Great Lakes mariners had died in a single night—making November 11, 1940 the deadliest Great Lakes storm between the White Hurricane of 1913 and the loss of the Edmund Fitzgerald thirty-five years later.",
+      "fish_text": "Even as inland farms lost more than a million turkeys and thousands of cattle to the sudden freeze, the deadliest chapter of the Armistice Day storm unfolded after dark on Lake Michigan. Barometric pressure plunged to near-hurricane levels, driving thirty-to-forty-foot waves and blinding snow across open water off Michigan's western shore near Ludington and Pentwater. Caught without shelter, three massive commercial freighters fought for their lives through the night of November 11. The 420-foot steel bulk carrier William B. Davock, hauling coal, vanished completely into the boiling surf with all thirty-three crewmen aboard, leaving behind only splintered lifeboats and bodies washed onto frozen beaches. Just miles away, the Canadian grain carrier Anna C. Minch broke violently in two, plunging all twenty-four sailors into the freezing dark. A third vessel, the Novadoc, slammed hard onto a submerged shoal off Pentwater; two crewmen washed overboard and perished, while seventeen terrified survivors clung to the ice-encrusted wreckage for thirty-six hours until a courageous local fishing tug crew fought through monstrous breakers to haul them to safety. When dawn finally cleared over Lake Michigan, fifty-nine Great Lakes mariners had died in a single night, making November 11, 1940 the deadliest Great Lakes storm between the White Hurricane of 1913 and the loss of the Edmund Fitzgerald thirty-five years later."
+    },
+    {
+      "id": "05b_cap4_max_conrad_and_inland_toll",
+      "chapter": "Chapter 4: Heroic Rescues & a Frozen Heartland",
+      "chapter_card": {
+        "number": "4",
+        "year": "NOV 12, 1940 · DAWN",
+        "title": "THE RESCUE FLIGHT",
+        "subtitle": "Max Conrad's Piper Cub & a Paralyzed Midwest"
+      },
+      "pause_after_sec": 0.75,
+      "mood": "warm",
+      "display_text": "When daylight finally broke on November 12, the true scale of the inland catastrophe came into focus. Across Minnesota, Iowa, and Wisconsin, highways vanished under ten-foot snowdrifts, abandoned cars littered rural roads, and passenger trains sat paralyzed on ice-choked tracks. With Thanksgiving barely two weeks away, free-range poultry farms suffered a historic blow as more than a million turkeys froze or suffocated in the drifts overnight, forcing farmers to dig birds out of snowbanks and sell them for pennies. Yet along the frozen Mississippi near Winona, courage rose to meet the storm. While fierce winds still howled across the valley, local aviator Max Conrad rolled out his tiny fabric-covered Piper Cub. Men literally clung to the wings to keep the plane from blowing backward until he lifted off into the teeth of the gale. Skimming perilously low over the braided river bottoms, Conrad spotted marooned hunters waving from icy sandbars and overturned boats, dropped bundles of sandwiches, matches, and warm supplies from the cockpit, and guided volunteer rescue crews straight through the frozen maze—saving dozens of men who otherwise would never have survived a second night.",
+      "fish_text": "When daylight finally broke on November 12, the true scale of the inland catastrophe came into focus. Across Minnesota, Iowa, and Wisconsin, highways vanished under ten-foot snowdrifts, abandoned cars littered rural roads, and passenger trains sat paralyzed on ice-choked tracks. With Thanksgiving barely two weeks away, free-range poultry farms suffered a historic blow as more than a million turkeys froze or suffocated in the drifts overnight, forcing farmers to dig birds out of snowbanks and sell them for pennies. Yet along the frozen Mississippi near Winona, courage rose to meet the storm. While fierce winds still howled across the valley, local aviator Max Conrad rolled out his tiny fabric-covered Piper Cub. Men literally clung to the wings to keep the plane from blowing backward until he lifted off into the teeth of the gale. Skimming perilously low over the braided river bottoms, Conrad spotted marooned hunters waving from icy sandbars and overturned boats, dropped bundles of sandwiches, matches, and warm supplies from the cockpit, and guided volunteer rescue crews straight through the frozen maze, saving dozens of men who otherwise would never have survived a second night."
+    },
+    {
+      "id": "06_cap4_legacy_and_today",
+      "chapter": "Chapter 5: How 1940 Built Modern Midwest Weather Warnings",
+      "chapter_card": {
+        "number": "5",
+        "year": "LEGACY & TODAY",
+        "title": "NEVER CAUGHT BLIND AGAIN",
+        "subtitle": "24-Hour Forecasting & Remembering 1940 Today"
+      },
+      "pause_after_sec": 0.5,
+      "mood": "nostalgia",
+      "display_text": "Across Minnesota, Wisconsin, Iowa, Michigan, and Illinois, the final count reached 154 dead—an entire generation of young fathers, hunters, farmers, and sailors wiped out on a morning that had dawned like spring. Public fury quickly turned toward Washington and the U.S. Weather Bureau. Newspapers demanded to know why a storm stretching a thousand miles wide had triggered nothing stronger than a mention of flurries. Within months, federal leadership overhauled forecasting across the Heartland. The Minneapolis weather office was upgraded to a full 24-hour regional forecast center with authority to issue urgent local warnings without waiting on Chicago, upper-air weather balloon networks expanded rapidly across the Plains, and forecasters learned to track fast-exploding panhandle hooks before they could trap communities off guard. Today, drive along the quiet Mississippi River bluffs at Winona and La Crosse, or stand beside Lake Michigan's beaches near Ludington and Pentwater, and the memory of November 11, 1940 still lingers in family stories and maritime museums. Every time your phone buzzes days ahead of an approaching Midwest winter storm, you are seeing the direct legacy of the 154 lives lost on Armistice Day. Did anyone in your family live through the 1940 blizzard—or another sudden Midwest storm? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland.",
+      "fish_text": "Across Minnesota, Wisconsin, Iowa, Michigan, and Illinois, the final count reached 154 dead, an entire generation of young fathers, hunters, farmers, and sailors wiped out on a morning that had dawned like spring. Public fury quickly turned toward Washington and the U.S. Weather Bureau. Newspapers demanded to know why a storm stretching a thousand miles wide had triggered nothing stronger than a mention of flurries. Within months, federal leadership overhauled forecasting across the Heartland. The Minneapolis weather office was upgraded to a full 24-hour regional forecast center with authority to issue urgent local warnings without waiting on Chicago, upper-air weather balloon networks expanded rapidly across the Plains, and forecasters learned to track fast-exploding panhandle hooks before they could trap communities off guard. Today, drive along the quiet Mississippi River bluffs at Winona and La Crosse, or stand beside Lake Michigan's beaches near Ludington and Pentwater, and the memory of November 11, 1940 still lingers in family stories and maritime museums. Every time your phone buzzes days ahead of an approaching Midwest winter storm, you are seeing the direct legacy of the 154 lives lost on Armistice Day. Did anyone in your family live through the 1940 blizzard, or another sudden Midwest storm? Tell us which state you're watching from down in the comments, and subscribe to Heartland Mapped for more forgotten stories from the American Heartland."
+    }
+  ]
+}

@@ -1,0 +1,1680 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.361,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "More Americans died on one wooden Mississippi steamboat in 1865 than on the entire Titanic\u2014yet history almost erased it.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.06,
+      "end_sec": 6.44,
+      "words": [
+        {
+          "text": "More",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "Americans",
+          "start": 0.14,
+          "end": 0.42
+        },
+        {
+          "text": "died",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "text": "on",
+          "start": 0.74,
+          "end": 0.92
+        },
+        {
+          "text": "one",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "wooden",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "Mississippi",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "text": "steamboat",
+          "start": 1.62,
+          "end": 2.22
+        },
+        {
+          "text": "in",
+          "start": 2.22,
+          "end": 2.36
+        },
+        {
+          "text": "1865",
+          "start": 2.36,
+          "end": 2.74
+        },
+        {
+          "text": "than",
+          "start": 2.74,
+          "end": 3.56
+        },
+        {
+          "text": "on",
+          "start": 3.56,
+          "end": 3.66
+        },
+        {
+          "text": "the",
+          "start": 3.66,
+          "end": 3.76
+        },
+        {
+          "text": "entire",
+          "start": 3.76,
+          "end": 4.02
+        },
+        {
+          "text": "Titanic",
+          "start": 4.02,
+          "end": 4.28
+        },
+        {
+          "text": "yet",
+          "start": 4.96,
+          "end": 5.06
+        },
+        {
+          "text": "history",
+          "start": 5.06,
+          "end": 5.32
+        },
+        {
+          "text": "almost",
+          "start": 5.32,
+          "end": 5.58
+        },
+        {
+          "text": "erased",
+          "start": 5.58,
+          "end": 5.76
+        },
+        {
+          "text": "it",
+          "start": 5.76,
+          "end": 6.06
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Built to carry just 376 passengers, the paddlewheeler SS Sultana docked at Vicksburg as the Civil War ended.",
+      "start_sec": 6.44,
+      "speech_end_sec": 11.8,
+      "end_sec": 12.26,
+      "words": [
+        {
+          "text": "Built",
+          "start": 6.5,
+          "end": 6.7
+        },
+        {
+          "text": "to",
+          "start": 6.7,
+          "end": 6.82
+        },
+        {
+          "text": "carry",
+          "start": 6.82,
+          "end": 6.96
+        },
+        {
+          "text": "just",
+          "start": 6.96,
+          "end": 7.18
+        },
+        {
+          "text": "376",
+          "start": 7.18,
+          "end": 7.44
+        },
+        {
+          "text": "passengers",
+          "start": 7.44,
+          "end": 8.44
+        },
+        {
+          "text": "the",
+          "start": 8.94,
+          "end": 9.02
+        },
+        {
+          "text": "paddlewheeler",
+          "start": 9.02,
+          "end": 9.5
+        },
+        {
+          "text": "SS",
+          "start": 9.5,
+          "end": 9.68
+        },
+        {
+          "text": "Sultana",
+          "start": 9.68,
+          "end": 10.14
+        },
+        {
+          "text": "docked",
+          "start": 10.14,
+          "end": 10.46
+        },
+        {
+          "text": "at",
+          "start": 10.46,
+          "end": 10.58
+        },
+        {
+          "text": "Vicksburg",
+          "start": 10.58,
+          "end": 10.9
+        },
+        {
+          "text": "as",
+          "start": 10.9,
+          "end": 11.08
+        },
+        {
+          "text": "the",
+          "start": 11.08,
+          "end": 11.18
+        },
+        {
+          "text": "Civil",
+          "start": 11.18,
+          "end": 11.34
+        },
+        {
+          "text": "War",
+          "start": 11.34,
+          "end": 11.56
+        },
+        {
+          "text": "ended",
+          "start": 11.56,
+          "end": 11.8
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Greedy officers bribed officials to cram over 2,100 newly freed Union prisoners aboard\u2014mostly exhausted Midwest boys from Ohio, Indiana, and Michigan.",
+      "start_sec": 12.26,
+      "speech_end_sec": 19.64,
+      "end_sec": 20.22,
+      "words": [
+        {
+          "text": "Greedy",
+          "start": 12.32,
+          "end": 12.5
+        },
+        {
+          "text": "officers",
+          "start": 12.5,
+          "end": 12.76
+        },
+        {
+          "text": "bribed",
+          "start": 12.76,
+          "end": 13.16
+        },
+        {
+          "text": "officials",
+          "start": 13.16,
+          "end": 13.42
+        },
+        {
+          "text": "to",
+          "start": 13.42,
+          "end": 13.7
+        },
+        {
+          "text": "cram",
+          "start": 13.7,
+          "end": 13.84
+        },
+        {
+          "text": "over",
+          "start": 13.84,
+          "end": 14.06
+        },
+        {
+          "text": "2,100",
+          "start": 14.06,
+          "end": 14.9
+        },
+        {
+          "text": "newly",
+          "start": 14.9,
+          "end": 15.08
+        },
+        {
+          "text": "freed",
+          "start": 15.08,
+          "end": 15.36
+        },
+        {
+          "text": "Union",
+          "start": 15.36,
+          "end": 15.62
+        },
+        {
+          "text": "prisoners",
+          "start": 15.62,
+          "end": 15.9
+        },
+        {
+          "text": "aboard",
+          "start": 15.9,
+          "end": 16.24
+        },
+        {
+          "text": "mostly",
+          "start": 16.98,
+          "end": 17.01
+        },
+        {
+          "text": "exhausted",
+          "start": 16.98,
+          "end": 17.28
+        },
+        {
+          "text": "Midwest",
+          "start": 17.28,
+          "end": 17.64
+        },
+        {
+          "text": "boys",
+          "start": 17.64,
+          "end": 17.98
+        },
+        {
+          "text": "from",
+          "start": 17.98,
+          "end": 18.26
+        },
+        {
+          "text": "Ohio",
+          "start": 18.26,
+          "end": 18.44
+        },
+        {
+          "text": "Indiana",
+          "start": 19.0,
+          "end": 19.08
+        },
+        {
+          "text": "and",
+          "start": 19.48,
+          "end": 19.51
+        },
+        {
+          "text": "Michigan",
+          "start": 19.5,
+          "end": 19.64
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Worse still, one of her four iron boilers was cracked, and the captain ordered a rushed metal patch instead of proper repairs.",
+      "start_sec": 20.22,
+      "speech_end_sec": 25.32,
+      "end_sec": 25.32,
+      "words": [
+        {
+          "text": "Worse",
+          "start": 20.28,
+          "end": 20.48
+        },
+        {
+          "text": "still",
+          "start": 20.48,
+          "end": 20.78
+        },
+        {
+          "text": "one",
+          "start": 21.16,
+          "end": 21.28
+        },
+        {
+          "text": "of",
+          "start": 21.28,
+          "end": 21.36
+        },
+        {
+          "text": "her",
+          "start": 21.36,
+          "end": 21.46
+        },
+        {
+          "text": "four",
+          "start": 21.46,
+          "end": 21.66
+        },
+        {
+          "text": "iron",
+          "start": 21.66,
+          "end": 21.86
+        },
+        {
+          "text": "boilers",
+          "start": 21.86,
+          "end": 22.3
+        },
+        {
+          "text": "was",
+          "start": 22.3,
+          "end": 22.4
+        },
+        {
+          "text": "cracked",
+          "start": 22.4,
+          "end": 22.62
+        },
+        {
+          "text": "and",
+          "start": 23.0,
+          "end": 23.04
+        },
+        {
+          "text": "the",
+          "start": 23.04,
+          "end": 23.12
+        },
+        {
+          "text": "captain",
+          "start": 23.12,
+          "end": 23.26
+        },
+        {
+          "text": "ordered",
+          "start": 23.26,
+          "end": 23.58
+        },
+        {
+          "text": "a",
+          "start": 23.58,
+          "end": 23.74
+        },
+        {
+          "text": "rushed",
+          "start": 23.74,
+          "end": 23.94
+        },
+        {
+          "text": "metal",
+          "start": 23.94,
+          "end": 24.12
+        },
+        {
+          "text": "patch",
+          "start": 24.12,
+          "end": 24.38
+        },
+        {
+          "text": "instead",
+          "start": 24.38,
+          "end": 24.64
+        },
+        {
+          "text": "of",
+          "start": 24.64,
+          "end": 24.82
+        },
+        {
+          "text": "proper",
+          "start": 24.82,
+          "end": 24.96
+        },
+        {
+          "text": "repairs",
+          "start": 24.96,
+          "end": 25.32
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "At two in the morning on April 27, 1865, fighting a swollen spring current north of Memphis, three boilers blew sky-high.",
+      "start_sec": 25.32,
+      "speech_end_sec": 32.02,
+      "end_sec": 32.44,
+      "words": [
+        {
+          "text": "At",
+          "start": 25.32,
+          "end": 26.0
+        },
+        {
+          "text": "two",
+          "start": 26.0,
+          "end": 26.2
+        },
+        {
+          "text": "in",
+          "start": 26.2,
+          "end": 26.32
+        },
+        {
+          "text": "the",
+          "start": 26.32,
+          "end": 26.35
+        },
+        {
+          "text": "morning",
+          "start": 26.34,
+          "end": 26.54
+        },
+        {
+          "text": "on",
+          "start": 26.54,
+          "end": 26.74
+        },
+        {
+          "text": "April",
+          "start": 26.74,
+          "end": 26.9
+        },
+        {
+          "text": "27",
+          "start": 26.9,
+          "end": 27.16
+        },
+        {
+          "text": "1865",
+          "start": 27.98,
+          "end": 28.01
+        },
+        {
+          "text": "fighting",
+          "start": 28.56,
+          "end": 28.82
+        },
+        {
+          "text": "a",
+          "start": 28.82,
+          "end": 28.94
+        },
+        {
+          "text": "swollen",
+          "start": 28.94,
+          "end": 29.14
+        },
+        {
+          "text": "spring",
+          "start": 29.14,
+          "end": 29.48
+        },
+        {
+          "text": "current",
+          "start": 29.48,
+          "end": 29.72
+        },
+        {
+          "text": "north",
+          "start": 29.72,
+          "end": 30.04
+        },
+        {
+          "text": "of",
+          "start": 30.04,
+          "end": 30.2
+        },
+        {
+          "text": "Memphis",
+          "start": 30.2,
+          "end": 30.4
+        },
+        {
+          "text": "three",
+          "start": 30.82,
+          "end": 31.0
+        },
+        {
+          "text": "boilers",
+          "start": 31.0,
+          "end": 31.4
+        },
+        {
+          "text": "blew",
+          "start": 31.4,
+          "end": 31.52
+        },
+        {
+          "text": "sky-high",
+          "start": 31.52,
+          "end": 32.02
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Flames engulfed the overcrowded decks while scalded survivors leaped into icy black floodwaters\u2014killing between 1,500 and 1,800 people.",
+      "start_sec": 32.44,
+      "speech_end_sec": 38.62,
+      "end_sec": 39.0,
+      "words": [
+        {
+          "text": "Flames",
+          "start": 32.5,
+          "end": 32.7
+        },
+        {
+          "text": "engulfed",
+          "start": 32.7,
+          "end": 32.94
+        },
+        {
+          "text": "the",
+          "start": 32.94,
+          "end": 33.24
+        },
+        {
+          "text": "overcrowded",
+          "start": 33.24,
+          "end": 33.68
+        },
+        {
+          "text": "decks",
+          "start": 33.68,
+          "end": 33.84
+        },
+        {
+          "text": "while",
+          "start": 33.84,
+          "end": 34.1
+        },
+        {
+          "text": "scalded",
+          "start": 34.1,
+          "end": 34.48
+        },
+        {
+          "text": "survivors",
+          "start": 34.48,
+          "end": 34.76
+        },
+        {
+          "text": "leaped",
+          "start": 34.76,
+          "end": 35.18
+        },
+        {
+          "text": "into",
+          "start": 35.18,
+          "end": 35.32
+        },
+        {
+          "text": "icy",
+          "start": 35.32,
+          "end": 35.5
+        },
+        {
+          "text": "black",
+          "start": 35.5,
+          "end": 35.78
+        },
+        {
+          "text": "floodwaters",
+          "start": 35.78,
+          "end": 36.34
+        },
+        {
+          "text": "killing",
+          "start": 36.62,
+          "end": 36.8
+        },
+        {
+          "text": "between",
+          "start": 36.8,
+          "end": 37.02
+        },
+        {
+          "text": "1,500",
+          "start": 37.02,
+          "end": 37.52
+        },
+        {
+          "text": "and",
+          "start": 37.52,
+          "end": 37.88
+        },
+        {
+          "text": "1,800",
+          "start": 37.88,
+          "end": 38.22
+        },
+        {
+          "text": "people",
+          "start": 38.22,
+          "end": 38.62
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Why does nobody remember America's worst maritime disaster? Because John Wilkes Booth had just been shot, and Lincoln's funeral train dominated every front page.",
+      "start_sec": 39.0,
+      "speech_end_sec": 45.98,
+      "end_sec": 46.54,
+      "words": [
+        {
+          "text": "Why",
+          "start": 39.06,
+          "end": 39.2
+        },
+        {
+          "text": "does",
+          "start": 39.2,
+          "end": 39.3
+        },
+        {
+          "text": "nobody",
+          "start": 39.3,
+          "end": 39.48
+        },
+        {
+          "text": "remember",
+          "start": 39.48,
+          "end": 39.88
+        },
+        {
+          "text": "America's",
+          "start": 39.88,
+          "end": 40.34
+        },
+        {
+          "text": "worst",
+          "start": 40.34,
+          "end": 40.54
+        },
+        {
+          "text": "maritime",
+          "start": 40.54,
+          "end": 40.76
+        },
+        {
+          "text": "disaster",
+          "start": 40.76,
+          "end": 41.34
+        },
+        {
+          "text": "Because",
+          "start": 42.0,
+          "end": 42.12
+        },
+        {
+          "text": "John",
+          "start": 42.12,
+          "end": 42.34
+        },
+        {
+          "text": "Wilkes",
+          "start": 42.34,
+          "end": 42.66
+        },
+        {
+          "text": "Booth",
+          "start": 42.66,
+          "end": 42.8
+        },
+        {
+          "text": "had",
+          "start": 42.8,
+          "end": 43.0
+        },
+        {
+          "text": "just",
+          "start": 43.0,
+          "end": 43.16
+        },
+        {
+          "text": "been",
+          "start": 43.16,
+          "end": 43.3
+        },
+        {
+          "text": "shot",
+          "start": 43.3,
+          "end": 43.54
+        },
+        {
+          "text": "and",
+          "start": 43.94,
+          "end": 44.0
+        },
+        {
+          "text": "Lincoln's",
+          "start": 44.0,
+          "end": 44.36
+        },
+        {
+          "text": "funeral",
+          "start": 44.36,
+          "end": 44.46
+        },
+        {
+          "text": "train",
+          "start": 44.46,
+          "end": 44.84
+        },
+        {
+          "text": "dominated",
+          "start": 44.84,
+          "end": 45.14
+        },
+        {
+          "text": "every",
+          "start": 45.14,
+          "end": 45.52
+        },
+        {
+          "text": "front",
+          "start": 45.52,
+          "end": 45.76
+        },
+        {
+          "text": "page",
+          "start": 45.76,
+          "end": 45.98
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment SULTANA if these forgotten soldiers deserve to be remembered\u2014and now you know...",
+      "start_sec": 46.54,
+      "speech_end_sec": 50.34,
+      "end_sec": 50.361,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.6,
+          "end": 46.84
+        },
+        {
+          "text": "SULTANA",
+          "start": 46.84,
+          "end": 47.3
+        },
+        {
+          "text": "if",
+          "start": 47.3,
+          "end": 47.58
+        },
+        {
+          "text": "these",
+          "start": 47.58,
+          "end": 47.7
+        },
+        {
+          "text": "forgotten",
+          "start": 47.7,
+          "end": 47.98
+        },
+        {
+          "text": "soldiers",
+          "start": 47.98,
+          "end": 48.28
+        },
+        {
+          "text": "deserve",
+          "start": 48.28,
+          "end": 48.68
+        },
+        {
+          "text": "to",
+          "start": 48.68,
+          "end": 48.86
+        },
+        {
+          "text": "be",
+          "start": 48.86,
+          "end": 48.94
+        },
+        {
+          "text": "remembered",
+          "start": 48.94,
+          "end": 49.18
+        },
+        {
+          "text": "and",
+          "start": 49.56,
+          "end": 49.7
+        },
+        {
+          "text": "now",
+          "start": 49.7,
+          "end": 49.84
+        },
+        {
+          "text": "you",
+          "start": 49.84,
+          "end": 49.96
+        },
+        {
+          "text": "know",
+          "start": 49.96,
+          "end": 50.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "More",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "Americans",
+      "start": 0.14,
+      "end": 0.42
+    },
+    {
+      "text": "died",
+      "start": 0.42,
+      "end": 0.74
+    },
+    {
+      "text": "on",
+      "start": 0.74,
+      "end": 0.92
+    },
+    {
+      "text": "one",
+      "start": 0.92,
+      "end": 1.08
+    },
+    {
+      "text": "wooden",
+      "start": 1.08,
+      "end": 1.32
+    },
+    {
+      "text": "Mississippi",
+      "start": 1.32,
+      "end": 1.62
+    },
+    {
+      "text": "steamboat",
+      "start": 1.62,
+      "end": 2.22
+    },
+    {
+      "text": "in",
+      "start": 2.22,
+      "end": 2.36
+    },
+    {
+      "text": "1865",
+      "start": 2.36,
+      "end": 2.74
+    },
+    {
+      "text": "than",
+      "start": 2.74,
+      "end": 3.56
+    },
+    {
+      "text": "on",
+      "start": 3.56,
+      "end": 3.66
+    },
+    {
+      "text": "the",
+      "start": 3.66,
+      "end": 3.76
+    },
+    {
+      "text": "entire",
+      "start": 3.76,
+      "end": 4.02
+    },
+    {
+      "text": "Titanic",
+      "start": 4.02,
+      "end": 4.28
+    },
+    {
+      "text": "yet",
+      "start": 4.96,
+      "end": 5.06
+    },
+    {
+      "text": "history",
+      "start": 5.06,
+      "end": 5.32
+    },
+    {
+      "text": "almost",
+      "start": 5.32,
+      "end": 5.58
+    },
+    {
+      "text": "erased",
+      "start": 5.58,
+      "end": 5.76
+    },
+    {
+      "text": "it",
+      "start": 5.76,
+      "end": 6.06
+    },
+    {
+      "text": "Built",
+      "start": 6.5,
+      "end": 6.7
+    },
+    {
+      "text": "to",
+      "start": 6.7,
+      "end": 6.82
+    },
+    {
+      "text": "carry",
+      "start": 6.82,
+      "end": 6.96
+    },
+    {
+      "text": "just",
+      "start": 6.96,
+      "end": 7.18
+    },
+    {
+      "text": "376",
+      "start": 7.18,
+      "end": 7.44
+    },
+    {
+      "text": "passengers",
+      "start": 7.44,
+      "end": 8.44
+    },
+    {
+      "text": "the",
+      "start": 8.94,
+      "end": 9.02
+    },
+    {
+      "text": "paddlewheeler",
+      "start": 9.02,
+      "end": 9.5
+    },
+    {
+      "text": "SS",
+      "start": 9.5,
+      "end": 9.68
+    },
+    {
+      "text": "Sultana",
+      "start": 9.68,
+      "end": 10.14
+    },
+    {
+      "text": "docked",
+      "start": 10.14,
+      "end": 10.46
+    },
+    {
+      "text": "at",
+      "start": 10.46,
+      "end": 10.58
+    },
+    {
+      "text": "Vicksburg",
+      "start": 10.58,
+      "end": 10.9
+    },
+    {
+      "text": "as",
+      "start": 10.9,
+      "end": 11.08
+    },
+    {
+      "text": "the",
+      "start": 11.08,
+      "end": 11.18
+    },
+    {
+      "text": "Civil",
+      "start": 11.18,
+      "end": 11.34
+    },
+    {
+      "text": "War",
+      "start": 11.34,
+      "end": 11.56
+    },
+    {
+      "text": "ended",
+      "start": 11.56,
+      "end": 11.8
+    },
+    {
+      "text": "Greedy",
+      "start": 12.32,
+      "end": 12.5
+    },
+    {
+      "text": "officers",
+      "start": 12.5,
+      "end": 12.76
+    },
+    {
+      "text": "bribed",
+      "start": 12.76,
+      "end": 13.16
+    },
+    {
+      "text": "officials",
+      "start": 13.16,
+      "end": 13.42
+    },
+    {
+      "text": "to",
+      "start": 13.42,
+      "end": 13.7
+    },
+    {
+      "text": "cram",
+      "start": 13.7,
+      "end": 13.84
+    },
+    {
+      "text": "over",
+      "start": 13.84,
+      "end": 14.06
+    },
+    {
+      "text": "2,100",
+      "start": 14.06,
+      "end": 14.9
+    },
+    {
+      "text": "newly",
+      "start": 14.9,
+      "end": 15.08
+    },
+    {
+      "text": "freed",
+      "start": 15.08,
+      "end": 15.36
+    },
+    {
+      "text": "Union",
+      "start": 15.36,
+      "end": 15.62
+    },
+    {
+      "text": "prisoners",
+      "start": 15.62,
+      "end": 15.9
+    },
+    {
+      "text": "aboard",
+      "start": 15.9,
+      "end": 16.24
+    },
+    {
+      "text": "mostly",
+      "start": 16.98,
+      "end": 17.01
+    },
+    {
+      "text": "exhausted",
+      "start": 16.98,
+      "end": 17.28
+    },
+    {
+      "text": "Midwest",
+      "start": 17.28,
+      "end": 17.64
+    },
+    {
+      "text": "boys",
+      "start": 17.64,
+      "end": 17.98
+    },
+    {
+      "text": "from",
+      "start": 17.98,
+      "end": 18.26
+    },
+    {
+      "text": "Ohio",
+      "start": 18.26,
+      "end": 18.44
+    },
+    {
+      "text": "Indiana",
+      "start": 19.0,
+      "end": 19.08
+    },
+    {
+      "text": "and",
+      "start": 19.48,
+      "end": 19.51
+    },
+    {
+      "text": "Michigan",
+      "start": 19.5,
+      "end": 19.64
+    },
+    {
+      "text": "Worse",
+      "start": 20.28,
+      "end": 20.48
+    },
+    {
+      "text": "still",
+      "start": 20.48,
+      "end": 20.78
+    },
+    {
+      "text": "one",
+      "start": 21.16,
+      "end": 21.28
+    },
+    {
+      "text": "of",
+      "start": 21.28,
+      "end": 21.36
+    },
+    {
+      "text": "her",
+      "start": 21.36,
+      "end": 21.46
+    },
+    {
+      "text": "four",
+      "start": 21.46,
+      "end": 21.66
+    },
+    {
+      "text": "iron",
+      "start": 21.66,
+      "end": 21.86
+    },
+    {
+      "text": "boilers",
+      "start": 21.86,
+      "end": 22.3
+    },
+    {
+      "text": "was",
+      "start": 22.3,
+      "end": 22.4
+    },
+    {
+      "text": "cracked",
+      "start": 22.4,
+      "end": 22.62
+    },
+    {
+      "text": "and",
+      "start": 23.0,
+      "end": 23.04
+    },
+    {
+      "text": "the",
+      "start": 23.04,
+      "end": 23.12
+    },
+    {
+      "text": "captain",
+      "start": 23.12,
+      "end": 23.26
+    },
+    {
+      "text": "ordered",
+      "start": 23.26,
+      "end": 23.58
+    },
+    {
+      "text": "a",
+      "start": 23.58,
+      "end": 23.74
+    },
+    {
+      "text": "rushed",
+      "start": 23.74,
+      "end": 23.94
+    },
+    {
+      "text": "metal",
+      "start": 23.94,
+      "end": 24.12
+    },
+    {
+      "text": "patch",
+      "start": 24.12,
+      "end": 24.38
+    },
+    {
+      "text": "instead",
+      "start": 24.38,
+      "end": 24.64
+    },
+    {
+      "text": "of",
+      "start": 24.64,
+      "end": 24.82
+    },
+    {
+      "text": "proper",
+      "start": 24.82,
+      "end": 24.96
+    },
+    {
+      "text": "repairs",
+      "start": 24.96,
+      "end": 25.32
+    },
+    {
+      "text": "At",
+      "start": 25.32,
+      "end": 26.0
+    },
+    {
+      "text": "two",
+      "start": 26.0,
+      "end": 26.2
+    },
+    {
+      "text": "in",
+      "start": 26.2,
+      "end": 26.32
+    },
+    {
+      "text": "the",
+      "start": 26.32,
+      "end": 26.35
+    },
+    {
+      "text": "morning",
+      "start": 26.34,
+      "end": 26.54
+    },
+    {
+      "text": "on",
+      "start": 26.54,
+      "end": 26.74
+    },
+    {
+      "text": "April",
+      "start": 26.74,
+      "end": 26.9
+    },
+    {
+      "text": "27",
+      "start": 26.9,
+      "end": 27.16
+    },
+    {
+      "text": "1865",
+      "start": 27.98,
+      "end": 28.01
+    },
+    {
+      "text": "fighting",
+      "start": 28.56,
+      "end": 28.82
+    },
+    {
+      "text": "a",
+      "start": 28.82,
+      "end": 28.94
+    },
+    {
+      "text": "swollen",
+      "start": 28.94,
+      "end": 29.14
+    },
+    {
+      "text": "spring",
+      "start": 29.14,
+      "end": 29.48
+    },
+    {
+      "text": "current",
+      "start": 29.48,
+      "end": 29.72
+    },
+    {
+      "text": "north",
+      "start": 29.72,
+      "end": 30.04
+    },
+    {
+      "text": "of",
+      "start": 30.04,
+      "end": 30.2
+    },
+    {
+      "text": "Memphis",
+      "start": 30.2,
+      "end": 30.4
+    },
+    {
+      "text": "three",
+      "start": 30.82,
+      "end": 31.0
+    },
+    {
+      "text": "boilers",
+      "start": 31.0,
+      "end": 31.4
+    },
+    {
+      "text": "blew",
+      "start": 31.4,
+      "end": 31.52
+    },
+    {
+      "text": "sky-high",
+      "start": 31.52,
+      "end": 32.02
+    },
+    {
+      "text": "Flames",
+      "start": 32.5,
+      "end": 32.7
+    },
+    {
+      "text": "engulfed",
+      "start": 32.7,
+      "end": 32.94
+    },
+    {
+      "text": "the",
+      "start": 32.94,
+      "end": 33.24
+    },
+    {
+      "text": "overcrowded",
+      "start": 33.24,
+      "end": 33.68
+    },
+    {
+      "text": "decks",
+      "start": 33.68,
+      "end": 33.84
+    },
+    {
+      "text": "while",
+      "start": 33.84,
+      "end": 34.1
+    },
+    {
+      "text": "scalded",
+      "start": 34.1,
+      "end": 34.48
+    },
+    {
+      "text": "survivors",
+      "start": 34.48,
+      "end": 34.76
+    },
+    {
+      "text": "leaped",
+      "start": 34.76,
+      "end": 35.18
+    },
+    {
+      "text": "into",
+      "start": 35.18,
+      "end": 35.32
+    },
+    {
+      "text": "icy",
+      "start": 35.32,
+      "end": 35.5
+    },
+    {
+      "text": "black",
+      "start": 35.5,
+      "end": 35.78
+    },
+    {
+      "text": "floodwaters",
+      "start": 35.78,
+      "end": 36.34
+    },
+    {
+      "text": "killing",
+      "start": 36.62,
+      "end": 36.8
+    },
+    {
+      "text": "between",
+      "start": 36.8,
+      "end": 37.02
+    },
+    {
+      "text": "1,500",
+      "start": 37.02,
+      "end": 37.52
+    },
+    {
+      "text": "and",
+      "start": 37.52,
+      "end": 37.88
+    },
+    {
+      "text": "1,800",
+      "start": 37.88,
+      "end": 38.22
+    },
+    {
+      "text": "people",
+      "start": 38.22,
+      "end": 38.62
+    },
+    {
+      "text": "Why",
+      "start": 39.06,
+      "end": 39.2
+    },
+    {
+      "text": "does",
+      "start": 39.2,
+      "end": 39.3
+    },
+    {
+      "text": "nobody",
+      "start": 39.3,
+      "end": 39.48
+    },
+    {
+      "text": "remember",
+      "start": 39.48,
+      "end": 39.88
+    },
+    {
+      "text": "America's",
+      "start": 39.88,
+      "end": 40.34
+    },
+    {
+      "text": "worst",
+      "start": 40.34,
+      "end": 40.54
+    },
+    {
+      "text": "maritime",
+      "start": 40.54,
+      "end": 40.76
+    },
+    {
+      "text": "disaster",
+      "start": 40.76,
+      "end": 41.34
+    },
+    {
+      "text": "Because",
+      "start": 42.0,
+      "end": 42.12
+    },
+    {
+      "text": "John",
+      "start": 42.12,
+      "end": 42.34
+    },
+    {
+      "text": "Wilkes",
+      "start": 42.34,
+      "end": 42.66
+    },
+    {
+      "text": "Booth",
+      "start": 42.66,
+      "end": 42.8
+    },
+    {
+      "text": "had",
+      "start": 42.8,
+      "end": 43.0
+    },
+    {
+      "text": "just",
+      "start": 43.0,
+      "end": 43.16
+    },
+    {
+      "text": "been",
+      "start": 43.16,
+      "end": 43.3
+    },
+    {
+      "text": "shot",
+      "start": 43.3,
+      "end": 43.54
+    },
+    {
+      "text": "and",
+      "start": 43.94,
+      "end": 44.0
+    },
+    {
+      "text": "Lincoln's",
+      "start": 44.0,
+      "end": 44.36
+    },
+    {
+      "text": "funeral",
+      "start": 44.36,
+      "end": 44.46
+    },
+    {
+      "text": "train",
+      "start": 44.46,
+      "end": 44.84
+    },
+    {
+      "text": "dominated",
+      "start": 44.84,
+      "end": 45.14
+    },
+    {
+      "text": "every",
+      "start": 45.14,
+      "end": 45.52
+    },
+    {
+      "text": "front",
+      "start": 45.52,
+      "end": 45.76
+    },
+    {
+      "text": "page",
+      "start": 45.76,
+      "end": 45.98
+    },
+    {
+      "text": "Comment",
+      "start": 46.6,
+      "end": 46.84
+    },
+    {
+      "text": "SULTANA",
+      "start": 46.84,
+      "end": 47.3
+    },
+    {
+      "text": "if",
+      "start": 47.3,
+      "end": 47.58
+    },
+    {
+      "text": "these",
+      "start": 47.58,
+      "end": 47.7
+    },
+    {
+      "text": "forgotten",
+      "start": 47.7,
+      "end": 47.98
+    },
+    {
+      "text": "soldiers",
+      "start": 47.98,
+      "end": 48.28
+    },
+    {
+      "text": "deserve",
+      "start": 48.28,
+      "end": 48.68
+    },
+    {
+      "text": "to",
+      "start": 48.68,
+      "end": 48.86
+    },
+    {
+      "text": "be",
+      "start": 48.86,
+      "end": 48.94
+    },
+    {
+      "text": "remembered",
+      "start": 48.94,
+      "end": 49.18
+    },
+    {
+      "text": "and",
+      "start": 49.56,
+      "end": 49.7
+    },
+    {
+      "text": "now",
+      "start": 49.7,
+      "end": 49.84
+    },
+    {
+      "text": "you",
+      "start": 49.84,
+      "end": 49.96
+    },
+    {
+      "text": "know",
+      "start": 49.96,
+      "end": 50.34
+    }
+  ]
+}

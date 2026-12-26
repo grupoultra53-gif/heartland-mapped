@@ -1,0 +1,14 @@
+{
+  "episode": "ep26_flint_beecher_tornado_1953",
+  "video_file": "heartland_mapped_ep26_flint_beecher_tornado_1953.mp4",
+  "duration_sec": 50.34,
+  "visual_jumps_per_10s": 21.85,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 59.8,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.54,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

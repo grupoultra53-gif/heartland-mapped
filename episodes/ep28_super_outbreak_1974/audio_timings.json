@@ -1,0 +1,1730 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 50.339,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "On April 3, 1974, 148 tornadoes ripped across the American Heartland in less than 24 hours\u2014including 30 monster F4 and F5 twisters.",
+      "start_sec": 0.0,
+      "speech_end_sec": 7.36,
+      "end_sec": 7.82,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "April",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "3",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "1974",
+          "start": 0.64,
+          "end": 1.28
+        },
+        {
+          "text": "148",
+          "start": 1.64,
+          "end": 2.1
+        },
+        {
+          "text": "tornadoes",
+          "start": 2.1,
+          "end": 2.6
+        },
+        {
+          "text": "ripped",
+          "start": 2.6,
+          "end": 2.86
+        },
+        {
+          "text": "across",
+          "start": 2.86,
+          "end": 3.12
+        },
+        {
+          "text": "the",
+          "start": 3.12,
+          "end": 3.26
+        },
+        {
+          "text": "American",
+          "start": 3.26,
+          "end": 3.44
+        },
+        {
+          "text": "Heartland",
+          "start": 3.44,
+          "end": 3.86
+        },
+        {
+          "text": "in",
+          "start": 3.86,
+          "end": 4.02
+        },
+        {
+          "text": "less",
+          "start": 4.02,
+          "end": 4.14
+        },
+        {
+          "text": "than",
+          "start": 4.14,
+          "end": 4.3
+        },
+        {
+          "text": "24",
+          "start": 4.3,
+          "end": 4.48
+        },
+        {
+          "text": "hours",
+          "start": 4.48,
+          "end": 4.88
+        },
+        {
+          "text": "including",
+          "start": 5.3,
+          "end": 5.48
+        },
+        {
+          "text": "30",
+          "start": 5.48,
+          "end": 5.82
+        },
+        {
+          "text": "monster",
+          "start": 5.82,
+          "end": 6.12
+        },
+        {
+          "text": "F4",
+          "start": 6.12,
+          "end": 6.6
+        },
+        {
+          "text": "and",
+          "start": 6.6,
+          "end": 6.72
+        },
+        {
+          "text": "F5",
+          "start": 6.72,
+          "end": 7.08
+        },
+        {
+          "text": "twisters",
+          "start": 7.08,
+          "end": 7.36
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Warm Gulf air slammed into an explosive jet stream across thirteen states from Illinois and Indiana to Ohio, Kentucky, and Michigan.",
+      "start_sec": 7.82,
+      "speech_end_sec": 12.8,
+      "end_sec": 13.34,
+      "words": [
+        {
+          "text": "Warm",
+          "start": 7.88,
+          "end": 8.06
+        },
+        {
+          "text": "Gulf",
+          "start": 8.06,
+          "end": 8.24
+        },
+        {
+          "text": "air",
+          "start": 8.24,
+          "end": 8.46
+        },
+        {
+          "text": "slammed",
+          "start": 8.46,
+          "end": 8.7
+        },
+        {
+          "text": "into",
+          "start": 8.7,
+          "end": 9.02
+        },
+        {
+          "text": "an",
+          "start": 9.02,
+          "end": 9.08
+        },
+        {
+          "text": "explosive",
+          "start": 9.08,
+          "end": 9.36
+        },
+        {
+          "text": "jet",
+          "start": 9.36,
+          "end": 9.64
+        },
+        {
+          "text": "stream",
+          "start": 9.64,
+          "end": 9.86
+        },
+        {
+          "text": "across",
+          "start": 9.86,
+          "end": 10.06
+        },
+        {
+          "text": "thirteen",
+          "start": 10.06,
+          "end": 10.36
+        },
+        {
+          "text": "states",
+          "start": 10.36,
+          "end": 10.68
+        },
+        {
+          "text": "from",
+          "start": 10.68,
+          "end": 10.88
+        },
+        {
+          "text": "Illinois",
+          "start": 10.88,
+          "end": 11.08
+        },
+        {
+          "text": "and",
+          "start": 11.08,
+          "end": 11.26
+        },
+        {
+          "text": "Indiana",
+          "start": 11.26,
+          "end": 11.5
+        },
+        {
+          "text": "to",
+          "start": 11.5,
+          "end": 11.78
+        },
+        {
+          "text": "Ohio",
+          "start": 11.78,
+          "end": 11.96
+        },
+        {
+          "text": "Kentucky",
+          "start": 12.26,
+          "end": 12.34
+        },
+        {
+          "text": "and",
+          "start": 12.34,
+          "end": 12.64
+        },
+        {
+          "text": "Michigan",
+          "start": 12.64,
+          "end": 12.8
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "In Xenia, Ohio, a half-mile-wide F5 tornado roared straight through town, erasing half the city, killing 32 people, and wrecking thousands of homes.",
+      "start_sec": 13.34,
+      "speech_end_sec": 20.02,
+      "end_sec": 20.52,
+      "words": [
+        {
+          "text": "In",
+          "start": 13.4,
+          "end": 13.44
+        },
+        {
+          "text": "Xenia",
+          "start": 13.44,
+          "end": 13.72
+        },
+        {
+          "text": "Ohio",
+          "start": 13.84,
+          "end": 14.0
+        },
+        {
+          "text": "a",
+          "start": 14.4,
+          "end": 14.46
+        },
+        {
+          "text": "half-mile-wide",
+          "start": 14.46,
+          "end": 15.04
+        },
+        {
+          "text": "F5",
+          "start": 15.04,
+          "end": 15.46
+        },
+        {
+          "text": "tornado",
+          "start": 15.46,
+          "end": 15.66
+        },
+        {
+          "text": "roared",
+          "start": 15.66,
+          "end": 15.98
+        },
+        {
+          "text": "straight",
+          "start": 15.98,
+          "end": 16.26
+        },
+        {
+          "text": "through",
+          "start": 16.26,
+          "end": 16.46
+        },
+        {
+          "text": "town",
+          "start": 16.46,
+          "end": 16.66
+        },
+        {
+          "text": "erasing",
+          "start": 17.02,
+          "end": 17.28
+        },
+        {
+          "text": "half",
+          "start": 17.28,
+          "end": 17.48
+        },
+        {
+          "text": "the",
+          "start": 17.48,
+          "end": 17.64
+        },
+        {
+          "text": "city",
+          "start": 17.64,
+          "end": 17.82
+        },
+        {
+          "text": "killing",
+          "start": 18.06,
+          "end": 18.22
+        },
+        {
+          "text": "32",
+          "start": 18.22,
+          "end": 18.46
+        },
+        {
+          "text": "people",
+          "start": 18.46,
+          "end": 18.88
+        },
+        {
+          "text": "and",
+          "start": 19.12,
+          "end": 19.2
+        },
+        {
+          "text": "wrecking",
+          "start": 19.2,
+          "end": 19.46
+        },
+        {
+          "text": "thousands",
+          "start": 19.46,
+          "end": 19.62
+        },
+        {
+          "text": "of",
+          "start": 19.62,
+          "end": 19.9
+        },
+        {
+          "text": "homes",
+          "start": 19.9,
+          "end": 20.02
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Minutes away, entire towns like Brandenburg, Kentucky and Monticello, Indiana watched multiple funnels touch down one right after another.",
+      "start_sec": 20.52,
+      "speech_end_sec": 25.84,
+      "end_sec": 25.84,
+      "words": [
+        {
+          "text": "Minutes",
+          "start": 20.58,
+          "end": 20.76
+        },
+        {
+          "text": "away",
+          "start": 20.76,
+          "end": 21.0
+        },
+        {
+          "text": "entire",
+          "start": 21.4,
+          "end": 21.44
+        },
+        {
+          "text": "towns",
+          "start": 21.44,
+          "end": 21.84
+        },
+        {
+          "text": "like",
+          "start": 21.84,
+          "end": 22.02
+        },
+        {
+          "text": "Brandenburg",
+          "start": 22.02,
+          "end": 22.36
+        },
+        {
+          "text": "Kentucky",
+          "start": 22.6,
+          "end": 22.64
+        },
+        {
+          "text": "and",
+          "start": 22.64,
+          "end": 22.96
+        },
+        {
+          "text": "Monticello",
+          "start": 22.96,
+          "end": 23.32
+        },
+        {
+          "text": "Indiana",
+          "start": 23.5,
+          "end": 23.68
+        },
+        {
+          "text": "watched",
+          "start": 23.68,
+          "end": 23.98
+        },
+        {
+          "text": "multiple",
+          "start": 23.98,
+          "end": 24.26
+        },
+        {
+          "text": "funnels",
+          "start": 24.26,
+          "end": 24.62
+        },
+        {
+          "text": "touch",
+          "start": 24.62,
+          "end": 24.82
+        },
+        {
+          "text": "down",
+          "start": 24.82,
+          "end": 25.02
+        },
+        {
+          "text": "one",
+          "start": 25.02,
+          "end": 25.2
+        },
+        {
+          "text": "right",
+          "start": 25.2,
+          "end": 25.42
+        },
+        {
+          "text": "after",
+          "start": 25.42,
+          "end": 25.62
+        },
+        {
+          "text": "another",
+          "start": 25.62,
+          "end": 25.84
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Weather offices relied on grainy 1950s radar screens that couldn't detect wind rotation\u2014forcing broadcasters to read warnings from eyewitness phone calls.",
+      "start_sec": 25.84,
+      "speech_end_sec": 32.28,
+      "end_sec": 32.92,
+      "words": [
+        {
+          "text": "Weather",
+          "start": 25.84,
+          "end": 26.4
+        },
+        {
+          "text": "offices",
+          "start": 26.4,
+          "end": 26.76
+        },
+        {
+          "text": "relied",
+          "start": 26.76,
+          "end": 27.0
+        },
+        {
+          "text": "on",
+          "start": 27.0,
+          "end": 27.22
+        },
+        {
+          "text": "grainy",
+          "start": 27.22,
+          "end": 27.34
+        },
+        {
+          "text": "1950s",
+          "start": 27.34,
+          "end": 28.12
+        },
+        {
+          "text": "radar",
+          "start": 28.12,
+          "end": 28.26
+        },
+        {
+          "text": "screens",
+          "start": 28.26,
+          "end": 28.54
+        },
+        {
+          "text": "that",
+          "start": 28.54,
+          "end": 28.76
+        },
+        {
+          "text": "couldn't",
+          "start": 28.76,
+          "end": 28.96
+        },
+        {
+          "text": "detect",
+          "start": 28.96,
+          "end": 29.18
+        },
+        {
+          "text": "wind",
+          "start": 29.18,
+          "end": 29.38
+        },
+        {
+          "text": "rotation",
+          "start": 29.38,
+          "end": 29.66
+        },
+        {
+          "text": "forcing",
+          "start": 30.02,
+          "end": 30.26
+        },
+        {
+          "text": "broadcasters",
+          "start": 30.26,
+          "end": 30.66
+        },
+        {
+          "text": "to",
+          "start": 30.66,
+          "end": 30.98
+        },
+        {
+          "text": "read",
+          "start": 30.98,
+          "end": 31.06
+        },
+        {
+          "text": "warnings",
+          "start": 31.06,
+          "end": 31.32
+        },
+        {
+          "text": "from",
+          "start": 31.32,
+          "end": 31.54
+        },
+        {
+          "text": "eyewitness",
+          "start": 31.54,
+          "end": 31.68
+        },
+        {
+          "text": "phone",
+          "start": 31.68,
+          "end": 32.04
+        },
+        {
+          "text": "calls",
+          "start": 32.04,
+          "end": 32.28
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "When the sirens finally stopped, over 315 people were dead, 6,000 injured, and meteorologist Dr. Ted Fujita flew thousands of miles mapping the scars.",
+      "start_sec": 32.92,
+      "speech_end_sec": 40.02,
+      "end_sec": 40.58,
+      "words": [
+        {
+          "text": "When",
+          "start": 32.98,
+          "end": 33.04
+        },
+        {
+          "text": "the",
+          "start": 33.04,
+          "end": 33.12
+        },
+        {
+          "text": "sirens",
+          "start": 33.12,
+          "end": 33.34
+        },
+        {
+          "text": "finally",
+          "start": 33.34,
+          "end": 33.62
+        },
+        {
+          "text": "stopped",
+          "start": 33.62,
+          "end": 33.92
+        },
+        {
+          "text": "over",
+          "start": 34.24,
+          "end": 34.46
+        },
+        {
+          "text": "315",
+          "start": 34.46,
+          "end": 34.68
+        },
+        {
+          "text": "people",
+          "start": 34.68,
+          "end": 35.46
+        },
+        {
+          "text": "were",
+          "start": 35.46,
+          "end": 35.54
+        },
+        {
+          "text": "dead",
+          "start": 35.54,
+          "end": 35.72
+        },
+        {
+          "text": "6,000",
+          "start": 36.04,
+          "end": 36.52
+        },
+        {
+          "text": "injured",
+          "start": 36.52,
+          "end": 36.74
+        },
+        {
+          "text": "and",
+          "start": 37.04,
+          "end": 37.12
+        },
+        {
+          "text": "meteorologist",
+          "start": 37.12,
+          "end": 37.56
+        },
+        {
+          "text": "Dr",
+          "start": 37.56,
+          "end": 37.78
+        },
+        {
+          "text": "Ted",
+          "start": 38.28,
+          "end": 38.31
+        },
+        {
+          "text": "Fujita",
+          "start": 38.28,
+          "end": 38.58
+        },
+        {
+          "text": "flew",
+          "start": 38.58,
+          "end": 38.78
+        },
+        {
+          "text": "thousands",
+          "start": 38.78,
+          "end": 39.08
+        },
+        {
+          "text": "of",
+          "start": 39.08,
+          "end": 39.24
+        },
+        {
+          "text": "miles",
+          "start": 39.24,
+          "end": 39.4
+        },
+        {
+          "text": "mapping",
+          "start": 39.4,
+          "end": 39.7
+        },
+        {
+          "text": "the",
+          "start": 39.7,
+          "end": 39.84
+        },
+        {
+          "text": "scars",
+          "start": 39.84,
+          "end": 40.02
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "His groundbreaking 1974 study proved how multi-vortex tornadoes work and pushed America to build today's nationwide NEXRAD Doppler radar network.",
+      "start_sec": 40.58,
+      "speech_end_sec": 46.68,
+      "end_sec": 46.86,
+      "words": [
+        {
+          "text": "His",
+          "start": 40.64,
+          "end": 40.7
+        },
+        {
+          "text": "groundbreaking",
+          "start": 40.7,
+          "end": 40.92
+        },
+        {
+          "text": "1974",
+          "start": 40.92,
+          "end": 41.36
+        },
+        {
+          "text": "study",
+          "start": 41.36,
+          "end": 42.12
+        },
+        {
+          "text": "proved",
+          "start": 42.12,
+          "end": 42.3
+        },
+        {
+          "text": "how",
+          "start": 42.3,
+          "end": 42.48
+        },
+        {
+          "text": "multi-vortex",
+          "start": 42.48,
+          "end": 42.88
+        },
+        {
+          "text": "tornadoes",
+          "start": 42.88,
+          "end": 43.3
+        },
+        {
+          "text": "work",
+          "start": 43.3,
+          "end": 43.62
+        },
+        {
+          "text": "and",
+          "start": 43.62,
+          "end": 43.98
+        },
+        {
+          "text": "pushed",
+          "start": 43.98,
+          "end": 44.14
+        },
+        {
+          "text": "America",
+          "start": 44.14,
+          "end": 44.34
+        },
+        {
+          "text": "to",
+          "start": 44.34,
+          "end": 44.58
+        },
+        {
+          "text": "build",
+          "start": 44.58,
+          "end": 44.72
+        },
+        {
+          "text": "today's",
+          "start": 44.72,
+          "end": 45.08
+        },
+        {
+          "text": "nationwide",
+          "start": 45.08,
+          "end": 45.38
+        },
+        {
+          "text": "NEXRAD",
+          "start": 45.38,
+          "end": 45.86
+        },
+        {
+          "text": "Doppler",
+          "start": 45.86,
+          "end": 46.14
+        },
+        {
+          "text": "radar",
+          "start": 46.14,
+          "end": 46.3
+        },
+        {
+          "text": "network",
+          "start": 46.3,
+          "end": 46.68
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment RADAR if your family remembers April 3, 1974\u2014and now you know...",
+      "start_sec": 46.86,
+      "speech_end_sec": 50.12,
+      "end_sec": 50.339,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.92,
+          "end": 47.04
+        },
+        {
+          "text": "RADAR",
+          "start": 47.04,
+          "end": 47.28
+        },
+        {
+          "text": "if",
+          "start": 47.28,
+          "end": 47.48
+        },
+        {
+          "text": "your",
+          "start": 47.48,
+          "end": 47.54
+        },
+        {
+          "text": "family",
+          "start": 47.54,
+          "end": 47.74
+        },
+        {
+          "text": "remembers",
+          "start": 47.74,
+          "end": 47.98
+        },
+        {
+          "text": "April",
+          "start": 47.98,
+          "end": 48.01
+        },
+        {
+          "text": "3",
+          "start": 47.98,
+          "end": 48.5
+        },
+        {
+          "text": "1974",
+          "start": 48.62,
+          "end": 48.86
+        },
+        {
+          "text": "and",
+          "start": 49.56,
+          "end": 49.74
+        },
+        {
+          "text": "now",
+          "start": 49.74,
+          "end": 49.88
+        },
+        {
+          "text": "you",
+          "start": 49.88,
+          "end": 50.0
+        },
+        {
+          "text": "know",
+          "start": 50.0,
+          "end": 50.12
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "April",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "text": "3",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "text": "1974",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "148",
+      "start": 1.64,
+      "end": 2.1
+    },
+    {
+      "text": "tornadoes",
+      "start": 2.1,
+      "end": 2.6
+    },
+    {
+      "text": "ripped",
+      "start": 2.6,
+      "end": 2.86
+    },
+    {
+      "text": "across",
+      "start": 2.86,
+      "end": 3.12
+    },
+    {
+      "text": "the",
+      "start": 3.12,
+      "end": 3.26
+    },
+    {
+      "text": "American",
+      "start": 3.26,
+      "end": 3.44
+    },
+    {
+      "text": "Heartland",
+      "start": 3.44,
+      "end": 3.86
+    },
+    {
+      "text": "in",
+      "start": 3.86,
+      "end": 4.02
+    },
+    {
+      "text": "less",
+      "start": 4.02,
+      "end": 4.14
+    },
+    {
+      "text": "than",
+      "start": 4.14,
+      "end": 4.3
+    },
+    {
+      "text": "24",
+      "start": 4.3,
+      "end": 4.48
+    },
+    {
+      "text": "hours",
+      "start": 4.48,
+      "end": 4.88
+    },
+    {
+      "text": "including",
+      "start": 5.3,
+      "end": 5.48
+    },
+    {
+      "text": "30",
+      "start": 5.48,
+      "end": 5.82
+    },
+    {
+      "text": "monster",
+      "start": 5.82,
+      "end": 6.12
+    },
+    {
+      "text": "F4",
+      "start": 6.12,
+      "end": 6.6
+    },
+    {
+      "text": "and",
+      "start": 6.6,
+      "end": 6.72
+    },
+    {
+      "text": "F5",
+      "start": 6.72,
+      "end": 7.08
+    },
+    {
+      "text": "twisters",
+      "start": 7.08,
+      "end": 7.36
+    },
+    {
+      "text": "Warm",
+      "start": 7.88,
+      "end": 8.06
+    },
+    {
+      "text": "Gulf",
+      "start": 8.06,
+      "end": 8.24
+    },
+    {
+      "text": "air",
+      "start": 8.24,
+      "end": 8.46
+    },
+    {
+      "text": "slammed",
+      "start": 8.46,
+      "end": 8.7
+    },
+    {
+      "text": "into",
+      "start": 8.7,
+      "end": 9.02
+    },
+    {
+      "text": "an",
+      "start": 9.02,
+      "end": 9.08
+    },
+    {
+      "text": "explosive",
+      "start": 9.08,
+      "end": 9.36
+    },
+    {
+      "text": "jet",
+      "start": 9.36,
+      "end": 9.64
+    },
+    {
+      "text": "stream",
+      "start": 9.64,
+      "end": 9.86
+    },
+    {
+      "text": "across",
+      "start": 9.86,
+      "end": 10.06
+    },
+    {
+      "text": "thirteen",
+      "start": 10.06,
+      "end": 10.36
+    },
+    {
+      "text": "states",
+      "start": 10.36,
+      "end": 10.68
+    },
+    {
+      "text": "from",
+      "start": 10.68,
+      "end": 10.88
+    },
+    {
+      "text": "Illinois",
+      "start": 10.88,
+      "end": 11.08
+    },
+    {
+      "text": "and",
+      "start": 11.08,
+      "end": 11.26
+    },
+    {
+      "text": "Indiana",
+      "start": 11.26,
+      "end": 11.5
+    },
+    {
+      "text": "to",
+      "start": 11.5,
+      "end": 11.78
+    },
+    {
+      "text": "Ohio",
+      "start": 11.78,
+      "end": 11.96
+    },
+    {
+      "text": "Kentucky",
+      "start": 12.26,
+      "end": 12.34
+    },
+    {
+      "text": "and",
+      "start": 12.34,
+      "end": 12.64
+    },
+    {
+      "text": "Michigan",
+      "start": 12.64,
+      "end": 12.8
+    },
+    {
+      "text": "In",
+      "start": 13.4,
+      "end": 13.44
+    },
+    {
+      "text": "Xenia",
+      "start": 13.44,
+      "end": 13.72
+    },
+    {
+      "text": "Ohio",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "text": "a",
+      "start": 14.4,
+      "end": 14.46
+    },
+    {
+      "text": "half-mile-wide",
+      "start": 14.46,
+      "end": 15.04
+    },
+    {
+      "text": "F5",
+      "start": 15.04,
+      "end": 15.46
+    },
+    {
+      "text": "tornado",
+      "start": 15.46,
+      "end": 15.66
+    },
+    {
+      "text": "roared",
+      "start": 15.66,
+      "end": 15.98
+    },
+    {
+      "text": "straight",
+      "start": 15.98,
+      "end": 16.26
+    },
+    {
+      "text": "through",
+      "start": 16.26,
+      "end": 16.46
+    },
+    {
+      "text": "town",
+      "start": 16.46,
+      "end": 16.66
+    },
+    {
+      "text": "erasing",
+      "start": 17.02,
+      "end": 17.28
+    },
+    {
+      "text": "half",
+      "start": 17.28,
+      "end": 17.48
+    },
+    {
+      "text": "the",
+      "start": 17.48,
+      "end": 17.64
+    },
+    {
+      "text": "city",
+      "start": 17.64,
+      "end": 17.82
+    },
+    {
+      "text": "killing",
+      "start": 18.06,
+      "end": 18.22
+    },
+    {
+      "text": "32",
+      "start": 18.22,
+      "end": 18.46
+    },
+    {
+      "text": "people",
+      "start": 18.46,
+      "end": 18.88
+    },
+    {
+      "text": "and",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "text": "wrecking",
+      "start": 19.2,
+      "end": 19.46
+    },
+    {
+      "text": "thousands",
+      "start": 19.46,
+      "end": 19.62
+    },
+    {
+      "text": "of",
+      "start": 19.62,
+      "end": 19.9
+    },
+    {
+      "text": "homes",
+      "start": 19.9,
+      "end": 20.02
+    },
+    {
+      "text": "Minutes",
+      "start": 20.58,
+      "end": 20.76
+    },
+    {
+      "text": "away",
+      "start": 20.76,
+      "end": 21.0
+    },
+    {
+      "text": "entire",
+      "start": 21.4,
+      "end": 21.44
+    },
+    {
+      "text": "towns",
+      "start": 21.44,
+      "end": 21.84
+    },
+    {
+      "text": "like",
+      "start": 21.84,
+      "end": 22.02
+    },
+    {
+      "text": "Brandenburg",
+      "start": 22.02,
+      "end": 22.36
+    },
+    {
+      "text": "Kentucky",
+      "start": 22.6,
+      "end": 22.64
+    },
+    {
+      "text": "and",
+      "start": 22.64,
+      "end": 22.96
+    },
+    {
+      "text": "Monticello",
+      "start": 22.96,
+      "end": 23.32
+    },
+    {
+      "text": "Indiana",
+      "start": 23.5,
+      "end": 23.68
+    },
+    {
+      "text": "watched",
+      "start": 23.68,
+      "end": 23.98
+    },
+    {
+      "text": "multiple",
+      "start": 23.98,
+      "end": 24.26
+    },
+    {
+      "text": "funnels",
+      "start": 24.26,
+      "end": 24.62
+    },
+    {
+      "text": "touch",
+      "start": 24.62,
+      "end": 24.82
+    },
+    {
+      "text": "down",
+      "start": 24.82,
+      "end": 25.02
+    },
+    {
+      "text": "one",
+      "start": 25.02,
+      "end": 25.2
+    },
+    {
+      "text": "right",
+      "start": 25.2,
+      "end": 25.42
+    },
+    {
+      "text": "after",
+      "start": 25.42,
+      "end": 25.62
+    },
+    {
+      "text": "another",
+      "start": 25.62,
+      "end": 25.84
+    },
+    {
+      "text": "Weather",
+      "start": 25.84,
+      "end": 26.4
+    },
+    {
+      "text": "offices",
+      "start": 26.4,
+      "end": 26.76
+    },
+    {
+      "text": "relied",
+      "start": 26.76,
+      "end": 27.0
+    },
+    {
+      "text": "on",
+      "start": 27.0,
+      "end": 27.22
+    },
+    {
+      "text": "grainy",
+      "start": 27.22,
+      "end": 27.34
+    },
+    {
+      "text": "1950s",
+      "start": 27.34,
+      "end": 28.12
+    },
+    {
+      "text": "radar",
+      "start": 28.12,
+      "end": 28.26
+    },
+    {
+      "text": "screens",
+      "start": 28.26,
+      "end": 28.54
+    },
+    {
+      "text": "that",
+      "start": 28.54,
+      "end": 28.76
+    },
+    {
+      "text": "couldn't",
+      "start": 28.76,
+      "end": 28.96
+    },
+    {
+      "text": "detect",
+      "start": 28.96,
+      "end": 29.18
+    },
+    {
+      "text": "wind",
+      "start": 29.18,
+      "end": 29.38
+    },
+    {
+      "text": "rotation",
+      "start": 29.38,
+      "end": 29.66
+    },
+    {
+      "text": "forcing",
+      "start": 30.02,
+      "end": 30.26
+    },
+    {
+      "text": "broadcasters",
+      "start": 30.26,
+      "end": 30.66
+    },
+    {
+      "text": "to",
+      "start": 30.66,
+      "end": 30.98
+    },
+    {
+      "text": "read",
+      "start": 30.98,
+      "end": 31.06
+    },
+    {
+      "text": "warnings",
+      "start": 31.06,
+      "end": 31.32
+    },
+    {
+      "text": "from",
+      "start": 31.32,
+      "end": 31.54
+    },
+    {
+      "text": "eyewitness",
+      "start": 31.54,
+      "end": 31.68
+    },
+    {
+      "text": "phone",
+      "start": 31.68,
+      "end": 32.04
+    },
+    {
+      "text": "calls",
+      "start": 32.04,
+      "end": 32.28
+    },
+    {
+      "text": "When",
+      "start": 32.98,
+      "end": 33.04
+    },
+    {
+      "text": "the",
+      "start": 33.04,
+      "end": 33.12
+    },
+    {
+      "text": "sirens",
+      "start": 33.12,
+      "end": 33.34
+    },
+    {
+      "text": "finally",
+      "start": 33.34,
+      "end": 33.62
+    },
+    {
+      "text": "stopped",
+      "start": 33.62,
+      "end": 33.92
+    },
+    {
+      "text": "over",
+      "start": 34.24,
+      "end": 34.46
+    },
+    {
+      "text": "315",
+      "start": 34.46,
+      "end": 34.68
+    },
+    {
+      "text": "people",
+      "start": 34.68,
+      "end": 35.46
+    },
+    {
+      "text": "were",
+      "start": 35.46,
+      "end": 35.54
+    },
+    {
+      "text": "dead",
+      "start": 35.54,
+      "end": 35.72
+    },
+    {
+      "text": "6,000",
+      "start": 36.04,
+      "end": 36.52
+    },
+    {
+      "text": "injured",
+      "start": 36.52,
+      "end": 36.74
+    },
+    {
+      "text": "and",
+      "start": 37.04,
+      "end": 37.12
+    },
+    {
+      "text": "meteorologist",
+      "start": 37.12,
+      "end": 37.56
+    },
+    {
+      "text": "Dr",
+      "start": 37.56,
+      "end": 37.78
+    },
+    {
+      "text": "Ted",
+      "start": 38.28,
+      "end": 38.31
+    },
+    {
+      "text": "Fujita",
+      "start": 38.28,
+      "end": 38.58
+    },
+    {
+      "text": "flew",
+      "start": 38.58,
+      "end": 38.78
+    },
+    {
+      "text": "thousands",
+      "start": 38.78,
+      "end": 39.08
+    },
+    {
+      "text": "of",
+      "start": 39.08,
+      "end": 39.24
+    },
+    {
+      "text": "miles",
+      "start": 39.24,
+      "end": 39.4
+    },
+    {
+      "text": "mapping",
+      "start": 39.4,
+      "end": 39.7
+    },
+    {
+      "text": "the",
+      "start": 39.7,
+      "end": 39.84
+    },
+    {
+      "text": "scars",
+      "start": 39.84,
+      "end": 40.02
+    },
+    {
+      "text": "His",
+      "start": 40.64,
+      "end": 40.7
+    },
+    {
+      "text": "groundbreaking",
+      "start": 40.7,
+      "end": 40.92
+    },
+    {
+      "text": "1974",
+      "start": 40.92,
+      "end": 41.36
+    },
+    {
+      "text": "study",
+      "start": 41.36,
+      "end": 42.12
+    },
+    {
+      "text": "proved",
+      "start": 42.12,
+      "end": 42.3
+    },
+    {
+      "text": "how",
+      "start": 42.3,
+      "end": 42.48
+    },
+    {
+      "text": "multi-vortex",
+      "start": 42.48,
+      "end": 42.88
+    },
+    {
+      "text": "tornadoes",
+      "start": 42.88,
+      "end": 43.3
+    },
+    {
+      "text": "work",
+      "start": 43.3,
+      "end": 43.62
+    },
+    {
+      "text": "and",
+      "start": 43.62,
+      "end": 43.98
+    },
+    {
+      "text": "pushed",
+      "start": 43.98,
+      "end": 44.14
+    },
+    {
+      "text": "America",
+      "start": 44.14,
+      "end": 44.34
+    },
+    {
+      "text": "to",
+      "start": 44.34,
+      "end": 44.58
+    },
+    {
+      "text": "build",
+      "start": 44.58,
+      "end": 44.72
+    },
+    {
+      "text": "today's",
+      "start": 44.72,
+      "end": 45.08
+    },
+    {
+      "text": "nationwide",
+      "start": 45.08,
+      "end": 45.38
+    },
+    {
+      "text": "NEXRAD",
+      "start": 45.38,
+      "end": 45.86
+    },
+    {
+      "text": "Doppler",
+      "start": 45.86,
+      "end": 46.14
+    },
+    {
+      "text": "radar",
+      "start": 46.14,
+      "end": 46.3
+    },
+    {
+      "text": "network",
+      "start": 46.3,
+      "end": 46.68
+    },
+    {
+      "text": "Comment",
+      "start": 46.92,
+      "end": 47.04
+    },
+    {
+      "text": "RADAR",
+      "start": 47.04,
+      "end": 47.28
+    },
+    {
+      "text": "if",
+      "start": 47.28,
+      "end": 47.48
+    },
+    {
+      "text": "your",
+      "start": 47.48,
+      "end": 47.54
+    },
+    {
+      "text": "family",
+      "start": 47.54,
+      "end": 47.74
+    },
+    {
+      "text": "remembers",
+      "start": 47.74,
+      "end": 47.98
+    },
+    {
+      "text": "April",
+      "start": 47.98,
+      "end": 48.01
+    },
+    {
+      "text": "3",
+      "start": 47.98,
+      "end": 48.5
+    },
+    {
+      "text": "1974",
+      "start": 48.62,
+      "end": 48.86
+    },
+    {
+      "text": "and",
+      "start": 49.56,
+      "end": 49.74
+    },
+    {
+      "text": "now",
+      "start": 49.74,
+      "end": 49.88
+    },
+    {
+      "text": "you",
+      "start": 49.88,
+      "end": 50.0
+    },
+    {
+      "text": "know",
+      "start": 50.0,
+      "end": 50.12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "episode": "ep30_schoolhouse_blizzard_1888",
+  "video_file": "heartland_mapped_ep30_schoolhouse_blizzard_1888.mp4",
+  "duration_sec": 50.37,
+  "visual_jumps_per_10s": 24.82,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 61.6,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 1,
+  "audio_gap_db_drop": 4.18,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}
