@@ -367,20 +367,20 @@ def main():
     scenes += split_segment(b4["chapter_card_end"], b5["chapter_card_start"], [
         {
             "id": "s11_ch2_inundation_map", "type": "map", "image": "maps/map_03_dayton_20ft_inundation_cutaway.jpg",
-            "weight": 1.35, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
+            "weight": 1.55, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
             "overlays": [{"type": "rodape", "title": "70,000 Stranded in Attics · Burning Gas Mains Overhead", "subtitle": "Fire engines stood trapped behind roaring rapids as snow began falling", "start": 0.6}],
         },
         {
             "id": "s12_ch2_patterson_ncr_pair", "type": "composite_pair",
             "image": "archive/arc_08_jh_patterson_portrait.jpg", "image_b": "archive/arc_04_flood_rescue_boat.jpg",
             "label_a": "John H. Patterson (NCR)", "label_b": "NCR Flat-Bottom Rescue Skiff",
-            "weight": 1.40, "z0": 1.00, "z1": 1.08,
+            "weight": 1.25, "z0": 1.00, "z1": 1.08,
             "overlays": [{"type": "rodape", "title": "One Wooden Rescue Boat Every 7 Minutes", "subtitle": "NCR factory workers built 250+ skiffs overnight and saved thousands", "start": 0.6}],
         },
         {
             "id": "s13_ch2_motor_boat", "type": "archive", "image": "archive/arc_05_motor_boat_rescue.jpg",
             "frame_style": "fullbleed",
-            "weight": 1.25, "z0": 1.02, "z1": 1.14,
+            "weight": 1.15, "z0": 1.02, "z1": 1.14,
             "overlays": [{"type": "rodape", "title": "The NCR Hills Became Dayton's Sanctuary", "subtitle": "Factory halls turned overnight into hospital, soup kitchen & city hall", "start": 0.6}],
         },
     ], archive_by_path)
@@ -399,10 +399,15 @@ def main():
     scenes += split_segment(b5["chapter_card_end"], b6["chapter_card_start"], [
         {
             "id": "s15_ch3_scale_graphic", "type": "graphic", "graphic_type": "scale_compare",
-            "weight": 1.15,
+            "weight": 0.95,
             "headline": "DAYTON'S 1913 FLOOD & CITIZEN RESPONSE",
             "left": {"title": "1913 CATASTROPHE", "value": "20 FT", "subtitle": "360+ dead · 20,000 homes ruined"},
             "right": {"title": "10-DAY PLEDGE DRIVE", "value": "$2M", "subtitle": "23,000 citizens funded their own plan"},
+        },
+        {
+            "id": "s17_ch3_five_dams_map", "type": "map", "image": "maps/map_04_five_dry_dams_basin_map.jpg",
+            "weight": 1.20, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
+            "overlays": [{"type": "rodape", "title": "1918–1922 · Five Giant Upstream Earthen Dry Dams", "subtitle": "Germantown, Englewood, Lockington, Taylorsville & Huffman (+40% margin)", "start": 0.6}],
         },
         {
             "id": "s16_ch3_morgan_pair", "type": "composite_pair",
@@ -412,14 +417,9 @@ def main():
             "overlays": [{"type": "rodape", "title": "Don't Fight Four Rivers Downtown — Slow Them Upstream", "subtitle": "Arthur Morgan pioneered Ohio's landmark 1914 Conservancy Act", "start": 0.6}],
         },
         {
-            "id": "s17_ch3_five_dams_map", "type": "map", "image": "maps/map_04_five_dry_dams_basin_map.jpg",
-            "weight": 1.15, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
-            "overlays": [{"type": "rodape", "title": "1918–1922 · Five Giant Upstream Earthen Dry Dams", "subtitle": "Germantown, Englewood, Lockington, Taylorsville & Huffman (+40% margin)", "start": 0.6}],
-        },
-        {
             "id": "s18_ch3_mcd_hq", "type": "today", "image": "today/today_02_mcd_building.jpg",
             "frame_style": "fullbleed",
-            "weight": 1.15, "z0": 1.02, "z1": 1.12,
+            "weight": 1.25, "z0": 1.02, "z1": 1.12,
             "overlays": [{"type": "rodape", "title": "The Miami Conservancy District (Est. 1915)", "subtitle": "Upstream bottomland stays farmable nearly every month of the year", "start": 0.6}],
         },
     ], archive_by_path)

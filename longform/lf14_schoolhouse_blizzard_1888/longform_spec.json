@@ -423,10 +423,14 @@
     },
     {
       "id": "s08_ch1_dakota_1886_map",
-      "type": "archive",
+      "type": "oldmap_to_map",
       "duration": 29.744,
       "image": "archive/arc_09_dakota_territory_1886_map.jpg",
-      "frame_style": "photo",
+      "image_b": "maps/map_01_1888_plains_arctic_wall.jpg",
+      "intentional_callback": true,
+      "frame_style_a": "fullbleed",
+      "dissolve_at": 14.28,
+      "dissolve_dur": 1.25,
       "shots": [
         {
           "t": 0.0,
@@ -442,7 +446,7 @@
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
-          "end_zoom": 1.28,
+          "end_zoom": 1.26,
           "end_pan_x": 0.0,
           "end_pan_y": 0.0
         },
@@ -460,7 +464,7 @@
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
-          "end_zoom": 1.28,
+          "end_zoom": 1.26,
           "end_pan_x": 0.0,
           "end_pan_y": 0.0
         },
@@ -478,7 +482,7 @@
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
-          "end_zoom": 1.28,
+          "end_zoom": 1.26,
           "end_pan_x": 0.0,
           "end_pan_y": 0.0
         }

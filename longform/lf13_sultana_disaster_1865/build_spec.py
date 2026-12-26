@@ -405,17 +405,17 @@ def main():
             "right": {"title": "SS SULTANA (1865)", "value": "1,547–1,800", "subtitle": "Mississippi riverboat · Virtually forgotten"},
         },
         {
+            "id": "s17_ch3_midwest_loss_chart", "type": "map", "image": "maps/map_05_sultana_midwest_states_chart.jpg",
+            "weight": 1.10, "z0": 1.00, "z1": 1.03,
+            "shots": [{"t": 0.0, "zoom": 1.00, "end_zoom": 1.02}, {"t": 5.2, "zoom": 1.02, "end_zoom": 1.04}, {"t": 10.4, "zoom": 1.04, "end_zoom": 1.02}, {"t": 15.6, "zoom": 1.02, "end_zoom": 1.00}],
+            "overlays": [{"type": "rodape", "title": "Zero Living Persons Ever Punished for the Disaster", "subtitle": "Small Ohio, Indiana & Michigan farm towns waited in vain at train depots", "start": 0.6}],
+        },
+        {
             "id": "s16_ch3_lincoln_train_pair", "type": "composite_pair",
             "image": "archive/arc_09_lincoln_funeral_engine.jpg", "image_b": "archive/arc_11_lincoln_funeral_harrisburg.jpg",
             "label_a": "Lincoln Funeral Engine 'Nashville'", "label_b": "April 1865 National Mourning",
             "weight": 1.35, "z0": 1.00, "z1": 1.08,
             "overlays": [{"type": "rodape", "title": "Overshadowed by Lincoln's Funeral & Booth's Capture", "subtitle": "War-weary Northern newspapers buried the tragedy on the back pages", "start": 0.6}],
-        },
-        {
-            "id": "s17_ch3_midwest_loss_chart", "type": "map", "image": "maps/map_05_sultana_midwest_states_chart.jpg",
-            "weight": 1.10, "z0": 1.00, "z1": 1.03,
-            "shots": [{"t": 0.0, "zoom": 1.00, "end_zoom": 1.02}, {"t": 5.2, "zoom": 1.02, "end_zoom": 1.04}, {"t": 10.4, "zoom": 1.04, "end_zoom": 1.02}, {"t": 15.6, "zoom": 1.02, "end_zoom": 1.00}],
-            "overlays": [{"type": "rodape", "title": "Zero Living Persons Ever Punished for the Disaster", "subtitle": "Small Ohio, Indiana & Michigan farm towns waited in vain at train depots", "start": 0.6}],
         },
     ], archive_by_path)
 

@@ -874,6 +874,53 @@
       ]
     },
     {
+      "id": "s17_ch3_midwest_loss_chart",
+      "type": "map",
+      "duration": 29.163,
+      "image": "maps/map_05_sultana_midwest_states_chart.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "end_zoom": 1.04
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.04,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        },
+        {
+          "t": 20.8,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 26.0,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "Zero Living Persons Ever Punished for the Disaster",
+          "subtitle": "Small Ohio, Indiana & Michigan farm towns waited in vain at train depots",
+          "start": 0.6,
+          "end": 28.66
+        }
+      ]
+    },
+    {
       "id": "s16_ch3_lincoln_train_pair",
       "type": "composite_pair",
       "duration": 35.791,
@@ -953,53 +1000,6 @@
           "subtitle": "War-weary Northern newspapers buried the tragedy on the back pages",
           "start": 0.6,
           "end": 35.29
-        }
-      ]
-    },
-    {
-      "id": "s17_ch3_midwest_loss_chart",
-      "type": "map",
-      "duration": 29.163,
-      "image": "maps/map_05_sultana_midwest_states_chart.jpg",
-      "shots": [
-        {
-          "t": 0.0,
-          "zoom": 1.0,
-          "end_zoom": 1.02
-        },
-        {
-          "t": 5.2,
-          "zoom": 1.02,
-          "end_zoom": 1.04
-        },
-        {
-          "t": 10.4,
-          "zoom": 1.04,
-          "end_zoom": 1.02
-        },
-        {
-          "t": 15.6,
-          "zoom": 1.02,
-          "end_zoom": 1.0
-        },
-        {
-          "t": 20.8,
-          "zoom": 1.0,
-          "end_zoom": 1.02
-        },
-        {
-          "t": 26.0,
-          "zoom": 1.02,
-          "end_zoom": 1.0
-        }
-      ],
-      "overlays": [
-        {
-          "type": "rodape",
-          "title": "Zero Living Persons Ever Punished for the Disaster",
-          "subtitle": "Small Ohio, Indiana & Michigan farm towns waited in vain at train depots",
-          "start": 0.6,
-          "end": 28.66
         }
       ]
     },

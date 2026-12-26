@@ -1,0 +1,14 @@
+{
+  "episode": "ep35_st_louis_cyclone_1896",
+  "video_file": "heartland_mapped_ep35_st_louis_cyclone_1896.mp4",
+  "duration_sec": 50.36,
+  "visual_jumps_per_10s": 28.79,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 60.7,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 5.11,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

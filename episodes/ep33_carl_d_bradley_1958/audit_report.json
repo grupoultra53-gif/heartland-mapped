@@ -1,0 +1,14 @@
+{
+  "episode": "ep33_carl_d_bradley_1958",
+  "video_file": "heartland_mapped_ep33_carl_d_bradley_1958.mp4",
+  "duration_sec": 50.37,
+  "visual_jumps_per_10s": 27.2,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 61.7,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 3.26,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

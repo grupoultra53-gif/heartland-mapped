@@ -433,11 +433,11 @@
       "overhead": null,
       "comment_panel": {
         "trigger_rel": 0.14,
-        "keyword": "CROSS",
+        "keyword": "REDCROSS",
         "comments": [
           {
             "handle": "@MichiganThumb",
-            "text": "CROSS! Clara Barton's very first disaster relief!",
+            "text": "REDCROSS! Clara Barton's very first disaster relief!",
             "likes": "4.6K \u2665",
             "color": [
               186,
@@ -447,7 +447,7 @@
           },
           {
             "handle": "@HeartlandPast",
-            "text": "CROSS \u2014 One million acres in three days!",
+            "text": "REDCROSS \u2014 One million acres in three days!",
             "likes": "2.9K \u2665",
             "color": [
               24,

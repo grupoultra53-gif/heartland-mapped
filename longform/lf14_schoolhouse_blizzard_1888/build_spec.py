@@ -335,9 +335,9 @@ def main():
             "overlays": [{"type": "rodape", "title": "Families Scattered Miles Apart Across Treeless Plains", "subtitle": "Children walked 2–3 miles to school wearing light sweaters & shawls", "start": 0.6}],
         },
         {
-            "id": "s08_ch1_dakota_1886_map", "type": "archive", "image": "archive/arc_09_dakota_territory_1886_map.jpg",
-            "frame_style": "photo",
-            "weight": 1.15, "z0": 1.00, "z1": 1.14,
+            "id": "s08_ch1_dakota_1886_map", "type": "oldmap_to_map", "image": "archive/arc_09_dakota_territory_1886_map.jpg",
+            "image_b": "maps/map_01_1888_plains_arctic_wall.jpg", "intentional_callback": True,
+            "weight": 1.15, "z0": 1.00, "z1": 1.12,
             "overlays": [{"type": "rodape", "title": "1886 War Dept Map · Vast Frontier With Sparse Telegraphs", "subtitle": "Rural homesteaders had zero direct connection to distant forecast desks", "start": 0.6}],
         },
         {

@@ -1,0 +1,14 @@
+{
+  "episode": "ep36_great_flood_1993",
+  "video_file": "heartland_mapped_ep36_great_flood_1993.mp4",
+  "duration_sec": 50.35,
+  "visual_jumps_per_10s": 27.21,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 59.7,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 4.68,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

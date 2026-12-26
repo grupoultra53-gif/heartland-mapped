@@ -1,0 +1,14 @@
+{
+  "episode": "ep37_daniel_j_morrell_1966",
+  "video_file": "heartland_mapped_ep37_daniel_j_morrell_1966.mp4",
+  "duration_sec": 50.35,
+  "visual_jumps_per_10s": 25.02,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 61.6,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 5.04,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

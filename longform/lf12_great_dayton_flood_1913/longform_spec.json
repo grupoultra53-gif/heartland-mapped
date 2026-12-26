@@ -549,7 +549,7 @@
     {
       "id": "s11_ch2_inundation_map",
       "type": "map",
-      "duration": 33.156,
+      "duration": 38.549,
       "image": "maps/map_03_dayton_20ft_inundation_cutaway.jpg",
       "shots": [
         {
@@ -562,7 +562,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 5.53,
+          "t": 5.51,
           "zoom": 1.14,
           "pan_x": 0.02,
           "pan_y": 0.0,
@@ -571,7 +571,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 11.05,
+          "t": 11.01,
           "zoom": 1.0,
           "pan_x": -0.04,
           "pan_y": 0.0,
@@ -580,7 +580,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 16.58,
+          "t": 16.52,
           "zoom": 1.14,
           "pan_x": 0.02,
           "pan_y": 0.0,
@@ -589,7 +589,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 22.1,
+          "t": 22.03,
           "zoom": 1.0,
           "pan_x": -0.04,
           "pan_y": 0.0,
@@ -598,12 +598,21 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 27.63,
+          "t": 27.53,
           "zoom": 1.14,
           "pan_x": 0.02,
           "pan_y": 0.0,
           "end_zoom": 1.28,
           "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 33.04,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
           "end_pan_y": 0.0
         }
       ],
@@ -613,14 +622,14 @@
           "title": "70,000 Stranded in Attics · Burning Gas Mains Overhead",
           "subtitle": "Fire engines stood trapped behind roaring rapids as snow began falling",
           "start": 0.6,
-          "end": 32.66
+          "end": 38.05
         }
       ]
     },
     {
       "id": "s12_ch2_patterson_ncr_pair",
       "type": "composite_pair",
-      "duration": 34.384,
+      "duration": 31.088,
       "image": "archive/arc_08_jh_patterson_portrait.jpg",
       "image_b": "archive/arc_04_flood_rescue_boat.jpg",
       "label_a": "John H. Patterson (NCR)",
@@ -636,7 +645,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 4.91,
+          "t": 5.18,
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -645,7 +654,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 9.82,
+          "t": 10.36,
           "zoom": 1.0,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -654,7 +663,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 14.74,
+          "t": 15.54,
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -663,7 +672,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 19.65,
+          "t": 20.73,
           "zoom": 1.0,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -672,20 +681,11 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 24.56,
+          "t": 25.91,
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
           "end_zoom": 1.22,
-          "end_pan_x": 0.0,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 29.47,
-          "zoom": 1.0,
-          "pan_x": 0.0,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
           "end_pan_x": 0.0,
           "end_pan_y": 0.0
         }
@@ -696,14 +696,14 @@
           "title": "One Wooden Rescue Boat Every 7 Minutes",
           "subtitle": "NCR factory workers built 250+ skiffs overnight and saved thousands",
           "start": 0.6,
-          "end": 33.88
+          "end": 30.59
         }
       ]
     },
     {
       "id": "s13_ch2_motor_boat",
       "type": "archive",
-      "duration": 30.699,
+      "duration": 28.602,
       "image": "archive/arc_05_motor_boat_rescue.jpg",
       "frame_style": "fullbleed",
       "shots": [
@@ -717,7 +717,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 5.12,
+          "t": 4.77,
           "zoom": 1.16,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -726,7 +726,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 10.23,
+          "t": 9.53,
           "zoom": 1.02,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -735,7 +735,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 15.35,
+          "t": 14.3,
           "zoom": 1.16,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -744,7 +744,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 20.47,
+          "t": 19.07,
           "zoom": 1.02,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -753,7 +753,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 25.58,
+          "t": 23.83,
           "zoom": 1.16,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -768,7 +768,7 @@
           "title": "The NCR Hills Became Dayton's Sanctuary",
           "subtitle": "Factory halls turned overnight into hospital, soup kitchen & city hall",
           "start": 0.6,
-          "end": 30.2
+          "end": 28.1
         }
       ]
     },
@@ -787,7 +787,7 @@
     {
       "id": "s15_ch3_scale_graphic",
       "type": "graphic",
-      "duration": 23.857,
+      "duration": 19.916,
       "graphic_type": "scale_compare",
       "headline": "DAYTON'S 1913 FLOOD & CITIZEN RESPONSE",
       "left": {
@@ -806,27 +806,85 @@
           "zoom": 1.0
         },
         {
-          "t": 4.77,
+          "t": 4.98,
           "zoom": 1.015
         },
         {
-          "t": 9.54,
+          "t": 9.96,
           "zoom": 1.03
         },
         {
-          "t": 14.31,
+          "t": 14.94,
           "zoom": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_five_dams_map",
+      "type": "map",
+      "duration": 25.157,
+      "image": "maps/map_04_five_dry_dams_basin_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
         },
         {
-          "t": 19.09,
-          "zoom": 1.015
+          "t": 5.03,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.06,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.09,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 20.13,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "1918–1922 · Five Giant Upstream Earthen Dry Dams",
+          "subtitle": "Germantown, Englewood, Lockington, Taylorsville & Huffman (+40% margin)",
+          "start": 0.6,
+          "end": 24.66
         }
       ]
     },
     {
       "id": "s16_ch3_morgan_pair",
       "type": "composite_pair",
-      "duration": 28.007,
+      "duration": 28.301,
       "image": "archive/arc_10_arthur_morgan_1921.jpg",
       "image_b": "archive/arc_12_ohio_fairfield_dam_nara.jpg",
       "label_a": "Arthur E. Morgan (Chief Engineer)",
@@ -842,7 +900,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 5.6,
+          "t": 5.66,
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -851,7 +909,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 11.2,
+          "t": 11.32,
           "zoom": 1.0,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -860,7 +918,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 16.8,
+          "t": 16.98,
           "zoom": 1.14,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -869,7 +927,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 22.41,
+          "t": 22.64,
           "zoom": 1.0,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -884,76 +942,14 @@
           "title": "Don't Fight Four Rivers Downtown — Slow Them Upstream",
           "subtitle": "Arthur Morgan pioneered Ohio's landmark 1914 Conservancy Act",
           "start": 0.6,
-          "end": 27.51
-        }
-      ]
-    },
-    {
-      "id": "s17_ch3_five_dams_map",
-      "type": "map",
-      "duration": 23.857,
-      "image": "maps/map_04_five_dry_dams_basin_map.jpg",
-      "shots": [
-        {
-          "t": 0.0,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 4.77,
-          "zoom": 1.14,
-          "pan_x": 0.02,
-          "pan_y": 0.0,
-          "end_zoom": 1.28,
-          "end_pan_x": 0.04,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 9.54,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 14.31,
-          "zoom": 1.14,
-          "pan_x": 0.02,
-          "pan_y": 0.0,
-          "end_zoom": 1.28,
-          "end_pan_x": 0.04,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 19.09,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        }
-      ],
-      "overlays": [
-        {
-          "type": "rodape",
-          "title": "1918–1922 · Five Giant Upstream Earthen Dry Dams",
-          "subtitle": "Germantown, Englewood, Lockington, Taylorsville & Huffman (+40% margin)",
-          "start": 0.6,
-          "end": 23.36
+          "end": 27.8
         }
       ]
     },
     {
       "id": "s18_ch3_mcd_hq",
       "type": "today",
-      "duration": 23.858,
+      "duration": 26.205,
       "image": "today/today_02_mcd_building.jpg",
       "frame_style": "fullbleed",
       "shots": [
@@ -967,7 +963,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 4.77,
+          "t": 5.24,
           "zoom": 1.16,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -976,7 +972,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 9.54,
+          "t": 10.48,
           "zoom": 1.02,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -985,7 +981,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 14.31,
+          "t": 15.72,
           "zoom": 1.16,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -994,7 +990,7 @@
           "end_pan_y": 0.0
         },
         {
-          "t": 19.09,
+          "t": 20.96,
           "zoom": 1.02,
           "pan_x": 0.0,
           "pan_y": 0.0,
@@ -1009,13 +1005,13 @@
           "title": "The Miami Conservancy District (Est. 1915)",
           "subtitle": "Upstream bottomland stays farmable nearly every month of the year",
           "start": 0.6,
-          "end": 23.36
+          "end": 25.71
         },
         {
           "type": "credit",
           "text": "Photo: HistoricBuildingFan (CC BY-SA 4.0)",
           "start": 0.4,
-          "end": 23.56
+          "end": 25.91
         }
       ]
     },

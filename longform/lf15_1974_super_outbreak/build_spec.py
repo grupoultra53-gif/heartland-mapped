@@ -372,16 +372,16 @@ def main():
     })
     scenes += split_segment(b4["chapter_card_end"], b5["chapter_card_start"], [
         {
-            "id": "s11_ch2_xenia_path_map", "type": "map", "image": "maps/map_03_xenia_f5_corridor_map.jpg",
-            "weight": 1.35, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
-            "overlays": [{"type": "rodape", "title": "4:40 PM · Xenia, Ohio Hit by a Half-Mile-Wide F5 Monster", "subtitle": "Zero sirens · 1,400+ buildings flattened · 32 dead · CSU & Wilberforce slammed", "start": 0.6}],
-        },
-        {
             "id": "s12_ch2_xenia_damage_pair", "type": "composite_pair",
             "image": "archive/arc_03_xenia_centerville_1974.jpg", "image_b": "archive/arc_04_xenia_csu_damage.jpg",
             "label_a": "Xenia F5 Funnel Approaching", "label_b": "Central State University Ruins",
             "weight": 1.35, "z0": 1.00, "z1": 1.08,
             "overlays": [{"type": "rodape", "title": "School Buses Hurled Straight Onto the High School Stage", "subtitle": "Students rehearsing a play sprinted into hallways seconds before impact", "start": 0.6}],
+        },
+        {
+            "id": "s11_ch2_xenia_path_map", "type": "map", "image": "maps/map_03_xenia_f5_corridor_map.jpg",
+            "weight": 1.35, "z0": 1.00, "z1": 1.14, "px0": -0.04, "px1": 0.04,
+            "overlays": [{"type": "rodape", "title": "4:40 PM · Xenia, Ohio Hit by a Half-Mile-Wide F5 Monster", "subtitle": "Zero sirens · 1,400+ buildings flattened · 32 dead · CSU & Wilberforce slammed", "start": 0.6}],
         },
         {
             "id": "s13_ch2_brandenburg_pair", "type": "composite_pair",
@@ -408,8 +408,14 @@ def main():
             "id": "s15_ch3_scale_graphic", "type": "graphic", "graphic_type": "scale_compare",
             "weight": 1.15,
             "headline": "APRIL 3–4, 1974 SUPER OUTBREAK BY THE NUMBERS",
-            "left": {"title": "TOTAL TORNADOES", "value": "148", "subtitle": "2,600+ combined miles of damage scars"},
-            "right": {"title": "VIOLENT F4 / F5", "value": "30", "subtitle": "More violent twisters in 24 hrs than multi-year totals"},
+            "left": {"title": "TOTAL TORNADOES", "value": "148", "subtitle": "2,600+ miles of damage scars"},
+            "right": {"title": "VIOLENT F4 / F5", "value": "30", "subtitle": "More in 24h than normal years"},
+        },
+        {
+            "id": "s17_ch3_multivortex_cutaway", "type": "map", "image": "maps/map_04_multivortex_suction_diagram.jpg",
+            "weight": 1.10, "z0": 1.00, "z1": 1.03,
+            "shots": [{"t": 0.0, "zoom": 1.00, "end_zoom": 1.02}, {"t": 5.2, "zoom": 1.02, "end_zoom": 1.04}, {"t": 10.4, "zoom": 1.04, "end_zoom": 1.02}, {"t": 15.6, "zoom": 1.02, "end_zoom": 1.00}],
+            "overlays": [{"type": "rodape", "title": "The Multi-Vortex Breakthrough · 260+ MPH Suction Vortices", "subtitle": "Solved why one house vanished to its slab while the neighbor stood intact", "start": 0.6}],
         },
         {
             "id": "s16_ch3_fujita_atlas_pair", "type": "composite_pair",
@@ -417,12 +423,6 @@ def main():
             "label_a": "Dr. Tetsuya 'Ted' Fujita", "label_b": "Fujita's 121-Mile Monticello Track",
             "weight": 1.35, "z0": 1.00, "z1": 1.08,
             "overlays": [{"type": "rodape", "title": "Months in a Small Cessna Mapping 2,600 Miles of Scars", "subtitle": "Studying cycloid cornfield marks & 16-year-old Bruce Boyd's 8mm film", "start": 0.6}],
-        },
-        {
-            "id": "s17_ch3_multivortex_cutaway", "type": "map", "image": "maps/map_04_multivortex_suction_diagram.jpg",
-            "weight": 1.10, "z0": 1.00, "z1": 1.03,
-            "shots": [{"t": 0.0, "zoom": 1.00, "end_zoom": 1.02}, {"t": 5.2, "zoom": 1.02, "end_zoom": 1.04}, {"t": 10.4, "zoom": 1.04, "end_zoom": 1.02}, {"t": 15.6, "zoom": 1.02, "end_zoom": 1.00}],
-            "overlays": [{"type": "rodape", "title": "The Multi-Vortex Breakthrough · 260+ MPH Suction Vortices", "subtitle": "Solved why one house vanished to its slab while the neighbor stood intact", "start": 0.6}],
         },
         {
             "id": "s18_ch3_xenia_aerial", "type": "archive", "image": "archive/arc_05_xenia_wilberforce_aerial.jpg",

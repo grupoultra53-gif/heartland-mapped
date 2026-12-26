@@ -596,77 +596,6 @@
       "soft_fade": true
     },
     {
-      "id": "s11_ch2_xenia_path_map",
-      "type": "map",
-      "duration": 31.7,
-      "image": "maps/map_03_xenia_f5_corridor_map.jpg",
-      "shots": [
-        {
-          "t": 0.0,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 5.28,
-          "zoom": 1.14,
-          "pan_x": 0.02,
-          "pan_y": 0.0,
-          "end_zoom": 1.28,
-          "end_pan_x": 0.04,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 10.57,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 15.85,
-          "zoom": 1.14,
-          "pan_x": 0.02,
-          "pan_y": 0.0,
-          "end_zoom": 1.28,
-          "end_pan_x": 0.04,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 21.13,
-          "zoom": 1.0,
-          "pan_x": -0.04,
-          "pan_y": 0.0,
-          "end_zoom": 1.12,
-          "end_pan_x": 0.024,
-          "end_pan_y": 0.0
-        },
-        {
-          "t": 26.42,
-          "zoom": 1.14,
-          "pan_x": 0.02,
-          "pan_y": 0.0,
-          "end_zoom": 1.28,
-          "end_pan_x": 0.04,
-          "end_pan_y": 0.0
-        }
-      ],
-      "overlays": [
-        {
-          "type": "rodape",
-          "title": "4:40 PM · Xenia, Ohio Hit by a Half-Mile-Wide F5 Monster",
-          "subtitle": "Zero sirens · 1,400+ buildings flattened · 32 dead · CSU & Wilberforce slammed",
-          "start": 0.6,
-          "end": 31.2
-        }
-      ]
-    },
-    {
       "id": "s12_ch2_xenia_damage_pair",
       "type": "composite_pair",
       "duration": 31.7,
@@ -735,6 +664,77 @@
           "type": "rodape",
           "title": "School Buses Hurled Straight Onto the High School Stage",
           "subtitle": "Students rehearsing a play sprinted into hallways seconds before impact",
+          "start": 0.6,
+          "end": 31.2
+        }
+      ]
+    },
+    {
+      "id": "s11_ch2_xenia_path_map",
+      "type": "map",
+      "duration": 31.7,
+      "image": "maps/map_03_xenia_f5_corridor_map.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 5.28,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 10.57,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 15.85,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 21.13,
+          "zoom": 1.0,
+          "pan_x": -0.04,
+          "pan_y": 0.0,
+          "end_zoom": 1.12,
+          "end_pan_x": 0.024,
+          "end_pan_y": 0.0
+        },
+        {
+          "t": 26.42,
+          "zoom": 1.14,
+          "pan_x": 0.02,
+          "pan_y": 0.0,
+          "end_zoom": 1.28,
+          "end_pan_x": 0.04,
+          "end_pan_y": 0.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "4:40 PM · Xenia, Ohio Hit by a Half-Mile-Wide F5 Monster",
+          "subtitle": "Zero sirens · 1,400+ buildings flattened · 32 dead · CSU & Wilberforce slammed",
           "start": 0.6,
           "end": 31.2
         }
@@ -835,12 +835,12 @@
       "left": {
         "title": "TOTAL TORNADOES",
         "value": "148",
-        "subtitle": "2,600+ combined miles of damage scars"
+        "subtitle": "2,600+ miles of damage scars"
       },
       "right": {
         "title": "VIOLENT F4 / F5",
         "value": "30",
-        "subtitle": "More violent twisters in 24 hrs than multi-year totals"
+        "subtitle": "More in 24h than normal years"
       },
       "shots": [
         {
@@ -858,6 +858,48 @@
         {
           "t": 17.32,
           "zoom": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s17_ch3_multivortex_cutaway",
+      "type": "map",
+      "duration": 22.088,
+      "image": "maps/map_04_multivortex_suction_diagram.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 5.2,
+          "zoom": 1.02,
+          "end_zoom": 1.04
+        },
+        {
+          "t": 10.4,
+          "zoom": 1.04,
+          "end_zoom": 1.02
+        },
+        {
+          "t": 15.6,
+          "zoom": 1.02,
+          "end_zoom": 1.0
+        },
+        {
+          "t": 20.8,
+          "zoom": 1.0,
+          "end_zoom": 1.02
+        }
+      ],
+      "overlays": [
+        {
+          "type": "rodape",
+          "title": "The Multi-Vortex Breakthrough · 260+ MPH Suction Vortices",
+          "subtitle": "Solved why one house vanished to its slab while the neighbor stood intact",
+          "start": 0.6,
+          "end": 21.59
         }
       ]
     },
@@ -923,48 +965,6 @@
           "subtitle": "Studying cycloid cornfield marks & 16-year-old Bruce Boyd's 8mm film",
           "start": 0.6,
           "end": 26.61
-        }
-      ]
-    },
-    {
-      "id": "s17_ch3_multivortex_cutaway",
-      "type": "map",
-      "duration": 22.088,
-      "image": "maps/map_04_multivortex_suction_diagram.jpg",
-      "shots": [
-        {
-          "t": 0.0,
-          "zoom": 1.0,
-          "end_zoom": 1.02
-        },
-        {
-          "t": 5.2,
-          "zoom": 1.02,
-          "end_zoom": 1.04
-        },
-        {
-          "t": 10.4,
-          "zoom": 1.04,
-          "end_zoom": 1.02
-        },
-        {
-          "t": 15.6,
-          "zoom": 1.02,
-          "end_zoom": 1.0
-        },
-        {
-          "t": 20.8,
-          "zoom": 1.0,
-          "end_zoom": 1.02
-        }
-      ],
-      "overlays": [
-        {
-          "type": "rodape",
-          "title": "The Multi-Vortex Breakthrough · 260+ MPH Suction Vortices",
-          "subtitle": "Solved why one house vanished to its slab while the neighbor stood intact",
-          "start": 0.6,
-          "end": 21.59
         }
       ]
     },
