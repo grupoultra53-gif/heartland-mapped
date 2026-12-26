@@ -1,0 +1,14 @@
+{
+  "episode": "ep38_thumb_fire_1881",
+  "video_file": "heartland_mapped_ep38_thumb_fire_1881.mp4",
+  "duration_sec": 50.34,
+  "visual_jumps_per_10s": 24.43,
+  "planned_shots_per_10s": 4.57,
+  "closeup_pct": 61.2,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 5.34,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

@@ -1,0 +1,14 @@
+{
+  "episode": "ep40_white_hurricane_1913",
+  "video_file": "heartland_mapped_ep40_white_hurricane_1913.mp4",
+  "duration_sec": 54.01,
+  "visual_jumps_per_10s": 25.36,
+  "planned_shots_per_10s": 4.26,
+  "closeup_pct": 60.6,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 5.65,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

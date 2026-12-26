@@ -1,0 +1,14 @@
+{
+  "episode": "ep44_lady_elgin_1860",
+  "video_file": "heartland_mapped_ep44_lady_elgin_1860.mp4",
+  "duration_sec": 53.08,
+  "visual_jumps_per_10s": 25.62,
+  "planned_shots_per_10s": 4.33,
+  "closeup_pct": 61.3,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 5.01,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

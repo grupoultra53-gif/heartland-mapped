@@ -1,0 +1,14 @@
+{
+  "episode": "ep43_ashtabula_bridge_1876",
+  "video_file": "heartland_mapped_ep43_ashtabula_bridge_1876.mp4",
+  "duration_sec": 55.5,
+  "visual_jumps_per_10s": 26.85,
+  "planned_shots_per_10s": 4.14,
+  "closeup_pct": 60.5,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 4.87,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

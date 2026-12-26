@@ -90,14 +90,14 @@
 | **17** | **18/01** | Seg | **Short #36** | *The Great Flood of 1993: Valmeyer Moved Up a Bluff* (`VALMEYER`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep36](https://drive.google.com/file/d/1sHNqkVHPbMUnGZP4oTsmMrJQlo6pfIE_/view) |
 | **18** | **19/01** | **Ter** | **Longo #12** (`8:08`) | ***The 1913 Great Dayton Flood & the Five Dry Dams That Saved Ohio*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF12](https://drive.google.com/drive/folders/1uxxWRWso8w-WHnyEw2kKYA2ia4cQrvvc) |
 | **19** | **20/01** | Qua | **Short #37** | *The 1966 SS Daniel J. Morrell (One Sole Survivor)* (`HURON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep37](https://drive.google.com/file/d/1MNOZdPHWEkaPyt5ccIgTQcXg-9xeLWTM/view) |
-| **20** | **21/01** | Qui | **Short #38** | *The 1881 Thumb Fire (Birth of the American Red Cross)* (`REDCROSS`) | Áudio + 3/8 artes prontos | Pendente 5 artes |
+| **20** | **21/01** | Qui | **Short #38** | *The 1881 Thumb Fire (Birth of the American Red Cross)* (`REDCROSS`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep38](https://drive.google.com/file/d/1ExXHfCFYbKkq169cW_AWt3OsEGUAJRcC/view) |
 | **21** | **22/01** | **Sex** | **Longo #13** (`8:07`) | ***The 1865 SS Sultana Disaster: Deadlier Than Titanic on the Mississippi*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF13](https://drive.google.com/drive/folders/1-LTM0cKQ7M0JKtVork5zX7o7ByaEzXMY) |
-| **22** | **23/01** | Sáb | **Short #39** | *The 1967 Silver Bridge Collapse (Eyebar 330)* (`INSPECT`) | Áudio + SRT prontos | Pendente artes |
-| **23** | **24/01** | Dom | **Short #40** | *The 1913 White Hurricane (Great Lakes)* (`HURRICANE`) | Áudio + SRT prontos | Pendente artes |
-| **24** | **25/01** | Seg | **Short #41** | *The Great Ohio River Flood of 1937* (`WALL`) | Áudio + SRT prontos | Pendente artes |
+| **22** | **23/01** | Sáb | **Short #39** | *The 1967 Silver Bridge Collapse (Eyebar 330)* (`INSPECT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep39](https://drive.google.com/file/d/1u-S3WO7-1JZD33UWSiWa6BwQBw1UgdPh/view) |
+| **23** | **24/01** | Dom | **Short #40** | *The 1913 White Hurricane (Great Lakes)* (`HURRICANE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep40](https://drive.google.com/file/d/1JIJjsgbzVlOnrTa-lfGXSIYcmJHm7Vxb/view) |
+| **24** | **25/01** | Seg | **Short #41** | *The Great Ohio River Flood of 1937* (`WALL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep41](https://drive.google.com/file/d/1AxhlBHvboDAiFtGq4gBPgxrdZaBJFqlx/view) |
 | **25** | **26/01** | **Ter** | **Longo #14** (`8:08`) | ***The 1888 Schoolhouse Blizzard: From a Mild Morning to 235+ Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF14](https://drive.google.com/drive/folders/191JS_o0xWmNYjUUPlEsbUYmUoYKy2Pm2) |
-| **26** | **27/01** | Qua | **Short #42** | *The Great Chicago Underground Tunnel Flood (1992)* (`TUNNEL`) | Áudio + SRT prontos | Pendente artes |
-| **27** | **28/01** | Qui | **Short #43** | *The 1876 Ashtabula River Railroad Bridge Collapse* (`IRON`) | Áudio + SRT prontos | Pendente artes |
+| **26** | **27/01** | Qua | **Short #42** | *The Great Chicago Underground Tunnel Flood (1992)* (`TUNNEL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep42](https://drive.google.com/file/d/14y4brq1Ws72dIfGgr5A_GP_BsTG2df8_/view) |
+| **27** | **28/01** | Qui | **Short #43** | *The 1876 Ashtabula River Railroad Bridge Collapse* (`IRON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep43](https://drive.google.com/file/d/1hkbpOsz0nKGJ8NQcuucBKuUzhAJr8TKH/view) |
 | **28** | **29/01** | **Sex** | **Longo #15** (`8:06`) | ***The 1974 Super Outbreak: 148 Tornadoes & Dr. Ted Fujita's Radar Revolution*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF15](https://drive.google.com/drive/folders/1RNC-Yg87J7grN6fo-gh19CWx2LyVsVbl) |
-| **29** | **30/01** | Sáb | **Short #44** | *The 1860 PS Lady Elgin Shipwreck & Edward Spencer* (`SWIM`) | Áudio + SRT prontos | Pendente artes |
-| **30** | **31/01** | Dom | **Short #45** | *The 1936 North American Heat Wave (121°F in ND)* (`HEAT`) | Áudio + SRT prontos | Pendente artes |
+| **29** | **30/01** | Sáb | **Short #44** | *The 1860 PS Lady Elgin Shipwreck & Edward Spencer* (`SWIM`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep44](https://drive.google.com/file/d/13On8DMslneUT59LBPC-dPeZ3iSs8S94Q/view) |
+| **30** | **31/01** | Dom | **Short #45** | *The 1936 North American Heat Wave (121°F in ND)* (`HEAT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep45](https://drive.google.com/file/d/1crnLWL-aaUg_BGMXvKA_rv_8OpJozz5s/view) |

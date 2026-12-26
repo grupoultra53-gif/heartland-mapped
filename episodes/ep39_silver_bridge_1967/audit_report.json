@@ -1,0 +1,14 @@
+{
+  "episode": "ep39_silver_bridge_1967",
+  "video_file": "heartland_mapped_ep39_silver_bridge_1967.mp4",
+  "duration_sec": 55.07,
+  "visual_jumps_per_10s": 24.33,
+  "planned_shots_per_10s": 4.18,
+  "closeup_pct": 60.2,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 4.78,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}
