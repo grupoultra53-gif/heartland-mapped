@@ -1,0 +1,14 @@
+{
+  "episode": "ep48_omaha_easter_tornado_1913",
+  "video_file": "heartland_mapped_ep48_omaha_easter_tornado_1913.mp4",
+  "duration_sec": 49.92,
+  "visual_jumps_per_10s": 28.64,
+  "planned_shots_per_10s": 4.61,
+  "closeup_pct": 61.5,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 3.33,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

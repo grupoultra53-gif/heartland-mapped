@@ -1,0 +1,478 @@
+{
+  "video_settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "subtitle_y_ratio": 0.79,
+    "subtitle_panel_y_ratio": 0.47,
+    "version": "v2",
+    "voice_provider": "Fish Audio \u2014 Ethan (@Fish Official)"
+  },
+  "total_duration_sec": 49.935,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "keyframe": "keyframes/scene_01.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.08,
+          "pan_x": -0.06,
+          "pan_y": 0.1,
+          "tilt_deg": 0.0,
+          "end_zoom": 2.22,
+          "end_pan_x": -0.06,
+          "end_pan_y": 0.1,
+          "end_tilt_deg": 0.4
+        },
+        {
+          "t": 2.48,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.96,
+          "zoom": 2.04,
+          "pan_x": 0.02,
+          "pan_y": -0.12,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.02,
+          "end_pan_y": -0.12,
+          "end_tilt_deg": 0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.02,
+          "type": "cork_pop",
+          "gain": 0.62
+        },
+        {
+          "rel": 2.53,
+          "type": "camera_whoosh",
+          "gain": 0.48
+        }
+      ],
+      "start_sec": 0.0,
+      "end_sec": 7.52,
+      "narration": "During Friday rush hour in 1967, a 250-mile-per-hour tornado slammed one suburban Chicago intersection\u2014killing eighteen people right at a red light."
+    },
+    {
+      "id": "scene_02",
+      "keyframe": "keyframes/scene_02.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.29,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.58,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.34,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 7.52,
+      "end_sec": 14.46,
+      "narration": "April 21, 1967 became northern Illinois' infamous Black Friday, when ten tornadoes erupted hours after an F4 killed twenty-four in Belvidere."
+    },
+    {
+      "id": "scene_03",
+      "keyframe": "keyframes/scene_03.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.42,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.83,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.47,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 14.46,
+      "end_sec": 21.78,
+      "narration": "At 5:24 p.m., another violent F4 dropped in southwest Cook County and roared sixteen miles across Oak Lawn straight into Chicago's South Side."
+    },
+    {
+      "id": "scene_04",
+      "keyframe": "keyframes/scene_04.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.09,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.18,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "storm_gale",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.14,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 21.78,
+      "end_sec": 28.12,
+      "narration": "At exactly 5:32 p.m., frozen forever on a stopped high school clock, the funnel hit packed 95th Street and Southwest Highway."
+    },
+    {
+      "id": "scene_05",
+      "keyframe": "keyframes/scene_05.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.78,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.56,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "quake_rumble",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.83,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 28.12,
+      "end_sec": 33.52,
+      "narration": "Heavy rush-hour traffic had nowhere to escape\u2014hurling cars off the pavement and killing nine commuters waiting directly at the stoplight."
+    },
+    {
+      "id": "scene_06",
+      "keyframe": "keyframes/scene_06.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 2.12,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 4.24,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "somber_bell",
+          "gain": 0.54
+        },
+        {
+          "rel": 2.17,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 33.52,
+      "end_sec": 39.94,
+      "narration": "Nearby shops, a tavern, a roller rink, and a trailer park were smashed, killing thirty-three people and injuring hundreds across the corridor."
+    },
+    {
+      "id": "scene_07",
+      "keyframe": "keyframes/scene_07.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 2.04,
+          "pan_x": -0.07,
+          "pan_y": -0.05,
+          "tilt_deg": -0.3,
+          "end_zoom": 2.16,
+          "end_pan_x": 0.04,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 1.86,
+          "zoom": 1.06,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.15,
+          "end_pan_x": 0.0,
+          "end_pan_y": 0.0,
+          "end_tilt_deg": 0.3
+        },
+        {
+          "t": 3.72,
+          "zoom": 2.06,
+          "pan_x": 0.07,
+          "pan_y": 0.04,
+          "tilt_deg": 0.3,
+          "end_zoom": 2.18,
+          "end_pan_x": 0.07,
+          "end_pan_y": 0.04,
+          "end_tilt_deg": -0.3
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "celesta_chime",
+          "gain": 0.54
+        },
+        {
+          "rel": 1.91,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        }
+      ],
+      "start_sec": 39.94,
+      "end_sec": 45.58,
+      "narration": "One of the worst violent tornadoes to ever hit metro Chicago, Oak Lawn proved no big-city suburb is ever safe from an F4."
+    },
+    {
+      "id": "scene_08",
+      "keyframe": "keyframes/scene_08.jpg",
+      "shots": [
+        {
+          "t": 0.0,
+          "zoom": 1.01,
+          "pan_x": 0.0,
+          "pan_y": 0.0,
+          "tilt_deg": 0.0,
+          "end_zoom": 1.06,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.02,
+          "end_tilt_deg": 0.2
+        },
+        {
+          "t": 1.96,
+          "zoom": 1.08,
+          "pan_x": 0.0,
+          "pan_y": -0.03,
+          "tilt_deg": -0.2,
+          "end_zoom": 1.13,
+          "end_pan_x": 0.0,
+          "end_pan_y": -0.04,
+          "end_tilt_deg": 0.2
+        }
+      ],
+      "sprites": [],
+      "overhead": null,
+      "foley": [
+        {
+          "rel": 0.04,
+          "type": "camera_whoosh",
+          "gain": 0.46
+        },
+        {
+          "rel": 0.18,
+          "type": "stadium_swell",
+          "gain": 0.44
+        }
+      ],
+      "comment_panel": {
+        "trigger_rel": 0.14,
+        "keyword": "REDLIGHT",
+        "comments": [
+          {
+            "handle": "@SouthSideCHI",
+            "text": "REDLIGHT! My dad drove 95th St. 10m earlier!",
+            "likes": "6.5K \u2665",
+            "color": [
+              24,
+              96,
+              152
+            ]
+          },
+          {
+            "handle": "@Illinois1967",
+            "text": "REDLIGHT \u2014 Belvidere & Oak Lawn same day!",
+            "likes": "4.3K \u2665",
+            "color": [
+              186,
+              62,
+              24
+            ]
+          }
+        ]
+      },
+      "loop_return_sec": 0.3,
+      "start_sec": 45.58,
+      "end_sec": 49.935,
+      "narration": "Comment REDLIGHT if your family remembers Chicago's 1967 Black Friday storm\u2014and now you know..."
+    }
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.96,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1890, a nighttime F4 tornado plowed straight through downtown Louisville, jumped the Ohio River into Indiana\u2014then looped right back into Kentucky.",
+      "start_sec": 0.0,
+      "speech_end_sec": 7.0,
+      "end_sec": 7.66,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1890",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "text": "a",
+          "start": 0.96,
+          "end": 1.04
+        },
+        {
+          "text": "nighttime",
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "text": "F4",
+          "start": 1.22,
+          "end": 1.74
+        },
+        {
+          "text": "tornado",
+          "start": 1.74,
+          "end": 2.0
+        },
+        {
+          "text": "plowed",
+          "start": 2.0,
+          "end": 2.5
+        },
+        {
+          "text": "straight",
+          "start": 2.5,
+          "end": 2.76
+        },
+        {
+          "text": "through",
+          "start": 2.76,
+          "end": 3.02
+        },
+        {
+          "text": "downtown",
+          "start": 3.02,
+          "end": 3.24
+        },
+        {
+          "text": "Louisville",
+          "start": 3.24,
+          "end": 3.56
+        },
+        {
+          "text": "jumped",
+          "start": 4.06,
+          "end": 4.22
+        },
+        {
+          "text": "the",
+          "start": 4.22,
+          "end": 4.42
+        },
+        {
+          "text": "Ohio",
+          "start": 4.42,
+          "end": 4.52
+        },
+        {
+          "text": "River",
+          "start": 4.52,
+          "end": 4.88
+        },
+        {
+          "text": "into",
+          "start": 4.88,
+          "end": 5.14
+        },
+        {
+          "text": "Indiana",
+          "start": 5.14,
+          "end": 5.46
+        },
+        {
+          "text": "then",
+          "start": 5.86,
+          "end": 6.0
+        },
+        {
+          "text": "looped",
+          "start": 6.0,
+          "end": 6.28
+        },
+        {
+          "text": "right",
+          "start": 6.28,
+          "end": 6.42
+        },
+        {
+          "text": "back",
+          "start": 6.42,
+          "end": 6.64
+        },
+        {
+          "text": "into",
+          "start": 6.64,
+          "end": 6.78
+        },
+        {
+          "text": "Kentucky",
+          "start": 6.78,
+          "end": 7.0
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "Just before eight o'clock on March 27, pitch-black darkness hid a violent funnel racing directly into Louisville's crowded business district.",
+      "start_sec": 7.66,
+      "speech_end_sec": 13.58,
+      "end_sec": 13.98,
+      "words": [
+        {
+          "text": "Just",
+          "start": 7.72,
+          "end": 7.86
+        },
+        {
+          "text": "before",
+          "start": 7.86,
+          "end": 8.1
+        },
+        {
+          "text": "eight",
+          "start": 8.1,
+          "end": 8.32
+        },
+        {
+          "text": "o'clock",
+          "start": 8.32,
+          "end": 8.6
+        },
+        {
+          "text": "on",
+          "start": 8.6,
+          "end": 8.8
+        },
+        {
+          "text": "March",
+          "start": 8.8,
+          "end": 8.94
+        },
+        {
+          "text": "27",
+          "start": 8.94,
+          "end": 9.55
+        },
+        {
+          "text": "pitch-black",
+          "start": 9.55,
+          "end": 10.16
+        },
+        {
+          "text": "darkness",
+          "start": 10.16,
+          "end": 10.5
+        },
+        {
+          "text": "hid",
+          "start": 10.5,
+          "end": 10.82
+        },
+        {
+          "text": "a",
+          "start": 10.82,
+          "end": 10.88
+        },
+        {
+          "text": "violent",
+          "start": 10.88,
+          "end": 11.12
+        },
+        {
+          "text": "funnel",
+          "start": 11.12,
+          "end": 11.36
+        },
+        {
+          "text": "racing",
+          "start": 11.36,
+          "end": 11.64
+        },
+        {
+          "text": "directly",
+          "start": 11.64,
+          "end": 11.96
+        },
+        {
+          "text": "into",
+          "start": 11.96,
+          "end": 12.28
+        },
+        {
+          "text": "Louisville's",
+          "start": 12.28,
+          "end": 12.72
+        },
+        {
+          "text": "crowded",
+          "start": 12.72,
+          "end": 12.9
+        },
+        {
+          "text": "business",
+          "start": 12.9,
+          "end": 13.26
+        },
+        {
+          "text": "district",
+          "start": 13.26,
+          "end": 13.58
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "With zero warnings, roaring winds tore through over six hundred buildings\u2014smashing five churches, seven rail depots, and ten tobacco warehouses.",
+      "start_sec": 13.98,
+      "speech_end_sec": 20.46,
+      "end_sec": 21.16,
+      "words": [
+        {
+          "text": "With",
+          "start": 14.04,
+          "end": 14.08
+        },
+        {
+          "text": "zero",
+          "start": 14.08,
+          "end": 14.32
+        },
+        {
+          "text": "warnings",
+          "start": 14.32,
+          "end": 14.66
+        },
+        {
+          "text": "roaring",
+          "start": 15.02,
+          "end": 15.2
+        },
+        {
+          "text": "winds",
+          "start": 15.2,
+          "end": 15.46
+        },
+        {
+          "text": "tore",
+          "start": 15.46,
+          "end": 15.72
+        },
+        {
+          "text": "through",
+          "start": 15.72,
+          "end": 15.94
+        },
+        {
+          "text": "over",
+          "start": 15.94,
+          "end": 16.2
+        },
+        {
+          "text": "six",
+          "start": 16.2,
+          "end": 16.31
+        },
+        {
+          "text": "hundred",
+          "start": 16.31,
+          "end": 16.42
+        },
+        {
+          "text": "buildings",
+          "start": 16.42,
+          "end": 16.96
+        },
+        {
+          "text": "smashing",
+          "start": 17.24,
+          "end": 17.48
+        },
+        {
+          "text": "five",
+          "start": 17.48,
+          "end": 17.86
+        },
+        {
+          "text": "churches",
+          "start": 17.86,
+          "end": 18.12
+        },
+        {
+          "text": "seven",
+          "start": 18.54,
+          "end": 18.74
+        },
+        {
+          "text": "rail",
+          "start": 18.74,
+          "end": 18.92
+        },
+        {
+          "text": "depots",
+          "start": 18.92,
+          "end": 19.34
+        },
+        {
+          "text": "and",
+          "start": 19.58,
+          "end": 19.72
+        },
+        {
+          "text": "ten",
+          "start": 19.72,
+          "end": 19.88
+        },
+        {
+          "text": "tobacco",
+          "start": 19.88,
+          "end": 20.04
+        },
+        {
+          "text": "warehouses",
+          "start": 20.04,
+          "end": 20.46
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "The worst horror struck Falls City Hall on West Market Street, where two hundred people packed a lodge meeting and a children's dance class.",
+      "start_sec": 21.16,
+      "speech_end_sec": 26.46,
+      "end_sec": 26.9,
+      "words": [
+        {
+          "text": "The",
+          "start": 21.22,
+          "end": 21.32
+        },
+        {
+          "text": "worst",
+          "start": 21.32,
+          "end": 21.5
+        },
+        {
+          "text": "horror",
+          "start": 21.5,
+          "end": 21.72
+        },
+        {
+          "text": "struck",
+          "start": 21.72,
+          "end": 22.02
+        },
+        {
+          "text": "Falls",
+          "start": 22.02,
+          "end": 22.28
+        },
+        {
+          "text": "City",
+          "start": 22.28,
+          "end": 22.52
+        },
+        {
+          "text": "Hall",
+          "start": 22.52,
+          "end": 22.7
+        },
+        {
+          "text": "on",
+          "start": 22.7,
+          "end": 22.92
+        },
+        {
+          "text": "West",
+          "start": 22.92,
+          "end": 23.04
+        },
+        {
+          "text": "Market",
+          "start": 23.04,
+          "end": 23.32
+        },
+        {
+          "text": "Street",
+          "start": 23.32,
+          "end": 23.56
+        },
+        {
+          "text": "where",
+          "start": 23.84,
+          "end": 24.04
+        },
+        {
+          "text": "two",
+          "start": 24.04,
+          "end": 24.14
+        },
+        {
+          "text": "hundred",
+          "start": 24.14,
+          "end": 24.24
+        },
+        {
+          "text": "people",
+          "start": 24.24,
+          "end": 24.64
+        },
+        {
+          "text": "packed",
+          "start": 24.64,
+          "end": 24.86
+        },
+        {
+          "text": "a",
+          "start": 24.86,
+          "end": 25.0
+        },
+        {
+          "text": "lodge",
+          "start": 25.0,
+          "end": 25.14
+        },
+        {
+          "text": "meeting",
+          "start": 25.14,
+          "end": 25.36
+        },
+        {
+          "text": "and",
+          "start": 25.36,
+          "end": 25.68
+        },
+        {
+          "text": "a",
+          "start": 25.68,
+          "end": 25.76
+        },
+        {
+          "text": "children's",
+          "start": 25.76,
+          "end": 26.12
+        },
+        {
+          "text": "dance",
+          "start": 26.12,
+          "end": 26.24
+        },
+        {
+          "text": "class",
+          "start": 26.24,
+          "end": 26.46
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "When the multi-story hall collapsed, at least forty-four people died inside\u2014one of the deadliest single-building tornado collapses in U.S. history.",
+      "start_sec": 26.9,
+      "speech_end_sec": 33.04,
+      "end_sec": 33.48,
+      "words": [
+        {
+          "text": "When",
+          "start": 26.96,
+          "end": 27.16
+        },
+        {
+          "text": "the",
+          "start": 27.16,
+          "end": 27.24
+        },
+        {
+          "text": "multi-story",
+          "start": 27.24,
+          "end": 27.68
+        },
+        {
+          "text": "hall",
+          "start": 27.68,
+          "end": 27.88
+        },
+        {
+          "text": "collapsed",
+          "start": 27.88,
+          "end": 28.2
+        },
+        {
+          "text": "at",
+          "start": 28.2,
+          "end": 28.64
+        },
+        {
+          "text": "least",
+          "start": 28.64,
+          "end": 28.76
+        },
+        {
+          "text": "forty-four",
+          "start": 28.76,
+          "end": 29.04
+        },
+        {
+          "text": "people",
+          "start": 29.04,
+          "end": 29.48
+        },
+        {
+          "text": "died",
+          "start": 29.48,
+          "end": 29.72
+        },
+        {
+          "text": "inside",
+          "start": 29.72,
+          "end": 29.94
+        },
+        {
+          "text": "one",
+          "start": 30.46,
+          "end": 30.52
+        },
+        {
+          "text": "of",
+          "start": 30.52,
+          "end": 30.58
+        },
+        {
+          "text": "the",
+          "start": 30.58,
+          "end": 30.66
+        },
+        {
+          "text": "deadliest",
+          "start": 30.66,
+          "end": 30.88
+        },
+        {
+          "text": "single-building",
+          "start": 30.88,
+          "end": 31.58
+        },
+        {
+          "text": "tornado",
+          "start": 31.58,
+          "end": 31.78
+        },
+        {
+          "text": "collapses",
+          "start": 31.78,
+          "end": 32.34
+        },
+        {
+          "text": "in",
+          "start": 32.34,
+          "end": 32.5
+        },
+        {
+          "text": "U.S",
+          "start": 32.5,
+          "end": 32.74
+        },
+        {
+          "text": "history",
+          "start": 32.98,
+          "end": 33.04
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Officially killing seventy-six in Louisville alone, the twister crossed into Jeffersonville, Indiana, then looped back across the river to wreck Louisville's Water Tower.",
+      "start_sec": 33.48,
+      "speech_end_sec": 40.06,
+      "end_sec": 40.52,
+      "words": [
+        {
+          "text": "Officially",
+          "start": 33.54,
+          "end": 33.84
+        },
+        {
+          "text": "killing",
+          "start": 33.84,
+          "end": 34.02
+        },
+        {
+          "text": "seventy-six",
+          "start": 34.02,
+          "end": 34.42
+        },
+        {
+          "text": "in",
+          "start": 34.42,
+          "end": 34.76
+        },
+        {
+          "text": "Louisville",
+          "start": 34.76,
+          "end": 34.88
+        },
+        {
+          "text": "alone",
+          "start": 34.88,
+          "end": 35.36
+        },
+        {
+          "text": "the",
+          "start": 35.68,
+          "end": 35.76
+        },
+        {
+          "text": "twister",
+          "start": 35.76,
+          "end": 36.02
+        },
+        {
+          "text": "crossed",
+          "start": 36.02,
+          "end": 36.28
+        },
+        {
+          "text": "into",
+          "start": 36.28,
+          "end": 36.48
+        },
+        {
+          "text": "Jeffersonville",
+          "start": 36.48,
+          "end": 37.02
+        },
+        {
+          "text": "Indiana",
+          "start": 37.3,
+          "end": 37.36
+        },
+        {
+          "text": "then",
+          "start": 37.86,
+          "end": 37.89
+        },
+        {
+          "text": "looped",
+          "start": 37.88,
+          "end": 38.14
+        },
+        {
+          "text": "back",
+          "start": 38.14,
+          "end": 38.26
+        },
+        {
+          "text": "across",
+          "start": 38.26,
+          "end": 38.48
+        },
+        {
+          "text": "the",
+          "start": 38.48,
+          "end": 38.66
+        },
+        {
+          "text": "river",
+          "start": 38.66,
+          "end": 38.8
+        },
+        {
+          "text": "to",
+          "start": 38.8,
+          "end": 39.0
+        },
+        {
+          "text": "wreck",
+          "start": 39.0,
+          "end": 39.14
+        },
+        {
+          "text": "Louisville's",
+          "start": 39.14,
+          "end": 39.58
+        },
+        {
+          "text": "Water",
+          "start": 39.58,
+          "end": 39.7
+        },
+        {
+          "text": "Tower",
+          "start": 39.7,
+          "end": 40.06
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Louisville rebuilt its iconic Water Tower and brick downtown, leaving a quiet memorial to a tragic night most Americans forgot.",
+      "start_sec": 40.52,
+      "speech_end_sec": 45.92,
+      "end_sec": 46.44,
+      "words": [
+        {
+          "text": "Louisville",
+          "start": 40.58,
+          "end": 40.76
+        },
+        {
+          "text": "rebuilt",
+          "start": 40.76,
+          "end": 41.18
+        },
+        {
+          "text": "its",
+          "start": 41.18,
+          "end": 41.46
+        },
+        {
+          "text": "iconic",
+          "start": 41.46,
+          "end": 41.68
+        },
+        {
+          "text": "Water",
+          "start": 41.68,
+          "end": 41.94
+        },
+        {
+          "text": "Tower",
+          "start": 41.94,
+          "end": 42.3
+        },
+        {
+          "text": "and",
+          "start": 42.3,
+          "end": 42.42
+        },
+        {
+          "text": "brick",
+          "start": 42.42,
+          "end": 42.56
+        },
+        {
+          "text": "downtown",
+          "start": 42.56,
+          "end": 42.8
+        },
+        {
+          "text": "leaving",
+          "start": 43.36,
+          "end": 43.54
+        },
+        {
+          "text": "a",
+          "start": 43.54,
+          "end": 43.7
+        },
+        {
+          "text": "quiet",
+          "start": 43.7,
+          "end": 43.92
+        },
+        {
+          "text": "memorial",
+          "start": 43.92,
+          "end": 44.18
+        },
+        {
+          "text": "to",
+          "start": 44.18,
+          "end": 44.54
+        },
+        {
+          "text": "a",
+          "start": 44.54,
+          "end": 44.64
+        },
+        {
+          "text": "tragic",
+          "start": 44.64,
+          "end": 44.86
+        },
+        {
+          "text": "night",
+          "start": 44.86,
+          "end": 45.08
+        },
+        {
+          "text": "most",
+          "start": 45.08,
+          "end": 45.28
+        },
+        {
+          "text": "Americans",
+          "start": 45.28,
+          "end": 45.5
+        },
+        {
+          "text": "forgot",
+          "start": 45.5,
+          "end": 45.92
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment FALLS if you never heard of the 1890 Louisville tornado\u2014and now you know...",
+      "start_sec": 46.44,
+      "speech_end_sec": 49.72,
+      "end_sec": 49.96,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.5,
+          "end": 46.53
+        },
+        {
+          "text": "FALLS",
+          "start": 46.5,
+          "end": 46.86
+        },
+        {
+          "text": "if",
+          "start": 46.86,
+          "end": 47.12
+        },
+        {
+          "text": "you",
+          "start": 47.12,
+          "end": 47.2
+        },
+        {
+          "text": "never",
+          "start": 47.2,
+          "end": 47.32
+        },
+        {
+          "text": "heard",
+          "start": 47.32,
+          "end": 47.56
+        },
+        {
+          "text": "of",
+          "start": 47.56,
+          "end": 47.62
+        },
+        {
+          "text": "the",
+          "start": 47.62,
+          "end": 47.7
+        },
+        {
+          "text": "1890",
+          "start": 47.7,
+          "end": 47.9
+        },
+        {
+          "text": "Louisville",
+          "start": 47.9,
+          "end": 48.4
+        },
+        {
+          "text": "tornado",
+          "start": 48.4,
+          "end": 48.8
+        },
+        {
+          "text": "and",
+          "start": 49.24,
+          "end": 49.3
+        },
+        {
+          "text": "now",
+          "start": 49.3,
+          "end": 49.46
+        },
+        {
+          "text": "you",
+          "start": 49.46,
+          "end": 49.58
+        },
+        {
+          "text": "know",
+          "start": 49.58,
+          "end": 49.72
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1890",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "text": "a",
+      "start": 0.96,
+      "end": 1.04
+    },
+    {
+      "text": "nighttime",
+      "start": 1.04,
+      "end": 1.22
+    },
+    {
+      "text": "F4",
+      "start": 1.22,
+      "end": 1.74
+    },
+    {
+      "text": "tornado",
+      "start": 1.74,
+      "end": 2.0
+    },
+    {
+      "text": "plowed",
+      "start": 2.0,
+      "end": 2.5
+    },
+    {
+      "text": "straight",
+      "start": 2.5,
+      "end": 2.76
+    },
+    {
+      "text": "through",
+      "start": 2.76,
+      "end": 3.02
+    },
+    {
+      "text": "downtown",
+      "start": 3.02,
+      "end": 3.24
+    },
+    {
+      "text": "Louisville",
+      "start": 3.24,
+      "end": 3.56
+    },
+    {
+      "text": "jumped",
+      "start": 4.06,
+      "end": 4.22
+    },
+    {
+      "text": "the",
+      "start": 4.22,
+      "end": 4.42
+    },
+    {
+      "text": "Ohio",
+      "start": 4.42,
+      "end": 4.52
+    },
+    {
+      "text": "River",
+      "start": 4.52,
+      "end": 4.88
+    },
+    {
+      "text": "into",
+      "start": 4.88,
+      "end": 5.14
+    },
+    {
+      "text": "Indiana",
+      "start": 5.14,
+      "end": 5.46
+    },
+    {
+      "text": "then",
+      "start": 5.86,
+      "end": 6.0
+    },
+    {
+      "text": "looped",
+      "start": 6.0,
+      "end": 6.28
+    },
+    {
+      "text": "right",
+      "start": 6.28,
+      "end": 6.42
+    },
+    {
+      "text": "back",
+      "start": 6.42,
+      "end": 6.64
+    },
+    {
+      "text": "into",
+      "start": 6.64,
+      "end": 6.78
+    },
+    {
+      "text": "Kentucky",
+      "start": 6.78,
+      "end": 7.0
+    },
+    {
+      "text": "Just",
+      "start": 7.72,
+      "end": 7.86
+    },
+    {
+      "text": "before",
+      "start": 7.86,
+      "end": 8.1
+    },
+    {
+      "text": "eight",
+      "start": 8.1,
+      "end": 8.32
+    },
+    {
+      "text": "o'clock",
+      "start": 8.32,
+      "end": 8.6
+    },
+    {
+      "text": "on",
+      "start": 8.6,
+      "end": 8.8
+    },
+    {
+      "text": "March",
+      "start": 8.8,
+      "end": 8.94
+    },
+    {
+      "text": "27",
+      "start": 8.94,
+      "end": 9.55
+    },
+    {
+      "text": "pitch-black",
+      "start": 9.55,
+      "end": 10.16
+    },
+    {
+      "text": "darkness",
+      "start": 10.16,
+      "end": 10.5
+    },
+    {
+      "text": "hid",
+      "start": 10.5,
+      "end": 10.82
+    },
+    {
+      "text": "a",
+      "start": 10.82,
+      "end": 10.88
+    },
+    {
+      "text": "violent",
+      "start": 10.88,
+      "end": 11.12
+    },
+    {
+      "text": "funnel",
+      "start": 11.12,
+      "end": 11.36
+    },
+    {
+      "text": "racing",
+      "start": 11.36,
+      "end": 11.64
+    },
+    {
+      "text": "directly",
+      "start": 11.64,
+      "end": 11.96
+    },
+    {
+      "text": "into",
+      "start": 11.96,
+      "end": 12.28
+    },
+    {
+      "text": "Louisville's",
+      "start": 12.28,
+      "end": 12.72
+    },
+    {
+      "text": "crowded",
+      "start": 12.72,
+      "end": 12.9
+    },
+    {
+      "text": "business",
+      "start": 12.9,
+      "end": 13.26
+    },
+    {
+      "text": "district",
+      "start": 13.26,
+      "end": 13.58
+    },
+    {
+      "text": "With",
+      "start": 14.04,
+      "end": 14.08
+    },
+    {
+      "text": "zero",
+      "start": 14.08,
+      "end": 14.32
+    },
+    {
+      "text": "warnings",
+      "start": 14.32,
+      "end": 14.66
+    },
+    {
+      "text": "roaring",
+      "start": 15.02,
+      "end": 15.2
+    },
+    {
+      "text": "winds",
+      "start": 15.2,
+      "end": 15.46
+    },
+    {
+      "text": "tore",
+      "start": 15.46,
+      "end": 15.72
+    },
+    {
+      "text": "through",
+      "start": 15.72,
+      "end": 15.94
+    },
+    {
+      "text": "over",
+      "start": 15.94,
+      "end": 16.2
+    },
+    {
+      "text": "six",
+      "start": 16.2,
+      "end": 16.31
+    },
+    {
+      "text": "hundred",
+      "start": 16.31,
+      "end": 16.42
+    },
+    {
+      "text": "buildings",
+      "start": 16.42,
+      "end": 16.96
+    },
+    {
+      "text": "smashing",
+      "start": 17.24,
+      "end": 17.48
+    },
+    {
+      "text": "five",
+      "start": 17.48,
+      "end": 17.86
+    },
+    {
+      "text": "churches",
+      "start": 17.86,
+      "end": 18.12
+    },
+    {
+      "text": "seven",
+      "start": 18.54,
+      "end": 18.74
+    },
+    {
+      "text": "rail",
+      "start": 18.74,
+      "end": 18.92
+    },
+    {
+      "text": "depots",
+      "start": 18.92,
+      "end": 19.34
+    },
+    {
+      "text": "and",
+      "start": 19.58,
+      "end": 19.72
+    },
+    {
+      "text": "ten",
+      "start": 19.72,
+      "end": 19.88
+    },
+    {
+      "text": "tobacco",
+      "start": 19.88,
+      "end": 20.04
+    },
+    {
+      "text": "warehouses",
+      "start": 20.04,
+      "end": 20.46
+    },
+    {
+      "text": "The",
+      "start": 21.22,
+      "end": 21.32
+    },
+    {
+      "text": "worst",
+      "start": 21.32,
+      "end": 21.5
+    },
+    {
+      "text": "horror",
+      "start": 21.5,
+      "end": 21.72
+    },
+    {
+      "text": "struck",
+      "start": 21.72,
+      "end": 22.02
+    },
+    {
+      "text": "Falls",
+      "start": 22.02,
+      "end": 22.28
+    },
+    {
+      "text": "City",
+      "start": 22.28,
+      "end": 22.52
+    },
+    {
+      "text": "Hall",
+      "start": 22.52,
+      "end": 22.7
+    },
+    {
+      "text": "on",
+      "start": 22.7,
+      "end": 22.92
+    },
+    {
+      "text": "West",
+      "start": 22.92,
+      "end": 23.04
+    },
+    {
+      "text": "Market",
+      "start": 23.04,
+      "end": 23.32
+    },
+    {
+      "text": "Street",
+      "start": 23.32,
+      "end": 23.56
+    },
+    {
+      "text": "where",
+      "start": 23.84,
+      "end": 24.04
+    },
+    {
+      "text": "two",
+      "start": 24.04,
+      "end": 24.14
+    },
+    {
+      "text": "hundred",
+      "start": 24.14,
+      "end": 24.24
+    },
+    {
+      "text": "people",
+      "start": 24.24,
+      "end": 24.64
+    },
+    {
+      "text": "packed",
+      "start": 24.64,
+      "end": 24.86
+    },
+    {
+      "text": "a",
+      "start": 24.86,
+      "end": 25.0
+    },
+    {
+      "text": "lodge",
+      "start": 25.0,
+      "end": 25.14
+    },
+    {
+      "text": "meeting",
+      "start": 25.14,
+      "end": 25.36
+    },
+    {
+      "text": "and",
+      "start": 25.36,
+      "end": 25.68
+    },
+    {
+      "text": "a",
+      "start": 25.68,
+      "end": 25.76
+    },
+    {
+      "text": "children's",
+      "start": 25.76,
+      "end": 26.12
+    },
+    {
+      "text": "dance",
+      "start": 26.12,
+      "end": 26.24
+    },
+    {
+      "text": "class",
+      "start": 26.24,
+      "end": 26.46
+    },
+    {
+      "text": "When",
+      "start": 26.96,
+      "end": 27.16
+    },
+    {
+      "text": "the",
+      "start": 27.16,
+      "end": 27.24
+    },
+    {
+      "text": "multi-story",
+      "start": 27.24,
+      "end": 27.68
+    },
+    {
+      "text": "hall",
+      "start": 27.68,
+      "end": 27.88
+    },
+    {
+      "text": "collapsed",
+      "start": 27.88,
+      "end": 28.2
+    },
+    {
+      "text": "at",
+      "start": 28.2,
+      "end": 28.64
+    },
+    {
+      "text": "least",
+      "start": 28.64,
+      "end": 28.76
+    },
+    {
+      "text": "forty-four",
+      "start": 28.76,
+      "end": 29.04
+    },
+    {
+      "text": "people",
+      "start": 29.04,
+      "end": 29.48
+    },
+    {
+      "text": "died",
+      "start": 29.48,
+      "end": 29.72
+    },
+    {
+      "text": "inside",
+      "start": 29.72,
+      "end": 29.94
+    },
+    {
+      "text": "one",
+      "start": 30.46,
+      "end": 30.52
+    },
+    {
+      "text": "of",
+      "start": 30.52,
+      "end": 30.58
+    },
+    {
+      "text": "the",
+      "start": 30.58,
+      "end": 30.66
+    },
+    {
+      "text": "deadliest",
+      "start": 30.66,
+      "end": 30.88
+    },
+    {
+      "text": "single-building",
+      "start": 30.88,
+      "end": 31.58
+    },
+    {
+      "text": "tornado",
+      "start": 31.58,
+      "end": 31.78
+    },
+    {
+      "text": "collapses",
+      "start": 31.78,
+      "end": 32.34
+    },
+    {
+      "text": "in",
+      "start": 32.34,
+      "end": 32.5
+    },
+    {
+      "text": "U.S",
+      "start": 32.5,
+      "end": 32.74
+    },
+    {
+      "text": "history",
+      "start": 32.98,
+      "end": 33.04
+    },
+    {
+      "text": "Officially",
+      "start": 33.54,
+      "end": 33.84
+    },
+    {
+      "text": "killing",
+      "start": 33.84,
+      "end": 34.02
+    },
+    {
+      "text": "seventy-six",
+      "start": 34.02,
+      "end": 34.42
+    },
+    {
+      "text": "in",
+      "start": 34.42,
+      "end": 34.76
+    },
+    {
+      "text": "Louisville",
+      "start": 34.76,
+      "end": 34.88
+    },
+    {
+      "text": "alone",
+      "start": 34.88,
+      "end": 35.36
+    },
+    {
+      "text": "the",
+      "start": 35.68,
+      "end": 35.76
+    },
+    {
+      "text": "twister",
+      "start": 35.76,
+      "end": 36.02
+    },
+    {
+      "text": "crossed",
+      "start": 36.02,
+      "end": 36.28
+    },
+    {
+      "text": "into",
+      "start": 36.28,
+      "end": 36.48
+    },
+    {
+      "text": "Jeffersonville",
+      "start": 36.48,
+      "end": 37.02
+    },
+    {
+      "text": "Indiana",
+      "start": 37.3,
+      "end": 37.36
+    },
+    {
+      "text": "then",
+      "start": 37.86,
+      "end": 37.89
+    },
+    {
+      "text": "looped",
+      "start": 37.88,
+      "end": 38.14
+    },
+    {
+      "text": "back",
+      "start": 38.14,
+      "end": 38.26
+    },
+    {
+      "text": "across",
+      "start": 38.26,
+      "end": 38.48
+    },
+    {
+      "text": "the",
+      "start": 38.48,
+      "end": 38.66
+    },
+    {
+      "text": "river",
+      "start": 38.66,
+      "end": 38.8
+    },
+    {
+      "text": "to",
+      "start": 38.8,
+      "end": 39.0
+    },
+    {
+      "text": "wreck",
+      "start": 39.0,
+      "end": 39.14
+    },
+    {
+      "text": "Louisville's",
+      "start": 39.14,
+      "end": 39.58
+    },
+    {
+      "text": "Water",
+      "start": 39.58,
+      "end": 39.7
+    },
+    {
+      "text": "Tower",
+      "start": 39.7,
+      "end": 40.06
+    },
+    {
+      "text": "Louisville",
+      "start": 40.58,
+      "end": 40.76
+    },
+    {
+      "text": "rebuilt",
+      "start": 40.76,
+      "end": 41.18
+    },
+    {
+      "text": "its",
+      "start": 41.18,
+      "end": 41.46
+    },
+    {
+      "text": "iconic",
+      "start": 41.46,
+      "end": 41.68
+    },
+    {
+      "text": "Water",
+      "start": 41.68,
+      "end": 41.94
+    },
+    {
+      "text": "Tower",
+      "start": 41.94,
+      "end": 42.3
+    },
+    {
+      "text": "and",
+      "start": 42.3,
+      "end": 42.42
+    },
+    {
+      "text": "brick",
+      "start": 42.42,
+      "end": 42.56
+    },
+    {
+      "text": "downtown",
+      "start": 42.56,
+      "end": 42.8
+    },
+    {
+      "text": "leaving",
+      "start": 43.36,
+      "end": 43.54
+    },
+    {
+      "text": "a",
+      "start": 43.54,
+      "end": 43.7
+    },
+    {
+      "text": "quiet",
+      "start": 43.7,
+      "end": 43.92
+    },
+    {
+      "text": "memorial",
+      "start": 43.92,
+      "end": 44.18
+    },
+    {
+      "text": "to",
+      "start": 44.18,
+      "end": 44.54
+    },
+    {
+      "text": "a",
+      "start": 44.54,
+      "end": 44.64
+    },
+    {
+      "text": "tragic",
+      "start": 44.64,
+      "end": 44.86
+    },
+    {
+      "text": "night",
+      "start": 44.86,
+      "end": 45.08
+    },
+    {
+      "text": "most",
+      "start": 45.08,
+      "end": 45.28
+    },
+    {
+      "text": "Americans",
+      "start": 45.28,
+      "end": 45.5
+    },
+    {
+      "text": "forgot",
+      "start": 45.5,
+      "end": 45.92
+    },
+    {
+      "text": "Comment",
+      "start": 46.5,
+      "end": 46.53
+    },
+    {
+      "text": "FALLS",
+      "start": 46.5,
+      "end": 46.86
+    },
+    {
+      "text": "if",
+      "start": 46.86,
+      "end": 47.12
+    },
+    {
+      "text": "you",
+      "start": 47.12,
+      "end": 47.2
+    },
+    {
+      "text": "never",
+      "start": 47.2,
+      "end": 47.32
+    },
+    {
+      "text": "heard",
+      "start": 47.32,
+      "end": 47.56
+    },
+    {
+      "text": "of",
+      "start": 47.56,
+      "end": 47.62
+    },
+    {
+      "text": "the",
+      "start": 47.62,
+      "end": 47.7
+    },
+    {
+      "text": "1890",
+      "start": 47.7,
+      "end": 47.9
+    },
+    {
+      "text": "Louisville",
+      "start": 47.9,
+      "end": 48.4
+    },
+    {
+      "text": "tornado",
+      "start": 48.4,
+      "end": 48.8
+    },
+    {
+      "text": "and",
+      "start": 49.24,
+      "end": 49.3
+    },
+    {
+      "text": "now",
+      "start": 49.3,
+      "end": 49.46
+    },
+    {
+      "text": "you",
+      "start": 49.46,
+      "end": 49.58
+    },
+    {
+      "text": "know",
+      "start": 49.58,
+      "end": 49.72
+    }
+  ]
+}

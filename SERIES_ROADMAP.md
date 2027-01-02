@@ -6,9 +6,9 @@
   - **Desastres históricos + comparação chocante + esquecimento/injustiça** nos 3 primeiros segundos multiplicam o alcance em **20x–80x**:
     - *Peshtigo Longo:* **19.000 views** · *Fitzgerald Longo:* **7.500 views em 1 dia** · *Peshtigo Short:* **17.000 views**
     - *Fronteiras curiosas sozinhas:* `240–900 views`
-- **Grade Fixa Permanente (YouTube + Facebook SIMULTÂNEOS — TUDO às `09:00` horário de Roraima):**
-  - **Vídeos Longos (`16:9` nativo nos dois canais, 8–11 min, `17/17 PASS`, `.srt` EN, 2 miniaturas A/B, playlist `Heartland Disasters`, tela final):** **Terça e Sexta** (`2/semana`)
-  - **Shorts / Reels (`9:16` v3, ~45–52s, 8 cenas, gancho em 3s, CTA de 1 palavra, `7/7 PASS`):** **Segunda, Quarta, Quinta, Sábado e Domingo** (`5/semana`)
+- **Grade Fixa Permanente (YouTube + Facebook SIMULTÂNEOS — 1 Curto/dia + 2 Longos/semana):**
+  - **Shorts / Reels (`9:16` v3, ~45–52s, 8 cenas, gancho em 3s, CTA de 1 palavra, `7/7 PASS`):** **Todos os dias às `09:00` (RR/Cuiabá)** (`7/semana`)
+  - **Vídeos Longos (`16:9` nativo nos dois canais, 8–11 min, `17/17 PASS`, `.srt` EN, 2 miniaturas A/B, playlist `Heartland Disasters`, tela final):** **Terça e Sexta às `18:00` (Cuiabá/RR)** (`2/semana`) — janela separada para não competir com o Short da manhã!
   - **Meta operacional:** manter sempre **pelo menos 3 dias de folga** na fila de produção.
 
 ---
@@ -67,37 +67,45 @@
 
 ---
 
-## Produção Completa — Janeiro 2027 (30 Vídeos: 22 Shorts + 8 Longos · Todos às 09:00 RR YT + FB)
+## Produção Completa — Janeiro 2027 (38 Vídeos: 30 Shorts Diários às 09:00 + 8 Longos Ter/Sex às 18:00 RR/Cuiabá)
 
-| # | Data | Dia | Formato | Episódio / Título | Status | Drive |
-| :-: | :--- | :---: | :---: | :--- | :--- | :--- |
-| **01** | **02/01** | Sáb | **Short #24** | *The 1894 Hinckley Firestorm & Heroic Rescue Train* (`TRAIN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep24](https://drive.google.com/file/d/1idMy6aSjARGQF2AoI0Fuxx29Zrt6mcke/view) |
-| **02** | **03/01** | Dom | **Short #25** | *The 1913 Great Dayton Flood (20 Feet of Water)* (`FLOOD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep25](https://drive.google.com/file/d/1YOE0XNChr0V3qZuHjF2VkFhGItBnpVs9/view) |
-| **03** | **04/01** | Seg | **Short #26** | *The 1953 Flint-Beecher F5 Tornado* (`SIREN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep26](https://drive.google.com/file/d/1CdHKeCtI6K8H1Wf_DIrZGdKnE10E-GGI/view) |
-| **04** | **05/01** | **Ter** | **Longo #08** (`8:04`) | ***The 1940 Armistice Day Blizzard: From a 60°F Morning to 154 Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF08](https://drive.google.com/drive/folders/1q7HL_iD6cVVAnlWXg7JaeEBIULe8ZplE) |
-| **05** | **06/01** | Qua | **Short #27** | *The 1909 Cherry Mine Disaster (Illinois)* (`MINE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep27](https://drive.google.com/file/d/1LYPp2GOOijWYcDpasVbAxLeqyq0bDw6U/view) |
-| **06** | **07/01** | Qui | **Short #28** | *The 1974 Super Outbreak: 148 Tornadoes in 24 Hours* (`RADAR`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep28](https://drive.google.com/file/d/1qQJUevsGrkvXQf3Jc8stbvIOPhtLwZLC/view) |
-| **07** | **08/01** | **Sex** | **Longo #09** (`8:07`) | ***Black Sunday 1935: The Day a 1,000-Mile Wall of Dirt Erased Daylight*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF09](https://drive.google.com/drive/folders/1p2cNnBuGWWkvS9FJeqMPpKVlU0BmYQh-) |
-| **08** | **09/01** | Sáb | **Short #29** | *The 1918 Cloquet Firestorm (38 Towns Erased)* (`FIRE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep29](https://drive.google.com/file/d/1q7wjensbbH_lCf1wdJ_oNrwjhswZSjZv/view) |
-| **09** | **10/01** | Dom | **Short #30** | *The 1888 Schoolhouse Blizzard & Minnie Freeman* (`BLIZZARD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep30](https://drive.google.com/file/d/1Ip3Uhw_qeyZ8LMSE-4YG6agxI3vEoTV_/view) |
-| **10** | **11/01** | Seg | **Short #31** | *The 1965 Palm Sunday Twin Tornadoes* (`WATCH`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep31](https://drive.google.com/file/d/1-cZRJ9rilIoPhjzNd7Atohi5rrer7OqD/view) |
-| **11** | **12/01** | **Ter** | **Longo #10** (`8:08`) | ***The 1903 Iroquois Theatre Fire: How "Fireproof" Doors Killed 602*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF10](https://drive.google.com/drive/folders/1eK71snuPv-hteRRrajzR2LwnjsBxIL_H) |
-| **12** | **13/01** | Qua | **Short #32** | *The 1865 SS Sultana Disaster (Deadlier Than Titanic)* (`SULTANA`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep32](https://drive.google.com/file/d/19NXeKymdy-_-gCGE0BALoF9zw8Hy5B1-/view) |
-| **13** | **14/01** | Qui | **Short #33** | *The 1958 SS Carl D. Bradley Shipwreck (Rogers City, MI)* (`LAKES`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep33](https://drive.google.com/file/d/1B74V3T52wPNT8X7mQVfSFcua7IYz4BEB/view) |
-| **14** | **15/01** | **Sex** | **Longo #11** (`8:08`) | ***Minnesota's Forgotten Firestorms: Hinckley 1894 & Cloquet 1918*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF11](https://drive.google.com/drive/folders/13jo-xYMF9z0zAD_cLtSqUwFgM897hV5J) |
-| **15** | **16/01** | Sáb | **Short #34** | *The 1908 Collinwood School Fire (Ohio)* (`SCHOOL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep34](https://drive.google.com/file/d/1RY6oEgb9oKvKVisBjuvpah-ou7DThQyP/view) |
-| **16** | **17/01** | Dom | **Short #35** | *The 1896 St. Louis Cyclone & Eads Bridge* (`BRIDGE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep35](https://drive.google.com/file/d/1n5a5YjzfkWqEOnIWOrMmtBfsQsXVlUto/view) |
-| **17** | **18/01** | Seg | **Short #36** | *The Great Flood of 1993: Valmeyer Moved Up a Bluff* (`VALMEYER`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep36](https://drive.google.com/file/d/1sHNqkVHPbMUnGZP4oTsmMrJQlo6pfIE_/view) |
-| **18** | **19/01** | **Ter** | **Longo #12** (`8:08`) | ***The 1913 Great Dayton Flood & the Five Dry Dams That Saved Ohio*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF12](https://drive.google.com/drive/folders/1uxxWRWso8w-WHnyEw2kKYA2ia4cQrvvc) |
-| **19** | **20/01** | Qua | **Short #37** | *The 1966 SS Daniel J. Morrell (One Sole Survivor)* (`HURON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep37](https://drive.google.com/file/d/1MNOZdPHWEkaPyt5ccIgTQcXg-9xeLWTM/view) |
-| **20** | **21/01** | Qui | **Short #38** | *The 1881 Thumb Fire (Birth of the American Red Cross)* (`REDCROSS`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep38](https://drive.google.com/file/d/1ExXHfCFYbKkq169cW_AWt3OsEGUAJRcC/view) |
-| **21** | **22/01** | **Sex** | **Longo #13** (`8:07`) | ***The 1865 SS Sultana Disaster: Deadlier Than Titanic on the Mississippi*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF13](https://drive.google.com/drive/folders/1-LTM0cKQ7M0JKtVork5zX7o7ByaEzXMY) |
-| **22** | **23/01** | Sáb | **Short #39** | *The 1967 Silver Bridge Collapse (Eyebar 330)* (`INSPECT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep39](https://drive.google.com/file/d/1u-S3WO7-1JZD33UWSiWa6BwQBw1UgdPh/view) |
-| **23** | **24/01** | Dom | **Short #40** | *The 1913 White Hurricane (Great Lakes)* (`HURRICANE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep40](https://drive.google.com/file/d/1JIJjsgbzVlOnrTa-lfGXSIYcmJHm7Vxb/view) |
-| **24** | **25/01** | Seg | **Short #41** | *The Great Ohio River Flood of 1937* (`WALL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep41](https://drive.google.com/file/d/1AxhlBHvboDAiFtGq4gBPgxrdZaBJFqlx/view) |
-| **25** | **26/01** | **Ter** | **Longo #14** (`8:08`) | ***The 1888 Schoolhouse Blizzard: From a Mild Morning to 235+ Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF14](https://drive.google.com/drive/folders/191JS_o0xWmNYjUUPlEsbUYmUoYKy2Pm2) |
-| **26** | **27/01** | Qua | **Short #42** | *The Great Chicago Underground Tunnel Flood (1992)* (`TUNNEL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep42](https://drive.google.com/file/d/14y4brq1Ws72dIfGgr5A_GP_BsTG2df8_/view) |
-| **27** | **28/01** | Qui | **Short #43** | *The 1876 Ashtabula River Railroad Bridge Collapse* (`IRON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep43](https://drive.google.com/file/d/1hkbpOsz0nKGJ8NQcuucBKuUzhAJr8TKH/view) |
-| **28** | **29/01** | **Sex** | **Longo #15** (`8:06`) | ***The 1974 Super Outbreak: 148 Tornadoes & Dr. Ted Fujita's Radar Revolution*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF15](https://drive.google.com/drive/folders/1RNC-Yg87J7grN6fo-gh19CWx2LyVsVbl) |
-| **29** | **30/01** | Sáb | **Short #44** | *The 1860 PS Lady Elgin Shipwreck & Edward Spencer* (`SWIM`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep44](https://drive.google.com/file/d/13On8DMslneUT59LBPC-dPeZ3iSs8S94Q/view) |
-| **30** | **31/01** | Dom | **Short #45** | *The 1936 North American Heat Wave (121°F in ND)* (`HEAT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep45](https://drive.google.com/file/d/1crnLWL-aaUg_BGMXvKA_rv_8OpJozz5s/view) |
+| # | Data | Dia | Horário | Formato | Episódio / Título | Status | Drive |
+| :-: | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| **01** | **02/01** | Sáb | 09:00 | **Short #24** | *The 1894 Hinckley Firestorm & Heroic Rescue Train* (`TRAIN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep24](https://drive.google.com/file/d/1idMy6aSjARGQF2AoI0Fuxx29Zrt6mcke/view) |
+| **02** | **03/01** | Dom | 09:00 | **Short #25** | *The 1913 Great Dayton Flood (20 Feet of Water)* (`FLOOD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep25](https://drive.google.com/file/d/1YOE0XNChr0V3qZuHjF2VkFhGItBnpVs9/view) |
+| **03** | **04/01** | Seg | 09:00 | **Short #26** | *The 1953 Flint-Beecher F5 Tornado* (`SIREN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep26](https://drive.google.com/file/d/1CdHKeCtI6K8H1Wf_DIrZGdKnE10E-GGI/view) |
+| **04** | **05/01** | **Ter** | 09:00 | **Short #46** | *The 1893 Pomeroy, Iowa F5 Tornado (80% of Town Wiped Out)* (`POMEROY`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep46](https://drive.google.com/file/d/1gh8nxhy0W5x3OfUOwcIUpmyfaUTZ8onO/view) |
+| **05** | **05/01** | **Ter** | 18:00 | **Longo #08** (`8:04`) | ***The 1940 Armistice Day Blizzard: From a 60°F Morning to 154 Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF08](https://drive.google.com/drive/folders/1q7HL_iD6cVVAnlWXg7JaeEBIULe8ZplE) |
+| **06** | **06/01** | Qua | 09:00 | **Short #27** | *The 1909 Cherry Mine Disaster (Illinois)* (`MINE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep27](https://drive.google.com/file/d/1LYPp2GOOijWYcDpasVbAxLeqyq0bDw6U/view) |
+| **07** | **07/01** | Qui | 09:00 | **Short #28** | *The 1974 Super Outbreak: 148 Tornadoes in 24 Hours* (`RADAR`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep28](https://drive.google.com/file/d/1qQJUevsGrkvXQf3Jc8stbvIOPhtLwZLC/view) |
+| **08** | **08/01** | **Sex** | 09:00 | **Short #47** | *The 1924 Lorain, Ohio F4 Tornado (25 Miles Over Lake Erie)* (`ERIE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep47](https://drive.google.com/file/d/1HiGcYmG4gIZ2u8cen5hy7fPboAYCSEHy/view) |
+| **09** | **08/01** | **Sex** | 18:00 | **Longo #09** (`8:07`) | ***Black Sunday 1935: The Day a 1,000-Mile Wall of Dirt Erased Daylight*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF09](https://drive.google.com/drive/folders/1p2cNnBuGWWkvS9FJeqMPpKVlU0BmYQh-) |
+| **10** | **09/01** | Sáb | 09:00 | **Short #29** | *The 1918 Cloquet Firestorm (38 Towns Erased)* (`FIRE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep29](https://drive.google.com/file/d/1q7wjensbbH_lCf1wdJ_oNrwjhswZSjZv/view) |
+| **11** | **10/01** | Dom | 09:00 | **Short #30** | *The 1888 Schoolhouse Blizzard & Minnie Freeman* (`BLIZZARD`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep30](https://drive.google.com/file/d/1Ip3Uhw_qeyZ8LMSE-4YG6agxI3vEoTV_/view) |
+| **12** | **11/01** | Seg | 09:00 | **Short #31** | *The 1965 Palm Sunday Twin Tornadoes* (`WATCH`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep31](https://drive.google.com/file/d/1-cZRJ9rilIoPhjzNd7Atohi5rrer7OqD/view) |
+| **13** | **12/01** | **Ter** | 09:00 | **Short #48** | *The 1913 Easter Sunday Omaha, Nebraska F4 Tornado* (`OMAHA`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep48](https://drive.google.com/file/d/1y7rA17Omk9GkG4qNhFZKYPytdDqFcZiJ/view) |
+| **14** | **12/01** | **Ter** | 18:00 | **Longo #10** (`8:08`) | ***The 1903 Iroquois Theatre Fire: How "Fireproof" Doors Killed 602*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF10](https://drive.google.com/drive/folders/1eK71snuPv-hteRRrajzR2LwnjsBxIL_H) |
+| **15** | **13/01** | Qua | 09:00 | **Short #32** | *The 1865 SS Sultana Disaster (Deadlier Than Titanic)* (`SULTANA`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep32](https://drive.google.com/file/d/19NXeKymdy-_-gCGE0BALoF9zw8Hy5B1-/view) |
+| **16** | **14/01** | Qui | 09:00 | **Short #33** | *The 1958 SS Carl D. Bradley Shipwreck (Rogers City, MI)* (`LAKES`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep33](https://drive.google.com/file/d/1B74V3T52wPNT8X7mQVfSFcua7IYz4BEB/view) |
+| **17** | **15/01** | **Sex** | 09:00 | **Short #49** | *The 1944 Cleveland East Ohio Gas LNG Explosion* (`STEEL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep49](https://drive.google.com/file/d/1HZaeg2QgXGIxUFC2uyz4MrW2Is5ZglM6/view) |
+| **18** | **15/01** | **Sex** | 18:00 | **Longo #11** (`8:08`) | ***Minnesota's Forgotten Firestorms: Hinckley 1894 & Cloquet 1918*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF11](https://drive.google.com/drive/folders/13jo-xYMF9z0zAD_cLtSqUwFgM897hV5J) |
+| **19** | **16/01** | Sáb | 09:00 | **Short #34** | *The 1908 Collinwood School Fire (Ohio)* (`SCHOOL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep34](https://drive.google.com/file/d/1RY6oEgb9oKvKVisBjuvpah-ou7DThQyP/view) |
+| **20** | **17/01** | Dom | 09:00 | **Short #35** | *The 1896 St. Louis Cyclone & Eads Bridge* (`BRIDGE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep35](https://drive.google.com/file/d/1n5a5YjzfkWqEOnIWOrMmtBfsQsXVlUto/view) |
+| **21** | **18/01** | Seg | 09:00 | **Short #36** | *The Great Flood of 1993: Valmeyer Moved Up a Bluff* (`VALMEYER`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep36](https://drive.google.com/file/d/1sHNqkVHPbMUnGZP4oTsmMrJQlo6pfIE_/view) |
+| **22** | **19/01** | **Ter** | 09:00 | **Short #50** | *The 1957 Ruskin Heights (Kansas City), Missouri F5 Tornado* (`RUSKIN`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep50](https://drive.google.com/file/d/1BXxqHsJ1Vq5UjYSbBPfG4E7k7jzix8PQ/view) |
+| **23** | **19/01** | **Ter** | 18:00 | **Longo #12** (`8:08`) | ***The 1913 Great Dayton Flood & the Five Dry Dams That Saved Ohio*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF12](https://drive.google.com/drive/folders/1uxxWRWso8w-WHnyEw2kKYA2ia4cQrvvc) |
+| **24** | **20/01** | Qua | 09:00 | **Short #37** | *The 1966 SS Daniel J. Morrell (One Sole Survivor)* (`HURON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep37](https://drive.google.com/file/d/1MNOZdPHWEkaPyt5ccIgTQcXg-9xeLWTM/view) |
+| **25** | **21/01** | Qui | 09:00 | **Short #38** | *The 1881 Thumb Fire (Birth of the American Red Cross)* (`REDCROSS`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep38](https://drive.google.com/file/d/1ExXHfCFYbKkq169cW_AWt3OsEGUAJRcC/view) |
+| **26** | **22/01** | **Sex** | 09:00 | **Short #51** | *The 1955 Udall, Kansas Nighttime F5 Tornado* (`UDALL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep51](https://drive.google.com/file/d/1L85zHHZ27HTR_XsVw2eGP5ll7A5Tq4wB/view) |
+| **27** | **22/01** | **Sex** | 18:00 | **Longo #13** (`8:07`) | ***The 1865 SS Sultana Disaster: Deadlier Than Titanic on the Mississippi*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF13](https://drive.google.com/drive/folders/1-LTM0cKQ7M0JKtVork5zX7o7ByaEzXMY) |
+| **28** | **23/01** | Sáb | 09:00 | **Short #39** | *The 1967 Silver Bridge Collapse (Eyebar 330)* (`INSPECT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep39](https://drive.google.com/file/d/1u-S3WO7-1JZD33UWSiWa6BwQBw1UgdPh/view) |
+| **29** | **24/01** | Dom | 09:00 | **Short #40** | *The 1913 White Hurricane (Great Lakes)* (`HURRICANE`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep40](https://drive.google.com/file/d/1JIJjsgbzVlOnrTa-lfGXSIYcmJHm7Vxb/view) |
+| **30** | **25/01** | Seg | 09:00 | **Short #41** | *The Great Ohio River Flood of 1937* (`WALL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep41](https://drive.google.com/file/d/1AxhlBHvboDAiFtGq4gBPgxrdZaBJFqlx/view) |
+| **31** | **26/01** | **Ter** | 09:00 | **Short #52** | *The 1967 Oak Lawn, Illinois Rush-Hour F4 Tornado* (`REDLIGHT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep52](https://drive.google.com/file/d/1lu5-dt0mjK80p1oAv_lyvqMrXjEPpfVZ/view) |
+| **32** | **26/01** | **Ter** | 18:00 | **Longo #14** (`8:08`) | ***The 1888 Schoolhouse Blizzard: From a Mild Morning to 235+ Dead*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF14](https://drive.google.com/drive/folders/191JS_o0xWmNYjUUPlEsbUYmUoYKy2Pm2) |
+| **33** | **27/01** | Qua | 09:00 | **Short #42** | *The Great Chicago Underground Tunnel Flood (1992)* (`TUNNEL`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep42](https://drive.google.com/file/d/14y4brq1Ws72dIfGgr5A_GP_BsTG2df8_/view) |
+| **34** | **28/01** | Qui | 09:00 | **Short #43** | *The 1876 Ashtabula River Railroad Bridge Collapse* (`IRON`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep43](https://drive.google.com/file/d/1hkbpOsz0nKGJ8NQcuucBKuUzhAJr8TKH/view) |
+| **35** | **29/01** | **Sex** | 09:00 | **Short #53** | *The 1890 Louisville, Kentucky F4 Tornado (Jumped the Ohio River Twice)* (`FALLS`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep53](https://drive.google.com/file/d/1NKosGszo2erYPlGz6VcaRa4e5bMSokwD/view) |
+| **36** | **29/01** | **Sex** | 18:00 | **Longo #15** (`8:06`) | ***The 1974 Super Outbreak: 148 Tornadoes & Dr. Ted Fujita's Radar Revolution*** | **ENTREGUE `POSTAR` (`17/17 PASS`)** | [LF15](https://drive.google.com/drive/folders/1RNC-Yg87J7grN6fo-gh19CWx2LyVsVbl) |
+| **37** | **30/01** | Sáb | 09:00 | **Short #44** | *The 1860 PS Lady Elgin Shipwreck & Edward Spencer* (`SWIM`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep44](https://drive.google.com/file/d/13On8DMslneUT59LBPC-dPeZ3iSs8S94Q/view) |
+| **38** | **31/01** | Dom | 09:00 | **Short #45** | *The 1936 North American Heat Wave (121°F in ND)* (`HEAT`) | **ENTREGUE `POSTAR` (`7/7 PASS`)** | [Ep45](https://drive.google.com/file/d/1crnLWL-aaUg_BGMXvKA_rv_8OpJozz5s/view) |

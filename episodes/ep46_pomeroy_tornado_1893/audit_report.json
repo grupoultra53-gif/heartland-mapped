@@ -1,0 +1,14 @@
+{
+  "episode": "ep46_pomeroy_tornado_1893",
+  "video_file": "heartland_mapped_ep46_pomeroy_tornado_1893.mp4",
+  "duration_sec": 49.99,
+  "visual_jumps_per_10s": 28.41,
+  "planned_shots_per_10s": 4.6,
+  "closeup_pct": 62.0,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 3.39,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

@@ -1,0 +1,1710 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.943,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1924, Ohio's deadliest tornado shattered a Great Lakes myth\u2014roaring twenty-five miles straight across Lake Erie before flattening downtown Lorain.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.98,
+      "end_sec": 6.98,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "1924",
+          "start": 0.08,
+          "end": 0.6
+        },
+        {
+          "text": "Ohio's",
+          "start": 0.92,
+          "end": 1.26
+        },
+        {
+          "text": "deadliest",
+          "start": 1.26,
+          "end": 1.54
+        },
+        {
+          "text": "tornado",
+          "start": 1.54,
+          "end": 1.84
+        },
+        {
+          "text": "shattered",
+          "start": 1.84,
+          "end": 2.24
+        },
+        {
+          "text": "a",
+          "start": 2.24,
+          "end": 2.44
+        },
+        {
+          "text": "Great",
+          "start": 2.44,
+          "end": 2.6
+        },
+        {
+          "text": "Lakes",
+          "start": 2.6,
+          "end": 2.86
+        },
+        {
+          "text": "myth",
+          "start": 2.86,
+          "end": 3.0
+        },
+        {
+          "text": "roaring",
+          "start": 3.44,
+          "end": 3.58
+        },
+        {
+          "text": "twenty-five",
+          "start": 3.58,
+          "end": 4.1
+        },
+        {
+          "text": "miles",
+          "start": 4.1,
+          "end": 4.38
+        },
+        {
+          "text": "straight",
+          "start": 4.38,
+          "end": 4.66
+        },
+        {
+          "text": "across",
+          "start": 4.66,
+          "end": 4.92
+        },
+        {
+          "text": "Lake",
+          "start": 4.92,
+          "end": 5.16
+        },
+        {
+          "text": "Erie",
+          "start": 5.16,
+          "end": 5.36
+        },
+        {
+          "text": "before",
+          "start": 5.36,
+          "end": 5.82
+        },
+        {
+          "text": "flattening",
+          "start": 5.82,
+          "end": 6.3
+        },
+        {
+          "text": "downtown",
+          "start": 6.3,
+          "end": 6.56
+        },
+        {
+          "text": "Lorain",
+          "start": 6.56,
+          "end": 6.98
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On Saturday afternoon, June 28, an F4 twister hammered Sandusky, killing eight people, then swept straight out over the open lake.",
+      "start_sec": 6.98,
+      "speech_end_sec": 13.58,
+      "end_sec": 13.92,
+      "words": [
+        {
+          "text": "On",
+          "start": 6.98,
+          "end": 7.26
+        },
+        {
+          "text": "Saturday",
+          "start": 7.26,
+          "end": 7.48
+        },
+        {
+          "text": "afternoon",
+          "start": 7.48,
+          "end": 7.86
+        },
+        {
+          "text": "June",
+          "start": 8.3,
+          "end": 8.48
+        },
+        {
+          "text": "28",
+          "start": 8.48,
+          "end": 8.86
+        },
+        {
+          "text": "an",
+          "start": 9.26,
+          "end": 9.34
+        },
+        {
+          "text": "F4",
+          "start": 9.34,
+          "end": 9.72
+        },
+        {
+          "text": "twister",
+          "start": 9.72,
+          "end": 10.02
+        },
+        {
+          "text": "hammered",
+          "start": 10.02,
+          "end": 10.24
+        },
+        {
+          "text": "Sandusky",
+          "start": 10.24,
+          "end": 10.7
+        },
+        {
+          "text": "killing",
+          "start": 11.08,
+          "end": 11.32
+        },
+        {
+          "text": "eight",
+          "start": 11.32,
+          "end": 11.5
+        },
+        {
+          "text": "people",
+          "start": 11.5,
+          "end": 11.8
+        },
+        {
+          "text": "then",
+          "start": 12.12,
+          "end": 12.26
+        },
+        {
+          "text": "swept",
+          "start": 12.26,
+          "end": 12.42
+        },
+        {
+          "text": "straight",
+          "start": 12.42,
+          "end": 12.74
+        },
+        {
+          "text": "out",
+          "start": 12.74,
+          "end": 12.9
+        },
+        {
+          "text": "over",
+          "start": 12.9,
+          "end": 13.1
+        },
+        {
+          "text": "the",
+          "start": 13.1,
+          "end": 13.18
+        },
+        {
+          "text": "open",
+          "start": 13.18,
+          "end": 13.32
+        },
+        {
+          "text": "lake",
+          "start": 13.32,
+          "end": 13.58
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Instead of weakening over water, the monstrous funnel stayed ferocious across twenty-five miles of Lake Erie toward Lorain's crowded shoreline.",
+      "start_sec": 13.92,
+      "speech_end_sec": 19.64,
+      "end_sec": 20.02,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 13.98,
+          "end": 14.18
+        },
+        {
+          "text": "of",
+          "start": 14.18,
+          "end": 14.36
+        },
+        {
+          "text": "weakening",
+          "start": 14.36,
+          "end": 14.5
+        },
+        {
+          "text": "over",
+          "start": 14.5,
+          "end": 14.84
+        },
+        {
+          "text": "water",
+          "start": 14.84,
+          "end": 15.1
+        },
+        {
+          "text": "the",
+          "start": 15.4,
+          "end": 15.48
+        },
+        {
+          "text": "monstrous",
+          "start": 15.48,
+          "end": 15.8
+        },
+        {
+          "text": "funnel",
+          "start": 15.8,
+          "end": 16.12
+        },
+        {
+          "text": "stayed",
+          "start": 16.12,
+          "end": 16.32
+        },
+        {
+          "text": "ferocious",
+          "start": 16.32,
+          "end": 16.64
+        },
+        {
+          "text": "across",
+          "start": 16.64,
+          "end": 17.0
+        },
+        {
+          "text": "twenty-five",
+          "start": 17.0,
+          "end": 17.3
+        },
+        {
+          "text": "miles",
+          "start": 17.3,
+          "end": 17.66
+        },
+        {
+          "text": "of",
+          "start": 17.66,
+          "end": 17.82
+        },
+        {
+          "text": "Lake",
+          "start": 17.82,
+          "end": 17.96
+        },
+        {
+          "text": "Erie",
+          "start": 17.96,
+          "end": 18.2
+        },
+        {
+          "text": "toward",
+          "start": 18.2,
+          "end": 18.64
+        },
+        {
+          "text": "Lorain's",
+          "start": 18.64,
+          "end": 19.02
+        },
+        {
+          "text": "crowded",
+          "start": 19.02,
+          "end": 19.18
+        },
+        {
+          "text": "shoreline",
+          "start": 19.18,
+          "end": 19.64
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Just after five o'clock, it crashed ashore at Lakeview Park's municipal bathhouse, killing eight beachgoers instantly before roaring into downtown.",
+      "start_sec": 20.02,
+      "speech_end_sec": 25.86,
+      "end_sec": 26.34,
+      "words": [
+        {
+          "text": "Just",
+          "start": 20.08,
+          "end": 20.32
+        },
+        {
+          "text": "after",
+          "start": 20.32,
+          "end": 20.48
+        },
+        {
+          "text": "five",
+          "start": 20.48,
+          "end": 20.74
+        },
+        {
+          "text": "o'clock",
+          "start": 20.74,
+          "end": 21.04
+        },
+        {
+          "text": "it",
+          "start": 21.28,
+          "end": 21.38
+        },
+        {
+          "text": "crashed",
+          "start": 21.38,
+          "end": 21.54
+        },
+        {
+          "text": "ashore",
+          "start": 21.54,
+          "end": 21.57
+        },
+        {
+          "text": "at",
+          "start": 21.54,
+          "end": 22.06
+        },
+        {
+          "text": "Lakeview",
+          "start": 22.06,
+          "end": 22.34
+        },
+        {
+          "text": "Park's",
+          "start": 22.34,
+          "end": 22.62
+        },
+        {
+          "text": "municipal",
+          "start": 22.62,
+          "end": 22.76
+        },
+        {
+          "text": "bathhouse",
+          "start": 22.76,
+          "end": 23.4
+        },
+        {
+          "text": "killing",
+          "start": 23.62,
+          "end": 23.88
+        },
+        {
+          "text": "eight",
+          "start": 23.88,
+          "end": 24.1
+        },
+        {
+          "text": "beachgoers",
+          "start": 24.1,
+          "end": 24.46
+        },
+        {
+          "text": "instantly",
+          "start": 24.46,
+          "end": 24.86
+        },
+        {
+          "text": "before",
+          "start": 24.86,
+          "end": 25.18
+        },
+        {
+          "text": "roaring",
+          "start": 25.18,
+          "end": 25.44
+        },
+        {
+          "text": "into",
+          "start": 25.44,
+          "end": 25.62
+        },
+        {
+          "text": "downtown",
+          "start": 25.62,
+          "end": 25.86
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "In under five minutes, it shredded thirty city blocks, tossed heavy railroad freight cars like toys, and collapsed the packed State Theater.",
+      "start_sec": 26.34,
+      "speech_end_sec": 32.4,
+      "end_sec": 32.62,
+      "words": [
+        {
+          "text": "In",
+          "start": 26.4,
+          "end": 26.66
+        },
+        {
+          "text": "under",
+          "start": 26.66,
+          "end": 26.82
+        },
+        {
+          "text": "five",
+          "start": 26.82,
+          "end": 27.08
+        },
+        {
+          "text": "minutes",
+          "start": 27.08,
+          "end": 27.3
+        },
+        {
+          "text": "it",
+          "start": 27.6,
+          "end": 27.72
+        },
+        {
+          "text": "shredded",
+          "start": 27.72,
+          "end": 27.88
+        },
+        {
+          "text": "thirty",
+          "start": 27.88,
+          "end": 28.22
+        },
+        {
+          "text": "city",
+          "start": 28.22,
+          "end": 28.46
+        },
+        {
+          "text": "blocks",
+          "start": 28.46,
+          "end": 28.66
+        },
+        {
+          "text": "tossed",
+          "start": 28.66,
+          "end": 28.86
+        },
+        {
+          "text": "heavy",
+          "start": 28.86,
+          "end": 29.52
+        },
+        {
+          "text": "railroad",
+          "start": 29.52,
+          "end": 29.8
+        },
+        {
+          "text": "freight",
+          "start": 29.8,
+          "end": 30.08
+        },
+        {
+          "text": "cars",
+          "start": 30.08,
+          "end": 30.3
+        },
+        {
+          "text": "like",
+          "start": 30.3,
+          "end": 30.52
+        },
+        {
+          "text": "toys",
+          "start": 30.52,
+          "end": 30.72
+        },
+        {
+          "text": "and",
+          "start": 31.12,
+          "end": 31.22
+        },
+        {
+          "text": "collapsed",
+          "start": 31.22,
+          "end": 31.46
+        },
+        {
+          "text": "the",
+          "start": 31.46,
+          "end": 31.66
+        },
+        {
+          "text": "packed",
+          "start": 31.66,
+          "end": 31.78
+        },
+        {
+          "text": "State",
+          "start": 31.78,
+          "end": 32.06
+        },
+        {
+          "text": "Theater",
+          "start": 32.06,
+          "end": 32.4
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Fifteen Saturday matinee moviegoers died inside that single building, while total deaths reached eighty-five and seven thousand residents lost their homes.",
+      "start_sec": 32.62,
+      "speech_end_sec": 38.7,
+      "end_sec": 39.4,
+      "words": [
+        {
+          "text": "Fifteen",
+          "start": 32.68,
+          "end": 32.8
+        },
+        {
+          "text": "Saturday",
+          "start": 32.8,
+          "end": 33.18
+        },
+        {
+          "text": "matinee",
+          "start": 33.18,
+          "end": 33.68
+        },
+        {
+          "text": "moviegoers",
+          "start": 33.68,
+          "end": 34.04
+        },
+        {
+          "text": "died",
+          "start": 34.04,
+          "end": 34.36
+        },
+        {
+          "text": "inside",
+          "start": 34.36,
+          "end": 34.6
+        },
+        {
+          "text": "that",
+          "start": 34.6,
+          "end": 34.9
+        },
+        {
+          "text": "single",
+          "start": 34.9,
+          "end": 35.08
+        },
+        {
+          "text": "building",
+          "start": 35.08,
+          "end": 35.42
+        },
+        {
+          "text": "while",
+          "start": 35.68,
+          "end": 35.88
+        },
+        {
+          "text": "total",
+          "start": 35.88,
+          "end": 36.06
+        },
+        {
+          "text": "deaths",
+          "start": 36.06,
+          "end": 36.34
+        },
+        {
+          "text": "reached",
+          "start": 36.34,
+          "end": 36.58
+        },
+        {
+          "text": "eighty-five",
+          "start": 36.58,
+          "end": 36.86
+        },
+        {
+          "text": "and",
+          "start": 36.86,
+          "end": 37.24
+        },
+        {
+          "text": "seven",
+          "start": 37.24,
+          "end": 37.52
+        },
+        {
+          "text": "thousand",
+          "start": 37.52,
+          "end": 37.8
+        },
+        {
+          "text": "residents",
+          "start": 37.8,
+          "end": 38.02
+        },
+        {
+          "text": "lost",
+          "start": 38.02,
+          "end": 38.34
+        },
+        {
+          "text": "their",
+          "start": 38.34,
+          "end": 38.52
+        },
+        {
+          "text": "homes",
+          "start": 38.52,
+          "end": 38.7
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Still Ohio's deadliest tornado ever, Lorain rebuilt its shattered downtown\u2014proving no lakefront city is ever immune from a violent supercell.",
+      "start_sec": 39.4,
+      "speech_end_sec": 45.7,
+      "end_sec": 46.16,
+      "words": [
+        {
+          "text": "Still",
+          "start": 39.46,
+          "end": 39.49
+        },
+        {
+          "text": "Ohio's",
+          "start": 39.48,
+          "end": 39.84
+        },
+        {
+          "text": "deadliest",
+          "start": 39.84,
+          "end": 40.0
+        },
+        {
+          "text": "tornado",
+          "start": 40.0,
+          "end": 40.38
+        },
+        {
+          "text": "ever",
+          "start": 40.38,
+          "end": 40.76
+        },
+        {
+          "text": "Lorain",
+          "start": 41.16,
+          "end": 41.42
+        },
+        {
+          "text": "rebuilt",
+          "start": 41.42,
+          "end": 41.72
+        },
+        {
+          "text": "its",
+          "start": 41.72,
+          "end": 41.94
+        },
+        {
+          "text": "shattered",
+          "start": 41.94,
+          "end": 42.18
+        },
+        {
+          "text": "downtown",
+          "start": 42.18,
+          "end": 42.62
+        },
+        {
+          "text": "proving",
+          "start": 43.06,
+          "end": 43.24
+        },
+        {
+          "text": "no",
+          "start": 43.24,
+          "end": 43.48
+        },
+        {
+          "text": "lakefront",
+          "start": 43.48,
+          "end": 43.84
+        },
+        {
+          "text": "city",
+          "start": 43.84,
+          "end": 44.06
+        },
+        {
+          "text": "is",
+          "start": 44.06,
+          "end": 44.24
+        },
+        {
+          "text": "ever",
+          "start": 44.24,
+          "end": 44.46
+        },
+        {
+          "text": "immune",
+          "start": 44.46,
+          "end": 44.68
+        },
+        {
+          "text": "from",
+          "start": 44.68,
+          "end": 44.88
+        },
+        {
+          "text": "a",
+          "start": 44.88,
+          "end": 44.94
+        },
+        {
+          "text": "violent",
+          "start": 44.94,
+          "end": 45.22
+        },
+        {
+          "text": "supercell",
+          "start": 45.22,
+          "end": 45.7
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment ERIE if you never knew Ohio's worst tornado came off Lake Erie\u2014and now you know...",
+      "start_sec": 46.16,
+      "speech_end_sec": 49.74,
+      "end_sec": 49.943,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.22,
+          "end": 46.48
+        },
+        {
+          "text": "ERIE",
+          "start": 46.48,
+          "end": 46.68
+        },
+        {
+          "text": "if",
+          "start": 46.68,
+          "end": 46.88
+        },
+        {
+          "text": "you",
+          "start": 46.88,
+          "end": 46.96
+        },
+        {
+          "text": "never",
+          "start": 46.96,
+          "end": 47.08
+        },
+        {
+          "text": "knew",
+          "start": 47.08,
+          "end": 47.28
+        },
+        {
+          "text": "Ohio's",
+          "start": 47.28,
+          "end": 47.66
+        },
+        {
+          "text": "worst",
+          "start": 47.66,
+          "end": 47.78
+        },
+        {
+          "text": "tornado",
+          "start": 47.78,
+          "end": 48.1
+        },
+        {
+          "text": "came",
+          "start": 48.1,
+          "end": 48.36
+        },
+        {
+          "text": "off",
+          "start": 48.36,
+          "end": 48.5
+        },
+        {
+          "text": "Lake",
+          "start": 48.5,
+          "end": 48.66
+        },
+        {
+          "text": "Erie",
+          "start": 48.66,
+          "end": 48.88
+        },
+        {
+          "text": "and",
+          "start": 49.24,
+          "end": 49.34
+        },
+        {
+          "text": "now",
+          "start": 49.34,
+          "end": 49.48
+        },
+        {
+          "text": "you",
+          "start": 49.48,
+          "end": 49.6
+        },
+        {
+          "text": "know",
+          "start": 49.6,
+          "end": 49.74
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "1924",
+      "start": 0.08,
+      "end": 0.6
+    },
+    {
+      "text": "Ohio's",
+      "start": 0.92,
+      "end": 1.26
+    },
+    {
+      "text": "deadliest",
+      "start": 1.26,
+      "end": 1.54
+    },
+    {
+      "text": "tornado",
+      "start": 1.54,
+      "end": 1.84
+    },
+    {
+      "text": "shattered",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "text": "a",
+      "start": 2.24,
+      "end": 2.44
+    },
+    {
+      "text": "Great",
+      "start": 2.44,
+      "end": 2.6
+    },
+    {
+      "text": "Lakes",
+      "start": 2.6,
+      "end": 2.86
+    },
+    {
+      "text": "myth",
+      "start": 2.86,
+      "end": 3.0
+    },
+    {
+      "text": "roaring",
+      "start": 3.44,
+      "end": 3.58
+    },
+    {
+      "text": "twenty-five",
+      "start": 3.58,
+      "end": 4.1
+    },
+    {
+      "text": "miles",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "text": "straight",
+      "start": 4.38,
+      "end": 4.66
+    },
+    {
+      "text": "across",
+      "start": 4.66,
+      "end": 4.92
+    },
+    {
+      "text": "Lake",
+      "start": 4.92,
+      "end": 5.16
+    },
+    {
+      "text": "Erie",
+      "start": 5.16,
+      "end": 5.36
+    },
+    {
+      "text": "before",
+      "start": 5.36,
+      "end": 5.82
+    },
+    {
+      "text": "flattening",
+      "start": 5.82,
+      "end": 6.3
+    },
+    {
+      "text": "downtown",
+      "start": 6.3,
+      "end": 6.56
+    },
+    {
+      "text": "Lorain",
+      "start": 6.56,
+      "end": 6.98
+    },
+    {
+      "text": "On",
+      "start": 6.98,
+      "end": 7.26
+    },
+    {
+      "text": "Saturday",
+      "start": 7.26,
+      "end": 7.48
+    },
+    {
+      "text": "afternoon",
+      "start": 7.48,
+      "end": 7.86
+    },
+    {
+      "text": "June",
+      "start": 8.3,
+      "end": 8.48
+    },
+    {
+      "text": "28",
+      "start": 8.48,
+      "end": 8.86
+    },
+    {
+      "text": "an",
+      "start": 9.26,
+      "end": 9.34
+    },
+    {
+      "text": "F4",
+      "start": 9.34,
+      "end": 9.72
+    },
+    {
+      "text": "twister",
+      "start": 9.72,
+      "end": 10.02
+    },
+    {
+      "text": "hammered",
+      "start": 10.02,
+      "end": 10.24
+    },
+    {
+      "text": "Sandusky",
+      "start": 10.24,
+      "end": 10.7
+    },
+    {
+      "text": "killing",
+      "start": 11.08,
+      "end": 11.32
+    },
+    {
+      "text": "eight",
+      "start": 11.32,
+      "end": 11.5
+    },
+    {
+      "text": "people",
+      "start": 11.5,
+      "end": 11.8
+    },
+    {
+      "text": "then",
+      "start": 12.12,
+      "end": 12.26
+    },
+    {
+      "text": "swept",
+      "start": 12.26,
+      "end": 12.42
+    },
+    {
+      "text": "straight",
+      "start": 12.42,
+      "end": 12.74
+    },
+    {
+      "text": "out",
+      "start": 12.74,
+      "end": 12.9
+    },
+    {
+      "text": "over",
+      "start": 12.9,
+      "end": 13.1
+    },
+    {
+      "text": "the",
+      "start": 13.1,
+      "end": 13.18
+    },
+    {
+      "text": "open",
+      "start": 13.18,
+      "end": 13.32
+    },
+    {
+      "text": "lake",
+      "start": 13.32,
+      "end": 13.58
+    },
+    {
+      "text": "Instead",
+      "start": 13.98,
+      "end": 14.18
+    },
+    {
+      "text": "of",
+      "start": 14.18,
+      "end": 14.36
+    },
+    {
+      "text": "weakening",
+      "start": 14.36,
+      "end": 14.5
+    },
+    {
+      "text": "over",
+      "start": 14.5,
+      "end": 14.84
+    },
+    {
+      "text": "water",
+      "start": 14.84,
+      "end": 15.1
+    },
+    {
+      "text": "the",
+      "start": 15.4,
+      "end": 15.48
+    },
+    {
+      "text": "monstrous",
+      "start": 15.48,
+      "end": 15.8
+    },
+    {
+      "text": "funnel",
+      "start": 15.8,
+      "end": 16.12
+    },
+    {
+      "text": "stayed",
+      "start": 16.12,
+      "end": 16.32
+    },
+    {
+      "text": "ferocious",
+      "start": 16.32,
+      "end": 16.64
+    },
+    {
+      "text": "across",
+      "start": 16.64,
+      "end": 17.0
+    },
+    {
+      "text": "twenty-five",
+      "start": 17.0,
+      "end": 17.3
+    },
+    {
+      "text": "miles",
+      "start": 17.3,
+      "end": 17.66
+    },
+    {
+      "text": "of",
+      "start": 17.66,
+      "end": 17.82
+    },
+    {
+      "text": "Lake",
+      "start": 17.82,
+      "end": 17.96
+    },
+    {
+      "text": "Erie",
+      "start": 17.96,
+      "end": 18.2
+    },
+    {
+      "text": "toward",
+      "start": 18.2,
+      "end": 18.64
+    },
+    {
+      "text": "Lorain's",
+      "start": 18.64,
+      "end": 19.02
+    },
+    {
+      "text": "crowded",
+      "start": 19.02,
+      "end": 19.18
+    },
+    {
+      "text": "shoreline",
+      "start": 19.18,
+      "end": 19.64
+    },
+    {
+      "text": "Just",
+      "start": 20.08,
+      "end": 20.32
+    },
+    {
+      "text": "after",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "text": "five",
+      "start": 20.48,
+      "end": 20.74
+    },
+    {
+      "text": "o'clock",
+      "start": 20.74,
+      "end": 21.04
+    },
+    {
+      "text": "it",
+      "start": 21.28,
+      "end": 21.38
+    },
+    {
+      "text": "crashed",
+      "start": 21.38,
+      "end": 21.54
+    },
+    {
+      "text": "ashore",
+      "start": 21.54,
+      "end": 21.57
+    },
+    {
+      "text": "at",
+      "start": 21.54,
+      "end": 22.06
+    },
+    {
+      "text": "Lakeview",
+      "start": 22.06,
+      "end": 22.34
+    },
+    {
+      "text": "Park's",
+      "start": 22.34,
+      "end": 22.62
+    },
+    {
+      "text": "municipal",
+      "start": 22.62,
+      "end": 22.76
+    },
+    {
+      "text": "bathhouse",
+      "start": 22.76,
+      "end": 23.4
+    },
+    {
+      "text": "killing",
+      "start": 23.62,
+      "end": 23.88
+    },
+    {
+      "text": "eight",
+      "start": 23.88,
+      "end": 24.1
+    },
+    {
+      "text": "beachgoers",
+      "start": 24.1,
+      "end": 24.46
+    },
+    {
+      "text": "instantly",
+      "start": 24.46,
+      "end": 24.86
+    },
+    {
+      "text": "before",
+      "start": 24.86,
+      "end": 25.18
+    },
+    {
+      "text": "roaring",
+      "start": 25.18,
+      "end": 25.44
+    },
+    {
+      "text": "into",
+      "start": 25.44,
+      "end": 25.62
+    },
+    {
+      "text": "downtown",
+      "start": 25.62,
+      "end": 25.86
+    },
+    {
+      "text": "In",
+      "start": 26.4,
+      "end": 26.66
+    },
+    {
+      "text": "under",
+      "start": 26.66,
+      "end": 26.82
+    },
+    {
+      "text": "five",
+      "start": 26.82,
+      "end": 27.08
+    },
+    {
+      "text": "minutes",
+      "start": 27.08,
+      "end": 27.3
+    },
+    {
+      "text": "it",
+      "start": 27.6,
+      "end": 27.72
+    },
+    {
+      "text": "shredded",
+      "start": 27.72,
+      "end": 27.88
+    },
+    {
+      "text": "thirty",
+      "start": 27.88,
+      "end": 28.22
+    },
+    {
+      "text": "city",
+      "start": 28.22,
+      "end": 28.46
+    },
+    {
+      "text": "blocks",
+      "start": 28.46,
+      "end": 28.66
+    },
+    {
+      "text": "tossed",
+      "start": 28.66,
+      "end": 28.86
+    },
+    {
+      "text": "heavy",
+      "start": 28.86,
+      "end": 29.52
+    },
+    {
+      "text": "railroad",
+      "start": 29.52,
+      "end": 29.8
+    },
+    {
+      "text": "freight",
+      "start": 29.8,
+      "end": 30.08
+    },
+    {
+      "text": "cars",
+      "start": 30.08,
+      "end": 30.3
+    },
+    {
+      "text": "like",
+      "start": 30.3,
+      "end": 30.52
+    },
+    {
+      "text": "toys",
+      "start": 30.52,
+      "end": 30.72
+    },
+    {
+      "text": "and",
+      "start": 31.12,
+      "end": 31.22
+    },
+    {
+      "text": "collapsed",
+      "start": 31.22,
+      "end": 31.46
+    },
+    {
+      "text": "the",
+      "start": 31.46,
+      "end": 31.66
+    },
+    {
+      "text": "packed",
+      "start": 31.66,
+      "end": 31.78
+    },
+    {
+      "text": "State",
+      "start": 31.78,
+      "end": 32.06
+    },
+    {
+      "text": "Theater",
+      "start": 32.06,
+      "end": 32.4
+    },
+    {
+      "text": "Fifteen",
+      "start": 32.68,
+      "end": 32.8
+    },
+    {
+      "text": "Saturday",
+      "start": 32.8,
+      "end": 33.18
+    },
+    {
+      "text": "matinee",
+      "start": 33.18,
+      "end": 33.68
+    },
+    {
+      "text": "moviegoers",
+      "start": 33.68,
+      "end": 34.04
+    },
+    {
+      "text": "died",
+      "start": 34.04,
+      "end": 34.36
+    },
+    {
+      "text": "inside",
+      "start": 34.36,
+      "end": 34.6
+    },
+    {
+      "text": "that",
+      "start": 34.6,
+      "end": 34.9
+    },
+    {
+      "text": "single",
+      "start": 34.9,
+      "end": 35.08
+    },
+    {
+      "text": "building",
+      "start": 35.08,
+      "end": 35.42
+    },
+    {
+      "text": "while",
+      "start": 35.68,
+      "end": 35.88
+    },
+    {
+      "text": "total",
+      "start": 35.88,
+      "end": 36.06
+    },
+    {
+      "text": "deaths",
+      "start": 36.06,
+      "end": 36.34
+    },
+    {
+      "text": "reached",
+      "start": 36.34,
+      "end": 36.58
+    },
+    {
+      "text": "eighty-five",
+      "start": 36.58,
+      "end": 36.86
+    },
+    {
+      "text": "and",
+      "start": 36.86,
+      "end": 37.24
+    },
+    {
+      "text": "seven",
+      "start": 37.24,
+      "end": 37.52
+    },
+    {
+      "text": "thousand",
+      "start": 37.52,
+      "end": 37.8
+    },
+    {
+      "text": "residents",
+      "start": 37.8,
+      "end": 38.02
+    },
+    {
+      "text": "lost",
+      "start": 38.02,
+      "end": 38.34
+    },
+    {
+      "text": "their",
+      "start": 38.34,
+      "end": 38.52
+    },
+    {
+      "text": "homes",
+      "start": 38.52,
+      "end": 38.7
+    },
+    {
+      "text": "Still",
+      "start": 39.46,
+      "end": 39.49
+    },
+    {
+      "text": "Ohio's",
+      "start": 39.48,
+      "end": 39.84
+    },
+    {
+      "text": "deadliest",
+      "start": 39.84,
+      "end": 40.0
+    },
+    {
+      "text": "tornado",
+      "start": 40.0,
+      "end": 40.38
+    },
+    {
+      "text": "ever",
+      "start": 40.38,
+      "end": 40.76
+    },
+    {
+      "text": "Lorain",
+      "start": 41.16,
+      "end": 41.42
+    },
+    {
+      "text": "rebuilt",
+      "start": 41.42,
+      "end": 41.72
+    },
+    {
+      "text": "its",
+      "start": 41.72,
+      "end": 41.94
+    },
+    {
+      "text": "shattered",
+      "start": 41.94,
+      "end": 42.18
+    },
+    {
+      "text": "downtown",
+      "start": 42.18,
+      "end": 42.62
+    },
+    {
+      "text": "proving",
+      "start": 43.06,
+      "end": 43.24
+    },
+    {
+      "text": "no",
+      "start": 43.24,
+      "end": 43.48
+    },
+    {
+      "text": "lakefront",
+      "start": 43.48,
+      "end": 43.84
+    },
+    {
+      "text": "city",
+      "start": 43.84,
+      "end": 44.06
+    },
+    {
+      "text": "is",
+      "start": 44.06,
+      "end": 44.24
+    },
+    {
+      "text": "ever",
+      "start": 44.24,
+      "end": 44.46
+    },
+    {
+      "text": "immune",
+      "start": 44.46,
+      "end": 44.68
+    },
+    {
+      "text": "from",
+      "start": 44.68,
+      "end": 44.88
+    },
+    {
+      "text": "a",
+      "start": 44.88,
+      "end": 44.94
+    },
+    {
+      "text": "violent",
+      "start": 44.94,
+      "end": 45.22
+    },
+    {
+      "text": "supercell",
+      "start": 45.22,
+      "end": 45.7
+    },
+    {
+      "text": "Comment",
+      "start": 46.22,
+      "end": 46.48
+    },
+    {
+      "text": "ERIE",
+      "start": 46.48,
+      "end": 46.68
+    },
+    {
+      "text": "if",
+      "start": 46.68,
+      "end": 46.88
+    },
+    {
+      "text": "you",
+      "start": 46.88,
+      "end": 46.96
+    },
+    {
+      "text": "never",
+      "start": 46.96,
+      "end": 47.08
+    },
+    {
+      "text": "knew",
+      "start": 47.08,
+      "end": 47.28
+    },
+    {
+      "text": "Ohio's",
+      "start": 47.28,
+      "end": 47.66
+    },
+    {
+      "text": "worst",
+      "start": 47.66,
+      "end": 47.78
+    },
+    {
+      "text": "tornado",
+      "start": 47.78,
+      "end": 48.1
+    },
+    {
+      "text": "came",
+      "start": 48.1,
+      "end": 48.36
+    },
+    {
+      "text": "off",
+      "start": 48.36,
+      "end": 48.5
+    },
+    {
+      "text": "Lake",
+      "start": 48.5,
+      "end": 48.66
+    },
+    {
+      "text": "Erie",
+      "start": 48.66,
+      "end": 48.88
+    },
+    {
+      "text": "and",
+      "start": 49.24,
+      "end": 49.34
+    },
+    {
+      "text": "now",
+      "start": 49.34,
+      "end": 49.48
+    },
+    {
+      "text": "you",
+      "start": 49.48,
+      "end": 49.6
+    },
+    {
+      "text": "know",
+      "start": 49.6,
+      "end": 49.74
+    }
+  ]
+}

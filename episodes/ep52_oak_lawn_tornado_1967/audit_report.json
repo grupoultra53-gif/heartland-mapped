@@ -1,0 +1,14 @@
+{
+  "episode": "ep52_oak_lawn_tornado_1967",
+  "video_file": "heartland_mapped_ep52_oak_lawn_tornado_1967.mp4",
+  "duration_sec": 49.94,
+  "visual_jumps_per_10s": 29.44,
+  "planned_shots_per_10s": 4.61,
+  "closeup_pct": 61.2,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 3.86,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

@@ -1,0 +1,1710 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.99,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "In 1893, a monstrous F5 tornado briefly sucked water off an Iowa lake\u2014then erased eighty percent of one town in minutes.",
+      "start_sec": 0.0,
+      "speech_end_sec": 5.9,
+      "end_sec": 6.48,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "1893",
+          "start": 0.06,
+          "end": 0.4
+        },
+        {
+          "text": "a",
+          "start": 0.98,
+          "end": 1.04
+        },
+        {
+          "text": "monstrous",
+          "start": 1.04,
+          "end": 1.32
+        },
+        {
+          "text": "F5",
+          "start": 1.32,
+          "end": 1.82
+        },
+        {
+          "text": "tornado",
+          "start": 1.82,
+          "end": 2.0
+        },
+        {
+          "text": "briefly",
+          "start": 2.0,
+          "end": 2.44
+        },
+        {
+          "text": "sucked",
+          "start": 2.44,
+          "end": 2.74
+        },
+        {
+          "text": "water",
+          "start": 2.74,
+          "end": 2.96
+        },
+        {
+          "text": "off",
+          "start": 2.96,
+          "end": 3.22
+        },
+        {
+          "text": "an",
+          "start": 3.22,
+          "end": 3.28
+        },
+        {
+          "text": "Iowa",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "text": "lake",
+          "start": 3.44,
+          "end": 3.72
+        },
+        {
+          "text": "then",
+          "start": 4.1,
+          "end": 4.24
+        },
+        {
+          "text": "erased",
+          "start": 4.24,
+          "end": 4.38
+        },
+        {
+          "text": "eighty",
+          "start": 4.38,
+          "end": 4.72
+        },
+        {
+          "text": "percent",
+          "start": 4.72,
+          "end": 5.06
+        },
+        {
+          "text": "of",
+          "start": 5.06,
+          "end": 5.22
+        },
+        {
+          "text": "one",
+          "start": 5.22,
+          "end": 5.34
+        },
+        {
+          "text": "town",
+          "start": 5.34,
+          "end": 5.58
+        },
+        {
+          "text": "in",
+          "start": 5.58,
+          "end": 5.72
+        },
+        {
+          "text": "minutes",
+          "start": 5.72,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On the sweltering evening of July 6, ninety-degree heat turned northwestern Iowa skies an eerie greenish-black with zero radar or warnings.",
+      "start_sec": 6.48,
+      "speech_end_sec": 12.34,
+      "end_sec": 12.86,
+      "words": [
+        {
+          "text": "On",
+          "start": 6.54,
+          "end": 6.62
+        },
+        {
+          "text": "the",
+          "start": 6.62,
+          "end": 6.7
+        },
+        {
+          "text": "sweltering",
+          "start": 6.7,
+          "end": 7.02
+        },
+        {
+          "text": "evening",
+          "start": 7.02,
+          "end": 7.26
+        },
+        {
+          "text": "of",
+          "start": 7.26,
+          "end": 7.42
+        },
+        {
+          "text": "July",
+          "start": 7.42,
+          "end": 7.52
+        },
+        {
+          "text": "6",
+          "start": 7.52,
+          "end": 7.88
+        },
+        {
+          "text": "ninety-degree",
+          "start": 8.16,
+          "end": 8.62
+        },
+        {
+          "text": "heat",
+          "start": 8.62,
+          "end": 8.88
+        },
+        {
+          "text": "turned",
+          "start": 8.88,
+          "end": 9.06
+        },
+        {
+          "text": "northwestern",
+          "start": 9.06,
+          "end": 9.26
+        },
+        {
+          "text": "Iowa",
+          "start": 9.26,
+          "end": 9.76
+        },
+        {
+          "text": "skies",
+          "start": 9.76,
+          "end": 10.0
+        },
+        {
+          "text": "an",
+          "start": 10.0,
+          "end": 10.28
+        },
+        {
+          "text": "eerie",
+          "start": 10.28,
+          "end": 10.44
+        },
+        {
+          "text": "greenish-black",
+          "start": 10.44,
+          "end": 11.0
+        },
+        {
+          "text": "with",
+          "start": 11.28,
+          "end": 11.38
+        },
+        {
+          "text": "zero",
+          "start": 11.38,
+          "end": 11.6
+        },
+        {
+          "text": "radar",
+          "start": 11.6,
+          "end": 11.9
+        },
+        {
+          "text": "or",
+          "start": 11.9,
+          "end": 12.1
+        },
+        {
+          "text": "warnings",
+          "start": 12.1,
+          "end": 12.34
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Touching down near Cherokee, a massive multi-vortex funnel tore fifty-five miles across four counties, staying on the ground nearly two hours.",
+      "start_sec": 12.86,
+      "speech_end_sec": 18.84,
+      "end_sec": 19.4,
+      "words": [
+        {
+          "text": "Touching",
+          "start": 12.92,
+          "end": 13.12
+        },
+        {
+          "text": "down",
+          "start": 13.12,
+          "end": 13.28
+        },
+        {
+          "text": "near",
+          "start": 13.28,
+          "end": 13.44
+        },
+        {
+          "text": "Cherokee",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "text": "a",
+          "start": 14.2,
+          "end": 14.26
+        },
+        {
+          "text": "massive",
+          "start": 14.26,
+          "end": 14.52
+        },
+        {
+          "text": "multi-vortex",
+          "start": 14.52,
+          "end": 15.06
+        },
+        {
+          "text": "funnel",
+          "start": 15.06,
+          "end": 15.4
+        },
+        {
+          "text": "tore",
+          "start": 15.4,
+          "end": 15.62
+        },
+        {
+          "text": "fifty-five",
+          "start": 15.62,
+          "end": 15.96
+        },
+        {
+          "text": "miles",
+          "start": 15.96,
+          "end": 16.36
+        },
+        {
+          "text": "across",
+          "start": 16.36,
+          "end": 16.62
+        },
+        {
+          "text": "four",
+          "start": 16.62,
+          "end": 16.88
+        },
+        {
+          "text": "counties",
+          "start": 16.88,
+          "end": 17.18
+        },
+        {
+          "text": "staying",
+          "start": 17.48,
+          "end": 17.74
+        },
+        {
+          "text": "on",
+          "start": 17.74,
+          "end": 17.88
+        },
+        {
+          "text": "the",
+          "start": 17.88,
+          "end": 17.96
+        },
+        {
+          "text": "ground",
+          "start": 17.96,
+          "end": 18.1
+        },
+        {
+          "text": "nearly",
+          "start": 18.1,
+          "end": 18.38
+        },
+        {
+          "text": "two",
+          "start": 18.38,
+          "end": 18.56
+        },
+        {
+          "text": "hours",
+          "start": 18.56,
+          "end": 18.84
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "Witnesses near Storm Lake watched in horror as the vortex exposed the lakebed and sent a wall of water surging behind it.",
+      "start_sec": 19.4,
+      "speech_end_sec": 24.52,
+      "end_sec": 24.86,
+      "words": [
+        {
+          "text": "Witnesses",
+          "start": 19.46,
+          "end": 19.66
+        },
+        {
+          "text": "near",
+          "start": 19.66,
+          "end": 19.96
+        },
+        {
+          "text": "Storm",
+          "start": 19.96,
+          "end": 20.16
+        },
+        {
+          "text": "Lake",
+          "start": 20.16,
+          "end": 20.38
+        },
+        {
+          "text": "watched",
+          "start": 20.38,
+          "end": 20.64
+        },
+        {
+          "text": "in",
+          "start": 20.64,
+          "end": 20.8
+        },
+        {
+          "text": "horror",
+          "start": 20.8,
+          "end": 21.0
+        },
+        {
+          "text": "as",
+          "start": 21.0,
+          "end": 21.38
+        },
+        {
+          "text": "the",
+          "start": 21.38,
+          "end": 21.5
+        },
+        {
+          "text": "vortex",
+          "start": 21.5,
+          "end": 21.66
+        },
+        {
+          "text": "exposed",
+          "start": 21.66,
+          "end": 22.12
+        },
+        {
+          "text": "the",
+          "start": 22.12,
+          "end": 22.34
+        },
+        {
+          "text": "lakebed",
+          "start": 22.34,
+          "end": 22.64
+        },
+        {
+          "text": "and",
+          "start": 22.64,
+          "end": 23.02
+        },
+        {
+          "text": "sent",
+          "start": 23.02,
+          "end": 23.16
+        },
+        {
+          "text": "a",
+          "start": 23.16,
+          "end": 23.28
+        },
+        {
+          "text": "wall",
+          "start": 23.28,
+          "end": 23.44
+        },
+        {
+          "text": "of",
+          "start": 23.44,
+          "end": 23.56
+        },
+        {
+          "text": "water",
+          "start": 23.56,
+          "end": 23.78
+        },
+        {
+          "text": "surging",
+          "start": 23.78,
+          "end": 23.98
+        },
+        {
+          "text": "behind",
+          "start": 23.98,
+          "end": 24.32
+        },
+        {
+          "text": "it",
+          "start": 24.32,
+          "end": 24.52
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "At 6:45 p.m., the quarter-mile-wide monster slammed straight into Pomeroy, shredding eighty percent of its homes into bare splinters and foundations.",
+      "start_sec": 24.86,
+      "speech_end_sec": 33.2,
+      "end_sec": 33.76,
+      "words": [
+        {
+          "text": "At",
+          "start": 24.92,
+          "end": 25.08
+        },
+        {
+          "text": "6",
+          "start": 25.08,
+          "end": 25.24
+        },
+        {
+          "text": "45",
+          "start": 25.24,
+          "end": 25.64
+        },
+        {
+          "text": "p.m",
+          "start": 25.64,
+          "end": 28.02
+        },
+        {
+          "text": "the",
+          "start": 28.3,
+          "end": 28.36
+        },
+        {
+          "text": "quarter-mile-wide",
+          "start": 28.36,
+          "end": 28.98
+        },
+        {
+          "text": "monster",
+          "start": 28.98,
+          "end": 29.32
+        },
+        {
+          "text": "slammed",
+          "start": 29.32,
+          "end": 29.58
+        },
+        {
+          "text": "straight",
+          "start": 29.58,
+          "end": 29.94
+        },
+        {
+          "text": "into",
+          "start": 29.94,
+          "end": 30.12
+        },
+        {
+          "text": "Pomeroy",
+          "start": 30.12,
+          "end": 30.5
+        },
+        {
+          "text": "shredding",
+          "start": 30.8,
+          "end": 31.16
+        },
+        {
+          "text": "eighty",
+          "start": 31.16,
+          "end": 31.39
+        },
+        {
+          "text": "percent",
+          "start": 31.39,
+          "end": 31.62
+        },
+        {
+          "text": "of",
+          "start": 31.62,
+          "end": 31.76
+        },
+        {
+          "text": "its",
+          "start": 31.76,
+          "end": 31.86
+        },
+        {
+          "text": "homes",
+          "start": 31.86,
+          "end": 31.98
+        },
+        {
+          "text": "into",
+          "start": 31.98,
+          "end": 32.22
+        },
+        {
+          "text": "bare",
+          "start": 32.22,
+          "end": 32.38
+        },
+        {
+          "text": "splinters",
+          "start": 32.38,
+          "end": 32.72
+        },
+        {
+          "text": "and",
+          "start": 32.72,
+          "end": 32.94
+        },
+        {
+          "text": "foundations",
+          "start": 32.94,
+          "end": 33.2
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Seventy-one people died and two hundred were injured, while pitch-black darkness and pouring rain trapped rescuers until dawn.",
+      "start_sec": 33.76,
+      "speech_end_sec": 38.7,
+      "end_sec": 39.38,
+      "words": [
+        {
+          "text": "Seventy-one",
+          "start": 33.82,
+          "end": 34.1
+        },
+        {
+          "text": "people",
+          "start": 34.1,
+          "end": 34.46
+        },
+        {
+          "text": "died",
+          "start": 34.46,
+          "end": 34.82
+        },
+        {
+          "text": "and",
+          "start": 34.82,
+          "end": 35.08
+        },
+        {
+          "text": "two",
+          "start": 35.08,
+          "end": 35.17
+        },
+        {
+          "text": "hundred",
+          "start": 35.17,
+          "end": 35.26
+        },
+        {
+          "text": "were",
+          "start": 35.26,
+          "end": 35.6
+        },
+        {
+          "text": "injured",
+          "start": 35.6,
+          "end": 35.8
+        },
+        {
+          "text": "while",
+          "start": 36.1,
+          "end": 36.24
+        },
+        {
+          "text": "pitch-black",
+          "start": 36.24,
+          "end": 36.6
+        },
+        {
+          "text": "darkness",
+          "start": 36.6,
+          "end": 36.82
+        },
+        {
+          "text": "and",
+          "start": 36.82,
+          "end": 37.12
+        },
+        {
+          "text": "pouring",
+          "start": 37.12,
+          "end": 37.26
+        },
+        {
+          "text": "rain",
+          "start": 37.26,
+          "end": 37.58
+        },
+        {
+          "text": "trapped",
+          "start": 37.58,
+          "end": 37.9
+        },
+        {
+          "text": "rescuers",
+          "start": 37.9,
+          "end": 38.24
+        },
+        {
+          "text": "until",
+          "start": 38.24,
+          "end": 38.46
+        },
+        {
+          "text": "dawn",
+          "start": 38.46,
+          "end": 38.7
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Neighboring farm towns rushed in at sunrise with makeshift hospitals, helping Pomeroy rebuild from bare prairie\u2014yet history nearly forgot their ordeal.",
+      "start_sec": 39.38,
+      "speech_end_sec": 45.44,
+      "end_sec": 46.22,
+      "words": [
+        {
+          "text": "Neighboring",
+          "start": 39.44,
+          "end": 39.47
+        },
+        {
+          "text": "farm",
+          "start": 39.44,
+          "end": 39.68
+        },
+        {
+          "text": "towns",
+          "start": 39.68,
+          "end": 39.9
+        },
+        {
+          "text": "rushed",
+          "start": 39.9,
+          "end": 40.18
+        },
+        {
+          "text": "in",
+          "start": 40.18,
+          "end": 40.4
+        },
+        {
+          "text": "at",
+          "start": 40.4,
+          "end": 40.48
+        },
+        {
+          "text": "sunrise",
+          "start": 40.48,
+          "end": 40.62
+        },
+        {
+          "text": "with",
+          "start": 40.62,
+          "end": 41.06
+        },
+        {
+          "text": "makeshift",
+          "start": 41.06,
+          "end": 41.28
+        },
+        {
+          "text": "hospitals",
+          "start": 41.28,
+          "end": 41.62
+        },
+        {
+          "text": "helping",
+          "start": 42.14,
+          "end": 42.36
+        },
+        {
+          "text": "Pomeroy",
+          "start": 42.36,
+          "end": 42.8
+        },
+        {
+          "text": "rebuild",
+          "start": 42.8,
+          "end": 43.06
+        },
+        {
+          "text": "from",
+          "start": 43.06,
+          "end": 43.36
+        },
+        {
+          "text": "bare",
+          "start": 43.36,
+          "end": 43.52
+        },
+        {
+          "text": "prairie",
+          "start": 43.52,
+          "end": 43.84
+        },
+        {
+          "text": "yet",
+          "start": 44.24,
+          "end": 44.36
+        },
+        {
+          "text": "history",
+          "start": 44.36,
+          "end": 44.58
+        },
+        {
+          "text": "nearly",
+          "start": 44.58,
+          "end": 44.82
+        },
+        {
+          "text": "forgot",
+          "start": 44.82,
+          "end": 45.12
+        },
+        {
+          "text": "their",
+          "start": 45.12,
+          "end": 45.34
+        },
+        {
+          "text": "ordeal",
+          "start": 45.34,
+          "end": 45.44
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment POMEROY if you never heard of Iowa's deadliest forgotten tornado\u2014and now you know...",
+      "start_sec": 46.22,
+      "speech_end_sec": 49.78,
+      "end_sec": 49.99,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.28,
+          "end": 46.34
+        },
+        {
+          "text": "POMEROY",
+          "start": 46.34,
+          "end": 46.92
+        },
+        {
+          "text": "if",
+          "start": 46.92,
+          "end": 47.04
+        },
+        {
+          "text": "you",
+          "start": 47.04,
+          "end": 47.12
+        },
+        {
+          "text": "never",
+          "start": 47.12,
+          "end": 47.24
+        },
+        {
+          "text": "heard",
+          "start": 47.24,
+          "end": 47.46
+        },
+        {
+          "text": "of",
+          "start": 47.46,
+          "end": 47.54
+        },
+        {
+          "text": "Iowa's",
+          "start": 47.54,
+          "end": 47.9
+        },
+        {
+          "text": "deadliest",
+          "start": 47.9,
+          "end": 48.06
+        },
+        {
+          "text": "forgotten",
+          "start": 48.06,
+          "end": 48.5
+        },
+        {
+          "text": "tornado",
+          "start": 48.5,
+          "end": 48.8
+        },
+        {
+          "text": "and",
+          "start": 49.26,
+          "end": 49.36
+        },
+        {
+          "text": "now",
+          "start": 49.36,
+          "end": 49.52
+        },
+        {
+          "text": "you",
+          "start": 49.52,
+          "end": 49.62
+        },
+        {
+          "text": "know",
+          "start": 49.62,
+          "end": 49.78
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.0,
+      "end": 0.06
+    },
+    {
+      "text": "1893",
+      "start": 0.06,
+      "end": 0.4
+    },
+    {
+      "text": "a",
+      "start": 0.98,
+      "end": 1.04
+    },
+    {
+      "text": "monstrous",
+      "start": 1.04,
+      "end": 1.32
+    },
+    {
+      "text": "F5",
+      "start": 1.32,
+      "end": 1.82
+    },
+    {
+      "text": "tornado",
+      "start": 1.82,
+      "end": 2.0
+    },
+    {
+      "text": "briefly",
+      "start": 2.0,
+      "end": 2.44
+    },
+    {
+      "text": "sucked",
+      "start": 2.44,
+      "end": 2.74
+    },
+    {
+      "text": "water",
+      "start": 2.74,
+      "end": 2.96
+    },
+    {
+      "text": "off",
+      "start": 2.96,
+      "end": 3.22
+    },
+    {
+      "text": "an",
+      "start": 3.22,
+      "end": 3.28
+    },
+    {
+      "text": "Iowa",
+      "start": 3.28,
+      "end": 3.44
+    },
+    {
+      "text": "lake",
+      "start": 3.44,
+      "end": 3.72
+    },
+    {
+      "text": "then",
+      "start": 4.1,
+      "end": 4.24
+    },
+    {
+      "text": "erased",
+      "start": 4.24,
+      "end": 4.38
+    },
+    {
+      "text": "eighty",
+      "start": 4.38,
+      "end": 4.72
+    },
+    {
+      "text": "percent",
+      "start": 4.72,
+      "end": 5.06
+    },
+    {
+      "text": "of",
+      "start": 5.06,
+      "end": 5.22
+    },
+    {
+      "text": "one",
+      "start": 5.22,
+      "end": 5.34
+    },
+    {
+      "text": "town",
+      "start": 5.34,
+      "end": 5.58
+    },
+    {
+      "text": "in",
+      "start": 5.58,
+      "end": 5.72
+    },
+    {
+      "text": "minutes",
+      "start": 5.72,
+      "end": 5.9
+    },
+    {
+      "text": "On",
+      "start": 6.54,
+      "end": 6.62
+    },
+    {
+      "text": "the",
+      "start": 6.62,
+      "end": 6.7
+    },
+    {
+      "text": "sweltering",
+      "start": 6.7,
+      "end": 7.02
+    },
+    {
+      "text": "evening",
+      "start": 7.02,
+      "end": 7.26
+    },
+    {
+      "text": "of",
+      "start": 7.26,
+      "end": 7.42
+    },
+    {
+      "text": "July",
+      "start": 7.42,
+      "end": 7.52
+    },
+    {
+      "text": "6",
+      "start": 7.52,
+      "end": 7.88
+    },
+    {
+      "text": "ninety-degree",
+      "start": 8.16,
+      "end": 8.62
+    },
+    {
+      "text": "heat",
+      "start": 8.62,
+      "end": 8.88
+    },
+    {
+      "text": "turned",
+      "start": 8.88,
+      "end": 9.06
+    },
+    {
+      "text": "northwestern",
+      "start": 9.06,
+      "end": 9.26
+    },
+    {
+      "text": "Iowa",
+      "start": 9.26,
+      "end": 9.76
+    },
+    {
+      "text": "skies",
+      "start": 9.76,
+      "end": 10.0
+    },
+    {
+      "text": "an",
+      "start": 10.0,
+      "end": 10.28
+    },
+    {
+      "text": "eerie",
+      "start": 10.28,
+      "end": 10.44
+    },
+    {
+      "text": "greenish-black",
+      "start": 10.44,
+      "end": 11.0
+    },
+    {
+      "text": "with",
+      "start": 11.28,
+      "end": 11.38
+    },
+    {
+      "text": "zero",
+      "start": 11.38,
+      "end": 11.6
+    },
+    {
+      "text": "radar",
+      "start": 11.6,
+      "end": 11.9
+    },
+    {
+      "text": "or",
+      "start": 11.9,
+      "end": 12.1
+    },
+    {
+      "text": "warnings",
+      "start": 12.1,
+      "end": 12.34
+    },
+    {
+      "text": "Touching",
+      "start": 12.92,
+      "end": 13.12
+    },
+    {
+      "text": "down",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "text": "near",
+      "start": 13.28,
+      "end": 13.44
+    },
+    {
+      "text": "Cherokee",
+      "start": 13.44,
+      "end": 13.6
+    },
+    {
+      "text": "a",
+      "start": 14.2,
+      "end": 14.26
+    },
+    {
+      "text": "massive",
+      "start": 14.26,
+      "end": 14.52
+    },
+    {
+      "text": "multi-vortex",
+      "start": 14.52,
+      "end": 15.06
+    },
+    {
+      "text": "funnel",
+      "start": 15.06,
+      "end": 15.4
+    },
+    {
+      "text": "tore",
+      "start": 15.4,
+      "end": 15.62
+    },
+    {
+      "text": "fifty-five",
+      "start": 15.62,
+      "end": 15.96
+    },
+    {
+      "text": "miles",
+      "start": 15.96,
+      "end": 16.36
+    },
+    {
+      "text": "across",
+      "start": 16.36,
+      "end": 16.62
+    },
+    {
+      "text": "four",
+      "start": 16.62,
+      "end": 16.88
+    },
+    {
+      "text": "counties",
+      "start": 16.88,
+      "end": 17.18
+    },
+    {
+      "text": "staying",
+      "start": 17.48,
+      "end": 17.74
+    },
+    {
+      "text": "on",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "text": "the",
+      "start": 17.88,
+      "end": 17.96
+    },
+    {
+      "text": "ground",
+      "start": 17.96,
+      "end": 18.1
+    },
+    {
+      "text": "nearly",
+      "start": 18.1,
+      "end": 18.38
+    },
+    {
+      "text": "two",
+      "start": 18.38,
+      "end": 18.56
+    },
+    {
+      "text": "hours",
+      "start": 18.56,
+      "end": 18.84
+    },
+    {
+      "text": "Witnesses",
+      "start": 19.46,
+      "end": 19.66
+    },
+    {
+      "text": "near",
+      "start": 19.66,
+      "end": 19.96
+    },
+    {
+      "text": "Storm",
+      "start": 19.96,
+      "end": 20.16
+    },
+    {
+      "text": "Lake",
+      "start": 20.16,
+      "end": 20.38
+    },
+    {
+      "text": "watched",
+      "start": 20.38,
+      "end": 20.64
+    },
+    {
+      "text": "in",
+      "start": 20.64,
+      "end": 20.8
+    },
+    {
+      "text": "horror",
+      "start": 20.8,
+      "end": 21.0
+    },
+    {
+      "text": "as",
+      "start": 21.0,
+      "end": 21.38
+    },
+    {
+      "text": "the",
+      "start": 21.38,
+      "end": 21.5
+    },
+    {
+      "text": "vortex",
+      "start": 21.5,
+      "end": 21.66
+    },
+    {
+      "text": "exposed",
+      "start": 21.66,
+      "end": 22.12
+    },
+    {
+      "text": "the",
+      "start": 22.12,
+      "end": 22.34
+    },
+    {
+      "text": "lakebed",
+      "start": 22.34,
+      "end": 22.64
+    },
+    {
+      "text": "and",
+      "start": 22.64,
+      "end": 23.02
+    },
+    {
+      "text": "sent",
+      "start": 23.02,
+      "end": 23.16
+    },
+    {
+      "text": "a",
+      "start": 23.16,
+      "end": 23.28
+    },
+    {
+      "text": "wall",
+      "start": 23.28,
+      "end": 23.44
+    },
+    {
+      "text": "of",
+      "start": 23.44,
+      "end": 23.56
+    },
+    {
+      "text": "water",
+      "start": 23.56,
+      "end": 23.78
+    },
+    {
+      "text": "surging",
+      "start": 23.78,
+      "end": 23.98
+    },
+    {
+      "text": "behind",
+      "start": 23.98,
+      "end": 24.32
+    },
+    {
+      "text": "it",
+      "start": 24.32,
+      "end": 24.52
+    },
+    {
+      "text": "At",
+      "start": 24.92,
+      "end": 25.08
+    },
+    {
+      "text": "6",
+      "start": 25.08,
+      "end": 25.24
+    },
+    {
+      "text": "45",
+      "start": 25.24,
+      "end": 25.64
+    },
+    {
+      "text": "p.m",
+      "start": 25.64,
+      "end": 28.02
+    },
+    {
+      "text": "the",
+      "start": 28.3,
+      "end": 28.36
+    },
+    {
+      "text": "quarter-mile-wide",
+      "start": 28.36,
+      "end": 28.98
+    },
+    {
+      "text": "monster",
+      "start": 28.98,
+      "end": 29.32
+    },
+    {
+      "text": "slammed",
+      "start": 29.32,
+      "end": 29.58
+    },
+    {
+      "text": "straight",
+      "start": 29.58,
+      "end": 29.94
+    },
+    {
+      "text": "into",
+      "start": 29.94,
+      "end": 30.12
+    },
+    {
+      "text": "Pomeroy",
+      "start": 30.12,
+      "end": 30.5
+    },
+    {
+      "text": "shredding",
+      "start": 30.8,
+      "end": 31.16
+    },
+    {
+      "text": "eighty",
+      "start": 31.16,
+      "end": 31.39
+    },
+    {
+      "text": "percent",
+      "start": 31.39,
+      "end": 31.62
+    },
+    {
+      "text": "of",
+      "start": 31.62,
+      "end": 31.76
+    },
+    {
+      "text": "its",
+      "start": 31.76,
+      "end": 31.86
+    },
+    {
+      "text": "homes",
+      "start": 31.86,
+      "end": 31.98
+    },
+    {
+      "text": "into",
+      "start": 31.98,
+      "end": 32.22
+    },
+    {
+      "text": "bare",
+      "start": 32.22,
+      "end": 32.38
+    },
+    {
+      "text": "splinters",
+      "start": 32.38,
+      "end": 32.72
+    },
+    {
+      "text": "and",
+      "start": 32.72,
+      "end": 32.94
+    },
+    {
+      "text": "foundations",
+      "start": 32.94,
+      "end": 33.2
+    },
+    {
+      "text": "Seventy-one",
+      "start": 33.82,
+      "end": 34.1
+    },
+    {
+      "text": "people",
+      "start": 34.1,
+      "end": 34.46
+    },
+    {
+      "text": "died",
+      "start": 34.46,
+      "end": 34.82
+    },
+    {
+      "text": "and",
+      "start": 34.82,
+      "end": 35.08
+    },
+    {
+      "text": "two",
+      "start": 35.08,
+      "end": 35.17
+    },
+    {
+      "text": "hundred",
+      "start": 35.17,
+      "end": 35.26
+    },
+    {
+      "text": "were",
+      "start": 35.26,
+      "end": 35.6
+    },
+    {
+      "text": "injured",
+      "start": 35.6,
+      "end": 35.8
+    },
+    {
+      "text": "while",
+      "start": 36.1,
+      "end": 36.24
+    },
+    {
+      "text": "pitch-black",
+      "start": 36.24,
+      "end": 36.6
+    },
+    {
+      "text": "darkness",
+      "start": 36.6,
+      "end": 36.82
+    },
+    {
+      "text": "and",
+      "start": 36.82,
+      "end": 37.12
+    },
+    {
+      "text": "pouring",
+      "start": 37.12,
+      "end": 37.26
+    },
+    {
+      "text": "rain",
+      "start": 37.26,
+      "end": 37.58
+    },
+    {
+      "text": "trapped",
+      "start": 37.58,
+      "end": 37.9
+    },
+    {
+      "text": "rescuers",
+      "start": 37.9,
+      "end": 38.24
+    },
+    {
+      "text": "until",
+      "start": 38.24,
+      "end": 38.46
+    },
+    {
+      "text": "dawn",
+      "start": 38.46,
+      "end": 38.7
+    },
+    {
+      "text": "Neighboring",
+      "start": 39.44,
+      "end": 39.47
+    },
+    {
+      "text": "farm",
+      "start": 39.44,
+      "end": 39.68
+    },
+    {
+      "text": "towns",
+      "start": 39.68,
+      "end": 39.9
+    },
+    {
+      "text": "rushed",
+      "start": 39.9,
+      "end": 40.18
+    },
+    {
+      "text": "in",
+      "start": 40.18,
+      "end": 40.4
+    },
+    {
+      "text": "at",
+      "start": 40.4,
+      "end": 40.48
+    },
+    {
+      "text": "sunrise",
+      "start": 40.48,
+      "end": 40.62
+    },
+    {
+      "text": "with",
+      "start": 40.62,
+      "end": 41.06
+    },
+    {
+      "text": "makeshift",
+      "start": 41.06,
+      "end": 41.28
+    },
+    {
+      "text": "hospitals",
+      "start": 41.28,
+      "end": 41.62
+    },
+    {
+      "text": "helping",
+      "start": 42.14,
+      "end": 42.36
+    },
+    {
+      "text": "Pomeroy",
+      "start": 42.36,
+      "end": 42.8
+    },
+    {
+      "text": "rebuild",
+      "start": 42.8,
+      "end": 43.06
+    },
+    {
+      "text": "from",
+      "start": 43.06,
+      "end": 43.36
+    },
+    {
+      "text": "bare",
+      "start": 43.36,
+      "end": 43.52
+    },
+    {
+      "text": "prairie",
+      "start": 43.52,
+      "end": 43.84
+    },
+    {
+      "text": "yet",
+      "start": 44.24,
+      "end": 44.36
+    },
+    {
+      "text": "history",
+      "start": 44.36,
+      "end": 44.58
+    },
+    {
+      "text": "nearly",
+      "start": 44.58,
+      "end": 44.82
+    },
+    {
+      "text": "forgot",
+      "start": 44.82,
+      "end": 45.12
+    },
+    {
+      "text": "their",
+      "start": 45.12,
+      "end": 45.34
+    },
+    {
+      "text": "ordeal",
+      "start": 45.34,
+      "end": 45.44
+    },
+    {
+      "text": "Comment",
+      "start": 46.28,
+      "end": 46.34
+    },
+    {
+      "text": "POMEROY",
+      "start": 46.34,
+      "end": 46.92
+    },
+    {
+      "text": "if",
+      "start": 46.92,
+      "end": 47.04
+    },
+    {
+      "text": "you",
+      "start": 47.04,
+      "end": 47.12
+    },
+    {
+      "text": "never",
+      "start": 47.12,
+      "end": 47.24
+    },
+    {
+      "text": "heard",
+      "start": 47.24,
+      "end": 47.46
+    },
+    {
+      "text": "of",
+      "start": 47.46,
+      "end": 47.54
+    },
+    {
+      "text": "Iowa's",
+      "start": 47.54,
+      "end": 47.9
+    },
+    {
+      "text": "deadliest",
+      "start": 47.9,
+      "end": 48.06
+    },
+    {
+      "text": "forgotten",
+      "start": 48.06,
+      "end": 48.5
+    },
+    {
+      "text": "tornado",
+      "start": 48.5,
+      "end": 48.8
+    },
+    {
+      "text": "and",
+      "start": 49.26,
+      "end": 49.36
+    },
+    {
+      "text": "now",
+      "start": 49.36,
+      "end": 49.52
+    },
+    {
+      "text": "you",
+      "start": 49.52,
+      "end": 49.62
+    },
+    {
+      "text": "know",
+      "start": 49.62,
+      "end": 49.78
+    }
+  ]
+}

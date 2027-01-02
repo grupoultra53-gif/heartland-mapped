@@ -1,0 +1,14 @@
+{
+  "episode": "ep51_udall_kansas_tornado_1955",
+  "video_file": "heartland_mapped_ep51_udall_kansas_tornado_1955.mp4",
+  "duration_sec": 49.98,
+  "visual_jumps_per_10s": 25.41,
+  "planned_shots_per_10s": 4.6,
+  "closeup_pct": 61.6,
+  "frame0_zoom": 2.08,
+  "frame0_visible_sprites": 0,
+  "audio_gap_db_drop": 4.36,
+  "has_comment_panel": true,
+  "has_seamless_loop": true,
+  "all_pass": true
+}

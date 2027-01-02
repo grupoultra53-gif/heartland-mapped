@@ -1,0 +1,1750 @@
+{
+  "voice": "Fish Audio \u2014 Ethan (@Fish Official)",
+  "total_duration_sec": 49.965,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "text": "On a calm afternoon in 1944, Cleveland's streets suddenly turned into exploding rivers of fire\u2014all because wartime steel snapped like glass.",
+      "start_sec": 0.0,
+      "speech_end_sec": 6.36,
+      "end_sec": 6.98,
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "a",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "calm",
+          "start": 0.16,
+          "end": 0.32
+        },
+        {
+          "text": "afternoon",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "text": "in",
+          "start": 0.64,
+          "end": 0.84
+        },
+        {
+          "text": "1944",
+          "start": 0.84,
+          "end": 1.32
+        },
+        {
+          "text": "Cleveland's",
+          "start": 1.88,
+          "end": 2.3
+        },
+        {
+          "text": "streets",
+          "start": 2.3,
+          "end": 2.42
+        },
+        {
+          "text": "suddenly",
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "text": "turned",
+          "start": 2.76,
+          "end": 3.0
+        },
+        {
+          "text": "into",
+          "start": 3.0,
+          "end": 3.18
+        },
+        {
+          "text": "exploding",
+          "start": 3.18,
+          "end": 3.38
+        },
+        {
+          "text": "rivers",
+          "start": 3.38,
+          "end": 3.76
+        },
+        {
+          "text": "of",
+          "start": 3.76,
+          "end": 3.94
+        },
+        {
+          "text": "fire",
+          "start": 3.94,
+          "end": 4.18
+        },
+        {
+          "text": "all",
+          "start": 4.54,
+          "end": 4.72
+        },
+        {
+          "text": "because",
+          "start": 4.72,
+          "end": 4.92
+        },
+        {
+          "text": "wartime",
+          "start": 4.92,
+          "end": 5.14
+        },
+        {
+          "text": "steel",
+          "start": 5.14,
+          "end": 5.54
+        },
+        {
+          "text": "snapped",
+          "start": 5.54,
+          "end": 5.82
+        },
+        {
+          "text": "like",
+          "start": 5.82,
+          "end": 6.14
+        },
+        {
+          "text": "glass",
+          "start": 6.14,
+          "end": 6.36
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "text": "On Cleveland's East Side stood the world's first commercial liquefied natural gas plant, keeping World War Two factories heated through winter.",
+      "start_sec": 6.98,
+      "speech_end_sec": 12.46,
+      "end_sec": 12.94,
+      "words": [
+        {
+          "text": "On",
+          "start": 7.04,
+          "end": 7.12
+        },
+        {
+          "text": "Cleveland's",
+          "start": 7.12,
+          "end": 7.5
+        },
+        {
+          "text": "East",
+          "start": 7.5,
+          "end": 7.58
+        },
+        {
+          "text": "Side",
+          "start": 7.58,
+          "end": 7.86
+        },
+        {
+          "text": "stood",
+          "start": 8.08,
+          "end": 8.26
+        },
+        {
+          "text": "the",
+          "start": 8.26,
+          "end": 8.38
+        },
+        {
+          "text": "world's",
+          "start": 8.38,
+          "end": 8.66
+        },
+        {
+          "text": "first",
+          "start": 8.66,
+          "end": 8.86
+        },
+        {
+          "text": "commercial",
+          "start": 8.86,
+          "end": 9.06
+        },
+        {
+          "text": "liquefied",
+          "start": 9.06,
+          "end": 9.72
+        },
+        {
+          "text": "natural",
+          "start": 9.72,
+          "end": 9.9
+        },
+        {
+          "text": "gas",
+          "start": 9.9,
+          "end": 10.18
+        },
+        {
+          "text": "plant",
+          "start": 10.18,
+          "end": 10.42
+        },
+        {
+          "text": "keeping",
+          "start": 10.66,
+          "end": 10.94
+        },
+        {
+          "text": "World",
+          "start": 10.94,
+          "end": 11.12
+        },
+        {
+          "text": "War",
+          "start": 11.12,
+          "end": 11.34
+        },
+        {
+          "text": "Two",
+          "start": 11.34,
+          "end": 11.52
+        },
+        {
+          "text": "factories",
+          "start": 11.52,
+          "end": 11.76
+        },
+        {
+          "text": "heated",
+          "start": 11.76,
+          "end": 12.08
+        },
+        {
+          "text": "through",
+          "start": 12.08,
+          "end": 12.28
+        },
+        {
+          "text": "winter",
+          "start": 12.28,
+          "end": 12.46
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "text": "Because wartime rationing limited nickel in 1942, giant Tank Four was built with cheaper low-nickel steel holding minus-260-degree liquid gas.",
+      "start_sec": 12.94,
+      "speech_end_sec": 19.46,
+      "end_sec": 20.1,
+      "words": [
+        {
+          "text": "Because",
+          "start": 13.0,
+          "end": 13.06
+        },
+        {
+          "text": "wartime",
+          "start": 13.06,
+          "end": 13.28
+        },
+        {
+          "text": "rationing",
+          "start": 13.28,
+          "end": 13.84
+        },
+        {
+          "text": "limited",
+          "start": 13.84,
+          "end": 14.0
+        },
+        {
+          "text": "nickel",
+          "start": 14.0,
+          "end": 14.24
+        },
+        {
+          "text": "in",
+          "start": 14.24,
+          "end": 14.42
+        },
+        {
+          "text": "1942",
+          "start": 14.42,
+          "end": 14.8
+        },
+        {
+          "text": "giant",
+          "start": 15.38,
+          "end": 15.68
+        },
+        {
+          "text": "Tank",
+          "start": 15.68,
+          "end": 15.86
+        },
+        {
+          "text": "Four",
+          "start": 15.86,
+          "end": 16.1
+        },
+        {
+          "text": "was",
+          "start": 16.1,
+          "end": 16.26
+        },
+        {
+          "text": "built",
+          "start": 16.26,
+          "end": 16.46
+        },
+        {
+          "text": "with",
+          "start": 16.46,
+          "end": 16.6
+        },
+        {
+          "text": "cheaper",
+          "start": 16.6,
+          "end": 16.8
+        },
+        {
+          "text": "low-nickel",
+          "start": 16.8,
+          "end": 17.22
+        },
+        {
+          "text": "steel",
+          "start": 17.22,
+          "end": 17.5
+        },
+        {
+          "text": "holding",
+          "start": 17.5,
+          "end": 17.86
+        },
+        {
+          "text": "minus-260-degree",
+          "start": 17.86,
+          "end": 18.98
+        },
+        {
+          "text": "liquid",
+          "start": 18.98,
+          "end": 19.16
+        },
+        {
+          "text": "gas",
+          "start": 19.16,
+          "end": 19.46
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "text": "At 2:30 p.m. on October 20, 1944, the freezing metal turned brittle and ruptured\u2014spilling over a million gallons across streets and sewers.",
+      "start_sec": 20.1,
+      "speech_end_sec": 26.34,
+      "end_sec": 26.68,
+      "words": [
+        {
+          "text": "At",
+          "start": 20.16,
+          "end": 20.28
+        },
+        {
+          "text": "2",
+          "start": 20.28,
+          "end": 20.42
+        },
+        {
+          "text": "30",
+          "start": 20.42,
+          "end": 20.64
+        },
+        {
+          "text": "p.m",
+          "start": 20.64,
+          "end": 20.92
+        },
+        {
+          "text": "on",
+          "start": 20.96,
+          "end": 21.0
+        },
+        {
+          "text": "October",
+          "start": 21.0,
+          "end": 21.12
+        },
+        {
+          "text": "20",
+          "start": 21.12,
+          "end": 21.48
+        },
+        {
+          "text": "1944",
+          "start": 22.1,
+          "end": 22.13
+        },
+        {
+          "text": "the",
+          "start": 22.56,
+          "end": 22.74
+        },
+        {
+          "text": "freezing",
+          "start": 22.74,
+          "end": 22.9
+        },
+        {
+          "text": "metal",
+          "start": 22.9,
+          "end": 23.18
+        },
+        {
+          "text": "turned",
+          "start": 23.18,
+          "end": 23.4
+        },
+        {
+          "text": "brittle",
+          "start": 23.4,
+          "end": 23.6
+        },
+        {
+          "text": "and",
+          "start": 23.6,
+          "end": 23.78
+        },
+        {
+          "text": "ruptured",
+          "start": 23.78,
+          "end": 24.08
+        },
+        {
+          "text": "spilling",
+          "start": 24.4,
+          "end": 24.48
+        },
+        {
+          "text": "over",
+          "start": 24.48,
+          "end": 24.76
+        },
+        {
+          "text": "a",
+          "start": 24.76,
+          "end": 24.82
+        },
+        {
+          "text": "million",
+          "start": 24.82,
+          "end": 25.02
+        },
+        {
+          "text": "gallons",
+          "start": 25.02,
+          "end": 25.24
+        },
+        {
+          "text": "across",
+          "start": 25.24,
+          "end": 25.58
+        },
+        {
+          "text": "streets",
+          "start": 25.58,
+          "end": 25.84
+        },
+        {
+          "text": "and",
+          "start": 25.84,
+          "end": 26.02
+        },
+        {
+          "text": "sewers",
+          "start": 26.02,
+          "end": 26.34
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "text": "Heavy vapor ignited into a towering fireball, followed twenty minutes later by a second tank blast that blew manhole covers sky-high across twenty blocks.",
+      "start_sec": 26.68,
+      "speech_end_sec": 32.58,
+      "end_sec": 33.04,
+      "words": [
+        {
+          "text": "Heavy",
+          "start": 26.74,
+          "end": 26.92
+        },
+        {
+          "text": "vapor",
+          "start": 26.92,
+          "end": 27.16
+        },
+        {
+          "text": "ignited",
+          "start": 27.16,
+          "end": 27.4
+        },
+        {
+          "text": "into",
+          "start": 27.4,
+          "end": 27.68
+        },
+        {
+          "text": "a",
+          "start": 27.68,
+          "end": 27.76
+        },
+        {
+          "text": "towering",
+          "start": 27.76,
+          "end": 27.96
+        },
+        {
+          "text": "fireball",
+          "start": 27.96,
+          "end": 28.32
+        },
+        {
+          "text": "followed",
+          "start": 28.68,
+          "end": 28.98
+        },
+        {
+          "text": "twenty",
+          "start": 28.98,
+          "end": 29.18
+        },
+        {
+          "text": "minutes",
+          "start": 29.18,
+          "end": 29.38
+        },
+        {
+          "text": "later",
+          "start": 29.38,
+          "end": 29.6
+        },
+        {
+          "text": "by",
+          "start": 29.6,
+          "end": 29.8
+        },
+        {
+          "text": "a",
+          "start": 29.8,
+          "end": 29.86
+        },
+        {
+          "text": "second",
+          "start": 29.86,
+          "end": 29.98
+        },
+        {
+          "text": "tank",
+          "start": 29.98,
+          "end": 30.14
+        },
+        {
+          "text": "blast",
+          "start": 30.14,
+          "end": 30.5
+        },
+        {
+          "text": "that",
+          "start": 30.5,
+          "end": 30.72
+        },
+        {
+          "text": "blew",
+          "start": 30.72,
+          "end": 30.86
+        },
+        {
+          "text": "manhole",
+          "start": 30.86,
+          "end": 31.22
+        },
+        {
+          "text": "covers",
+          "start": 31.22,
+          "end": 31.46
+        },
+        {
+          "text": "sky-high",
+          "start": 31.46,
+          "end": 31.88
+        },
+        {
+          "text": "across",
+          "start": 31.88,
+          "end": 32.08
+        },
+        {
+          "text": "twenty",
+          "start": 32.08,
+          "end": 32.36
+        },
+        {
+          "text": "blocks",
+          "start": 32.36,
+          "end": 32.58
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "text": "Flames swallowed a full square mile, destroying seventy-nine homes and killing roughly 130 people\u2014yet World War Two news overshadowed the tragedy.",
+      "start_sec": 33.04,
+      "speech_end_sec": 39.64,
+      "end_sec": 40.22,
+      "words": [
+        {
+          "text": "Flames",
+          "start": 33.1,
+          "end": 33.36
+        },
+        {
+          "text": "swallowed",
+          "start": 33.36,
+          "end": 33.62
+        },
+        {
+          "text": "a",
+          "start": 33.62,
+          "end": 33.8
+        },
+        {
+          "text": "full",
+          "start": 33.8,
+          "end": 33.98
+        },
+        {
+          "text": "square",
+          "start": 33.98,
+          "end": 34.18
+        },
+        {
+          "text": "mile",
+          "start": 34.18,
+          "end": 34.46
+        },
+        {
+          "text": "destroying",
+          "start": 34.78,
+          "end": 35.0
+        },
+        {
+          "text": "seventy-nine",
+          "start": 35.0,
+          "end": 35.5
+        },
+        {
+          "text": "homes",
+          "start": 35.5,
+          "end": 35.82
+        },
+        {
+          "text": "and",
+          "start": 35.82,
+          "end": 36.18
+        },
+        {
+          "text": "killing",
+          "start": 36.18,
+          "end": 36.34
+        },
+        {
+          "text": "roughly",
+          "start": 36.34,
+          "end": 36.62
+        },
+        {
+          "text": "130",
+          "start": 36.62,
+          "end": 36.9
+        },
+        {
+          "text": "people",
+          "start": 36.9,
+          "end": 37.58
+        },
+        {
+          "text": "yet",
+          "start": 37.98,
+          "end": 38.1
+        },
+        {
+          "text": "World",
+          "start": 38.1,
+          "end": 38.26
+        },
+        {
+          "text": "War",
+          "start": 38.26,
+          "end": 38.44
+        },
+        {
+          "text": "Two",
+          "start": 38.44,
+          "end": 38.62
+        },
+        {
+          "text": "news",
+          "start": 38.62,
+          "end": 38.76
+        },
+        {
+          "text": "overshadowed",
+          "start": 38.76,
+          "end": 39.26
+        },
+        {
+          "text": "the",
+          "start": 39.26,
+          "end": 39.42
+        },
+        {
+          "text": "tragedy",
+          "start": 39.42,
+          "end": 39.64
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "text": "Investigators halted the young industry until mandatory nine-percent nickel steel and full containment dikes made cryogenic storage safe worldwide.",
+      "start_sec": 40.22,
+      "speech_end_sec": 45.66,
+      "end_sec": 46.3,
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 40.28,
+          "end": 40.54
+        },
+        {
+          "text": "halted",
+          "start": 40.54,
+          "end": 40.88
+        },
+        {
+          "text": "the",
+          "start": 40.88,
+          "end": 41.1
+        },
+        {
+          "text": "young",
+          "start": 41.1,
+          "end": 41.22
+        },
+        {
+          "text": "industry",
+          "start": 41.22,
+          "end": 41.52
+        },
+        {
+          "text": "until",
+          "start": 41.52,
+          "end": 41.74
+        },
+        {
+          "text": "mandatory",
+          "start": 41.74,
+          "end": 41.92
+        },
+        {
+          "text": "nine-percent",
+          "start": 41.92,
+          "end": 42.66
+        },
+        {
+          "text": "nickel",
+          "start": 42.66,
+          "end": 42.86
+        },
+        {
+          "text": "steel",
+          "start": 42.86,
+          "end": 43.08
+        },
+        {
+          "text": "and",
+          "start": 43.08,
+          "end": 43.5
+        },
+        {
+          "text": "full",
+          "start": 43.5,
+          "end": 43.66
+        },
+        {
+          "text": "containment",
+          "start": 43.66,
+          "end": 43.86
+        },
+        {
+          "text": "dikes",
+          "start": 43.86,
+          "end": 44.28
+        },
+        {
+          "text": "made",
+          "start": 44.28,
+          "end": 44.44
+        },
+        {
+          "text": "cryogenic",
+          "start": 44.44,
+          "end": 44.8
+        },
+        {
+          "text": "storage",
+          "start": 44.8,
+          "end": 45.08
+        },
+        {
+          "text": "safe",
+          "start": 45.08,
+          "end": 45.4
+        },
+        {
+          "text": "worldwide",
+          "start": 45.4,
+          "end": 45.66
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "text": "Comment STEEL if you never heard of Cleveland's 1944 gas disaster\u2014and now you know...",
+      "start_sec": 46.3,
+      "speech_end_sec": 49.74,
+      "end_sec": 49.965,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 46.36,
+          "end": 46.52
+        },
+        {
+          "text": "STEEL",
+          "start": 46.52,
+          "end": 46.76
+        },
+        {
+          "text": "if",
+          "start": 46.76,
+          "end": 46.96
+        },
+        {
+          "text": "you",
+          "start": 46.96,
+          "end": 47.04
+        },
+        {
+          "text": "never",
+          "start": 47.04,
+          "end": 47.16
+        },
+        {
+          "text": "heard",
+          "start": 47.16,
+          "end": 47.34
+        },
+        {
+          "text": "of",
+          "start": 47.34,
+          "end": 47.4
+        },
+        {
+          "text": "Cleveland's",
+          "start": 47.4,
+          "end": 47.72
+        },
+        {
+          "text": "1944",
+          "start": 47.72,
+          "end": 48.0
+        },
+        {
+          "text": "gas",
+          "start": 48.0,
+          "end": 48.52
+        },
+        {
+          "text": "disaster",
+          "start": 48.52,
+          "end": 48.94
+        },
+        {
+          "text": "and",
+          "start": 49.28,
+          "end": 49.36
+        },
+        {
+          "text": "now",
+          "start": 49.36,
+          "end": 49.5
+        },
+        {
+          "text": "you",
+          "start": 49.5,
+          "end": 49.62
+        },
+        {
+          "text": "know",
+          "start": 49.62,
+          "end": 49.74
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "On",
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "text": "a",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "text": "calm",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "afternoon",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "in",
+      "start": 0.64,
+      "end": 0.84
+    },
+    {
+      "text": "1944",
+      "start": 0.84,
+      "end": 1.32
+    },
+    {
+      "text": "Cleveland's",
+      "start": 1.88,
+      "end": 2.3
+    },
+    {
+      "text": "streets",
+      "start": 2.3,
+      "end": 2.42
+    },
+    {
+      "text": "suddenly",
+      "start": 2.42,
+      "end": 2.76
+    },
+    {
+      "text": "turned",
+      "start": 2.76,
+      "end": 3.0
+    },
+    {
+      "text": "into",
+      "start": 3.0,
+      "end": 3.18
+    },
+    {
+      "text": "exploding",
+      "start": 3.18,
+      "end": 3.38
+    },
+    {
+      "text": "rivers",
+      "start": 3.38,
+      "end": 3.76
+    },
+    {
+      "text": "of",
+      "start": 3.76,
+      "end": 3.94
+    },
+    {
+      "text": "fire",
+      "start": 3.94,
+      "end": 4.18
+    },
+    {
+      "text": "all",
+      "start": 4.54,
+      "end": 4.72
+    },
+    {
+      "text": "because",
+      "start": 4.72,
+      "end": 4.92
+    },
+    {
+      "text": "wartime",
+      "start": 4.92,
+      "end": 5.14
+    },
+    {
+      "text": "steel",
+      "start": 5.14,
+      "end": 5.54
+    },
+    {
+      "text": "snapped",
+      "start": 5.54,
+      "end": 5.82
+    },
+    {
+      "text": "like",
+      "start": 5.82,
+      "end": 6.14
+    },
+    {
+      "text": "glass",
+      "start": 6.14,
+      "end": 6.36
+    },
+    {
+      "text": "On",
+      "start": 7.04,
+      "end": 7.12
+    },
+    {
+      "text": "Cleveland's",
+      "start": 7.12,
+      "end": 7.5
+    },
+    {
+      "text": "East",
+      "start": 7.5,
+      "end": 7.58
+    },
+    {
+      "text": "Side",
+      "start": 7.58,
+      "end": 7.86
+    },
+    {
+      "text": "stood",
+      "start": 8.08,
+      "end": 8.26
+    },
+    {
+      "text": "the",
+      "start": 8.26,
+      "end": 8.38
+    },
+    {
+      "text": "world's",
+      "start": 8.38,
+      "end": 8.66
+    },
+    {
+      "text": "first",
+      "start": 8.66,
+      "end": 8.86
+    },
+    {
+      "text": "commercial",
+      "start": 8.86,
+      "end": 9.06
+    },
+    {
+      "text": "liquefied",
+      "start": 9.06,
+      "end": 9.72
+    },
+    {
+      "text": "natural",
+      "start": 9.72,
+      "end": 9.9
+    },
+    {
+      "text": "gas",
+      "start": 9.9,
+      "end": 10.18
+    },
+    {
+      "text": "plant",
+      "start": 10.18,
+      "end": 10.42
+    },
+    {
+      "text": "keeping",
+      "start": 10.66,
+      "end": 10.94
+    },
+    {
+      "text": "World",
+      "start": 10.94,
+      "end": 11.12
+    },
+    {
+      "text": "War",
+      "start": 11.12,
+      "end": 11.34
+    },
+    {
+      "text": "Two",
+      "start": 11.34,
+      "end": 11.52
+    },
+    {
+      "text": "factories",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "text": "heated",
+      "start": 11.76,
+      "end": 12.08
+    },
+    {
+      "text": "through",
+      "start": 12.08,
+      "end": 12.28
+    },
+    {
+      "text": "winter",
+      "start": 12.28,
+      "end": 12.46
+    },
+    {
+      "text": "Because",
+      "start": 13.0,
+      "end": 13.06
+    },
+    {
+      "text": "wartime",
+      "start": 13.06,
+      "end": 13.28
+    },
+    {
+      "text": "rationing",
+      "start": 13.28,
+      "end": 13.84
+    },
+    {
+      "text": "limited",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "text": "nickel",
+      "start": 14.0,
+      "end": 14.24
+    },
+    {
+      "text": "in",
+      "start": 14.24,
+      "end": 14.42
+    },
+    {
+      "text": "1942",
+      "start": 14.42,
+      "end": 14.8
+    },
+    {
+      "text": "giant",
+      "start": 15.38,
+      "end": 15.68
+    },
+    {
+      "text": "Tank",
+      "start": 15.68,
+      "end": 15.86
+    },
+    {
+      "text": "Four",
+      "start": 15.86,
+      "end": 16.1
+    },
+    {
+      "text": "was",
+      "start": 16.1,
+      "end": 16.26
+    },
+    {
+      "text": "built",
+      "start": 16.26,
+      "end": 16.46
+    },
+    {
+      "text": "with",
+      "start": 16.46,
+      "end": 16.6
+    },
+    {
+      "text": "cheaper",
+      "start": 16.6,
+      "end": 16.8
+    },
+    {
+      "text": "low-nickel",
+      "start": 16.8,
+      "end": 17.22
+    },
+    {
+      "text": "steel",
+      "start": 17.22,
+      "end": 17.5
+    },
+    {
+      "text": "holding",
+      "start": 17.5,
+      "end": 17.86
+    },
+    {
+      "text": "minus-260-degree",
+      "start": 17.86,
+      "end": 18.98
+    },
+    {
+      "text": "liquid",
+      "start": 18.98,
+      "end": 19.16
+    },
+    {
+      "text": "gas",
+      "start": 19.16,
+      "end": 19.46
+    },
+    {
+      "text": "At",
+      "start": 20.16,
+      "end": 20.28
+    },
+    {
+      "text": "2",
+      "start": 20.28,
+      "end": 20.42
+    },
+    {
+      "text": "30",
+      "start": 20.42,
+      "end": 20.64
+    },
+    {
+      "text": "p.m",
+      "start": 20.64,
+      "end": 20.92
+    },
+    {
+      "text": "on",
+      "start": 20.96,
+      "end": 21.0
+    },
+    {
+      "text": "October",
+      "start": 21.0,
+      "end": 21.12
+    },
+    {
+      "text": "20",
+      "start": 21.12,
+      "end": 21.48
+    },
+    {
+      "text": "1944",
+      "start": 22.1,
+      "end": 22.13
+    },
+    {
+      "text": "the",
+      "start": 22.56,
+      "end": 22.74
+    },
+    {
+      "text": "freezing",
+      "start": 22.74,
+      "end": 22.9
+    },
+    {
+      "text": "metal",
+      "start": 22.9,
+      "end": 23.18
+    },
+    {
+      "text": "turned",
+      "start": 23.18,
+      "end": 23.4
+    },
+    {
+      "text": "brittle",
+      "start": 23.4,
+      "end": 23.6
+    },
+    {
+      "text": "and",
+      "start": 23.6,
+      "end": 23.78
+    },
+    {
+      "text": "ruptured",
+      "start": 23.78,
+      "end": 24.08
+    },
+    {
+      "text": "spilling",
+      "start": 24.4,
+      "end": 24.48
+    },
+    {
+      "text": "over",
+      "start": 24.48,
+      "end": 24.76
+    },
+    {
+      "text": "a",
+      "start": 24.76,
+      "end": 24.82
+    },
+    {
+      "text": "million",
+      "start": 24.82,
+      "end": 25.02
+    },
+    {
+      "text": "gallons",
+      "start": 25.02,
+      "end": 25.24
+    },
+    {
+      "text": "across",
+      "start": 25.24,
+      "end": 25.58
+    },
+    {
+      "text": "streets",
+      "start": 25.58,
+      "end": 25.84
+    },
+    {
+      "text": "and",
+      "start": 25.84,
+      "end": 26.02
+    },
+    {
+      "text": "sewers",
+      "start": 26.02,
+      "end": 26.34
+    },
+    {
+      "text": "Heavy",
+      "start": 26.74,
+      "end": 26.92
+    },
+    {
+      "text": "vapor",
+      "start": 26.92,
+      "end": 27.16
+    },
+    {
+      "text": "ignited",
+      "start": 27.16,
+      "end": 27.4
+    },
+    {
+      "text": "into",
+      "start": 27.4,
+      "end": 27.68
+    },
+    {
+      "text": "a",
+      "start": 27.68,
+      "end": 27.76
+    },
+    {
+      "text": "towering",
+      "start": 27.76,
+      "end": 27.96
+    },
+    {
+      "text": "fireball",
+      "start": 27.96,
+      "end": 28.32
+    },
+    {
+      "text": "followed",
+      "start": 28.68,
+      "end": 28.98
+    },
+    {
+      "text": "twenty",
+      "start": 28.98,
+      "end": 29.18
+    },
+    {
+      "text": "minutes",
+      "start": 29.18,
+      "end": 29.38
+    },
+    {
+      "text": "later",
+      "start": 29.38,
+      "end": 29.6
+    },
+    {
+      "text": "by",
+      "start": 29.6,
+      "end": 29.8
+    },
+    {
+      "text": "a",
+      "start": 29.8,
+      "end": 29.86
+    },
+    {
+      "text": "second",
+      "start": 29.86,
+      "end": 29.98
+    },
+    {
+      "text": "tank",
+      "start": 29.98,
+      "end": 30.14
+    },
+    {
+      "text": "blast",
+      "start": 30.14,
+      "end": 30.5
+    },
+    {
+      "text": "that",
+      "start": 30.5,
+      "end": 30.72
+    },
+    {
+      "text": "blew",
+      "start": 30.72,
+      "end": 30.86
+    },
+    {
+      "text": "manhole",
+      "start": 30.86,
+      "end": 31.22
+    },
+    {
+      "text": "covers",
+      "start": 31.22,
+      "end": 31.46
+    },
+    {
+      "text": "sky-high",
+      "start": 31.46,
+      "end": 31.88
+    },
+    {
+      "text": "across",
+      "start": 31.88,
+      "end": 32.08
+    },
+    {
+      "text": "twenty",
+      "start": 32.08,
+      "end": 32.36
+    },
+    {
+      "text": "blocks",
+      "start": 32.36,
+      "end": 32.58
+    },
+    {
+      "text": "Flames",
+      "start": 33.1,
+      "end": 33.36
+    },
+    {
+      "text": "swallowed",
+      "start": 33.36,
+      "end": 33.62
+    },
+    {
+      "text": "a",
+      "start": 33.62,
+      "end": 33.8
+    },
+    {
+      "text": "full",
+      "start": 33.8,
+      "end": 33.98
+    },
+    {
+      "text": "square",
+      "start": 33.98,
+      "end": 34.18
+    },
+    {
+      "text": "mile",
+      "start": 34.18,
+      "end": 34.46
+    },
+    {
+      "text": "destroying",
+      "start": 34.78,
+      "end": 35.0
+    },
+    {
+      "text": "seventy-nine",
+      "start": 35.0,
+      "end": 35.5
+    },
+    {
+      "text": "homes",
+      "start": 35.5,
+      "end": 35.82
+    },
+    {
+      "text": "and",
+      "start": 35.82,
+      "end": 36.18
+    },
+    {
+      "text": "killing",
+      "start": 36.18,
+      "end": 36.34
+    },
+    {
+      "text": "roughly",
+      "start": 36.34,
+      "end": 36.62
+    },
+    {
+      "text": "130",
+      "start": 36.62,
+      "end": 36.9
+    },
+    {
+      "text": "people",
+      "start": 36.9,
+      "end": 37.58
+    },
+    {
+      "text": "yet",
+      "start": 37.98,
+      "end": 38.1
+    },
+    {
+      "text": "World",
+      "start": 38.1,
+      "end": 38.26
+    },
+    {
+      "text": "War",
+      "start": 38.26,
+      "end": 38.44
+    },
+    {
+      "text": "Two",
+      "start": 38.44,
+      "end": 38.62
+    },
+    {
+      "text": "news",
+      "start": 38.62,
+      "end": 38.76
+    },
+    {
+      "text": "overshadowed",
+      "start": 38.76,
+      "end": 39.26
+    },
+    {
+      "text": "the",
+      "start": 39.26,
+      "end": 39.42
+    },
+    {
+      "text": "tragedy",
+      "start": 39.42,
+      "end": 39.64
+    },
+    {
+      "text": "Investigators",
+      "start": 40.28,
+      "end": 40.54
+    },
+    {
+      "text": "halted",
+      "start": 40.54,
+      "end": 40.88
+    },
+    {
+      "text": "the",
+      "start": 40.88,
+      "end": 41.1
+    },
+    {
+      "text": "young",
+      "start": 41.1,
+      "end": 41.22
+    },
+    {
+      "text": "industry",
+      "start": 41.22,
+      "end": 41.52
+    },
+    {
+      "text": "until",
+      "start": 41.52,
+      "end": 41.74
+    },
+    {
+      "text": "mandatory",
+      "start": 41.74,
+      "end": 41.92
+    },
+    {
+      "text": "nine-percent",
+      "start": 41.92,
+      "end": 42.66
+    },
+    {
+      "text": "nickel",
+      "start": 42.66,
+      "end": 42.86
+    },
+    {
+      "text": "steel",
+      "start": 42.86,
+      "end": 43.08
+    },
+    {
+      "text": "and",
+      "start": 43.08,
+      "end": 43.5
+    },
+    {
+      "text": "full",
+      "start": 43.5,
+      "end": 43.66
+    },
+    {
+      "text": "containment",
+      "start": 43.66,
+      "end": 43.86
+    },
+    {
+      "text": "dikes",
+      "start": 43.86,
+      "end": 44.28
+    },
+    {
+      "text": "made",
+      "start": 44.28,
+      "end": 44.44
+    },
+    {
+      "text": "cryogenic",
+      "start": 44.44,
+      "end": 44.8
+    },
+    {
+      "text": "storage",
+      "start": 44.8,
+      "end": 45.08
+    },
+    {
+      "text": "safe",
+      "start": 45.08,
+      "end": 45.4
+    },
+    {
+      "text": "worldwide",
+      "start": 45.4,
+      "end": 45.66
+    },
+    {
+      "text": "Comment",
+      "start": 46.36,
+      "end": 46.52
+    },
+    {
+      "text": "STEEL",
+      "start": 46.52,
+      "end": 46.76
+    },
+    {
+      "text": "if",
+      "start": 46.76,
+      "end": 46.96
+    },
+    {
+      "text": "you",
+      "start": 46.96,
+      "end": 47.04
+    },
+    {
+      "text": "never",
+      "start": 47.04,
+      "end": 47.16
+    },
+    {
+      "text": "heard",
+      "start": 47.16,
+      "end": 47.34
+    },
+    {
+      "text": "of",
+      "start": 47.34,
+      "end": 47.4
+    },
+    {
+      "text": "Cleveland's",
+      "start": 47.4,
+      "end": 47.72
+    },
+    {
+      "text": "1944",
+      "start": 47.72,
+      "end": 48.0
+    },
+    {
+      "text": "gas",
+      "start": 48.0,
+      "end": 48.52
+    },
+    {
+      "text": "disaster",
+      "start": 48.52,
+      "end": 48.94
+    },
+    {
+      "text": "and",
+      "start": 49.28,
+      "end": 49.36
+    },
+    {
+      "text": "now",
+      "start": 49.36,
+      "end": 49.5
+    },
+    {
+      "text": "you",
+      "start": 49.5,
+      "end": 49.62
+    },
+    {
+      "text": "know",
+      "start": 49.62,
+      "end": 49.74
+    }
+  ]
+}
